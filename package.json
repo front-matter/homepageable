@@ -6,6 +6,7 @@
   "author": "Martin Fenner <martin@front-matter.de>",
   "repository": "front-matter/homepageable",
   "license": "MIT",
+  "packageManager": "pnpm@10.12.4",
   "scripts": {
     "dev": "vite",
     "build": "vite build",

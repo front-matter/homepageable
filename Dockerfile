@@ -4,11 +4,11 @@ FROM node:24-alpine AS base
 WORKDIR /app
 
 # Install pnpm
-RUN corepack enable && corepack prepare pnpm@latest --activate
+RUN corepack enable && corepack prepare pnpm@10.12.4 --activate
 
 FROM base AS deps
 COPY package.json pnpm-lock.yaml ./
-RUN pnpm install --frozen-lockfile --config.minimumReleaseAge=0 --ignore-scripts=false
+RUN pnpm install --frozen-lockfile --ignore-scripts=false
 
 FROM base AS builder
 COPY --from=deps /app/node_modules ./node_modules
