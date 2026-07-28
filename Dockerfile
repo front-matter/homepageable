@@ -20,5 +20,5 @@ COPY --from=builder /app/dist /srv
 COPY --from=builder /app/public /srv
 COPY Caddyfile /etc/caddy/Caddyfile
 
-EXPOSE 80
+EXPOSE 3000
 CMD ["caddy", "run", "--config", "/etc/caddy/Caddyfile", "--adapter", "caddyfile"]
