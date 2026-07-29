@@ -35,6 +35,19 @@
             <div class="relative">
               <dt>
                 <div class="absolute flex h-12 w-12 items-center justify-center rounded-md bg-green-600 text-white">
+                  <i class="fa-solid fa-database"></i>
+                </div>
+                <p class="mx-16 mb-0 text-xl font-medium leading-6 text-gray-900">InvenioRDM Customization</p>
+              </dt>
+              <dd class="ml-16 mt-1 text-base text-gray-500">
+                Help with customizing InvenioRDM, the turn-key research data management repository. This includes configuration, theming,
+                and development of new features needed for specific use cases, or the broader InvenioRDM community.
+              </dd>
+            </div>
+
+            <div class="relative">
+              <dt>
+                <div class="absolute flex h-12 w-12 items-center justify-center rounded-md bg-green-600 text-white">
                   <i class="fa-solid fa-chart-line"></i>
                 </div>
                 <p class="mx-16 mb-0 text-xl font-medium leading-6 text-gray-900">DOI Registration</p>
@@ -53,21 +66,6 @@
               </dt>
               <dd class="ml-16 mt-1 text-base text-gray-500">
                 Help with collecting and storing the publications of the staff and students of an institution using open scholarly infrastructures such as ORCID, ROR, Crossref, DataCite, and OpenAlex.
-              </dd>
-            </div>
-
-            <div class="relative">
-              <dt>
-                <div class="absolute flex h-12 w-12 items-center justify-center rounded-md bg-green-600 text-white">
-                  <i class="fa-solid fa-database"></i>
-                </div>
-                <p class="mx-16 mb-0 text-xl font-medium leading-6 text-gray-900">Custom Metadata</p>
-              </dt>
-              <dd class="ml-16 mt-1 text-base text-gray-500">
-                Help with adding support for domain-specific metadata, and mapping to other metadata standards, including
-                <a href="https://commonmeta.org/" target="_blank" class="font-bold text-green-600" rel="noopener noreferrer">
-                  Commonmeta
-                </a> developed by Front Matter.
               </dd>
             </div>
           </dl>
