@@ -10,8 +10,7 @@
         Introducing Front Matter
       </h2>
       <p class="mx-auto mt-4 max-w-3xl text-center text-xl text-gray-500">
-        Front Matter offers software development help with hosting for the
-        scholarly community.
+        Front Matter offers software development and hosting for the scholarly community.
       </p>
     </div>
 
@@ -22,35 +21,26 @@
             Software Development
           </h3>
           <p class="mt-3 text-lg text-gray-500">
-            Front Matter offers software development contract work with a focus on
+            Front Matter offers software development contract work with a focus on the repository platform
             <a href="https://inveniosoftware.org/products/rdm/" target="_blank" class="font-bold text-green-600" rel="noopener noreferrer">
-              invenioRDM
-            </a>
-            , scholarly blogs, persistent identifiers, and metadata.
+              InvenioRDM
+            </a>, persistent identifiers, and metadata.
+          </p>
+          <p class="mt-3 text-lg text-gray-500">
+            Front Matter prefers open source software and develops software written
+            in Python, JavaScript, and Rust. Front Matter can help with the following tasks:
           </p>
 
           <dl class="mt-10 space-y-10">
             <div class="relative">
               <dt>
                 <div class="absolute flex h-12 w-12 items-center justify-center rounded-md bg-green-600 text-white">
-                  <i class="fa-solid fa-database"></i>
-                </div>
-                <p class="mx-16 mb-0 text-xl font-medium leading-6 text-gray-900">Custom Metadata</p>
-              </dt>
-              <dd class="ml-16 mt-1 text-base text-gray-500">
-                Help with adding support for domain-specific metadata, and mapping to other metadata standards.
-              </dd>
-            </div>
-
-            <div class="relative">
-              <dt>
-                <div class="absolute flex h-12 w-12 items-center justify-center rounded-md bg-green-600 text-white">
                   <i class="fa-solid fa-chart-line"></i>
                 </div>
-                <p class="mx-16 mb-0 text-xl font-medium leading-6 text-gray-900">Usage Stats and Citations</p>
+                <p class="mx-16 mb-0 text-xl font-medium leading-6 text-gray-900">DOI Registration</p>
               </dt>
               <dd class="ml-16 mt-1 text-base text-gray-500">
-                Help with tracking and showing citations and usage stats for datasets and other scholarly content.
+                Help with integrating DOI registration with Crossref and/or DataCite into existing or new journal and/or repository platforms.
               </dd>
             </div>
 
@@ -59,10 +49,25 @@
                 <div class="absolute flex h-12 w-12 items-center justify-center rounded-md bg-green-600 text-white">
                   <i class="fa-solid fa-magnifying-glass"></i>
                 </div>
-                <p class="mx-16 mb-0 text-xl font-medium leading-6 text-gray-900">Schema.org</p>
+                <p class="mx-16 mb-0 text-xl font-medium leading-6 text-gray-900">Research Information</p>
               </dt>
               <dd class="ml-16 mt-1 text-base text-gray-500">
-                Help with exposing metadata in landing pages via schema.org.
+                Help with collecting and storing the publications of the staff and students of an institution using open scholarly infrastructures such as ORCID, ROR, Crossref, DataCite, and OpenAlex.
+              </dd>
+            </div>
+
+            <div class="relative">
+              <dt>
+                <div class="absolute flex h-12 w-12 items-center justify-center rounded-md bg-green-600 text-white">
+                  <i class="fa-solid fa-database"></i>
+                </div>
+                <p class="mx-16 mb-0 text-xl font-medium leading-6 text-gray-900">Custom Metadata</p>
+              </dt>
+              <dd class="ml-16 mt-1 text-base text-gray-500">
+                Help with adding support for domain-specific metadata, and mapping to other metadata standards, including
+                <a href="https://commonmeta.org/" target="_blank" class="font-bold text-green-600" rel="noopener noreferrer">
+                  Commonmeta
+                </a> developed by Front Matter.
               </dd>
             </div>
           </dl>
@@ -80,6 +85,10 @@
           </h3>
           <p class="mr-16 mt-3 text-lg text-gray-500">
             Front Matter helps with setting up and maintaining scholarly infrastructure, in particular the InvenioRDM research data management platform.
+          </p>
+          <p class="mr-16 mt-3 text-lg text-gray-500">
+            Front Matter prefers self-hosting over large cloud providers,
+            and works with <a href="https://www.hetzner.com/" class="text-green-600" target="_blank" rel="noopener noreferrer">Hetzner</a> and <a href="https://coolify.io/" class="text-green-600" target="_blank" rel="noopener noreferrer">Coolify</a>.
           </p>
         </div>
 

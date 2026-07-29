@@ -22,7 +22,7 @@
 </script>
 
 <svelte:head>
-  <title>homepageable</title>
+  <title>Front Matter</title>
 </svelte:head>
 
 <svelte:component this={page} />
