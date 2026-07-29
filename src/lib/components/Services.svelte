@@ -41,7 +41,7 @@
               </dt>
               <dd class="ml-16 mt-1 text-base text-gray-500">
                 Help with customizing InvenioRDM, the turn-key research data management repository. This includes configuration, theming,
-                and development of new features needed for specific use cases, or the broader InvenioRDM community.
+                and development of new features needed for specific use cases or the broader InvenioRDM community.
               </dd>
             </div>
 
@@ -65,7 +65,7 @@
                 <p class="mx-16 mb-0 text-xl font-medium leading-6 text-gray-900">Research Information</p>
               </dt>
               <dd class="ml-16 mt-1 text-base text-gray-500">
-                Help with collecting and storing the publications of the staff and students of an institution using open scholarly infrastructures such as ORCID, ROR, Crossref, DataCite, and OpenAlex.
+                Help with collecting and storing research information, for example the publications of the staff and students of an institution. Front Matter prefers working with open scholarly infrastructures such as ORCID, ROR, Crossref, DataCite, and OpenAlex.
               </dd>
             </div>
           </dl>
