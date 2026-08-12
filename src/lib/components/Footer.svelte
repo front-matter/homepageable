@@ -43,7 +43,6 @@
         <ul class="mt-1 list-none">
           <li><a href="/team" class="border-b-0 text-sm text-gray-500 hover:text-gray-400">Team</a></li>
           <li><a href="/open-source" class="border-b-0 text-sm text-gray-500 hover:text-gray-400">Open Source Software</a></li>
-          <li><a href="https://plausible.front-matter.de/front-matter.de" class="border-b-0 text-sm text-gray-500 hover:text-gray-400">Web Analytics</a></li>
           <li><a href="https://status.front-matter.de/" class="border-b-0 text-sm text-gray-500 hover:text-gray-400">Status</a></li>
         </ul>
       </div>
