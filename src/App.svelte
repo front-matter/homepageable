@@ -2,6 +2,7 @@
   import './app.css'
   import Home from './routes/Home.svelte'
   import Team from './routes/Team.svelte'
+  import MartinFenner from './routes/MartinFenner.svelte'
   import OpenSource from './routes/OpenSource.svelte'
   import PrivacyPolicy from './routes/PrivacyPolicy.svelte'
   import NotFound from './routes/NotFound.svelte'
@@ -12,6 +13,8 @@
 
   if (path === '/team') {
     page = Team
+  } else if (path === '/mfenner') {
+    page = MartinFenner
   } else if (path === '/open-source') {
     page = OpenSource
   } else if (path === '/privacy-policy') {

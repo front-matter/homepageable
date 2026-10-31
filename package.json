@@ -9,7 +9,8 @@
   "packageManager": "pnpm@10.12.4",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "pnpm run data && vite build",
+    "data": "node scripts/fetch-data.mjs",
     "preview": "vite preview",
     "test:prettier": "prettier '**/*.{js,jsx,ts,tsx,svelte,css,html}' --check",
     "lint": "eslint ."
@@ -35,6 +36,8 @@
     "vite": "^7.0.0"
   },
   "devDependencies": {
+    "@citation-js/core": "^0.9.0",
+    "@citation-js/plugin-csl": "^0.9.0",
     "@eslint/eslintrc": "^3.3.6",
     "@types/node": "18.11.4",
     "eslint": "^8.57.0",
