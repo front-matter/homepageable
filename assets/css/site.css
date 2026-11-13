@@ -36,6 +36,17 @@ body {
   font-family: 'Roboto', Arial, sans-serif;
 }
 
+/* Keep the footer at the bottom of the window on short pages, such as Team. */
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.hextra-footer {
+  margin-top: auto;
+}
+
 /* Navbar: Hextra pushes everything after the title to the right. On md screens
    and up (Hextra shows the menu links from 48rem), put the links next to the
    logo and title, and keep search, icons and the theme toggle on the right,
