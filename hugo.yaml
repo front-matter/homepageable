@@ -1,0 +1,87 @@
+baseURL: https://front-matter.de/
+languageCode: en-us
+title: Front Matter
+enableRobotsTXT: true
+disableKinds: [rss, taxonomy, term]
+
+module:
+  imports:
+    - path: github.com/imfing/hextra
+  mounts:
+    # Re-declare the default mounts, since adding a mount replaces them.
+    - source: assets
+      target: assets
+    # Tailwind scans the class names Hugo writes to hugo_stats.json.
+    - source: hugo_stats.json
+      target: assets/notwatching/hugo_stats.json
+      disableWatch: true
+
+build:
+  buildStats:
+    enable: true
+  cachebusters:
+    - source: assets/notwatching/hugo_stats\.json
+      target: css
+
+# GetRemote reads defter's profile as JSON only when its media type is allowed.
+security:
+  http:
+    mediaTypes: ['^application/vnd\.commonmeta\+json']
+
+# Fetched profiles and works are refreshed at least hourly by `hugo server`.
+caches:
+  getresource:
+    maxAge: 1h
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+
+menu:
+  main:
+    - name: Services
+      url: /#services
+      weight: 1
+    - name: Team
+      pageRef: /team
+      weight: 2
+    - name: Open Source
+      pageRef: /open-source
+      weight: 3
+    - name: Blog
+      url: https://blog.front-matter.de
+      weight: 4
+
+params:
+  description: Front Matter offers software development and hosting for the scholarly community.
+
+  # Public profiles and featured works, fetched at build time.
+  defter:
+    url: https://defter.front-matter.de
+
+  navbar:
+    displayTitle: false
+    displayLogo: true
+    logo:
+      path: images/front-matter-logo.svg
+      width: 235
+      height: 32
+    width: normal
+
+  # The site uses a single light color scheme.
+  theme:
+    default: light
+    displayToggle: false
+
+  footer:
+    enable: true
+    displayCopyright: false
+    displayPoweredBy: false
+    width: normal
+
+  page:
+    width: normal
+
+  search:
+    enable: false

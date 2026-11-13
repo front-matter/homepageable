@@ -1,0 +1,726 @@
+[
+  {
+    "id": "https://doi.org/10.54900/xn57k-gyw73",
+    "type": "BlogPost",
+    "container": {
+      "type": "Blog",
+      "title": "Front Matter"
+    },
+    "contributors": [
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Catharina",
+          "family_name": "Ochsner"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Heinz",
+          "family_name": "Pampel"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Martin",
+          "family_name": "Fenner"
+        },
+        "roles": [
+          "Author"
+        ]
+      }
+    ],
+    "date_published": "2026-07-28",
+    "description": "The fragmentation of social media and the rise of Generative Artificial intelligence (AI) have renewed the importance of scholarly blogs. Similar to preprints, blogs enable researchers to communicate ideas, preliminary findings, and emerging debates without waiting for lengthy peer-review processes. At the same time, blogs provide more space than preprints for contextualization, reflection, and a clearly identifiable scholarly voice.",
+    "language": "en",
+    "schema_version": "https://commonmeta.org/commonmeta_v1.0.json",
+    "title": "Ten simple rules for scholarly blogging",
+    "url": "https://upstream.force11.org/ten-simple-rules-for-scholarly-blogging/"
+  },
+  {
+    "id": "https://doi.org/10.1038/s41597-019-0031-8",
+    "type": "JournalArticle",
+    "container": {
+      "identifiers": [
+        {
+          "identifier": "2052-4463",
+          "identifier_type": "ISSN"
+        }
+      ],
+      "type": "Periodical",
+      "title": "Scientific Data",
+      "first_page": "28",
+      "volume": "6",
+      "issue": "1"
+    },
+    "contributors": [
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Martin",
+          "family_name": "Fenner"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Merc\u00e8",
+          "family_name": "Crosas"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Jeffrey S.",
+          "family_name": "Grethe"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "David",
+          "family_name": "Kennedy"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Henning",
+          "family_name": "Hermjakob"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Phillippe",
+          "family_name": "Rocca-Serra"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Gustavo",
+          "family_name": "Durand"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Robin",
+          "family_name": "Berjon"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Sebastian",
+          "family_name": "Karcher"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Maryann",
+          "family_name": "Martone"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Tim",
+          "family_name": "Clark"
+        },
+        "roles": [
+          "Author"
+        ]
+      }
+    ],
+    "date_published": "2019-04-10",
+    "description": "This article presents a practical roadmap for scholarly data repositories to implement data citation in accordance with the Joint Declaration of Data Citation Principles, a synopsis and harmonization of the recommendations of major science policy bodies. The roadmap was developed by the Repositories Expert Group, as part of the Data Citation Implementation Pilot (DCIP) project, an initiative of FORCE11.org and the NIH-funded BioCADDIE (https://biocaddie.org) project. The roadmap makes 11 specific recommendations, grouped into three phases of implementation: a) required steps needed to support the Joint Declaration of Data Citation Principles, b) recommended steps that facilitate article/data publication workflows, and c) optional steps that further improve data citation support provided by data repositories. We describe the early adoption of these recommendations 18 months after they have first been published, looking specifically at implementations of machine-readable metadata on dataset landing pages.",
+    "language": "en",
+    "publisher": {
+      "name": "Nature Publishing Group"
+    },
+    "relations": [
+      {
+        "id": "http://issn.org/resource/ISSN/2052-4463",
+        "type": "IsPartOf"
+      }
+    ],
+    "schema_version": "https://commonmeta.org/commonmeta_v1.0.json",
+    "title": "A data citation roadmap for scholarly data repositories",
+    "url": "https://www.nature.com/articles/s41597-019-0031-8"
+  },
+  {
+    "id": "https://doi.org/10.1007/s00432-018-2752-z",
+    "type": "JournalArticle",
+    "container": {
+      "identifiers": [
+        {
+          "identifier": "0171-5216",
+          "identifier_type": "ISSN"
+        }
+      ],
+      "type": "Periodical",
+      "title": "Journal of Cancer Research and Clinical Oncology",
+      "first_page": "717",
+      "last_page": "723",
+      "volume": "145",
+      "issue": "3"
+    },
+    "contributors": [
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Martin",
+          "family_name": "Fenner"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Christoph",
+          "family_name": "Oing"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Annette",
+          "family_name": "Dieing"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Thomas",
+          "family_name": "Gauler"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Karin",
+          "family_name": "Oechsle"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Anja",
+          "family_name": "Lorch"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Marcus",
+          "family_name": "Hentrich"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Hans-Georg",
+          "family_name": "Kopp"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Carsten",
+          "family_name": "Bokemeyer"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Friedemann",
+          "family_name": "Honecker"
+        },
+        "roles": [
+          "Author"
+        ]
+      }
+    ],
+    "date_published": "2018-09-19",
+    "language": "en",
+    "publisher": {
+      "name": "Springer Science and Business Media LLC"
+    },
+    "relations": [
+      {
+        "id": "http://issn.org/resource/ISSN/0171-5216",
+        "type": "IsPartOf"
+      }
+    ],
+    "schema_version": "https://commonmeta.org/commonmeta_v1.0.json",
+    "title": "Everolimus in patients with multiply relapsed or cisplatin refractory germ cell tumors: results of a phase II, single-arm, open-label multicenter trial (RADIT) of the German Testicular Cancer Study Group",
+    "url": "https://link.springer.com/10.1007/s00432-018-2752-z"
+  },
+  {
+    "id": "https://doi.org/10.7287/peerj.preprints.26505v1",
+    "type": "Preprint",
+    "container": {
+      "title": "PeerJ Inc."
+    },
+    "contributors": [
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Martin",
+          "family_name": "Fenner"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Daniella",
+          "family_name": "Lowenberg"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Matt",
+          "family_name": "Jones"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Paul",
+          "family_name": "Needham"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Dave",
+          "family_name": "Vieglais"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Stephen",
+          "family_name": "Abrams"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Patricia",
+          "family_name": "Cruse"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "John",
+          "family_name": "Chodacki"
+        },
+        "roles": [
+          "Author"
+        ]
+      }
+    ],
+    "date_published": "2018-02-11",
+    "description": "The Code of Practice for Research Data Usage Metrics standardizes the generation and distribution of usage metrics for research data, enabling for the first time the consistent and credible reporting of research data usage. This is the first release of the Code of Practice and the recommendations are aligned as much as possible with the COUNTER Code of Practice Release 5 that standardizes usage metrics for many scholarly resources, including journals and books. With the Code of Practice for Research Data Usage Metrics data repositories and platform providers can report usage metrics following common best practices and using a standard report format. This is an essential step towards realizing usage metrics as a critical component in our understanding of how publicly available research data are being reused. This complements ongoing work on establishing best practices and services for data citation.",
+    "language": "en",
+    "schema_version": "https://commonmeta.org/commonmeta_v1.0.json",
+    "title": "Code of practice for research data usage metrics release 1",
+    "url": "https://peerj.com/preprints/26505"
+  },
+  {
+    "id": "https://doi.org/10.5438/55e5-t5c0",
+    "type": "BlogPost",
+    "container": {
+      "type": "Blog"
+    },
+    "contributors": [
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Martin",
+          "family_name": "Fenner"
+        },
+        "roles": [
+          "Author"
+        ]
+      }
+    ],
+    "date_published": "2016-12-15",
+    "schema_version": "https://commonmeta.org/commonmeta_v1.0.json",
+    "title": "Cool DOI's",
+    "url": "https://blog.datacite.org/cool-dois/"
+  },
+  {
+    "id": "https://doi.org/10.5438/tnhx-54cg",
+    "type": "BlogPost",
+    "container": {
+      "type": "Blog"
+    },
+    "contributors": [
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Martin",
+          "family_name": "Fenner"
+        },
+        "roles": [
+          "Author"
+        ]
+      }
+    ],
+    "date_published": "2016-11-01",
+    "description": "The scholarly research community has come to depend on a series of open identifier and metadata infrastructure systems to great success. Content identifiers (through DataCite and Crossref) and contributor identifiers (through ORCID) have become foundational...",
+    "schema_version": "https://commonmeta.org/commonmeta_v1.0.json",
+    "title": "Announcing the Organization Identifier Project: a Way Forward",
+    "url": "https://blog.datacite.org/announcing-organization-identifier-project/"
+  },
+  {
+    "id": "https://doi.org/10.1371/journal.pbio.1001687",
+    "type": "JournalArticle",
+    "container": {
+      "identifiers": [
+        {
+          "identifier": "1545-7885",
+          "identifier_type": "ISSN"
+        }
+      ],
+      "type": "Periodical",
+      "title": "PLoS Biology",
+      "first_page": "e1001687",
+      "volume": "11",
+      "issue": "10"
+    },
+    "contributors": [
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Martin",
+          "family_name": "Fenner"
+        },
+        "roles": [
+          "Author"
+        ]
+      }
+    ],
+    "date_published": "2013-10-22",
+    "language": "en",
+    "publisher": {
+      "name": "Public Library of Science (PLoS)"
+    },
+    "relations": [
+      {
+        "id": "http://issn.org/resource/ISSN/1545-7885",
+        "type": "IsPartOf"
+      }
+    ],
+    "schema_version": "https://commonmeta.org/commonmeta_v1.0.json",
+    "title": "What Can Article-Level Metrics Do for You?",
+    "url": "https://dx.plos.org/10.1371/journal.pbio.1001687"
+  },
+  {
+    "id": "https://doi.org/10.1629/24277",
+    "type": "JournalArticle",
+    "container": {
+      "identifiers": [
+        {
+          "identifier": "0953-0460",
+          "identifier_type": "ISSN"
+        }
+      ],
+      "type": "Periodical",
+      "title": "Serials: The Journal for the Serials Community",
+      "first_page": "277",
+      "last_page": "279",
+      "volume": "24",
+      "issue": "3"
+    },
+    "contributors": [
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Martin",
+          "family_name": "Fenner"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Consol Garcia",
+          "family_name": "G\u00f3mez"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Gudmundur A",
+          "family_name": "Thorisson"
+        },
+        "roles": [
+          "Author"
+        ]
+      }
+    ],
+    "date_published": "2011-11-01",
+    "publisher": {
+      "name": "Ubiquity Press, Ltd."
+    },
+    "relations": [
+      {
+        "id": "http://issn.org/resource/ISSN/0953-0460",
+        "type": "IsPartOf"
+      }
+    ],
+    "schema_version": "https://commonmeta.org/commonmeta_v1.0.json",
+    "title": "Key Issue: Collective Action for the Open Researcher &amp; Contributor ID (ORCID)",
+    "url": "https://serials.uksg.org/articles/10.1629/24277"
+  },
+  {
+    "id": "https://doi.org/10.53731/ckzhw-fp313",
+    "type": "BlogPost",
+    "container": {
+      "identifiers": [
+        {
+          "identifier": "2749-9952",
+          "identifier_type": "ISSN"
+        }
+      ],
+      "type": "Blog",
+      "title": "Front Matter"
+    },
+    "contributors": [
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Martin",
+          "family_name": "Fenner"
+        },
+        "roles": [
+          "Author"
+        ]
+      }
+    ],
+    "date_published": "2009-02-17",
+    "description": "Almost exactly two years ago, CrossRef invited a number of people to discuss unique identifiers for researchers (CrossRef Author ID meeting). One year ago Thomson Reuters launched ResearcherID (Thomson Scientific launches ResearcherID to uniquely identify authors). And two months ago Phil Bourne and Lynn Fink wrote about this topic in a &amp;nbsp;PLoS Computational Biology paper (I Am Not a Scientist, I Am a Number). So it comes as no surprise that",
+    "relations": [
+      {
+        "id": "http://issn.org/resource/ISSN/2749-9952",
+        "type": "IsPartOf"
+      }
+    ],
+    "schema_version": "https://commonmeta.org/commonmeta_v1.0.json",
+    "title": "Author Identifiers: Interview with Geoffrey Bilder",
+    "url": "https://blog.front-matter.de/posts/interview-with-geoffrey-bilder/"
+  },
+  {
+    "id": "https://doi.org/10.1006/geno.1998.5383",
+    "type": "JournalArticle",
+    "container": {
+      "identifiers": [
+        {
+          "identifier": "0888-7543",
+          "identifier_type": "ISSN"
+        }
+      ],
+      "type": "Periodical",
+      "title": "Genomics",
+      "first_page": "401",
+      "last_page": "7",
+      "volume": "51",
+      "issue": "3"
+    },
+    "contributors": [
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Martin H",
+          "family_name": "Fenner"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Julia E",
+          "family_name": "Parrish"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Yvonne",
+          "family_name": "Boyd"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Vivienne",
+          "family_name": "Reed"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Marcy",
+          "family_name": "MacDonald"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "David L",
+          "family_name": "Nelson"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Kurt J",
+          "family_name": "Isselbacher"
+        },
+        "roles": [
+          "Author"
+        ]
+      },
+      {
+        "type": "Person",
+        "person": {
+          "given_name": "Toshi",
+          "family_name": "Shioda"
+        },
+        "roles": [
+          "Author"
+        ]
+      }
+    ],
+    "date_published": "1998-08",
+    "description": "MSG1 (melanocyte-specific gene 1) is a recently isolated gene predominantly expressed in cultured normal melanocytes and pigmented melanoma cells. MSG1 encodes a 27-kDa nuclear protein that has strong intrinsic transcriptional transactivating activity. In this report, the human MSG1 gene was mapped to chromosome Xq13.1 using X chromosome-specific somatic cell hybrids, and the mouse Msg1 gene was mapped 1.9 +/- 1.3 cM proximal to Xist using an interspecific backcross panel. Both the human and the mouse MSG1 genes consist of three exons and two introns within 5 kb of genomic DNA, and their genomic structures are highly conserved. Southern blot analysis suggests the existence of MSG1 homologues in chicken, zebrafish, and Drosophila. A 2.0-kb fragment of the 5'-flanking region of the mouse Msg1 gene contains a TATA box and potential binding sites for several transcription factors including USF, Brn-3, Brn-2, TFE3, Oct-1, AP-2, and Spl. This promoter fragment activates transcription of a reporter gene in pigmented melanoma cells, but not in amelanotic melanoma cells or nonmelanocytic cells, indicating that Msg1 expression is at least partially regulated at the transcriptional level.",
+    "language": "en",
+    "publisher": {
+      "name": "Elsevier BV"
+    },
+    "relations": [
+      {
+        "id": "http://issn.org/resource/ISSN/0888-7543",
+        "type": "IsPartOf"
+      }
+    ],
+    "schema_version": "https://commonmeta.org/commonmeta_v1.0.json",
+    "title": "MSG1 (melanocyte-specific gene 1): mapping to chromosome Xq13.1, genomic organization, and promoter analysis",
+    "url": "https://www.ncbi.nlm.nih.gov/pubmed/9721210"
+  }
+]

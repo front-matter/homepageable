@@ -1,0 +1,46 @@
+{{- /* Renders a person from data/people.yaml.
+       Params: person (map), bio (plain text, one paragraph a line),
+       compact (bool, team list view). */ -}}
+{{- $p := .person -}}
+{{- $compact := .compact -}}
+<div class="space-y-4 sm:grid sm:items-start sm:gap-6 sm:space-y-0 {{ cond $compact `sm:grid-cols-[150px_1fr]` `sm:grid-cols-3` }}">
+  <div>
+    <img class="rounded-lg object-cover shadow-lg {{ if $compact }}h-[150px] w-[150px]{{ end }}" src="{{ $p.image }}" alt="{{ $p.name }}" />
+  </div>
+  <div class="{{ if not $compact }}sm:col-span-2{{ end }}">
+    <div class="space-y-4">
+      <div class="space-y-1 text-lg font-medium leading-6">
+        {{- if $compact }}
+          <h3>{{ $p.name }}</h3>
+          <p class="text-green-600">{{ $p.role }}</p>
+        {{- else }}
+          <h1 class="text-3xl font-extrabold text-gray-900">{{ $p.name }}</h1>
+        {{- end }}
+      </div>
+      <div class="text-lg">
+        {{- if $compact }}
+          <a href="{{ $p.profileUrl }}" class="text-green-600 hover:text-green-500">View profile</a>
+        {{- else }}
+          <div class="space-y-2 text-gray-500">
+            {{- range split (.bio | default "") "\n" }}
+              {{- with strings.TrimSpace . }}<p>{{ . }}</p>{{ end }}
+            {{- end }}
+          </div>
+          <a href="/team/" class="mt-4 block text-green-600 hover:text-green-500">View team</a>
+        {{- end }}
+      </div>
+      <ul class="mt-1 flex list-none space-x-5">
+        {{- range $p.links }}
+          {{- if or .compact (not $compact) }}
+            <li>
+              <a href="{{ .url }}" class="text-gray-500 hover:text-gray-400" title="{{ .name }}">
+                <span class="sr-only">{{ .name }}</span>
+                {{ partial "utils/icon.html" (dict "name" .icon "attributes" `class="h-5 w-5"`) }}
+              </a>
+            </li>
+          {{- end }}
+        {{- end }}
+      </ul>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,12 @@
+/* Site styles, compiled by Hugo with the Tailwind CSS CLI.
+   Hextra ships its own Tailwind build with the `hx:` prefix and preflight, so
+   only the theme and utility layers are generated here. */
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
+
+@source 'hugo_stats.json';
+
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+}

@@ -1,0 +1,30 @@
+{{- /* Fetches commonmeta JSON from defter at build time.
+
+Params:
+  url       The defter URL.
+  accept    The Accept header, if any.
+  fallback  The data to use when defter is unavailable or answers with
+            anything but JSON, from the committed copy in data/defter/.
+
+Returns the decoded JSON, or the fallback.
+*/ -}}
+{{- $data := .fallback -}}
+{{- $opts := dict -}}
+{{- with .accept }}{{ $opts = dict "headers" (dict "Accept" .) }}{{ end -}}
+{{- $url := .url -}}
+{{- with try (resources.GetRemote $url $opts) -}}
+  {{- with .Err -}}
+    {{- warnf "defter: %s; using the committed copy" . -}}
+  {{- else with .Value -}}
+    {{- if strings.Contains .MediaType.Type "json" -}}
+      {{- with try (.Content | transform.Unmarshal) -}}
+        {{- with .Err }}{{ warnf "defter: %s: %s; using the committed copy" $url . }}{{ else }}{{ $data = .Value }}{{ end -}}
+      {{- end -}}
+    {{- else -}}
+      {{- warnf "defter: %s answered with %s, not JSON; using the committed copy" $url .MediaType.Type -}}
+    {{- end -}}
+  {{- else -}}
+    {{- warnf "defter: %s not found; using the committed copy" $url -}}
+  {{- end -}}
+{{- end -}}
+{{- return $data -}}

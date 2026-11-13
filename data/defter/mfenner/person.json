@@ -1,0 +1,88 @@
+{
+  "id": "https://orcid.org/0000-0003-1419-2405",
+  "given_name": "Martin",
+  "family_name": "Fenner",
+  "name": "Martin Fenner",
+  "additional_names": [
+    "Martin Hellmut Fenner"
+  ],
+  "description": "Martin Fenner founded Front Matter, an organization that offers software development and hosting for the scholarly community, in August 2021. He launched the science blog archive Rogue Scholar using the InvenioRDM repository platform as a backend in April 2023. He started the metadata standard for scholarly metadata Commonmeta in March 2024.\nMartin was the Technical Director of the DOI registration agency DataCite from 2015 until July 2021. Martin helped launch and maintain the infrastructure for the Research Organization Registry (ROR) from 2018 until 2021. From 2012 to 2015 he was the technical lead for the PLOS Article-Level Metrics project. He was an inaugural board member of the ORCID board from 2010 to 2012.\nMartin has a medical degree from the Free University of Berlin and is a Board-certified medical oncologist.",
+  "affiliations": [
+    {
+      "name": "Front Matter",
+      "role": "Founder",
+      "start_date": "2021-08-01"
+    },
+    {
+      "identifier": "https://ror.org/04wxnsj81",
+      "identifier_type": "ROR",
+      "name": "DataCite",
+      "role": "Technical Director",
+      "start_date": "2015-08",
+      "end_date": "2021-07-31"
+    },
+    {
+      "identifier": "https://ror.org/00f2yqf98",
+      "identifier_type": "ROR",
+      "name": "Hannover Medical School",
+      "role": "Clinical Fellow in Hematology and Oncology",
+      "start_date": "2005-11",
+      "end_date": "2017-05"
+    },
+    {
+      "identifier": "https://ror.org/008zgvp64",
+      "identifier_type": "ROR",
+      "name": "Public Library of Science",
+      "role": "Technical lead article-level metrics project (contractor)",
+      "start_date": "2012-04",
+      "end_date": "2015-07"
+    },
+    {
+      "identifier": "https://ror.org/001w7jn25",
+      "identifier_type": "ROR",
+      "name": "Charit\u00e9 - Universit\u00e4tsmedizin Berlin",
+      "role": "Resident in Internal Medicine",
+      "start_date": "1998-09",
+      "end_date": "2005-10"
+    },
+    {
+      "identifier": "https://ror.org/046ak2485",
+      "identifier_type": "ROR",
+      "name": "Freie Universit\u00e4t Berlin",
+      "role": "Education: Doctor of Medicine",
+      "start_date": "1984-10",
+      "end_date": "1991-10"
+    }
+  ],
+  "identifiers": [
+    {
+      "identifier": "000000035060549X",
+      "identifier_type": "ISNI"
+    }
+  ],
+  "urls": [
+    {
+      "name": "Defter",
+      "url": "https://defter.front-matter.de/0000-0003-1419-2405"
+    },
+    {
+      "name": "Homepage",
+      "url": "https://front-matter.de/mfenner"
+    },
+    {
+      "name": "Blog",
+      "url": "https://blog.front-matter.de"
+    },
+    {
+      "name": "Mastodon",
+      "url": "https://hachyderm.io/@mfenner"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://github.com/mfenner"
+    }
+  ],
+  "country": "DE",
+  "date_updated": "2026-11-05T14:51:35.978Z",
+  "asserted_by": "ORCID"
+}

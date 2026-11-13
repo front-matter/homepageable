@@ -1,0 +1,14 @@
+{{ define "main" }}
+  <main id="content" class="bg-white">
+    <div class="mx-auto flex max-w-7xl flex-col px-6 py-12 lg:px-16">
+      <h1 class="text-3xl font-extrabold text-green-600">{{ .Title }}</h1>
+      <ul class="mt-8 space-y-12 sm:space-y-0 sm:divide-y sm:divide-gray-200">
+        {{- range .Params.people }}
+          <li class="list-none sm:py-8">
+            {{ partial "person-card.html" (dict "person" (index site.Data.people .) "compact" true) }}
+          </li>
+        {{- end }}
+      </ul>
+    </div>
+  </main>
+{{ end }}
