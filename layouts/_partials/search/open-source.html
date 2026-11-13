@@ -1,6 +1,6 @@
 {{- /* Search index data for the open source page, see assets/json/search-data.json. */ -}}
 {{- $projects := slice -}}
-{{- range (.Params.uses | append .Params.released) }}
+{{- range .Params.projects }}
   {{- $projects = $projects | append (printf "%s: %s %s." .name .description .authors) -}}
 {{- end -}}
 {{- return dict "" (delimit $projects " ") -}}
