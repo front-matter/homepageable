@@ -47,11 +47,3 @@ jobs:
           token: ${{ forge.token }}
           source: public/
 
-      # Redirects to https://front-matter.de/, see static/_redirects.
-      - name: Publish to Codeberg Pages (www)
-        uses: https://codeberg.org/git-pages/action@v2.2.0
-        with:
-          site: https://www.front-matter.de/
-          server: codeberg.page
-          token: ${{ forge.token }}
-          source: public/
