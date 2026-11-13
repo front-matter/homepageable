@@ -1,20 +1,15 @@
 {{ define "main" }}
   {{- $person := index site.Data.people .Params.person }}
-  {{- $profile := dict }}
-  {{- $works := slice }}
-  {{- with $person.orcid }}
-    {{- $url := printf "%s/%s" site.Params.defter.url . }}
-    {{- $copy := index site.Data.defter $.Params.person }}
-    {{- $profile = partial "defter/fetch.html" (dict "url" $url "accept" "application/vnd.commonmeta+json" "fallback" $copy.person) }}
-    {{- $works = partial "defter/fetch.html" (dict "url" (printf "%s/export?format=commonmeta&featured=1" $url) "fallback" $copy.works) }}
-  {{- end }}
-  <main id="content" class="bg-white">
+  {{- $defter := partialCached "defter/person.html" .Params.person .Params.person }}
+  {{- $profile := $defter.profile }}
+  {{- $works := $defter.works }}
+  <main id="content">
     <div class="mx-auto flex max-w-7xl flex-col space-y-12 px-6 py-12 lg:px-16">
       {{ partial "person-card.html" (dict "person" $person "bio" $profile.description "compact" false) }}
       {{- with $works }}
         <section class="space-y-5">
-          <h2 class="text-3xl font-extrabold text-green-600">Featured publications</h2>
-          <ol class="list-decimal space-y-4 pl-6 text-lg text-gray-500">
+          <h2 id="publications" class="text-3xl font-extrabold text-green-600 dark:text-green-500">Featured publications</h2>
+          <ol class="list-decimal space-y-4 pl-6 text-lg text-gray-500 dark:text-gray-400">
             {{- range . }}
               <li>{{ partial "defter/citation.html" . }}</li>
             {{- end }}

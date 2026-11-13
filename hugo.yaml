@@ -52,6 +52,19 @@ menu:
     - name: Blog
       url: https://blog.front-matter.de
       weight: 4
+    - name: Search
+      weight: 5
+      params:
+        type: search
+    - name: Codeberg
+      url: https://codeberg.org/front-matter
+      weight: 6
+      params:
+        icon: codeberg
+    - name: Theme
+      weight: 7
+      params:
+        type: theme-toggle
 
 params:
   description: Front Matter offers software development and hosting for the scholarly community.
@@ -61,18 +74,18 @@ params:
     url: https://defter.front-matter.de
 
   navbar:
-    displayTitle: false
+    displayTitle: true
     displayLogo: true
     logo:
-      path: images/front-matter-logo.svg
-      width: 235
-      height: 32
+      path: images/hippo.svg
+      width: 46
+      height: 24
     width: normal
 
-  # The site uses a single light color scheme.
+  # Follows the visitor's system setting; the toggle is in the navbar.
   theme:
-    default: light
-    displayToggle: false
+    default: system
+    displayToggle: true
 
   footer:
     enable: true
@@ -84,4 +97,5 @@ params:
     width: normal
 
   search:
-    enable: false
+    enable: true
+    type: flexsearch

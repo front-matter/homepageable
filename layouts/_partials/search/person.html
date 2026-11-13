@@ -1,0 +1,10 @@
+{{- /* Search index data for a profile page, see assets/json/search-data.json. */ -}}
+{{- $person := index site.Data.people .Params.person -}}
+{{- $defter := partialCached "defter/person.html" .Params.person .Params.person -}}
+{{- $data := dict "" (printf "%s, %s. %s" $person.name $person.role ($defter.profile.description | default "")) -}}
+{{- with $defter.works -}}
+  {{- $titles := slice -}}
+  {{- range . }}{{ $titles = $titles | append (.title | plainify | htmlUnescape) }}{{ end -}}
+  {{- $data = merge $data (dict "publications#Featured publications" (delimit $titles " ")) -}}
+{{- end -}}
+{{- return $data -}}

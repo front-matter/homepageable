@@ -7,6 +7,9 @@
 
 @source 'hugo_stats.json';
 
+/* Dark mode follows Hextra's theme toggle, which sets the `dark` class on <html>. */
+@custom-variant dark (&:where(.dark, .dark *));
+
 /* Roboto, self-hosted from static/fonts/roboto/ (Fontsource 5.3.0, SIL Open
    Font License 1.1). One variable font file per subset covers all weights. */
 @font-face {
@@ -31,4 +34,25 @@
 
 body {
   font-family: 'Roboto', Arial, sans-serif;
+}
+
+/* Navbar: Hextra pushes everything after the title to the right. On md screens
+   and up (Hextra shows the menu links from 48rem), put the links next to the
+   logo and title, and keep search, icons and the theme toggle on the right,
+   with some space after search. */
+/* Navbar icon links (Codeberg), smaller than Hextra's 24px. */
+.hextra-nav-container nav > a > svg {
+  height: 1.25rem;
+  width: auto;
+}
+
+@media (min-width: 48rem) {
+  .hextra-nav-container nav > a:first-child {
+    margin-inline-end: 1.5rem;
+  }
+
+  .hextra-nav-container nav > .hextra-search-trigger {
+    margin-inline-start: auto;
+    margin-inline-end: 0.75rem;
+  }
 }

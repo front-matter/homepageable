@@ -1,0 +1,19 @@
+{{- /* The defter profile and featured works of a person in data/people.yaml.
+
+Context: the person's key in data/people.yaml.
+
+Returns a dict with `profile` (a commonmeta person) and `works` (commonmeta
+works), both empty for a person without an ORCID iD. Call it with
+partialCached, keyed by the person, so defter is asked once per build.
+*/ -}}
+{{- $key := . -}}
+{{- $person := index site.Data.people $key -}}
+{{- $profile := dict -}}
+{{- $works := slice -}}
+{{- with $person.orcid -}}
+  {{- $url := printf "%s/%s" site.Params.defter.url . -}}
+  {{- $copy := index site.Data.defter $key -}}
+  {{- $profile = partial "defter/fetch.html" (dict "url" $url "accept" "application/vnd.commonmeta+json" "fallback" $copy.person) -}}
+  {{- $works = partial "defter/fetch.html" (dict "url" (printf "%s/export?format=commonmeta&featured=1" $url) "fallback" $copy.works) -}}
+{{- end -}}
+{{- return (dict "profile" $profile "works" $works) -}}

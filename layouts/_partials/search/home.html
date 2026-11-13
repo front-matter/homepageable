@@ -1,0 +1,8 @@
+{{- /* Search index data for the home page, see assets/json/search-data.json. */ -}}
+{{- $tasks := slice -}}
+{{- range .Params.tasks }}{{ $tasks = $tasks | append (printf "%s. %s" .title .text) }}{{ end -}}
+{{- return dict
+  "" .Description
+  "software_development#Software Development" (delimit $tasks " ")
+  "hosting#Hosting" "Front Matter helps with setting up and maintaining scholarly infrastructure, in particular the InvenioRDM research data management platform, self-hosted with Hetzner and Coolify."
+-}}
