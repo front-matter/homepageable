@@ -26,4 +26,8 @@ projects:
     url: https://crates.io/crates/defter
     description: A Zotero sync and file storage server that complements Zotero Storage with a hosted Zotero library using SQLite and files in S3-compatible object storage.
     authors: Martin Fenner
+  - name: envy
+    url: https://pkg.go.dev/github.com/front-matter/envy
+    description: Envy manages Docker Compose files. It validates and lints them, manages Compose profiles, audits secrets, generates and diffs .env files, and produces documentation that can be deployed as a static website.
+    authors: Martin Fenner
 ---
