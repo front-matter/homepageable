@@ -34,32 +34,22 @@ curl -sf -H 'Accept: application/vnd.commonmeta+json' "https://defter.front-matt
 curl -sf "https://defter.front-matter.de/$orcid/export?format=commonmeta&featured=1" > data/defter/mfenner/works.json
 ```
 
-`hugo server` refetches the data at most hourly. Set `HUGO_PARAMS_DEFTER_URL` to use another defter server.
+Deployed builds fetch it on each run. `hugo server` refetches it at most hourly. Set `HUGO_PARAMS_DEFTER_URL` to use another defter server.
 
-### Build the Docker image
+### Deployment
 
-Build the image from the repository root:
+The site is published to [Codeberg Pages](https://docs.codeberg.org/codeberg-pages/) at <https://front-matter.de/> by the Forgejo Actions workflow in `.forgejo/workflows/pages.yaml`. It builds the site with Hugo on Codeberg's hosted runner and uploads `public/` with the [git-pages action](https://codeberg.org/git-pages/action), on every push to `main`, daily (to pick up changes in defter), and when started by hand from the Actions tab. It also publishes to <https://www.front-matter.de/>, which redirects to the canonical domain (`static/_redirects`).
 
-```bash
-docker build -t homepageable .
-```
+One-time setup:
 
-Docker builds for your machine's architecture by default. To build for `linux/amd64` on another architecture, such as Apple Silicon:
+1. Enable Actions for the repository: Settings → Units → Overview → Actions.
+2. Allow the repository to publish to both domains, with DNS TXT records:
 
-```bash
-docker build --platform linux/amd64 -t homepageable .
-```
+   | Name | Type | Value |
+   |---|---|---|
+   | `_git-pages-forge-allowlist.front-matter.de` | TXT | `https://codeberg.org/front-matter/homepageable.git` |
+   | `_git-pages-forge-allowlist.www.front-matter.de` | TXT | `https://codeberg.org/front-matter/homepageable.git` |
 
-Then run it and open <http://localhost:3000>:
+3. Point the domains at Codeberg Pages. `front-matter.de` has MX records, so it cannot use a CNAME: use an ALIAS record to `codeberg.page` if the DNS provider supports one, or `A 217.197.84.141` and `AAAA 2a0a:4580:103f:c0de::2`. `www.front-matter.de` can be a `CNAME` to `codeberg.page.`
 
-```bash
-docker run --rm -p 3000:3000 homepageable
-```
-
-The build fetches the profile data from defter, so it needs network access. Docker can reuse a cached build layer if no files in the repository have changed, which skips the fetch. To pick up changes made in defter, rebuild without the cache:
-
-```bash
-docker build --no-cache -t homepageable .
-```
-
-Pushing to `main` or pushing a `v*` tag builds the image and publishes it to `ghcr.io/front-matter/homepageable` through the release workflow.
+The workflow can publish before step 3; the site is then served from Codeberg Pages once DNS points there. See [Using custom domains](https://docs.codeberg.org/codeberg-pages/using-custom-domain/) for details, such as CAA records.

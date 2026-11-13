@@ -1,0 +1,3 @@
+# Codeberg Pages redirects, see https://docs.codeberg.org/codeberg-pages/advanced-usage/
+# The site is deployed to both domains; www redirects to the canonical one.
+//www.front-matter.de/* https://front-matter.de/:splat 301!

@@ -1,0 +1,57 @@
+# Builds the site with Hugo and publishes it to Codeberg Pages (git-pages).
+# See https://docs.codeberg.org/codeberg-pages/forgejo-actions/
+name: Pages
+
+on:
+  push:
+    branches:
+      - main
+  # Daily, to pick up changes to the profile and featured works in defter.
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: codeberg-small
+    # Hugo with Go and Git (for the Hextra Hugo module) and Node.js (for
+    # actions/checkout).
+    container:
+      image: hugomods/hugo:exts-0.147.9
+    env:
+      TAILWIND_VERSION: 4.3.5
+      TAILWIND_SHA256: bb050edd13f15006d872a9bb1772b908618a8df6806d30bf095cba26a09e640b
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install the Tailwind CSS standalone CLI
+        run: |
+          wget -qO /usr/local/bin/tailwindcss \
+            "https://github.com/tailwindlabs/tailwindcss/releases/download/v${TAILWIND_VERSION}/tailwindcss-linux-x64-musl"
+          echo "${TAILWIND_SHA256}  /usr/local/bin/tailwindcss" | sha256sum -c -
+          chmod +x /usr/local/bin/tailwindcss
+
+      # Fetches the profile and featured works from defter.
+      - name: Build
+        run: hugo --minify
+
+      - name: Publish to Codeberg Pages
+        uses: https://codeberg.org/git-pages/action@v2.2.0
+        with:
+          site: https://front-matter.de/
+          server: codeberg.page
+          token: ${{ forge.token }}
+          source: public/
+
+      # Redirects to https://front-matter.de/, see static/_redirects.
+      - name: Publish to Codeberg Pages (www)
+        uses: https://codeberg.org/git-pages/action@v2.2.0
+        with:
+          site: https://www.front-matter.de/
+          server: codeberg.page
+          token: ${{ forge.token }}
+          source: public/
