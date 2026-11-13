@@ -1,6 +1,5 @@
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+{{- /* Self-hosted Roboto, see assets/css/site.css. Every page uses the Latin subset. */}}
+<link rel="preload" href="{{ "fonts/roboto/roboto-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin />
 {{- /* Defer so the Tailwind build sees every class in hugo_stats.json. */}}
 {{- with (templates.Defer (dict "key" "global")) }}
   {{- partial "css.html" . }}
