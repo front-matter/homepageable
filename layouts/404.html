@@ -1,4 +1,6 @@
 {{ define "main" }}
+  {{- /* Hextra's mobile menu; there is no sidebar on larger screens. */}}
+  {{- partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
   <main id="content" class="flex min-h-[60vh] items-center justify-center px-4">
     <div class="text-center">
       <p class="text-sm font-semibold tracking-wide text-red-500 uppercase">404</p>

@@ -1,4 +1,6 @@
 {{ define "main" }}
+  {{- /* Hextra's mobile menu; there is no sidebar on larger screens. */}}
+  {{- partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
   {{- $person := index site.Data.people .Params.person }}
   {{- $defter := partialCached "defter/person.html" .Params.person .Params.person }}
   {{- $profile := $defter.profile }}
