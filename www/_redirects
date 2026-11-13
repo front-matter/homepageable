@@ -1,0 +1,5 @@
+# The site published to www.front-matter.de: it only redirects to the
+# canonical domain. See https://docs.codeberg.org/codeberg-pages/advanced-usage/
+# The rule is forced (!), so it also applies to index.html, which git-pages
+# needs because it doesn't publish a site without files.
+/* https://front-matter.de/:splat 301!

@@ -38,17 +38,20 @@ Deployed builds fetch it on each run. `hugo server` refetches it at most hourly.
 
 ### Deployment
 
-The site is published to [Codeberg Pages](https://docs.codeberg.org/codeberg-pages/) at <https://front-matter.de/> by the Forgejo Actions workflow in `.forgejo/workflows/pages.yaml`. It builds the site with Hugo on Codeberg's hosted runner and uploads `public/` with the [git-pages action](https://codeberg.org/git-pages/action), on every push to `main`, daily (to pick up changes in defter), and when started by hand from the Actions tab.
+The site is published to [Codeberg Pages](https://docs.codeberg.org/codeberg-pages/) at <https://front-matter.de/> by the Forgejo Actions workflow in `.forgejo/workflows/pages.yaml`. It builds the site with Hugo on Codeberg's hosted runner and uploads `public/` with the [git-pages action](https://codeberg.org/git-pages/action), on every push to `main`, daily (to pick up changes in defter), and when started by hand from the Actions tab. It also publishes the small site in `www/` to <https://www.front-matter.de/>, which only redirects to <https://front-matter.de/>.
 
 One-time setup:
 
 1. Enable Actions for the repository: Settings → Units → Overview → Actions.
-2. Allow the repository to publish to the domain, with a DNS TXT record:
+2. Allow the repository to publish to both domains, with DNS TXT records:
 
    | Name | Type | Value |
    |---|---|---|
    | `_git-pages-forge-allowlist.front-matter.de` | TXT | `https://codeberg.org/front-matter/homepageable.git` |
+   | `_git-pages-forge-allowlist.www.front-matter.de` | TXT | `https://codeberg.org/front-matter/homepageable.git` |
 
-3. Point the domain at Codeberg Pages. `front-matter.de` has MX records, so it cannot use a CNAME: use an ALIAS record to `codeberg.page` if the DNS provider supports one, or `A 217.197.84.141` and `AAAA 2a0a:4580:103f:c0de::2`.
+3. Point the domains at Codeberg Pages: `front-matter.de` with `A 217.197.84.141` and `AAAA 2a0a:4580:103f:c0de::2` (it has MX records, so it cannot use a CNAME), and `www.front-matter.de` with a `CNAME` to `codeberg.page.`
+
+The DNS records for front-matter.de are managed with Terraform in the `configurable` repository (`hetzner/front-matter.tf`).
 
 The workflow can publish before step 3; the site is then served from Codeberg Pages once DNS points there. See [Using custom domains](https://docs.codeberg.org/codeberg-pages/using-custom-domain/) for details, such as CAA records.
