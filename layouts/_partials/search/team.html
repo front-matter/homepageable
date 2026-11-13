@@ -1,6 +1,0 @@
-{{- /* Search index data for the team page, see assets/json/search-data.json. */ -}}
-{{- $people := slice -}}
-{{- range .Params.people }}
-  {{- with index site.Data.people . }}{{ $people = $people | append (printf "%s, %s" .name .role) }}{{ end -}}
-{{- end -}}
-{{- return dict "" (delimit $people ". ") -}}

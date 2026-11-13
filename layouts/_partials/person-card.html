@@ -1,44 +1,30 @@
-{{- /* Renders a person from data/people.yaml.
-       Params: person (map), bio (plain text, one paragraph a line),
-       compact (bool, team list view). */ -}}
+{{- /* Renders a person from data/people.yaml on their profile page.
+       Params: person (map), bio (plain text, one paragraph a line). */ -}}
 {{- $p := .person -}}
-{{- $compact := .compact -}}
-<div class="space-y-4 sm:grid sm:items-start sm:gap-6 sm:space-y-0 {{ cond $compact `sm:grid-cols-[150px_1fr]` `sm:grid-cols-3` }}">
+<div class="space-y-4 sm:grid sm:grid-cols-3 sm:items-start sm:gap-6 sm:space-y-0">
   <div>
-    <img class="rounded-lg object-cover shadow-lg {{ if $compact }}h-[150px] w-[150px]{{ end }}" src="{{ $p.image }}" alt="{{ $p.name }}" />
+    <img class="rounded-lg object-cover shadow-lg" src="{{ $p.image }}" alt="{{ $p.name }}" />
   </div>
-  <div class="{{ if not $compact }}sm:col-span-2{{ end }}">
+  <div class="sm:col-span-2">
     <div class="space-y-4">
       <div class="space-y-1 text-lg font-medium leading-6">
-        {{- if $compact }}
-          <h3>{{ $p.name }}</h3>
-          <p class="text-green-600 dark:text-green-500">{{ $p.role }}</p>
-        {{- else }}
-          <h1 class="text-3xl font-extrabold text-gray-900 dark:text-gray-100">{{ $p.name }}</h1>
-        {{- end }}
+        <h1 class="text-3xl font-extrabold text-gray-900 dark:text-gray-100">{{ $p.name }}</h1>
       </div>
       <div class="text-lg">
-        {{- if $compact }}
-          <a href="{{ $p.profileUrl }}" class="text-green-600 dark:text-green-500 hover:text-green-500 dark:hover:text-green-400">View profile</a>
-        {{- else }}
-          <div class="space-y-2 text-gray-500 dark:text-gray-400">
-            {{- range split (.bio | default "") "\n" }}
-              {{- with strings.TrimSpace . }}<p>{{ . }}</p>{{ end }}
-            {{- end }}
-          </div>
-          <a href="/team/" class="mt-4 block text-green-600 dark:text-green-500 hover:text-green-500 dark:hover:text-green-400">View team</a>
-        {{- end }}
+        <div class="space-y-2 text-gray-500 dark:text-gray-400">
+          {{- range split (.bio | default "") "\n" }}
+            {{- with strings.TrimSpace . }}<p>{{ . }}</p>{{ end }}
+          {{- end }}
+        </div>
       </div>
       <ul class="mt-1 flex list-none space-x-5">
         {{- range $p.links }}
-          {{- if or .compact (not $compact) }}
-            <li>
-              <a href="{{ .url }}" class="text-gray-500 dark:text-gray-400 hover:text-gray-400 dark:hover:text-gray-200" title="{{ .name }}">
-                <span class="sr-only">{{ .name }}</span>
-                {{ partial "utils/icon.html" (dict "name" .icon "attributes" `class="h-5 w-5"`) }}
-              </a>
-            </li>
-          {{- end }}
+          <li>
+            <a href="{{ .url }}" class="text-gray-500 dark:text-gray-400 hover:text-gray-400 dark:hover:text-gray-200" title="{{ .name }}">
+              <span class="sr-only">{{ .name }}</span>
+              {{ partial "utils/icon.html" (dict "name" .icon "attributes" `class="h-5 w-5"`) }}
+            </a>
+          </li>
         {{- end }}
       </ul>
     </div>

@@ -1,21 +1,17 @@
-# Team members. With an `orcid`, the profile page shows the biography and
+# People with a profile page. With an `orcid`, the profile page shows the biography and
 # featured works of their defter profile (see layouts/person.html).
 mfenner:
   name: Martin Fenner
   role: Founder
   orcid: 0000-0003-1419-2405
-  profileUrl: /mfenner/
   image: /images/mfenner.png
-  # `compact` links are also shown on the team page.
   links:
     - name: Email
       icon: mail
       url: mailto:martin@front-matter.de
-      compact: true
     - name: ORCID
       icon: orcid
       url: https://orcid.org/0000-0003-1419-2405
-      compact: true
     - name: Mastodon
       icon: mastodon
       url: https://hachyderm.io/@mfenner

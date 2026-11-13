@@ -5,7 +5,7 @@
   {{- $works := $defter.works }}
   <main id="content">
     <div class="mx-auto flex max-w-7xl flex-col space-y-12 px-6 py-12 lg:px-16">
-      {{ partial "person-card.html" (dict "person" $person "bio" $profile.description "compact" false) }}
+      {{ partial "person-card.html" (dict "person" $person "bio" $profile.description) }}
       {{- with $works }}
         <section class="space-y-5">
           <h2 id="publications" class="text-3xl font-extrabold text-green-600 dark:text-green-500">Featured publications</h2>

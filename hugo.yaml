@@ -44,8 +44,12 @@ menu:
       url: /#services
       weight: 1
     - name: Team
-      pageRef: /team
+      identifier: team
       weight: 2
+    - name: Martin Fenner
+      parent: team
+      pageRef: /mfenner
+      weight: 1
     - name: Open Source
       pageRef: /open-source
       weight: 3
