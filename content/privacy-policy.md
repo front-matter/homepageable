@@ -53,7 +53,8 @@ doesn't identify you, and we don't combine it with other data.
 If your browser sends a [Do Not Track](https://en.wikipedia.org/wiki/Do_Not_Track)
 signal, HitKeep collects no data at all.
 
-Analytics data is kept for [RETENTION PERIOD].
+Analytics data is kept in the analytics database for 365 days. Older data is
+then moved to an archive file on the same server.
 
 Legal basis: our legitimate interest in understanding and improving the use of
 our website (Art. 6(1)(f) GDPR).
