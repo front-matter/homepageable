@@ -2,7 +2,16 @@
 title: Open source software
 layout: open-source
 projects:
+  - name: invenio-feeds
+    url: https://pypi.org/project/invenio-feeds/
+    description: Celery-based feed processing extension for InvenioRDM, powering the Rogue Scholar science blog archive.
+    authors: Martin Fenner
+  - name: invenio-archive-it
+    url: https://pypi.org/project/invenio-archive-it/
+    description: Links to archived versions of InvenioRDM records in the Internet Archive Archive-It service. Archiving is set up per InvenioRDM community.
+    authors: Martin Fenner
   - name: commonmeta-py
+    newRow: true
     url: https://pypi.org/project/commonmeta-py/
     description: Python package and command-line utility for the conversion of scholarly metadata into different metadata formats, including Crossref, DataCite, InvenioRDM, and schema.org.
     authors: Martin Fenner
