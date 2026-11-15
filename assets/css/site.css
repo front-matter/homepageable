@@ -1,11 +1,16 @@
-/* Site styles, compiled by Hugo with the Tailwind CSS CLI.
+/* Site styles, compiled with the Tailwind CSS standalone CLI into
+   assets/css/tailwind.css, which Hugo then publishes (see readme.md).
    Hextra ships its own Tailwind build with the `hx:` prefix and preflight, so
    only the theme and utility layers are generated here. */
 @layer theme, base, components, utilities;
 @import 'tailwindcss/theme.css' layer(theme);
-@import 'tailwindcss/utilities.css' layer(utilities);
+@import 'tailwindcss/utilities.css' layer(utilities) source(none);
 
-@source 'hugo_stats.json';
+/* Class names come from our templates and content. Hextra's templates also use
+   a few unprefixed classes that its own build doesn't generate. */
+@source '../../layouts';
+@source '../../content';
+@source inline('[hyphens:auto] [word-break:break-word] [-webkit-tap-highlight-color:transparent] [-webkit-touch-callout:none]');
 
 /* Dark mode follows Hextra's theme toggle, which sets the `dark` class on <html>. */
 @custom-variant dark (&:where(.dark, .dark *));

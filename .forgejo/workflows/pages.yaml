@@ -35,6 +35,9 @@ jobs:
           echo "${TAILWIND_SHA256}  /usr/local/bin/tailwindcss" | sha256sum -c -
           chmod +x /usr/local/bin/tailwindcss
 
+      - name: Compile the CSS
+        run: tailwindcss -i assets/css/site.css -o assets/css/tailwind.css
+
       # Fetches the profile and featured works from defter.
       - name: Build
         run: hugo --minify

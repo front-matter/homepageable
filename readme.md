@@ -6,17 +6,20 @@ The site is built with [Hugo](https://gohugo.io/) and the [Hextra](https://imfin
 
 Requirements: Hugo 0.146 or later, Go (Hextra is loaded as a Hugo module), and the [Tailwind CSS standalone CLI](https://tailwindcss.com/blog/standalone-cli) v4 as `tailwindcss` on your `PATH`, for example with `brew install hugo go tailwindcss`. No Node.js is needed.
 
+Hugo publishes the CSS that the Tailwind CLI compiles to `assets/css/tailwind.css` (Hugo 0.161 and later only run Tailwind installed with npm). For development, run the Tailwind CLI in watch mode next to `hugo server`:
+
 ```bash
+tailwindcss -i assets/css/site.css -o assets/css/tailwind.css --watch
 hugo server
 ```
 
-opens the site at <http://localhost:1313>. `hugo --minify` writes it to `public/`.
+`hugo server` opens the site at <http://localhost:1313> and reloads it when the CSS changes. For a production build, compile the CSS once without `--watch`, then run `hugo --minify`, which writes the site to `public/`.
 
 ### Project layout
 
 - `content/` holds one Markdown file per page. Most pages pick a custom layout with the `layout` front matter key.
 - `layouts/` holds the Tailwind-styled page layouts and the overrides for Hextra partials (`_partials/custom/` for the head and footer).
-- `assets/css/site.css` is the Tailwind entry point. Hugo builds it with `css.TailwindCSS`, scanning the classes recorded in `hugo_stats.json`. Hextra's own styles use the `hx:` prefix, so the two builds don't collide.
+- `assets/css/site.css` is the Tailwind entry point. Tailwind scans `layouts/` and `content/` for class names. Hextra's own styles use the `hx:` prefix, so the two builds don't collide. The compiled `assets/css/tailwind.css` is not committed.
 - `data/` holds team members (`people.yaml`), extra icons (`icons.yaml`), and the committed copies of the defter data (`defter/`).
 
 ### Profile data from defter

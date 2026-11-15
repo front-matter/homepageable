@@ -1,12 +1,13 @@
-{{- with resources.Get "css/site.css" }}
-  {{- $opts := dict "minify" hugo.IsProduction }}
-  {{- with . | css.TailwindCSS $opts }}
-    {{- if hugo.IsProduction }}
-      {{- with . | fingerprint }}
-        <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous" />
-      {{- end }}
-    {{- else }}
-      <link rel="stylesheet" href="{{ .RelPermalink }}" />
+{{- /* assets/css/tailwind.css is compiled from assets/css/site.css by the
+  Tailwind CSS standalone CLI before Hugo runs, see readme.md. */}}
+{{- with resources.Get "css/tailwind.css" }}
+  {{- if hugo.IsProduction }}
+    {{- with . | minify | fingerprint }}
+      <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous" />
     {{- end }}
+  {{- else }}
+    <link rel="stylesheet" href="{{ .RelPermalink }}" />
   {{- end }}
+{{- else }}
+  {{- errorf "assets/css/tailwind.css is missing. Run: tailwindcss -i assets/css/site.css -o assets/css/tailwind.css" }}
 {{- end }}

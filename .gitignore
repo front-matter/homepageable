@@ -4,6 +4,7 @@
 /public/
 /resources/_gen/
 /hugo_stats.json
+/assets/css/tailwind.css
 .hugo_build.lock
 
 # misc

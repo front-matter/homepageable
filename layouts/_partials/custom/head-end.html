@@ -1,9 +1,6 @@
 {{- /* Self-hosted Roboto, see assets/css/site.css. Every page uses the Latin subset. */}}
 <link rel="preload" href="{{ "fonts/roboto/roboto-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin />
-{{- /* Defer so the Tailwind build sees every class in hugo_stats.json. */}}
-{{- with (templates.Defer (dict "key" "global")) }}
-  {{- partial "css.html" . }}
-{{- end }}
+{{- partial "css.html" . }}
 {{- if hugo.IsProduction }}
   <script async src="https://analytics.front-matter.de/hk.js" data-enable-web-vitals="true"></script>
 {{- end }}
