@@ -10,6 +10,10 @@ projects:
     url: https://pypi.org/project/invenio-archive-it/
     description: Links to archived versions of InvenioRDM records in the Internet Archive Archive-It service. Archiving is set up per InvenioRDM community.
     authors: Martin Fenner
+  - name: invenio-pidbox
+    url: https://pypi.org/project/invenio-pidbox/
+    description: InvenioRDM integration that serves people, organizations and citations from a commonmeta SQLite store, read through commonmeta-py and commonmeta-rs.
+    authors: Martin Fenner
   - name: commonmeta-py
     newRow: true
     url: https://pypi.org/project/commonmeta-py/
