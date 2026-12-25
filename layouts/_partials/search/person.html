@@ -2,9 +2,10 @@
 {{- $person := index site.Data.people .Params.person -}}
 {{- $defter := partialCached "defter/person.html" .Params.person .Params.person -}}
 {{- $data := dict "" (printf "%s, %s. %s" $person.name $person.role ($defter.profile.description | default "")) -}}
-{{- with $defter.works -}}
+{{- /* Titles from the page's CSL-JSON bibliography (see content/mfenner.md). */ -}}
+{{- with .Params.bibliography | resources.Get -}}
   {{- $titles := slice -}}
-  {{- range . }}{{ $titles = $titles | append (.title | plainify | htmlUnescape) }}{{ end -}}
+  {{- range .Content | transform.Unmarshal }}{{ $titles = $titles | append (.title | plainify | htmlUnescape) }}{{ end -}}
   {{- $data = merge $data (dict "publications#Featured publications" (delimit $titles " ")) -}}
 {{- end -}}
 {{- return $data -}}

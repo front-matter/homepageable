@@ -20,25 +20,31 @@ jobs:
     runs-on: codeberg-small
     # Go and Git (for the Hextra Hugo module) and Node.js (for
     # actions/checkout). The image's own Hugo is older than HUGO_VERSION and
-    # is replaced by the official release below.
+    # is replaced by a build of Hugo with citations below.
     container:
       image: hugomods/hugo:exts-0.147.9
     env:
+      # Hugo v0.170.0 with Pandoc-style citations, built from
+      # goldmark-citeproc's hugo/ directory at this commit (see readme.md).
+      GOLDMARK_CITEPROC_REPO: https://github.com/front-matter/goldmark-citeproc.git
+      GOLDMARK_CITEPROC_COMMIT: 1c817a456f3a4cdec371f937844043fc1703908e85d0a7a96a75d0fa90e62c4c
       HUGO_VERSION: 0.170.0
-      HUGO_SHA256: 0930754ec22ad2dd1a252f8c31a5e57faccc9d15f1c3d381ddafcb96eeb8aef0
+      # The image's Go is older than the 1.27 that Hugo needs; Go fetches it.
+      GOTOOLCHAIN: auto
       TAILWIND_VERSION: 4.3.5
       TAILWIND_SHA256: bb050edd13f15006d872a9bb1772b908618a8df6806d30bf095cba26a09e640b
     steps:
       - uses: actions/checkout@v4
 
-      # The statically linked Linux build, which runs on the Alpine image.
-      - name: Install Hugo
+      # Stock Hugo can't load goldmark extensions, so build Hugo with
+      # goldmark-citeproc. Static (no cgo), so it runs on the Alpine image.
+      - name: Build Hugo with citations
         run: |
-          wget -qO /tmp/hugo.tar.gz \
-            "https://github.com/gohugoio/hugo/releases/download/v${HUGO_VERSION}/hugo_${HUGO_VERSION}_linux-amd64.tar.gz"
-          echo "${HUGO_SHA256}  /tmp/hugo.tar.gz" | sha256sum -c -
-          tar -xzf /tmp/hugo.tar.gz -C /usr/local/bin hugo
-          rm /tmp/hugo.tar.gz
+          # A full clone: the repository uses SHA-256 object names, which a
+          # fetch into a fresh (SHA-1) `git init` can't receive.
+          git clone -q "$GOLDMARK_CITEPROC_REPO" /tmp/goldmark-citeproc
+          git -C /tmp/goldmark-citeproc checkout -q "$GOLDMARK_CITEPROC_COMMIT"
+          /tmp/goldmark-citeproc/hugo/build.sh /usr/local/bin/hugo
           hugo version | grep -q "v${HUGO_VERSION}"
 
       - name: Install the Tailwind CSS standalone CLI
@@ -51,7 +57,18 @@ jobs:
       - name: Compile the CSS
         run: tailwindcss -i assets/css/site.css -o assets/css/tailwind.css
 
-      # Fetches the profile and featured works from defter.
+      # The featured works, as CSL-JSON for goldmark-citeproc. Keeps the
+      # committed copy if defter is unavailable.
+      - name: Fetch the featured works from defter
+        run: |
+          url="${HUGO_PARAMS_DEFTER_URL:-https://defter.front-matter.de}/0000-0003-1419-2405/export?format=csl&featured=1"
+          if wget -qO /tmp/works.json "$url" && [ "$(head -c 1 /tmp/works.json)" = "[" ]; then
+            mv /tmp/works.json assets/bibliography/mfenner.json
+          else
+            echo "::warning::defter: $url unavailable; using the committed copy"
+          fi
+
+      # Fetches the profile from defter.
       - name: Build
         run: hugo --minify
 

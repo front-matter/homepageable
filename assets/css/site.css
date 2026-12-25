@@ -72,3 +72,32 @@ body {
     margin-inline-end: 0.75rem;
   }
 }
+
+/* Bibliographies rendered by goldmark-citeproc, with Pandoc's markup
+   (div#refs, div.csl-entry). APA asks for a hanging indent. Links look like
+   the other links on profile pages. */
+#refs .csl-entry + .csl-entry {
+  margin-top: 1rem;
+}
+
+#refs.hanging-indent .csl-entry {
+  padding-inline-start: 1.5rem;
+  text-indent: -1.5rem;
+}
+
+#refs a {
+  color: var(--color-green-600);
+  overflow-wrap: anywhere;
+}
+
+#refs a:hover {
+  color: var(--color-green-500);
+}
+
+.dark #refs a {
+  color: var(--color-green-500);
+}
+
+.dark #refs a:hover {
+  color: var(--color-green-400);
+}
