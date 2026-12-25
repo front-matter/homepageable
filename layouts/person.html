@@ -8,12 +8,16 @@
     <div class="mx-auto flex max-w-7xl flex-col space-y-12 px-6 py-12 lg:px-16">
       {{ partial "person-card.html" (dict "person" $person "bio" $profile.description) }}
       {{- /* The featured works, as the bibliography that goldmark-citeproc
-             renders from the page's front matter (see content/mfenner.md). */}}
-      {{- with .Content }}
+             renders from the page's front matter (see content/mfenner.md).
+             Stock Hugo leaves only the empty placeholder: warn, and leave
+             out the section. */}}
+      {{- if strings.Contains .Content "csl-entry" }}
         <section class="space-y-5">
           <h2 id="publications" class="text-3xl font-extrabold text-green-600 dark:text-green-500">Featured publications</h2>
-          <div class="text-lg text-gray-500 dark:text-gray-400">{{ . }}</div>
+          <div class="text-lg text-gray-500 dark:text-gray-400">{{ .Content }}</div>
         </section>
+      {{- else if .Params.bibliography }}
+        {{- warnf "%s: no featured publications: this Hugo %s has no goldmark-citeproc; build one as readme.md describes" .File.Path hugo.Version }}
       {{- end }}
     </div>
   </main>
