@@ -24,10 +24,10 @@ jobs:
     container:
       image: hugomods/hugo:exts-0.147.9
     env:
-      # Hugo v0.170.0 with Pandoc-style citations, built from
-      # goldmark-citeproc's hugo/ directory at this commit (see readme.md).
+      # Hugo v0.170.0 with Pandoc-style citations, built from the hugo/
+      # directory of this goldmark-citeproc release (see readme.md).
       GOLDMARK_CITEPROC_REPO: https://github.com/front-matter/goldmark-citeproc.git
-      GOLDMARK_CITEPROC_COMMIT: 1c817a456f3a4cdec371f937844043fc1703908e85d0a7a96a75d0fa90e62c4c
+      GOLDMARK_CITEPROC_VERSION: v0.1.1
       HUGO_VERSION: 0.170.0
       # The image's Go is older than the 1.27 that Hugo needs; Go fetches it.
       GOTOOLCHAIN: auto
@@ -40,10 +40,10 @@ jobs:
       # goldmark-citeproc. Static (no cgo), so it runs on the Alpine image.
       - name: Build Hugo with citations
         run: |
-          # A full clone: the repository uses SHA-256 object names, which a
-          # fetch into a fresh (SHA-1) `git init` can't receive.
-          git clone -q "$GOLDMARK_CITEPROC_REPO" /tmp/goldmark-citeproc
-          git -C /tmp/goldmark-citeproc checkout -q "$GOLDMARK_CITEPROC_COMMIT"
+          # git clone, not a fetch into a fresh `git init`: the repository
+          # uses SHA-256 object names, which clone detects.
+          git -c advice.detachedHead=false clone -q --depth 1 \
+            --branch "$GOLDMARK_CITEPROC_VERSION" "$GOLDMARK_CITEPROC_REPO" /tmp/goldmark-citeproc
           /tmp/goldmark-citeproc/hugo/build.sh /usr/local/bin/hugo
           hugo version | grep -q "v${HUGO_VERSION}"
 

@@ -6,12 +6,14 @@ The site is built with [Hugo](https://gohugo.io/) and the [Hextra](https://imfin
 
 Requirements: Hugo 0.170 built with [goldmark-citeproc](https://github.com/front-matter/goldmark-citeproc) (see below), Go 1.27 (Hextra is loaded as a Hugo module), and the [Tailwind CSS standalone CLI](https://tailwindcss.com/blog/standalone-cli) v4 as `tailwindcss` on your `PATH`, for example with `brew install go tailwindcss`. No Node.js is needed.
 
-The profile pages list featured works as a bibliography formatted with Pandoc-style citation support, which stock Hugo doesn't have. Build Hugo with it from goldmark-citeproc's `hugo/` directory, at the commit in `GOLDMARK_CITEPROC_COMMIT` in `.forgejo/workflows/pages.yaml`, and use that `hugo` binary in the commands below:
+The profile pages list featured works as a bibliography formatted with Pandoc-style citation support, which stock Hugo doesn't have. Build Hugo with it from goldmark-citeproc's `hugo/` directory, at the release in `GOLDMARK_CITEPROC_VERSION` in `.forgejo/workflows/pages.yaml`, and use that `hugo` binary in the commands below:
 
 ```bash
-git clone https://github.com/front-matter/goldmark-citeproc.git
+git clone --branch v0.1.1 https://github.com/front-matter/goldmark-citeproc.git
 goldmark-citeproc/hugo/build.sh /usr/local/bin/hugo   # about 30 seconds; no cgo
 ```
+
+To move to a newer release, change `GOLDMARK_CITEPROC_VERSION` and the version above.
 
 With stock Hugo the site builds, but the featured publications are missing.
 
