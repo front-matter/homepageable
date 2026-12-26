@@ -22,7 +22,7 @@ Hugo publishes the CSS that the Tailwind CLI compiles to `assets/css/tailwind.cs
 - `assets/css/site.css` is the Tailwind entry point. Tailwind scans `layouts/` and `content/` for class names. Hextra's own styles use the `hx:` prefix, so the two builds don't collide. The compiled `assets/css/tailwind.css` is not committed.
 - `data/` holds team members (`people.yaml`), extra icons (`icons.yaml`), and the committed copies of the defter profiles (`defter/`).
 - `assets/bibliography/zotero.json` is the Zotero library as CSL-JSON, which blog posts cite from and profile pages take their featured works from.
-- `assets/archive/` holds blog posts archived as PDF/A-3a, the source for `scripts/import_pdf.py`. The PDFs are not committed: `scripts/download_archive.py` downloads them from [Rogue Scholar](https://rogue-scholar.org).
+- `assets/archive/` holds blog posts archived as PDF/A-3a, the source for `scripts/import_pdf.py`. The PDFs are stored with [Git LFS](https://git-lfs.com), so cloning needs `git lfs install`; `scripts/download_archive.py` downloads new ones from [Rogue Scholar](https://rogue-scholar.org).
 
 ### Writing blog posts
 
