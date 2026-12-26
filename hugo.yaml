@@ -78,6 +78,11 @@ menu:
       weight: 6
       params:
         type: theme-toggle
+    - name: JSON Feed
+      url: /posts/feed.json
+      weight: 7
+      params:
+        icon: bi-rss
 
 params:
   description: Front Matter offers software development and hosting for the scholarly community.

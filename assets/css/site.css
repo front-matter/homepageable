@@ -62,8 +62,14 @@ body {
 
 /* Navbar: Hextra pushes everything after the title to the right. On md screens
    and up (Hextra shows the menu links from 48rem), put the links next to the
-   logo and title, and keep search and the theme toggle on the right,
+   logo and title, and keep search, icons and the theme toggle on the right,
    with some space after search. */
+/* Navbar icon links (JSON Feed), smaller than Hextra's 24px. */
+.hextra-nav-container nav > a > svg {
+  height: 1.25rem;
+  width: auto;
+}
+
 @media (min-width: 48rem) {
   .hextra-nav-container nav > a:first-child {
     margin-inline-end: 1.5rem;

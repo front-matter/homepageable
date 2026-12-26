@@ -25,8 +25,6 @@
         {{- with site.GetPage "/posts" }}<a href="{{ .RelPermalink }}" class="{{ $link }}">All posts</a>{{ end }}
       {{- end }}
       {{- with site.GetPage "/tags" }}<a href="{{ .RelPermalink }}" class="{{ $link }}">{{ cond (eq $page.Kind "term") "All tags" "Tags" }}</a>{{ end }}
-      {{- with $page.OutputFormats.Get "rss" }}<a href="{{ .RelPermalink }}" class="{{ $link }}">RSS</a>{{ end }}
-      {{- with $page.OutputFormats.Get "jsonfeed" }}<a href="{{ .RelPermalink }}" class="{{ $link }}">JSON Feed</a>{{ end }}
     </p>
     <div class="mt-12 mb-12 grid gap-8 lg:grid-cols-3">
       {{- range $paginator.Pages }}
