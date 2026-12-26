@@ -116263,5 +116263,1757 @@
         ]
       ]
     }
+  },
+  {
+    "id": "fidlerMetastasisResultsPreexisting1977",
+    "type": "article-journal",
+    "citation-key": "fidlerMetastasisResultsPreexisting1977",
+    "container-title": "Science",
+    "DOI": "10.1126/science.887927",
+    "issue": "4306",
+    "language": "en",
+    "page": "893-895",
+    "publisher": "American Association for the Advancement of Science (AAAS)",
+    "title": "Metastasis Results from Preexisting Variant Cells Within a Malignant Tumor",
+    "URL": "https://www.science.org/doi/10.1126/science.887927",
+    "volume": "197",
+    "author": [
+      {
+        "family": "Fidler",
+        "given": "Isaiah J."
+      },
+      {
+        "family": "Kripke",
+        "given": "Margaret L."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "1977",
+          8,
+          26
+        ]
+      ]
+    }
+  },
+  {
+    "id": "beckNISOZ3996Journal2011",
+    "type": "article-journal",
+    "citation-key": "beckNISOZ3996Journal2011",
+    "container-title": "The Journal of Electronic Publishing",
+    "DOI": "10.3998/3336451.0014.106",
+    "issue": "1",
+    "language": "en",
+    "publisher": "University of Michigan Library",
+    "title": "NISO Z39.96 The Journal Article Tag Suite (JATS): What Happened to the NLM DTDs?",
+    "URL": "http://hdl.handle.net/2027/spo.3336451.0014.106",
+    "volume": "14",
+    "author": [
+      {
+        "family": "Beck",
+        "given": "Jeffrey"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2011",
+          8,
+          15
+        ]
+      ]
+    }
+  },
+  {
+    "id": "vedulaOutcomeReportingIndustrySponsored2009",
+    "type": "article-journal",
+    "citation-key": "vedulaOutcomeReportingIndustrySponsored2009",
+    "container-title": "New England Journal of Medicine",
+    "DOI": "10.1056/nejmsa0906126",
+    "issue": "20",
+    "language": "en",
+    "page": "1963-1971",
+    "publisher": "Massachusetts Medical Society",
+    "title": "Outcome Reporting in Industry-Sponsored Trials of Gabapentin for Off-Label Use",
+    "URL": "http://www.nejm.org/doi/abs/10.1056/NEJMsa0906126",
+    "volume": "361",
+    "author": [
+      {
+        "family": "Vedula",
+        "given": "S. Swaroop"
+      },
+      {
+        "family": "Bero",
+        "given": "Lisa"
+      },
+      {
+        "family": "Scherer",
+        "given": "Roberta W."
+      },
+      {
+        "family": "Dickersin",
+        "given": "Kay"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          11,
+          12
+        ]
+      ]
+    }
+  },
+  {
+    "id": "chanOutcomeReportingBias2004",
+    "type": "article-journal",
+    "citation-key": "chanOutcomeReportingBias2004",
+    "container-title": "Canadian Medical Association Journal",
+    "DOI": "10.1503/cmaj.1041086",
+    "issue": "7",
+    "language": "en",
+    "page": "735-740",
+    "publisher": "CMA Impact Inc.",
+    "title": "Outcome reporting bias in randomized trials funded by the Canadian Institutes of Health Research",
+    "URL": "http://www.cmaj.ca/cgi/doi/10.1503/cmaj.1041086",
+    "volume": "171",
+    "author": [
+      {
+        "family": "Chan",
+        "given": "A.-W."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2004",
+          9,
+          28
+        ]
+      ]
+    }
+  },
+  {
+    "id": "deangelisClinicalTrialRegistration2004",
+    "type": "article-journal",
+    "citation-key": "deangelisClinicalTrialRegistration2004",
+    "container-title": "New England Journal of Medicine",
+    "DOI": "10.1056/nejme048225",
+    "issue": "12",
+    "language": "en",
+    "page": "1250-1251",
+    "publisher": "Massachusetts Medical Society",
+    "title": "Clinical Trial Registration: A Statement from the International Committee of Medical Journal Editors",
+    "URL": "http://www.nejm.org/doi/abs/10.1056/NEJMe048225",
+    "volume": "351",
+    "author": [
+      {
+        "family": "De Angelis",
+        "given": "Catherine"
+      },
+      {
+        "family": "Drazen",
+        "given": "Jeffrey M."
+      },
+      {
+        "family": "Frizelle",
+        "given": "Frank A."
+      },
+      {
+        "family": "Haug",
+        "given": "Charlotte"
+      },
+      {
+        "family": "Hoey",
+        "given": "John"
+      },
+      {
+        "family": "Horton",
+        "given": "Richard"
+      },
+      {
+        "family": "Kotzin",
+        "given": "Sheldon"
+      },
+      {
+        "family": "Laine",
+        "given": "Christine"
+      },
+      {
+        "family": "Marusic",
+        "given": "Ana"
+      },
+      {
+        "family": "Overbeke",
+        "given": "A. John P.M."
+      },
+      {
+        "family": "Schroeder",
+        "given": "Torben V."
+      },
+      {
+        "family": "Sox",
+        "given": "Hal C."
+      },
+      {
+        "family": "Weyden",
+        "given": "Martin B. Van Der"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2004",
+          9,
+          16
+        ]
+      ]
+    }
+  },
+  {
+    "id": "donohueDecadeDirecttoConsumerAdvertising2007",
+    "type": "article-journal",
+    "citation-key": "donohueDecadeDirecttoConsumerAdvertising2007",
+    "container-title": "New England Journal of Medicine",
+    "DOI": "10.1056/nejmsa070502",
+    "issue": "7",
+    "language": "en",
+    "page": "673-681",
+    "publisher": "Massachusetts Medical Society",
+    "title": "A Decade of Direct-to-Consumer Advertising of Prescription Drugs",
+    "URL": "http://www.nejm.org/doi/abs/10.1056/NEJMsa070502",
+    "volume": "357",
+    "author": [
+      {
+        "family": "Donohue",
+        "given": "Julie M."
+      },
+      {
+        "family": "Cevasco",
+        "given": "Marisa"
+      },
+      {
+        "family": "Rosenthal",
+        "given": "Meredith B."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2007",
+          8,
+          16
+        ]
+      ]
+    }
+  },
+  {
+    "id": "lawEffectIllicitDirect2008",
+    "type": "article-journal",
+    "citation-key": "lawEffectIllicitDirect2008",
+    "container-title": "BMJ",
+    "DOI": "10.1136/bmj.a1055",
+    "issue": "sep02 1",
+    "language": "en",
+    "page": "a1055-a1055",
+    "publisher": "BMJ",
+    "title": "Effect of illicit direct to consumer advertising on use of etanercept, mometasone, and tegaserod in Canada: controlled longitudinal study",
+    "URL": "https://www.bmj.com/lookup/doi/10.1136/bmj.a1055",
+    "volume": "337",
+    "author": [
+      {
+        "family": "Law",
+        "given": "M. R"
+      },
+      {
+        "family": "Majumdar",
+        "given": "S. R"
+      },
+      {
+        "family": "Soumerai",
+        "given": "S. B"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          9,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "nicholasOnlineUseInformation2009",
+    "type": "article-journal",
+    "citation-key": "nicholasOnlineUseInformation2009",
+    "container-title": "Journal of Information Science",
+    "DOI": "10.1177/0165551509338341",
+    "issue": "6",
+    "language": "en",
+    "page": "660-676",
+    "publisher": "SAGE Publications",
+    "title": "Online use and information seeking behaviour: institutional and subject comparisons of UK researchers",
+    "URL": "https://journals.sagepub.com/doi/10.1177/0165551509338341",
+    "volume": "35",
+    "author": [
+      {
+        "family": "Nicholas",
+        "given": "David"
+      },
+      {
+        "family": "Clark",
+        "given": "David"
+      },
+      {
+        "family": "Rowlands",
+        "given": "Ian"
+      },
+      {
+        "family": "Jamali",
+        "given": "Hamid R."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          7,
+          17
+        ]
+      ]
+    }
+  },
+  {
+    "id": "johnsonGenomewideAssociationMetaanalysis2009",
+    "type": "article-journal",
+    "citation-key": "johnsonGenomewideAssociationMetaanalysis2009",
+    "container-title": "Human Molecular Genetics",
+    "DOI": "10.1093/hmg/ddp202",
+    "issue": "14",
+    "language": "en",
+    "page": "2700-2710",
+    "publisher": "Oxford University Press (OUP)",
+    "title": "Genome-wide association meta-analysis for total serum bilirubin levels",
+    "URL": "https://academic.oup.com/hmg/article-lookup/doi/10.1093/hmg/ddp202",
+    "volume": "18",
+    "author": [
+      {
+        "family": "Johnson",
+        "given": "A. D."
+      },
+      {
+        "family": "Kavousi",
+        "given": "M."
+      },
+      {
+        "family": "Smith",
+        "given": "A. V."
+      },
+      {
+        "family": "Chen",
+        "given": "M.-H."
+      },
+      {
+        "family": "Dehghan",
+        "given": "A."
+      },
+      {
+        "family": "Aspelund",
+        "given": "T."
+      },
+      {
+        "family": "Lin",
+        "given": "J.-P."
+      },
+      {
+        "family": "Duijn",
+        "given": "C. M.",
+        "non-dropping-particle": "van"
+      },
+      {
+        "family": "Harris",
+        "given": "T. B."
+      },
+      {
+        "family": "Cupples",
+        "given": "L. A."
+      },
+      {
+        "family": "Uitterlinden",
+        "given": "A. G."
+      },
+      {
+        "family": "Launer",
+        "given": "L."
+      },
+      {
+        "family": "Hofman",
+        "given": "A."
+      },
+      {
+        "family": "Rivadeneira",
+        "given": "F."
+      },
+      {
+        "family": "Stricker",
+        "given": "B."
+      },
+      {
+        "family": "Yang",
+        "given": "Q."
+      },
+      {
+        "family": "O'Donnell",
+        "given": "C. J."
+      },
+      {
+        "family": "Gudnason",
+        "given": "V."
+      },
+      {
+        "family": "Witteman",
+        "given": "J. C."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          5,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "hutchinsNIHOpenCitation2019",
+    "type": "article-journal",
+    "citation-key": "hutchinsNIHOpenCitation2019",
+    "container-title": "PLOS Biology",
+    "DOI": "10.1371/journal.pbio.3000385",
+    "issue": "10",
+    "language": "en",
+    "page": "e3000385",
+    "publisher": "Public Library of Science (PLoS)",
+    "title": "The NIH Open Citation Collection: A public access, broad coverage resource",
+    "URL": "https://dx.plos.org/10.1371/journal.pbio.3000385",
+    "volume": "17",
+    "author": [
+      {
+        "family": "Hutchins",
+        "given": "B. Ian"
+      },
+      {
+        "family": "Baker",
+        "given": "Kirk L."
+      },
+      {
+        "family": "Davis",
+        "given": "Matthew T."
+      },
+      {
+        "family": "Diwersy",
+        "given": "Mario A."
+      },
+      {
+        "family": "Haque",
+        "given": "Ehsanul"
+      },
+      {
+        "family": "Harriman",
+        "given": "Robert M."
+      },
+      {
+        "family": "Hoppe",
+        "given": "Travis A."
+      },
+      {
+        "family": "Leicht",
+        "given": "Stephen A."
+      },
+      {
+        "family": "Meyer",
+        "given": "Payam"
+      },
+      {
+        "family": "Santangelo",
+        "given": "George M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2019",
+          10,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerDOIRegistrationWorkflow2023",
+    "type": "post-weblog",
+    "citation-key": "fennerDOIRegistrationWorkflow2023",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/w6nzs-jta75",
+    "title": "DOI registration workflow for a science blog",
+    "URL": "https://blog.front-matter.de/posts/doi-registration-workflow-science-blog/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2023",
+          9,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "rzepaInternetArcheologyReviving2024",
+    "type": "post-weblog",
+    "citation-key": "rzepaInternetArcheologyReviving2024",
+    "container-title": "Henry Rzepa's Blog",
+    "DOI": "10.59350/xqerh-wam97",
+    "title": "Internet Archeology: reviving a 2001 article published in the Internet Journal of Chemistry.",
+    "URL": "https://www.ch.ic.ac.uk/rzepa/blog/?p=26941",
+    "author": [
+      {
+        "family": "Rzepa",
+        "given": "Henry"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2024",
+          3,
+          21
+        ]
+      ]
+    }
+  },
+  {
+    "id": "posiadoptersPrinciplesOpenScholarly2025",
+    "type": "document",
+    "citation-key": "posiadoptersPrinciplesOpenScholarly2025",
+    "DOI": "10.14454/g8wv-vm65",
+    "publisher": "POSI Adopters",
+    "title": "The Principles of Open Scholarly Infrastructure v2.0",
+    "URL": "https://openscholarlyinfrastructure.org/",
+    "author": [
+      {
+        "literal": "POSI Adopters"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2025"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "colombSubstrainsDrosophilaCantonS2014",
+    "type": "article-journal",
+    "citation-key": "colombSubstrainsDrosophilaCantonS2014",
+    "container-title": "F1000Research",
+    "DOI": "10.12688/f1000research.4263.1",
+    "language": "en",
+    "page": "176",
+    "publisher": "F1000 Research Ltd",
+    "title": "Sub-strains of Drosophila Canton-S differ markedly in their locomotor behavior",
+    "URL": "https://f1000research.com/articles/3-176/v1",
+    "volume": "3",
+    "author": [
+      {
+        "family": "Colomb",
+        "given": "Julien"
+      },
+      {
+        "family": "Brembs",
+        "given": "Björn"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2014",
+          7,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "priemPaper2013",
+    "type": "article-journal",
+    "citation-key": "priemPaper2013",
+    "container-title": "Nature",
+    "DOI": "10.1038/495437a",
+    "issue": "7442",
+    "language": "en",
+    "page": "437-440",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Beyond the paper",
+    "URL": "https://www.nature.com/articles/495437a",
+    "volume": "495",
+    "author": [
+      {
+        "family": "Priem",
+        "given": "Jason"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2013",
+          3,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ScienceOpen2009",
+    "type": "article-journal",
+    "citation-key": "ScienceOpen2009",
+    "container-title": "Nature Materials",
+    "DOI": "10.1038/nmat2497",
+    "issue": "8",
+    "language": "en",
+    "page": "611-611",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Science in the open",
+    "URL": "https://www.nature.com/articles/nmat2497",
+    "volume": "8",
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "hammondRoleRSSScience2004",
+    "type": "article-journal",
+    "citation-key": "hammondRoleRSSScience2004",
+    "container-title": "D-Lib Magazine",
+    "DOI": "10.1045/december2004-hammond",
+    "issue": "12",
+    "language": "en",
+    "publisher": "CNRI Acct",
+    "title": "The Role of RSS in Science Publishing",
+    "URL": "http://www.dlib.org/dlib/december04/hammond/12hammond.html",
+    "volume": "10",
+    "author": [
+      {
+        "family": "Hammond",
+        "given": "Tony"
+      },
+      {
+        "family": "Hannay",
+        "given": "Timo"
+      },
+      {
+        "family": "Lund",
+        "given": "Ben"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2004",
+          12
+        ]
+      ]
+    }
+  },
+  {
+    "id": "luPubMedSurveyWeb2011",
+    "type": "article-journal",
+    "citation-key": "luPubMedSurveyWeb2011",
+    "container-title": "Database",
+    "DOI": "10.1093/database/baq036",
+    "issue": "0",
+    "language": "en",
+    "page": "baq036-baq036",
+    "publisher": "Oxford University Press (OUP)",
+    "title": "PubMed and beyond: a survey of web tools for searching biomedical literature",
+    "URL": "https://academic.oup.com/database/article-lookup/doi/10.1093/database/baq036",
+    "volume": "2011",
+    "author": [
+      {
+        "family": "Lu",
+        "given": "Z."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2011",
+          1,
+          18
+        ]
+      ]
+    }
+  },
+  {
+    "id": "welchUseWholeGenomeSequencing2011",
+    "type": "article-journal",
+    "citation-key": "welchUseWholeGenomeSequencing2011",
+    "container-title": "JAMA",
+    "DOI": "10.1001/jama.2011.497",
+    "issue": "15",
+    "language": "en",
+    "page": "1577",
+    "publisher": "American Medical Association (AMA)",
+    "title": "Use of Whole-Genome Sequencing to Diagnose a Cryptic Fusion Oncogene",
+    "URL": "http://jama.jamanetwork.com/article.aspx?doi=10.1001/jama.2011.497",
+    "volume": "305",
+    "author": [
+      {
+        "family": "Welch",
+        "given": "John S."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2011",
+          4,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "martinfennerFrontmatterCommonmetaV02502025",
+    "type": "book",
+    "citation-key": "martinfennerFrontmatterCommonmetaV02502025",
+    "DOI": "10.5281/zenodo.15461402",
+    "publisher": "Zenodo",
+    "title": "front-matter/commonmeta: v0.25.0",
+    "URL": "https://zenodo.org/doi/10.5281/zenodo.15461402",
+    "author": [
+      {
+        "family": "Martin Fenner",
+        "given": ""
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          5,
+          19
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mounceResilienceAnotherAdvantage2023",
+    "type": "post-weblog",
+    "citation-key": "mounceResilienceAnotherAdvantage2023",
+    "container-title": "A blog by Ross Mounce",
+    "DOI": "10.59350/psmbr-f6p84",
+    "title": "Resilience: another advantage of openly-licensed content",
+    "URL": "https://rossmounce.co.uk/2023/11/30/resilience-another-advantage-of-openly-licensed-content/",
+    "author": [
+      {
+        "family": "Mounce",
+        "given": "Ross"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2023",
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "2009",
+    "type": "document",
+    "citation-key": "2009",
+    "DOI": "10.1371/journal.pone.0006022.g002",
+    "publisher": "Public Library of Science (PLoS)",
+    "URL": "https://dx.plos.org/10.1371/journal.pone.0006022.g002",
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          6,
+          26
+        ]
+      ]
+    }
+  },
+  {
+    "id": "feeneyDOIsJournalsLinking2010",
+    "type": "article-journal",
+    "citation-key": "feeneyDOIsJournalsLinking2010",
+    "container-title": "Information Standards Quarterly",
+    "DOI": "10.3789/isqv22n3.2010.06",
+    "issue": "3",
+    "language": "en",
+    "page": "27",
+    "publisher": "National Information Standards Organization (NISO)",
+    "title": "DOIs for Journals: Linking and Beyond",
+    "URL": "https://www.niso.org/niso-io/2019/09/dois-journals-linking-and-beyond",
+    "volume": "22",
+    "author": [
+      {
+        "family": "Feeney",
+        "given": "Patricia"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2010"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "bergstromEvaluatingBigDeal2014",
+    "type": "article-journal",
+    "citation-key": "bergstromEvaluatingBigDeal2014",
+    "container-title": "Proceedings of the National Academy of Sciences",
+    "DOI": "10.1073/pnas.1403006111",
+    "issue": "26",
+    "language": "en",
+    "page": "9425-9430",
+    "publisher": "National Academy of Sciences",
+    "title": "Evaluating big deal journal bundles",
+    "URL": "https://pnas.org/doi/full/10.1073/pnas.1403006111",
+    "volume": "111",
+    "author": [
+      {
+        "family": "Bergstrom",
+        "given": "Theodore C."
+      },
+      {
+        "family": "Courant",
+        "given": "Paul N."
+      },
+      {
+        "family": "McAfee",
+        "given": "R. Preston"
+      },
+      {
+        "family": "Williams",
+        "given": "Michael A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2014",
+          6,
+          16
+        ]
+      ]
+    }
+  },
+  {
+    "id": "lagaceNISOAwardedSloan2013",
+    "type": "article-journal",
+    "citation-key": "lagaceNISOAwardedSloan2013",
+    "container-title": "Information Standards Quarterly",
+    "DOI": "10.3789/isqv25no2.2013.07",
+    "issue": "2",
+    "language": "en",
+    "page": "40",
+    "publisher": "National Information Standards Organization (NISO)",
+    "title": "NISO Awarded Sloan Foundation Grant to Develop Standards or Recommended Practices for Altmetrics",
+    "URL": "https://www.niso.org/niso-io/2013/06/niso-awarded-sloan-foundation-grant-develop-standards-altmetrics",
+    "volume": "25",
+    "author": [
+      {
+        "family": "Lagace",
+        "given": "Nettie"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2013"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "TranslationalResearchGetting2008",
+    "type": "article-journal",
+    "citation-key": "TranslationalResearchGetting2008",
+    "container-title": "Nature",
+    "DOI": "10.1038/453839a",
+    "issue": "7197",
+    "language": "en",
+    "page": "839-839",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Translational Research: Getting the message across",
+    "URL": "https://www.nature.com/articles/453839a",
+    "volume": "453",
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          6,
+          11
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ramseyCommentaryPracticingTip2008",
+    "type": "article-journal",
+    "citation-key": "ramseyCommentaryPracticingTip2008",
+    "container-title": "The Oncologist",
+    "DOI": "10.1634/theoncologist.2008-0133",
+    "issue": "9",
+    "language": "en",
+    "page": "925-929",
+    "publisher": "Oxford University Press (OUP)",
+    "title": "Commentary: Practicing on the Tip of an Information Iceberg? Evidence of Underpublication of Registered Clinical Trials in Oncology",
+    "URL": "https://academic.oup.com/oncolo/article/13/9/925/6397467",
+    "volume": "13",
+    "author": [
+      {
+        "family": "Ramsey",
+        "given": "Scott"
+      },
+      {
+        "family": "Scoggins",
+        "given": "John"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          9,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "chanAnalysisPhaseII2008",
+    "type": "article-journal",
+    "citation-key": "chanAnalysisPhaseII2008",
+    "container-title": "Journal of Clinical Oncology",
+    "DOI": "10.1200/jco.2007.14.8874",
+    "issue": "9",
+    "language": "en",
+    "page": "1511-1518",
+    "publisher": "American Society of Clinical Oncology (ASCO)",
+    "title": "Analysis of Phase II Studies on Targeted Agents and Subsequent Phase III Trials: What Are the Predictors for Success?",
+    "URL": "https://ascopubs.org/doi/10.1200/JCO.2007.14.8874",
+    "volume": "26",
+    "author": [
+      {
+        "family": "Chan",
+        "given": "John K."
+      },
+      {
+        "family": "Ueda",
+        "given": "Stefanie M."
+      },
+      {
+        "family": "Sugiyama",
+        "given": "Valerie E."
+      },
+      {
+        "family": "Stave",
+        "given": "Christopher D."
+      },
+      {
+        "family": "Shin",
+        "given": "Jacob Y."
+      },
+      {
+        "family": "Monk",
+        "given": "Bradley J."
+      },
+      {
+        "family": "Sikic",
+        "given": "Branimir I."
+      },
+      {
+        "family": "Osann",
+        "given": "Kathryn"
+      },
+      {
+        "family": "Kapp",
+        "given": "Daniel S."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          3,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mooreErlotinibGemcitabineCompared2007",
+    "type": "article-journal",
+    "citation-key": "mooreErlotinibGemcitabineCompared2007",
+    "container-title": "Journal of Clinical Oncology",
+    "DOI": "10.1200/jco.2006.07.9525",
+    "issue": "15",
+    "language": "en",
+    "page": "1960-1966",
+    "publisher": "American Society of Clinical Oncology (ASCO)",
+    "title": "Erlotinib Plus Gemcitabine Compared With Gemcitabine Alone in Patients With Advanced Pancreatic Cancer: A Phase III Trial of the National Cancer Institute of Canada Clinical Trials Group",
+    "URL": "https://ascopubs.org/doi/10.1200/JCO.2006.07.9525",
+    "volume": "25",
+    "author": [
+      {
+        "family": "Moore",
+        "given": "Malcolm J."
+      },
+      {
+        "family": "Goldstein",
+        "given": "David"
+      },
+      {
+        "family": "Hamm",
+        "given": "John"
+      },
+      {
+        "family": "Figer",
+        "given": "Arie"
+      },
+      {
+        "family": "Hecht",
+        "given": "Joel R."
+      },
+      {
+        "family": "Gallinger",
+        "given": "Steven"
+      },
+      {
+        "family": "Au",
+        "given": "Heather J."
+      },
+      {
+        "family": "Murawa",
+        "given": "Pawel"
+      },
+      {
+        "family": "Walde",
+        "given": "David"
+      },
+      {
+        "family": "Wolff",
+        "given": "Robert A."
+      },
+      {
+        "family": "Campos",
+        "given": "Daniel"
+      },
+      {
+        "family": "Lim",
+        "given": "Robert"
+      },
+      {
+        "family": "Ding",
+        "given": "Keyue"
+      },
+      {
+        "family": "Clark",
+        "given": "Gary"
+      },
+      {
+        "family": "Voskoglou-Nomikos",
+        "given": "Theodora"
+      },
+      {
+        "family": "Ptasynski",
+        "given": "Mieke"
+      },
+      {
+        "family": "Parulekar",
+        "given": "Wendy"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2007",
+          5,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "saterenHowSociodemographicsPresence2002",
+    "type": "article-journal",
+    "citation-key": "saterenHowSociodemographicsPresence2002",
+    "container-title": "Journal of Clinical Oncology",
+    "DOI": "10.1200/jco.2002.08.056",
+    "issue": "8",
+    "language": "en",
+    "page": "2109-2117",
+    "publisher": "American Society of Clinical Oncology (ASCO)",
+    "title": "How Sociodemographics, Presence of Oncology Specialists, and Hospital Cancer Programs Affect Accrual to Cancer Treatment Trials",
+    "URL": "https://ascopubs.org/doi/10.1200/JCO.2002.08.056",
+    "volume": "20",
+    "author": [
+      {
+        "family": "Sateren",
+        "given": "Warren B."
+      },
+      {
+        "family": "Trimble",
+        "given": "Edward L."
+      },
+      {
+        "family": "Abrams",
+        "given": "Jeffrey"
+      },
+      {
+        "family": "Brawley",
+        "given": "Otis"
+      },
+      {
+        "family": "Breen",
+        "given": "Nancy"
+      },
+      {
+        "family": "Ford",
+        "given": "Leslie"
+      },
+      {
+        "family": "McCabe",
+        "given": "Mary"
+      },
+      {
+        "family": "Kaplan",
+        "given": "Richard"
+      },
+      {
+        "family": "Smith",
+        "given": "Malcolm"
+      },
+      {
+        "family": "Ungerleider",
+        "given": "Richard"
+      },
+      {
+        "family": "Christian",
+        "given": "Michaele C."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2002",
+          4,
+          15
+        ]
+      ]
+    }
+  },
+  {
+    "id": "nealeAnalysisCitationsBiomedical2009",
+    "type": "article-journal",
+    "citation-key": "nealeAnalysisCitationsBiomedical2009",
+    "container-title": "Science and Engineering Ethics",
+    "DOI": "10.1007/s11948-009-9151-4",
+    "issue": "2",
+    "language": "en",
+    "page": "251-261",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Analysis of Citations to Biomedical Articles Affected by Scientific Misconduct",
+    "URL": "http://link.springer.com/10.1007/s11948-009-9151-4",
+    "volume": "16",
+    "author": [
+      {
+        "family": "Neale",
+        "given": "Anne Victoria"
+      },
+      {
+        "family": "Dailey",
+        "given": "Rhonda K."
+      },
+      {
+        "family": "Abrams",
+        "given": "Judith"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          7,
+          14
+        ]
+      ]
+    }
+  },
+  {
+    "id": "bourneTenSimpleRules2006",
+    "type": "article-journal",
+    "citation-key": "bourneTenSimpleRules2006",
+    "container-title": "PLoS Computational Biology",
+    "DOI": "10.1371/journal.pcbi.0020121",
+    "issue": "11",
+    "language": "en",
+    "page": "e121",
+    "publisher": "Public Library of Science (PLoS)",
+    "title": "Ten Simple Rules for Selecting a Postdoctoral Position",
+    "URL": "https://dx.plos.org/10.1371/journal.pcbi.0020121",
+    "volume": "2",
+    "author": [
+      {
+        "family": "Bourne",
+        "given": "Philip E."
+      },
+      {
+        "family": "Friedberg",
+        "given": "Iddo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2006"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "rossGuestAuthorshipGhostwriting2008",
+    "type": "article-journal",
+    "citation-key": "rossGuestAuthorshipGhostwriting2008",
+    "container-title": "JAMA",
+    "DOI": "10.1001/jama.299.15.1800",
+    "issue": "15",
+    "language": "en",
+    "page": "1800",
+    "publisher": "American Medical Association (AMA)",
+    "title": "Guest Authorship and Ghostwriting in Publications Related to Rofecoxib",
+    "URL": "http://jama.jamanetwork.com/article.aspx?doi=10.1001/jama.299.15.1800",
+    "volume": "299",
+    "author": [
+      {
+        "family": "Ross",
+        "given": "Joseph S."
+      },
+      {
+        "family": "Hill",
+        "given": "Kevin P."
+      },
+      {
+        "family": "Egilman",
+        "given": "David S."
+      },
+      {
+        "family": "Krumholz",
+        "given": "Harlan M."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          4,
+          16
+        ]
+      ]
+    }
+  },
+  {
+    "id": "strasserDataUpToolHelp2014",
+    "type": "article-journal",
+    "citation-key": "strasserDataUpToolHelp2014",
+    "container-title": "F1000Research",
+    "DOI": "10.12688/f1000research.3-6.v2",
+    "language": "en",
+    "page": "6",
+    "publisher": "F1000 Research Ltd",
+    "title": "DataUp: A tool to help researchers describe and share tabular data",
+    "URL": "https://f1000research.com/articles/3-6/v2",
+    "volume": "3",
+    "author": [
+      {
+        "family": "Strasser",
+        "given": "Carly"
+      },
+      {
+        "family": "Kunze",
+        "given": "John"
+      },
+      {
+        "family": "Abrams",
+        "given": "Stephen"
+      },
+      {
+        "family": "Cruse",
+        "given": "Patricia"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2014",
+          9,
+          12
+        ]
+      ]
+    }
+  },
+  {
+    "id": "pentzOrganisationIdentifierProject2016",
+    "type": "post-weblog",
+    "citation-key": "pentzOrganisationIdentifierProject2016",
+    "container-title": "DataCite Blog - DataCite",
+    "DOI": "10.64000/224cc-a0w76",
+    "title": "The Organisation Identifier Project: a way forward",
+    "URL": "https://www.crossref.org/blog/the-organisation-identifier-project-a-way-forward/",
+    "author": [
+      {
+        "family": "Pentz",
+        "given": "Ed"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2016",
+          10,
+          31
+        ]
+      ]
+    }
+  },
+  {
+    "id": "martinfennerFrontmatterCommonmetaV06462025",
+    "type": "book",
+    "citation-key": "martinfennerFrontmatterCommonmetaV06462025",
+    "DOI": "10.5281/zenodo.14841333",
+    "publisher": "Zenodo",
+    "title": "front-matter/commonmeta: v0.6.46",
+    "URL": "https://zenodo.org/doi/10.5281/zenodo.14841333",
+    "author": [
+      {
+        "family": "Martin Fenner",
+        "given": ""
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          2,
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "CrossrefDisplayGuidelines2019",
+    "type": "document",
+    "citation-key": "CrossrefDisplayGuidelines2019",
+    "DOI": "10.13003/5jchdy",
+    "publisher": "Crossref",
+    "title": "Crossref Display Guidelines",
+    "URL": "https://www.crossref.org/display-guidelines/",
+    "issued": {
+      "date-parts": [
+        [
+          "2019",
+          8,
+          14
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerFrontmatterCommonmetaV06102024",
+    "type": "book",
+    "citation-key": "fennerFrontmatterCommonmetaV06102024",
+    "DOI": "10.5281/zenodo.14217168",
+    "publisher": "Zenodo",
+    "title": "front-matter/commonmeta: v0.6.10",
+    "URL": "https://zenodo.org/doi/10.5281/zenodo.14217168",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2024",
+          11,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "europepmcteamEuropePMCAdopts2022",
+    "type": "post-weblog",
+    "citation-key": "europepmcteamEuropePMCAdopts2022",
+    "container-title": "Europe PMC News Blog",
+    "DOI": "10.59350/qpyx2-xj167",
+    "title": "Europe PMC adopts the Principles of Open Scholarly Infrastructure",
+    "URL": "https://blog.europepmc.org/2022/02/europe-pmc-adopts-the-principles-of-open-scholarly-infrastructure.html",
+    "author": [
+      {
+        "literal": "Europe PMC Team"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2022",
+          2,
+          21
+        ]
+      ]
+    }
+  },
+  {
+    "id": "robisonDeepSeaOctopusGraneledone2014",
+    "type": "article-journal",
+    "citation-key": "robisonDeepSeaOctopusGraneledone2014",
+    "container-title": "PLoS ONE",
+    "DOI": "10.1371/journal.pone.0103437",
+    "issue": "7",
+    "language": "en",
+    "page": "e103437",
+    "publisher": "Public Library of Science (PLoS)",
+    "title": "Deep-Sea Octopus (Graneledone boreopacifica) Conducts the Longest-Known Egg-Brooding Period of Any Animal",
+    "URL": "https://dx.plos.org/10.1371/journal.pone.0103437",
+    "volume": "9",
+    "author": [
+      {
+        "family": "Robison",
+        "given": "Bruce"
+      },
+      {
+        "family": "Seibel",
+        "given": "Brad"
+      },
+      {
+        "family": "Drazen",
+        "given": "Jeffrey"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2014",
+          7,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "jinekRNAprogrammedGenomeEditing2013",
+    "type": "article-journal",
+    "citation-key": "jinekRNAprogrammedGenomeEditing2013",
+    "container-title": "eLife",
+    "DOI": "10.7554/elife.00471",
+    "language": "en",
+    "publisher": "eLife Sciences Publications, Ltd",
+    "title": "RNA-programmed genome editing in human cells",
+    "URL": "https://elifesciences.org/articles/00471",
+    "volume": "2",
+    "author": [
+      {
+        "family": "Jinek",
+        "given": "Martin"
+      },
+      {
+        "family": "East",
+        "given": "Alexandra"
+      },
+      {
+        "family": "Cheng",
+        "given": "Aaron"
+      },
+      {
+        "family": "Lin",
+        "given": "Steven"
+      },
+      {
+        "family": "Ma",
+        "given": "Enbo"
+      },
+      {
+        "family": "Doudna",
+        "given": "Jennifer"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2013",
+          1,
+          29
+        ]
+      ]
+    }
+  },
+  {
+    "id": "hannayNewKindScience2011",
+    "type": "article-journal",
+    "citation-key": "hannayNewKindScience2011",
+    "container-title": "Nature Physics",
+    "DOI": "10.1038/nphys2109",
+    "issue": "10",
+    "language": "en",
+    "page": "742-742",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "A new kind of science?",
+    "URL": "https://www.nature.com/articles/nphys2109",
+    "volume": "7",
+    "author": [
+      {
+        "family": "Hannay",
+        "given": "Timo"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2011",
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "id": "petskoNationTwits2009",
+    "type": "article-journal",
+    "citation-key": "petskoNationTwits2009",
+    "container-title": "Genome Biology",
+    "DOI": "10.1186/gb-2009-10-8-110",
+    "issue": "8",
+    "language": "en",
+    "page": "110",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Nation of twits",
+    "URL": "http://genomebiology.biomedcentral.com/articles/10.1186/gb-2009-10-8-110",
+    "volume": "10",
+    "author": [
+      {
+        "family": "Petsko",
+        "given": "Gregory A"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "petskoWhatMyGenome2009",
+    "type": "article-journal",
+    "citation-key": "petskoWhatMyGenome2009",
+    "container-title": "Genome Biology",
+    "DOI": "10.1186/gb-2009-10-6-108",
+    "issue": "6",
+    "language": "en",
+    "page": "108",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "What my genome told me - and what it didn't",
+    "URL": "http://genomebiology.biomedcentral.com/articles/10.1186/gb-2009-10-6-108",
+    "volume": "10",
+    "author": [
+      {
+        "family": "Petsko",
+        "given": "Gregory A"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "petskoHavingImpactFactor2008",
+    "type": "article-journal",
+    "citation-key": "petskoHavingImpactFactor2008",
+    "container-title": "Genome Biology",
+    "DOI": "10.1186/gb-2008-9-7-107",
+    "issue": "7",
+    "language": "en",
+    "page": "107",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Having an impact (factor)",
+    "URL": "http://genomebiology.biomedcentral.com/articles/10.1186/gb-2008-9-7-107",
+    "volume": "9",
+    "author": [
+      {
+        "family": "Petsko",
+        "given": "Gregory A"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "loganTenSimpleRules2010",
+    "type": "article-journal",
+    "citation-key": "loganTenSimpleRules2010",
+    "container-title": "PLoS Computational Biology",
+    "DOI": "10.1371/journal.pcbi.1000941",
+    "issue": "9",
+    "language": "en",
+    "page": "e1000941",
+    "publisher": "Public Library of Science (PLoS)",
+    "title": "Ten Simple Rules for Editing Wikipedia",
+    "URL": "https://dx.plos.org/10.1371/journal.pcbi.1000941",
+    "volume": "6",
+    "author": [
+      {
+        "family": "Logan",
+        "given": "Darren W."
+      },
+      {
+        "family": "Sandal",
+        "given": "Massimo"
+      },
+      {
+        "family": "Gardner",
+        "given": "Paul P."
+      },
+      {
+        "family": "Manske",
+        "given": "Magnus"
+      },
+      {
+        "family": "Bateman",
+        "given": "Alex"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2010",
+          9,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "wuGuidelinesPublishingStructured2021",
+    "type": "document",
+    "citation-key": "wuGuidelinesPublishingStructured2021",
+    "DOI": "10.15497/rda00066",
+    "language": "en",
+    "publisher": "Research Data Alliance",
+    "title": "Guidelines for publishing structured metadata on the Web",
+    "URL": "https://zenodo.org/record/5727048#.YaSw19BBy70",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "Mingfang"
+      },
+      {
+        "family": "Juty",
+        "given": "Nick"
+      },
+      {
+        "literal": "RDA Research Metadata Schemas WG"
+      },
+      {
+        "family": "Collins",
+        "given": "Julia"
+      },
+      {
+        "family": "Duerr",
+        "given": "Ruth"
+      },
+      {
+        "family": "Ridsdale",
+        "given": "Chantel"
+      },
+      {
+        "family": "Shepherd",
+        "given": "Adam"
+      },
+      {
+        "family": "Verhey",
+        "given": "Chantelle"
+      },
+      {
+        "family": "Castro",
+        "given": "Leyla Jael"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2021"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "martinfennerFrontmatterCommonmetaV01752025",
+    "type": "book",
+    "citation-key": "martinfennerFrontmatterCommonmetaV01752025",
+    "DOI": "10.5281/zenodo.15169107",
+    "publisher": "Zenodo",
+    "title": "front-matter/commonmeta: v0.17.5",
+    "URL": "https://zenodo.org/doi/10.5281/zenodo.15169107",
+    "author": [
+      {
+        "family": "Martin Fenner",
+        "given": ""
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          4,
+          7
+        ]
+      ]
+    }
   }
 ]

@@ -1,0 +1,42 @@
+---
+title: What Flavor is Scholarly Markdown?
+description: 'One important outcome of the recent Markdown for Science workshop was an overall agreement that all the different implementations (or flavors) of markdown that currently exist are a big problem for the adoption of Scholarly Markdown and that we need:'
+date: '2013-06-21T00:00:00Z'
+lastmod: '2022-08-19T08:42:31Z'
+authors:
+- name: Martin Fenner
+  orcid: 0000-0003-1419-2405
+  affiliations:
+  - name: Public Library of Science
+    ror: https://ror.org/008zgvp64
+tags:
+- Meeting Report
+doi: 10.53731/r294649-6f79289-8cw1a
+license: CC-BY-4.0
+---
+
+One important outcome of the recent [Markdown for Science](https://github.com/scholmd/scholmd/wiki/workshop) workshop was an overall agreement that all the different implementations (or flavors) of markdown that currently exist are a big problem for the adoption of Scholarly Markdown and that we [need](https://github.com/scholmd/scholmd/wiki/What-is-Markdown):
+
+> A reference implementation with documentation and tests
+
+As described by Karthik Ram ([31 flavors is great for ice cream but not markdown](https://github.com/scholmd/scholmd/wiki/workshop)), [me](https://blog.front-matter.de/posts/what-flavor-is-scholarly-markdown/@flavor) and [others](http://www.codinghorror.com/blog/2012/10/the-future-of-markdown.html), there is really a large number of markdown implementations to choose from, including
+
+- John Gruber's [original Markdown](http://daringfireball.net/projects/markdown/)
+- [Github-flavored Markdown](https://help.github.com/articles/github-flavored-markdown)
+- [PHP Markdown Extra](http://michelf.ca/projects/php-markdown/extra/)
+- [Pandoc](http://johnmacfarlane.net/pandoc/)
+- [MultiMarkdown](http://fletcherpenney.net/multimarkdown/)
+
+These different flavors all serve their needs, but for Markdown to take off in the relatively small scholarly community it would be very helpful to come up with a reference implementation. But how do we get to that point?
+
+1.  Think about the features we need for Scholarly Markdown and make this the reference implementation?
+2.  Organize a working group or committee that decides what is Scholarly Markdown?
+3.  Pick the Markdown flavor with the best developer support?
+4.  Figure out what markdown flavor has the widest support by tools relevant for scholars?
+5.  See what markdown flavor most scholars are currently using?
+
+I think as a starting point, and until we come up with something better, \#5 makes the most sense. The number of markdown users among scholars is still small, but my guess would be that Pandoc is currently the most popular Markdown flavor among scholars. This blog uses Pandoc and the static site generator [Jekyll](http://jekyllrb.com/), and is hosted on [Github Pages](http://pages.github.com/) - for the source code use the link in the footer. Please tell me in the comments what you are using (Markdown flavor and tools), and whether I am correct with my wild guess regarding Pandoc. And make sure your preferred tool is listed in the [Tools to support your markdown authoring](https://github.com/scholmd/scholmd/wiki/Tools-to-support-your-markdown-authoring) wiki page.
+
+A reference Markdown document is also very helpful to move forward, as we can see what outputs in HTML, PDF (or other formats) our specific Markdown tools produce, and how they differ. This reference document should include citations, tables, figures, and other features typical for scholarly content. Ideally this is a paper written in Markdown and accepted for publication - proving the concept -, or it can be a published paper transformed into markdown, e.g. a paper by [eLife](http://www.elifesciences.org/elife-now-supports-content-negotiation/). Feel free to suggest a paper in the comments.
+
+The idea of tests that came up in the Markdown workshop is also great. Ideally we have a set of tests that we (or someone else, e.g. a publisher) can run to make sure that the markdown in the document conforms with the reference implementation. This could also include basic checks for required metadata (title, author, publication date, etc.), and could optionally validate the citations as well.
