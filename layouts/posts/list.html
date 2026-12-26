@@ -1,7 +1,8 @@
 {{ define "main" }}
   {{- /* Hextra's mobile menu; there is no sidebar on larger screens. */}}
   {{- partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
-  {{- $paginator := .Paginate .RegularPages }}
+  {{- /* Newest first; pagination.pagerSize in hugo.yaml sets the posts per page. */}}
+  {{- $paginator := .Paginate .RegularPages.ByDate.Reverse }}
   <main id="content" class="grow overflow-hidden bg-gray-50 dark:bg-neutral-900 py-12">
     <div class="mx-auto max-w-xl px-4 sm:px-6 lg:max-w-7xl lg:px-8">
       <h1 class="text-center text-3xl font-extrabold tracking-tight text-gray-900 dark:text-gray-100 sm:text-4xl">{{ .Title }}</h1>
