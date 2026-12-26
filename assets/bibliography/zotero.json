@@ -118015,5 +118015,41 @@
         ]
       ]
     }
+  },
+  {
+    "id": "suberMorePRISM2007",
+    "type": "post-weblog",
+    "abstract": "Rachel Deahl, AAP Tries to Keep Government Out of Science Publishing, <em> Publishers Weekly </em> , August 23, 2007. <strong> Comments </strong> . Deahl has adopted the PRISM message hook, line, and sinker. Not a single one of the OA policies or proposals that PRISM opposes would force publishers to \"turn over\" their articles or change the methods of peer review. Shouldn't journalists notice and mention background facts like that?",
+    "citation-key": "suberMorePRISM2007",
+    "container-title": "Front Matter",
+    "DOI": "10.63485/xk3kp-vm437",
+    "language": "en",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "More on PRISM",
+    "URL": "https://legacy.earlham.edu/~peters/fos/2007/08/more-on-prism_25.html",
+    "author": [
+      {
+        "family": "Suber",
+        "given": "Peter"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          26
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2007",
+          8,
+          25
+        ]
+      ]
+    }
   }
 ]
