@@ -2,10 +2,16 @@
 {{- $person := index site.Data.people .Params.person -}}
 {{- $defter := partialCached "defter/person.html" .Params.person .Params.person -}}
 {{- $data := dict "" (printf "%s, %s. %s" $person.name $person.role ($defter.profile.description | default "")) -}}
-{{- /* Titles from the page's CSL-JSON bibliography (see content/mfenner.md). */ -}}
+{{- /* Titles of the works the page lists with nocite (see content/mfenner.md),
+       from its CSL-JSON bibliography; "@*" lists them all. */ -}}
+{{- $nocite := .Params.nocite | default "" -}}
+{{- $keys := slice -}}
+{{- range findRE `@[^\s,;]+` $nocite }}{{ $keys = $keys | append (strings.TrimPrefix "@" .) }}{{ end -}}
 {{- with .Params.bibliography | resources.Get -}}
   {{- $titles := slice -}}
-  {{- range .Content | transform.Unmarshal }}{{ $titles = $titles | append (.title | plainify | htmlUnescape) }}{{ end -}}
+  {{- range .Content | transform.Unmarshal -}}
+    {{- if or (in $keys "*") (in $keys (index . "citation-key")) }}{{ $titles = $titles | append (.title | plainify | htmlUnescape) }}{{ end -}}
+  {{- end -}}
   {{- $data = merge $data (dict "publications#Featured publications" (delimit $titles " ")) -}}
 {{- end -}}
 {{- return $data -}}

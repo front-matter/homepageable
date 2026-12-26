@@ -21,7 +21,7 @@ Hugo publishes the CSS that the Tailwind CLI compiles to `assets/css/tailwind.cs
 - `layouts/` holds the Tailwind-styled page layouts and the overrides for Hextra partials (`_partials/custom/` for the head and footer).
 - `assets/css/site.css` is the Tailwind entry point. Tailwind scans `layouts/` and `content/` for class names. Hextra's own styles use the `hx:` prefix, so the two builds don't collide. The compiled `assets/css/tailwind.css` is not committed.
 - `data/` holds team members (`people.yaml`), extra icons (`icons.yaml`), and the committed copies of the defter profiles (`defter/`).
-- `assets/bibliography/` holds CSL-JSON: `zotero.json`, the Zotero library that blog posts cite from, and the featured works of each person, refreshed from defter by the deploy workflow.
+- `assets/bibliography/zotero.json` is the Zotero library as CSL-JSON, which blog posts cite from and profile pages take their featured works from.
 - `assets/archive/` holds blog posts archived as PDF/A-3a, the source for `scripts/import_pdf.py`.
 
 ### Writing blog posts
@@ -55,17 +55,16 @@ The front matter comes from the Schema.org JSON-LD in the attachment, read with 
 
 ### Profile data from defter
 
-The profile page of a team member with an `orcid` in `data/people.yaml` shows the biography and featured works of their [defter](https://defter.front-matter.de) profile:
+The profile page of a team member with an `orcid` in `data/people.yaml` shows the biography of their [defter](https://defter.front-matter.de) profile, and their featured works from Zotero:
 
 - The person, `https://defter.front-matter.de/<orcid>` with `Accept: application/vnd.commonmeta+json`, is fetched as [commonmeta](https://commonmeta.org) JSON at build time. If defter is unavailable, the build prints a warning and uses the copy in `data/defter/<person>/person.json`. `hugo server` refetches it at most hourly.
-- The featured works, `https://defter.front-matter.de/<orcid>/export?format=csl&featured=1`, are a CSL-JSON file in `assets/bibliography/`. The page names it in its front matter (`bibliography`, with `nocite: "@*"` to list every item), and goldmark-citeproc formats it in APA style where the page has `<div id="refs"></div>` (see `content/mfenner.md`). The deploy workflow refreshes the file before each build, and keeps the committed copy if defter is unavailable.
+- The featured works come from the Zotero library in `assets/bibliography/zotero.json` (see [Writing blog posts](#writing-blog-posts)). The page lists their citation keys with `nocite`, and goldmark-citeproc formats them in APA style where the page has `<div id="refs"></div>` (see `content/mfenner.md`).
 
-To refresh the committed copies:
+To refresh the committed copy:
 
 ```bash
 orcid=0000-0003-1419-2405
 curl -sf -H 'Accept: application/vnd.commonmeta+json' "https://defter.front-matter.de/$orcid" > data/defter/mfenner/person.json
-curl -sf "https://defter.front-matter.de/$orcid/export?format=csl&featured=1" > assets/bibliography/mfenner.json
 ```
 
 Set `HUGO_PARAMS_DEFTER_URL` to use another defter server.

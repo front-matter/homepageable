@@ -57,17 +57,6 @@ jobs:
       - name: Compile the CSS
         run: tailwindcss -i assets/css/site.css -o assets/css/tailwind.css
 
-      # The featured works, as CSL-JSON for goldmark-citeproc. Keeps the
-      # committed copy if defter is unavailable.
-      - name: Fetch the featured works from defter
-        run: |
-          url="${HUGO_PARAMS_DEFTER_URL:-https://defter.front-matter.de}/0000-0003-1419-2405/export?format=csl&featured=1"
-          if wget -qO /tmp/works.json "$url" && [ "$(head -c 1 /tmp/works.json)" = "[" ]; then
-            mv /tmp/works.json assets/bibliography/mfenner.json
-          else
-            echo "::warning::defter: $url unavailable; using the committed copy"
-          fi
-
       # Fetches the profile from defter.
       - name: Build
         run: hugo --minify
