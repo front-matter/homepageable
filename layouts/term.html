@@ -1,5 +1,6 @@
 {{ define "main" }}
   {{- /* Hextra's mobile menu; there is no sidebar on larger screens. */}}
   {{- partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
-  {{ partial "post-list.html" . }}
+  {{- /* Posts with a tag, as on the blog page, with more posts per page. */}}
+  {{ partial "post-grid.html" (dict "page" . "pagerSize" 20) }}
 {{ end }}

@@ -1,0 +1,32 @@
+{{- /* Numbered pagination: Previous, the first and the last page, the pages
+  around the current one, and Next. Gaps are shown as an ellipsis. */ -}}
+{{- $p := . }}
+{{- $window := 2 }}
+{{- if gt $p.TotalPages 1 }}
+  {{- $item := "rounded-md px-3 py-2" }}
+  {{- $link := printf "%s text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-neutral-800 hover:text-green-600 dark:hover:text-green-500" $item }}
+  <nav aria-label="Pagination" class="flex flex-wrap items-center justify-center gap-1 border-t border-gray-200 pt-8 text-base dark:border-neutral-800">
+    {{- if $p.HasPrev }}
+      <a href="{{ $p.Prev.URL }}" rel="prev" class="{{ $link }}"><span aria-hidden="true">←</span> Previous</a>
+    {{- end }}
+    {{- $gap := false }}
+    {{- range $p.Pagers }}
+      {{- $n := .PageNumber }}
+      {{- $near := and (ge $n (sub $p.PageNumber $window)) (le $n (add $p.PageNumber $window)) }}
+      {{- if or (eq $n 1) (eq $n $p.TotalPages) $near }}
+        {{- $gap = false }}
+        {{- if eq $n $p.PageNumber }}
+          <span aria-current="page" class="{{ $item }} bg-green-600 font-medium text-white dark:bg-green-500 dark:text-neutral-900">{{ $n }}</span>
+        {{- else }}
+          <a href="{{ .URL }}" class="{{ $link }}" aria-label="Page {{ $n }}">{{ $n }}</a>
+        {{- end }}
+      {{- else if not $gap }}
+        {{- $gap = true }}
+        <span class="px-2 py-2 text-gray-400 dark:text-gray-500" aria-hidden="true">…</span>
+      {{- end }}
+    {{- end }}
+    {{- if $p.HasNext }}
+      <a href="{{ $p.Next.URL }}" rel="next" class="{{ $link }}">Next <span aria-hidden="true">→</span></a>
+    {{- end }}
+  </nav>
+{{- end }}
