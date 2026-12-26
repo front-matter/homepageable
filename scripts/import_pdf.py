@@ -38,6 +38,22 @@ JSON_LD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S
 REFERENCES = re.compile(r'<h2 id="references">.*?</ol>(\s*<p>\s*</p>)?', re.S)
 # Stands for a line break in a table cell: Pandoc writes tables with <br> as HTML.
 CELL_BREAK = "\ue000"
+# Ghost callout cards, which become Hextra callouts.
+CALLOUT = re.compile(
+    r'<div class="kg-card kg-callout-card kg-callout-card-(\w+)">\s*'
+    r'(?:<div class="kg-callout-emoji">(.*?)</div>\s*)?'
+    r'<div class="kg-callout-text">(.*?)</div>\s*</div>',
+    re.S,
+)
+# Hextra callout types by Ghost card colour; other colours use the default type.
+CALLOUT_TYPES = {
+    "blue": "info",
+    "yellow": "warning",
+    "red": "error",
+    "purple": "important",
+}
+# Stands for the callout with the number that follows, until Pandoc has run.
+CALLOUT_MARK = "\ue001"
 
 log = structlog.get_logger().bind(service="import_pdf")
 
@@ -150,6 +166,32 @@ def simplify_table(match: re.Match[str]) -> str:
     return re.sub(r"</?strong>", "", head) + end + "</thead>" + rest
 
 
+def pandoc(html: str, shift: int = 0) -> str:
+    """Convert HTML to GitHub-flavoured Markdown."""
+    args = ["pandoc", "-f", "html", "-t", "gfm", "--wrap=none"]
+    result = subprocess.run(
+        [*args, f"--shift-heading-level-by={shift}"],
+        input=html,
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    return result.stdout.replace(CELL_BREAK, "<br>").strip()
+
+
+def callout(match: re.Match[str]) -> str:
+    """Return a Ghost callout card as Hextra callout shortcode."""
+    color, emoji, text = match[1], (match[2] or "").strip(), match[3]
+    # Lists typed as lines starting with "* " become Markdown lists.
+    intro, *items = re.split(r"<br\s*/?>\s*\*\s+", text)
+    if items:
+        text = f"<p>{intro}</p><ul>{''.join(f'<li>{i}</li>' for i in items)}</ul>"
+    params = f'type="{CALLOUT_TYPES.get(color, "default")}"'
+    if emoji:
+        params += f' emoji="{emoji}"'
+    return f"{{{{< callout {params} >}}}}\n{pandoc(text)}\n{{{{< /callout >}}}}"
+
+
 def to_markdown(html: str, directory: Path) -> str:
     """Convert the body of the HTML to Markdown, with local images."""
     body = html.partition("<body>")[2].partition("</body>")[0]
@@ -164,8 +206,18 @@ def to_markdown(html: str, directory: Path) -> str:
     body = re.sub(r"</?span[^>]*>", "", body)
     body = re.sub(r'(<[a-z0-9]+[^>]*?)\sstyle="[^"]*"', r"\1", body)
     body = re.sub(r"<table.*?</table>", simplify_table, body, flags=re.S)
+    callouts = []
+
+    def mark(match: re.Match[str]) -> str:
+        callouts.append(callout(match))
+        return f"<p>{CALLOUT_MARK}{len(callouts) - 1}</p>"
+
+    body = CALLOUT.sub(mark, body)
     # Links and images as plain Markdown, without rel, srcset, sizes, ...
     body = re.sub(r'\s(rel|class|loading|srcset|sizes|width|height)="[^"]*"', "", body)
+    # Ghost marks up emphasis twice, as in <i><em>...</em></i>.
+    body = re.sub(r"<i>\s*(<em>.*?</em>)\s*</i>", r"\1", body, flags=re.S)
+    body = re.sub(r"<b>\s*(<strong>.*?</strong>)\s*</b>", r"\1", body, flags=re.S)
     for url in dict.fromkeys(re.findall(r'<img[^>]*\ssrc="([^"]+)"', body)):
         body = body.replace(url, download(url, directory))
     # Pandoc writes figures as HTML; one without caption is just an image.
@@ -174,15 +226,9 @@ def to_markdown(html: str, directory: Path) -> str:
     levels = [int(n) for n in re.findall(r"<h([1-6])", body)]
     shift = 2 - min(levels, default=2)
     body = re.sub(r'(<h[1-6]) id="[^"]*"', r"\1", body)
-    args = ["pandoc", "-f", "html", "-t", "gfm", "--wrap=none"]
-    result = subprocess.run(
-        [*args, f"--shift-heading-level-by={shift}"],
-        input=body,
-        capture_output=True,
-        text=True,
-        check=True,
-    )
-    return result.stdout.replace(CELL_BREAK, "<br>").strip() + "\n"
+    markdown = pandoc(body, shift)
+    markdown = re.sub(CALLOUT_MARK + r"(\d+)", lambda m: callouts[int(m[1])], markdown)
+    return markdown + "\n"
 
 
 def shorten(description: str, html: str) -> str:
