@@ -36,8 +36,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          # The images in content/ are stored with Git LFS.
-          lfs: true
+          # The repository is public, so fetching LFS files needs no token.
+          persist-credentials: false
+
+      # The images in content/ are stored with Git LFS. The archived PDFs are
+      # too, but the build doesn't read them.
+      - name: Fetch the images
+        run: |
+          apk add --no-cache git-lfs
+          git config --global --add safe.directory "$PWD"
+          git lfs install --local
+          git lfs pull --exclude "assets/archive/**"
 
       # Stock Hugo can't load goldmark extensions, so build Hugo with
       # goldmark-citeproc. Static (no cgo), so it runs on the Alpine image.
