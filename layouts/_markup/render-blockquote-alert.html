@@ -1,0 +1,23 @@
+{{- /* GitHub-style alerts, such as > [!NOTE], drawn as Hextra callouts. Unlike the
+  callout shortcode, the text of an alert is part of the page's Markdown, so
+  goldmark-citeproc renders its citations and lists them under References.
+
+  The alert title, as in > [!NOTE] 💡, is shown instead of the icon. The styles
+  and icons are those of Hextra's callout shortcode (v0.13). */ -}}
+{{- $callouts := dict
+  "note" (dict "icon" "information-circle" "class" "hx:border-blue-200 hx:bg-blue-100 hx:text-blue-900 hx:dark:border-blue-200/30 hx:dark:bg-blue-900/30 hx:dark:text-blue-200")
+  "tip" (dict "icon" "light-bulb" "class" "hx:border-green-200 hx:bg-green-100 hx:text-green-900 hx:dark:border-green-200/30 hx:dark:bg-green-900/30 hx:dark:text-green-200")
+  "important" (dict "icon" "exclamation-circle" "class" "hx:border-purple-200 hx:bg-purple-100 hx:text-purple-900 hx:dark:border-purple-200/30 hx:dark:bg-purple-900/30 hx:dark:text-purple-200")
+  "warning" (dict "icon" "exclamation" "class" "hx:border-amber-200 hx:bg-amber-100 hx:text-amber-900 hx:dark:border-amber-200/30 hx:dark:bg-amber-900/30 hx:dark:text-amber-200")
+  "caution" (dict "icon" "ban" "class" "hx:border-red-200 hx:bg-red-100 hx:text-red-900 hx:dark:border-red-200/30 hx:dark:bg-red-900/30 hx:dark:text-red-200")
+-}}
+{{- $callout := index $callouts .AlertType -}}
+{{- if not $callout -}}
+  {{- errorf "%s: alert type %q is not one of note, tip, important, warning, caution" .Page.File.Path .AlertType -}}
+{{- end -}}
+{{- partial "shortcodes/callout.html" (dict
+  "content" .Text
+  "emoji" .AlertTitle
+  "icon" $callout.icon
+  "class" $callout.class
+) -}}

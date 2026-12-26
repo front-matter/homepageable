@@ -17,7 +17,7 @@ bibliography: bibliography/rogue-scholar-integrates-deeper-with-the-internet-arc
 
 The science blog archive [Rogue Scholar](https://rogue-scholar.org) is paying for the Internet Archive [Archive-It](https://archive-it.org) service to help archive participating blogs since [October 2023](https://doi.org/10.53731/hhtx0-wb293) [@fenner2023]. This week a deeper integration is launching, linking blog posts to the archived versions in the Rogue Scholar record sidebar, and linking the blog community to the Archive-It collection.
 
-Rogue Scholar is archiving every blog post from participating blogs as HTML and [PDF attachment](https://doi.org/10.53731/apaab-tkq88) [@fenner2026] using the PDF/A-3A archival format. The PDFs have the full-text HTML and Schema.org metadata embedded as attachments, making extraction of content and metadata much easier. The PDFs are automatically imported into the Zotero reference manager thanks to a nice intergration with Crossref and OpenAlex.
+Rogue Scholar is archiving every blog post from participating blogs as HTML and [PDF attachment](https://doi.org/10.53731/apaab-tkq88) [@fenner2026a] using the PDF/A-3A archival format. The PDFs have the full-text HTML and Schema.org metadata embedded as attachments, making extraction of content and metadata much easier. The PDFs are automatically imported into the Zotero reference manager thanks to a nice intergration with Crossref and OpenAlex.
 
 ![](Bildschirmfoto-2026-10-12-um-12.50.16.png)
 
@@ -37,6 +37,5 @@ Implementing this for all currently 207 participating blogs will take until the 
 
 Please reach out via [Slack](https://join.slack.com/t/rogue-scholar/shared_invite/zt-2ylpq1yoy-o~TkxDarfz5LSMhGSCYtiA), [email](mailto:info@rogue-scholar.org), [Mastodon](https://wisskomm.social/@rogue_scholar), or [Bluesky](https://bsky.app/profile/rogue-scholar.bsky.social) if you have questions about the archiving blog posts.
 
-{{< callout type="info" >}}
-Rogue Scholar is a scholarly infrastructure that is free for all authors and readers. You can support Rogue Scholar with a one-time or recurring <a href="https://ko-fi.com/rogue_scholar" rel="noreferrer">donation</a> or by becoming a sponsor. Rogue Scholar is launching as a German non-profit on <a href="https://doi.org/10.53731/e52as-jt976" rel="noreferrer">December 16</a>.
-{{< /callout >}}
+> [!NOTE]
+> Rogue Scholar is a scholarly infrastructure that is free for all authors and readers. You can support Rogue Scholar with a one-time or recurring [donation](https://ko-fi.com/rogue_scholar) or by becoming a sponsor. Rogue Scholar is launching as a German non-profit on [December 16](https://doi.org/10.53731/e52as-jt976) [@fenner2026b].

@@ -19,15 +19,14 @@ bibliography: bibliography/meet-me-at-pidfest-in-leiden-this-week.json
 
 This week I will be traveling to Leiden in the Netherlands (26.-29. October) to attend [PIDFest 2026](https://www.pidfest.org/). I will present a poster on [Commonmeta](https://commonmeta.org), the metadata standard for scholarly metadata that I have worked on over the last nine years.
 
-{{< callout type="info" emoji="💡" >}}
-Commonmeta is a metadata standard for scholarly metadata that is:
-
-- based on work on the bolognese library, used for metadata conversion in production at DataCite,
-- implemented in Python, Rust and other languages,
-- validated by a v1.0 JSON schema with conformance fixtures,
-- handling scholarly metadata at scale via a SQLite backend,
-- real world usage for Crossref DOI registration, citation tracking and content negotiation.
-{{< /callout >}}
+> [!NOTE] 💡
+> Commonmeta is a metadata standard for scholarly metadata that is:
+>
+> - based on work on the bolognese library, used for metadata conversion in production at DataCite,
+> - implemented in Python, Rust and other languages,
+> - validated by a v1.0 JSON schema with conformance fixtures,
+> - handling scholarly metadata at scale via a SQLite backend,
+> - real world usage for Crossref DOI registration, citation tracking and content negotiation.
 
 **Commonmeta** started out as [bolognese](https://doi.org/10.5438/N138-Z3MK) [@fenner2017], a Ruby library for the conversion of metadata in 2017. I had developed bolognese when I was the DataCite Technical Director, and the library became the foundation for DOI [content negotiation](https://citation.doi.org/docs.html) to return DOI metadata in [schema.org JSON-LD](https://schema.org) and other formats. And bolognese (in contrast to Crossref) enabled DataCite members to register DOI metadata in JSON rather than XML format.
 

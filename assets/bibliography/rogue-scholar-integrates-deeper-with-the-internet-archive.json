@@ -24,7 +24,7 @@
     }
   },
   {
-    "id": "fenner2026",
+    "id": "fenner2026a",
     "type": "post-weblog",
     "author": [
       {
@@ -42,6 +42,30 @@
         [
           2026,
           9,
+          7
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2026b",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/e52as-jt976",
+    "publisher": "Front Matter",
+    "title": "Save the date: Rogue Scholar inaugural general assembly virtual or in person on December 16",
+    "URL": "https://blog.front-matter.de/posts/save-the-date-rogue-scholar-inaugural-general-assembly/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
           7
         ]
       ]

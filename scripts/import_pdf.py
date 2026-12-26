@@ -37,21 +37,26 @@ ORCID_URL = "https://orcid.org/"
 JSON_LD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
 # The reference list is rendered from the bibliography instead.
 REFERENCES = re.compile(r'<h2 id="references">.*?</ol>(\s*<p>\s*</p>)?', re.S)
+# Attributes that Markdown can't represent, e.g. of links and images.
+ATTRIBUTES = re.compile(r'\s(rel|class|loading|srcset|sizes|width|height)="[^"]*"')
+# A Markdown link to a DOI; the DOI is the first group.
+DOI_LINK = re.compile(r"\[[^\]]*\]\(https://doi\.org/([^)\s]+)\)")
 # Stands for a line break in a table cell: Pandoc writes tables with <br> as HTML.
 CELL_BREAK = "\ue000"
-# Ghost callout cards, which become Hextra callouts.
+# Ghost callout cards, which become GitHub-style alerts, drawn as Hextra callouts
+# (layouts/_markup/render-blockquote-alert.html).
 CALLOUT = re.compile(
     r'<div class="kg-card kg-callout-card kg-callout-card-(\w+)">\s*'
     r'(?:<div class="kg-callout-emoji">(.*?)</div>\s*)?'
     r'<div class="kg-callout-text">(.*?)</div>\s*</div>',
     re.S,
 )
-# Hextra callout types by Ghost card colour; other colours use the default type.
+# Alert types by Ghost card colour; other colours are tips, Hextra's default.
 CALLOUT_TYPES = {
-    "blue": "info",
-    "yellow": "warning",
-    "red": "error",
-    "purple": "important",
+    "blue": "NOTE",
+    "yellow": "WARNING",
+    "red": "CAUTION",
+    "purple": "IMPORTANT",
 }
 # Stands for the callout with the number that follows, until Pandoc has run.
 CALLOUT_MARK = "\ue001"
@@ -134,7 +139,7 @@ def cite(markdown: str, references: list[dict[str, Any]]) -> tuple[str, list[str
         cited.add(key)
         return f"{match[0]} [@{key}]"
 
-    markdown = re.sub(r"\[[^\]]*\]\(https://doi\.org/([^)\s]+)\)", add, markdown)
+    markdown = DOI_LINK.sub(add, markdown)
     return markdown, [key for key in keys.values() if key not in cited]
 
 
@@ -181,16 +186,23 @@ def pandoc(html: str, shift: int = 0) -> str:
 
 
 def callout(match: re.Match[str]) -> str:
-    """Return a Ghost callout card as Hextra callout shortcode."""
-    color, emoji, text = match[1], (match[2] or "").strip(), match[3]
+    """Return a Ghost callout card as GitHub-style alert, with the emoji as title.
+
+    Unlike the text of a shortcode, the text of an alert is part of the post's
+    Markdown, so that goldmark-citeproc renders its citations.
+    """
+    color, emoji, text = (
+        match[1],
+        (match[2] or "").strip(),
+        ATTRIBUTES.sub("", match[3]),
+    )
     # Lists typed as lines starting with "* " become Markdown lists.
     intro, *items = re.split(r"<br\s*/?>\s*\*\s+", text)
     if items:
         text = f"<p>{intro}</p><ul>{''.join(f'<li>{i}</li>' for i in items)}</ul>"
-    params = f'type="{CALLOUT_TYPES.get(color, "default")}"'
-    if emoji:
-        params += f' emoji="{emoji}"'
-    return f"{{{{< callout {params} >}}}}\n{pandoc(text)}\n{{{{< /callout >}}}}"
+    header = f"> [!{CALLOUT_TYPES.get(color, 'TIP')}]" + (f" {emoji}" if emoji else "")
+    lines = [f"> {line}" if line else ">" for line in pandoc(text).split("\n")]
+    return "\n".join([header, *lines])
 
 
 def to_markdown(html: str, directory: Path) -> str:
@@ -215,7 +227,7 @@ def to_markdown(html: str, directory: Path) -> str:
 
     body = CALLOUT.sub(mark, body)
     # Links and images as plain Markdown, without rel, srcset, sizes, ...
-    body = re.sub(r'\s(rel|class|loading|srcset|sizes|width|height)="[^"]*"', "", body)
+    body = ATTRIBUTES.sub("", body)
     # Ghost marks up emphasis twice, as in <i><em>...</em></i>.
     body = re.sub(r"<i>\s*(<em>.*?</em>)\s*</i>", r"\1", body, flags=re.S)
     body = re.sub(r"<b>\s*(<strong>.*?</strong>)\s*</b>", r"\1", body, flags=re.S)
@@ -319,6 +331,19 @@ def import_post(pdf: Path, binary: str, force: bool) -> Path:
     if data.get("featureImage"):
         meta["image"] = download(data["featureImage"], post)
     markdown = to_markdown(html, post)
+    # The text can link to DOIs that the metadata doesn't list as references.
+    known = {item["DOI"].lower() for item in references}
+    for doi in dict.fromkeys(d.lower() for d in DOI_LINK.findall(markdown)):
+        if doi in known:
+            continue
+        try:
+            references.append(fetch_reference(binary, doi))
+            known.add(doi)
+            log.info("reference added for a link in the text", post=slug, doi=doi)
+        except (ImportFailedError, OSError, json.JSONDecodeError) as err:
+            log.warning(
+                "linked DOI left without citation", post=slug, doi=doi, error=str(err)
+            )
     if references:
         set_keys(references)
         markdown, uncited = cite(markdown, references)
