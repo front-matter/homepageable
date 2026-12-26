@@ -1,38 +1,54 @@
 ## Front Matter Homepage
 
-The site is built with [Hugo](https://gohugo.io/) and the [Hextra](https://imfing.github.io/hextra/) theme, with page layouts styled using [Tailwind CSS](https://tailwindcss.com/).
+The homepage and blog of Front Matter. The site is built with [Hugo](https://gohugo.io/) and the [Hextra](https://imfing.github.io/hextra/) theme, with page layouts styled using [Tailwind CSS](https://tailwindcss.com/).
 
 ### Local development
 
-Requirements: Hugo 0.170 built with [goldmark-citeproc](https://github.com/front-matter/goldmark-citeproc) (see below), Go 1.27 (Hextra is loaded as a Hugo module), and the [Tailwind CSS standalone CLI](https://tailwindcss.com/blog/standalone-cli) v4 as `tailwindcss` on your `PATH`, for example with `brew install go tailwindcss`. No Node.js is needed.
-
-The profile pages list featured works as a bibliography formatted with Pandoc-style citation support, which stock Hugo doesn't have. Build Hugo with it from goldmark-citeproc's `hugo/` directory, at the release in `GOLDMARK_CITEPROC_VERSION` in `.forgejo/workflows/pages.yaml`, and use that `hugo` binary in the commands below:
+Requirements: Go 1.27 (Hextra is loaded as a Hugo module) and the [Tailwind CSS standalone CLI](https://tailwindcss.com/blog/standalone-cli) v4 as `tailwindcss` on your `PATH`, for example with `brew install go tailwindcss`. No Node.js is needed.
 
 ```bash
-git clone --branch v0.1.1 https://github.com/front-matter/goldmark-citeproc.git
-goldmark-citeproc/hugo/build.sh /usr/local/bin/hugo   # about 30 seconds; no cgo
+make serve   # http://localhost:1313, with drafts; reloads on changes
+make build   # production build in public/
 ```
 
-To move to a newer release, change `GOLDMARK_CITEPROC_VERSION` and the version above.
+Use these instead of running `hugo` directly. Blog posts and profile pages have bibliographies formatted by [goldmark-citeproc](https://github.com/front-matter/goldmark-citeproc), which stock Hugo doesn't include; it stops with an error at posts that have a bibliography. The first run builds Hugo 0.170 with goldmark-citeproc into `.bin/`, which takes about 30 seconds. To move to a newer release, change `GOLDMARK_CITEPROC_VERSION` in `.forgejo/workflows/pages.yaml`, which the `Makefile` also reads.
 
-With stock Hugo the site builds, but the featured publications are missing.
-
-Hugo publishes the CSS that the Tailwind CLI compiles to `assets/css/tailwind.css` (Hugo 0.161 and later only run Tailwind installed with npm). For development, run the Tailwind CLI in watch mode next to `hugo server`:
-
-```bash
-tailwindcss -i assets/css/site.css -o assets/css/tailwind.css --watch
-hugo server
-```
-
-`hugo server` opens the site at <http://localhost:1313> and reloads it when the CSS changes. For a production build, compile the CSS once without `--watch`, then run `hugo --minify`, which writes the site to `public/`.
+Hugo publishes the CSS that the Tailwind CLI compiles to `assets/css/tailwind.css` (Hugo 0.161 and later only run Tailwind installed with npm). Both commands run the Tailwind CLI for you.
 
 ### Project layout
 
-- `content/` holds one Markdown file per page. Most pages pick a custom layout with the `layout` front matter key.
+- `content/` holds one Markdown file per page, and the blog in `posts/`, one directory per post. Most pages pick a custom layout with the `layout` front matter key.
 - `layouts/` holds the Tailwind-styled page layouts and the overrides for Hextra partials (`_partials/custom/` for the head and footer).
 - `assets/css/site.css` is the Tailwind entry point. Tailwind scans `layouts/` and `content/` for class names. Hextra's own styles use the `hx:` prefix, so the two builds don't collide. The compiled `assets/css/tailwind.css` is not committed.
 - `data/` holds team members (`people.yaml`), extra icons (`icons.yaml`), and the committed copies of the defter profiles (`defter/`).
-- `assets/bibliography/` holds the featured works of each person as CSL-JSON, refreshed from defter by the deploy workflow.
+- `assets/bibliography/` holds CSL-JSON: the references of blog posts, and the featured works of each person, refreshed from defter by the deploy workflow.
+- `assets/archive/` holds blog posts archived as PDF/A-3a, the source for `scripts/import_pdf.py`.
+
+### Writing blog posts
+
+```bash
+.bin/hugo-citeproc-v0.1.1 new posts/my-post
+```
+
+creates the draft `content/posts/my-post/index.md`, published at `/posts/my-post/` once `draft` is `false`. Images go in the same directory; `image` in the front matter names the cover shown on the blog page.
+
+To cite, export the references as CSL-JSON (for example from Zotero) to `assets/bibliography/my-post.json` and name the file in the front matter:
+
+```yaml
+bibliography: bibliography/my-post.json
+```
+
+Then use [Pandoc's citation syntax](https://pandoc.org/MANUAL.html#citations), such as `[@fenner2019, p. 2]` or `@fenner2019`. The reference list is added at the end of the post. The style (APA) and its heading are set for all posts in `content/posts/_index.md`, and a post can override them with `csl` and `reference-section-title`. See the draft `content/posts/citations-in-hugo/` for an example.
+
+### Importing archived blog posts
+
+`scripts/import_pdf.py` turns posts archived as PDF/A-3a, with the post as HTML attachment, into Hugo posts:
+
+```bash
+uv run scripts/import_pdf.py --commonmeta path/to/commonmeta assets/archive/*.pdf
+```
+
+The front matter comes from the Schema.org JSON-LD in the attachment, read with the Go version of [commonmeta](https://github.com/front-matter/commonmeta). The text is converted with [Pandoc](https://pandoc.org), images are downloaded into the post's directory, and the references are fetched from Crossref and DataCite as a bibliography. Each link to the DOI of a reference gets a citation, such as `[@eden2026]`, and goldmark-citeproc generates the reference list from these. References that the text doesn't link to are listed with `nocite`. Existing posts are kept unless `--force` is given.
 
 ### Profile data from defter
 
@@ -70,3 +86,18 @@ One-time setup:
 The DNS records for front-matter.de are managed with Terraform in the `configurable` repository (`hetzner/front-matter.tf`).
 
 The workflow can publish before step 3; the site is then served from Codeberg Pages once DNS points there. See [Using custom domains](https://docs.codeberg.org/codeberg-pages/using-custom-domain/) for details, such as CAA records.
+
+### Moving blog.front-matter.de here
+
+The blog is at <https://front-matter.de/posts/>. Posts and tags have the same paths as on Ghost, so once all posts are imported, `blog.front-matter.de` can redirect here the way `www` does:
+
+1. Add a directory like `www/`, with these rules in `_redirects`, and a step in the workflow that publishes it to `https://blog.front-matter.de/`:
+
+   ```
+   / https://front-matter.de/posts/ 301!
+   /rss/* https://front-matter.de/posts/index.xml 301!
+   /* https://front-matter.de/:splat 301!
+   ```
+
+2. Add the TXT record `_git-pages-forge-allowlist.blog.front-matter.de`, with the same value as the ones above.
+3. Change the DNS record `blog` from Ghost to `CNAME codeberg.page.`
