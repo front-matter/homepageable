@@ -253,7 +253,17 @@ def front_matter(data: dict[str, Any], html: str) -> dict[str, Any]:
     authors = []
     for person in data["contributors"]:
         name = f"{person.get('givenName', '')} {person.get('familyName', '')}".strip()
-        author = {"name": name or person["name"], "link": person.get("id")}
+        # Affiliations as in Quarto: name, and the ROR ID if there is one.
+        affiliations = [
+            {k: v for k, v in {"name": a.get("name"), "ror": a.get("id")}.items() if v}
+            for a in person.get("affiliations", [])
+            if a.get("name")
+        ]
+        author = {
+            "name": name or person["name"],
+            "link": person.get("id"),
+            "affiliations": affiliations,
+        }
         authors.append({k: v for k, v in author.items() if v})
     tags = blog_tags(html)
     subjects = [s["subject"] for s in data.get("subjects", [])]

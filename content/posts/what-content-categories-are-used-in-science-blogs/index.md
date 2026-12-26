@@ -5,6 +5,8 @@ date: '2026-10-19T11:39:11Z'
 authors:
 - name: Martin Fenner
   link: https://orcid.org/0000-0003-1419-2405
+  affiliations:
+  - name: Front Matter
 subjects:
 - Information Systems
 doi: 10.53731/zvzh7-e8v51

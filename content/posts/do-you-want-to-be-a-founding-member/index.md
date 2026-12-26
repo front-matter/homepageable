@@ -5,6 +5,8 @@ date: '2026-08-27T08:59:07Z'
 authors:
 - name: Martin Fenner
   link: https://orcid.org/0000-0003-1419-2405
+  affiliations:
+  - name: Front Matter
 tags:
 - Rogue Scholar
 subjects:

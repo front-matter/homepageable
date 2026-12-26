@@ -6,6 +6,8 @@ lastmod: '2026-11-16T08:00:01Z'
 authors:
 - name: Martin Fenner
   link: https://orcid.org/0000-0003-1419-2405
+  affiliations:
+  - name: Front Matter
 tags:
 - Commonmeta
 subjects:

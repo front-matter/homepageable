@@ -6,6 +6,8 @@ lastmod: '2026-12-14T08:13:13Z'
 authors:
 - name: Martin Fenner
   link: https://orcid.org/0000-0003-1419-2405
+  affiliations:
+  - name: Front Matter
 tags:
 - Rogue Scholar
 subjects:
