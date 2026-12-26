@@ -54,7 +54,7 @@ Tracking disruptions to U.S. federal science funding, grant by grant.\
 
 On August 5, Rogue Scholar launched improved author profiles [@fennerRogueScholarImproves2026a]. Author profiles are now generated fully automated from the pubic ORCID profiles and therefore automatically available for all authors with an ORCID, and affiliation profile pages using ROR metadata are now also available.
 
-On August 7, Rogue Scholar was upgraded to the next major version (v14.0) of the InvenioRDM repository platform that was released on the same day [@vigerInvenioRDMV140Released2026].
+On August 7, Rogue Scholar was upgraded to the next major version (v14.0) of the InvenioRDM repository platform that was released on the same day [@vigerInvenioRDMV140Released2026e].
 
 On August 20, Rogue Scholar launched an improved citation tracking [@fennerRogueScholarNow2026]. Instead of the Crossref Cited-By service, Rogue Scholar now tracks all citations of its blog posts with the help of all currently about 300 million Crossref and DataCite DOIs stored in a local SQLite database.
 

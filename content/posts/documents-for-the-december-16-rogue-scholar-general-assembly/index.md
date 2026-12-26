@@ -13,7 +13,7 @@ tags:
 doi: 10.53731/eeget-tb780
 license: CC-BY-4.0
 image: photo-1627663451261-121cbccc93ec.jpg
-nocite: '@fennerRegistrationRogueScholar2026'
+nocite: '@fennerRegistrationRogueScholar2026a'
 ---
 
 The inaugural General Assembly of the [Rogue Scholar](https://rogue-scholar.org) science blog archive will take place in exactly two weeks (December 16, 10 AM to 4 PM, in person at the Einstein Center Digital Future ([ECDF](https://www.digital-future.berlin/)) in Berlin or via Zoom, registration [here](https://us06web.zoom.us/meeting/register/ST88c4i9TQK2skHA53gfQQ)).

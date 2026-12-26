@@ -17,7 +17,7 @@ image: photo-1443304895043-ef30921332c5.jpg
 nocite: '@researchorganizationregistryRORData2026, @fennerAnnouncingInvenioRDMStarter2024a'
 ---
 
-Last Friday the next major version (v14.0.0) of the InvenioRDM repository software was released [@vigerInvenioRDMV140Released2026] after many months of work involving lots of people (listed in the blog post). The changes and upgrade instructions are documented in detail the post on the Invenio blog. The most important change for the [<u>Rogue Scholar</u>](https://rogue-scholar.org) science blog archive, and the feature that I contributed, is the support added for Crossref DOI registration.
+Last Friday the next major version (v14.0.0) of the InvenioRDM repository software was released [@vigerInvenioRDMV140Released2026e] after many months of work involving lots of people (listed in the blog post). The changes and upgrade instructions are documented in detail the post on the Invenio blog. The most important change for the [<u>Rogue Scholar</u>](https://rogue-scholar.org) science blog archive, and the feature that I contributed, is the support added for Crossref DOI registration.
 
 Rogue Scholar was running on v14.0.0 release candidate versions the past few months, so the upgrade to v14.0.0 was easy and happened on [<u>Friday.</u>](http://friday.as) As part of the upgrade I changed the self-hosted web analytics service from [<u>Plausible Analytics</u>](https://plausible.io/) to [<u>Hitkeep</u>](https://hitkeep.com/), mainly because its technology stack (Go, DuckDB) is a better fit for Rogue Scholar than Plausible’s (Elixir, Clickhouse, Postgres).
 

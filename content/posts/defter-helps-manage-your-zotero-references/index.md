@@ -17,7 +17,7 @@ image: Bildschirmfoto-2026-11-15-um-23.09.00-1.png
 
 Today I am announcing [defter](https://crates.io/crates/defter), a new Zotero sync and file storage server that complements [Zotero Storage](https://www.zotero.org/storage) with a hosted Zotero library using SQLite and S3-compatible object storage.
 
-[Zotero](https://www.zotero.org/) is an open source reference manager that helps to *collect, organize, annotate, cite, and share research.* I have written about Zotero [many times](https://rogue-scholar.org/communities/front_matter/records?q=zotero&l=list&p=1&s=10&sort=newest) on this blog, including an interview with Trevor Owens [@fennerZoteroInterviewTrevor2009] in 2009, and a webinar on writing Zotero translators [@fennerWebinarWritingZotero2014] with Sebastian Karcher in 2014.
+[Zotero](https://www.zotero.org/) is an open source reference manager that helps to *collect, organize, annotate, cite, and share research.* I have written about Zotero [many times](https://rogue-scholar.org/communities/front_matter/records?q=zotero&l=list&p=1&s=10&sort=newest) on this blog, including an interview with Trevor Owens [@fennerZoteroInterviewTrevor] in 2009, and a webinar on writing Zotero translators [@fennerWebinarWritingZotero2014] with Sebastian Karcher in 2014.
 
 In the early days of this blog I wrote frequently about reference managers, as it was a space with lots of innovation addressing the needs of researchers. In more recent years it seems that this has changed, with innovation slowing down and shifting towards [enshittification](https://en.wikipedia.org/wiki/Enshittification) for commercial products. Zotero was always there and kept moving forward, with recent versions for example adding integrations with [Unpaywall](https://unpaywall.org/) (free scholarly articles) and [Retractionwatch](https://retractionwatch.com/) (tracking retractions).
 
@@ -39,7 +39,7 @@ Digital Sovereignty needs simple technical solution to be as widely available as
 
 ## defter improves metadata of publications using DOIs
 
-Defter uses commonmeta [@fennerMeetMePIDFest2026] (built into the single binary) and SQLite to fetch and store DOI metadata for publications, and uses that to improve Zotero records. This supplements the DOI lookup integration built into Zotero, mainly by reducing the number of needed API calls, and by converting DOI metadata into the native Zotero format (CSL JSON).
+Defter uses commonmeta [@fennerMeetMePIDFest] (built into the single binary) and SQLite to fetch and store DOI metadata for publications, and uses that to improve Zotero records. This supplements the DOI lookup integration built into Zotero, mainly by reducing the number of needed API calls, and by converting DOI metadata into the native Zotero format (CSL JSON).
 
 ## defter syncs the publications in your ORCID record with Zotero My Publications
 

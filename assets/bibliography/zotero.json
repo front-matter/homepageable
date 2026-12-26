@@ -103433,6 +103433,33 @@
     }
   },
   {
+    "id": "fennerHowUseCitation2011",
+    "type": "post-weblog",
+    "abstract": "One of the annoyances with bibliographies as we use them for scholarly papers is that is usually unclear why a particular paper was cited. It is often possible for readers to gather this information by looking at the citation in the context of the surrounding text, but this is very difficult to automate.",
+    "citation-key": "fennerHowUseCitation2011",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/wvk1a-v0s65",
+    "ISSN": "2749-9952",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "How to use Citation Typing Ontology (CiTO) in your blog posts",
+    "URL": "https://blog.front-matter.de/posts/how-to-use-citation-typing-ontology-cito-in-your-blog-posts/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2011",
+          2,
+          14
+        ]
+      ]
+    }
+  },
+  {
     "id": "fennerPleaseHelpNippon2011",
     "type": "post-weblog",
     "abstract": "The recent tragic events in Japan have made it difficult or impossible for many Japanese scientists to continue their work. The newly launched Nippon Science Support Network has therefore established a database of positions and stipends in other countries for Japanese students, research fellows and scientific personnel.",
@@ -104891,41 +104918,6 @@
     }
   },
   {
-    "id": "linManyFacesArticlelevel2013",
-    "type": "article-journal",
-    "abstract": "AbstractEditor's SummaryThe Public Library of Science (PLOS) collects a range of alternative metrics about the articles they publish to provide different, more meaningful and granular insights into reader response. PLOS captures usage statistics, social shares, academic bookmarks and both scholarly and non‐scholarly citations, all offering distinct types of information. Early interest in an article is more apparent through HTML views and mentions on social sharing sites than usage statistics, and Mendeley bookmarking reflects interest but does not correlate with citation count. An article's appearance in citation databases commonly takes at least two years. Mentions in blogs often stimulate commentary and critique. Instead of presenting only a simplistic citation number, PLOS offers article level metrics (ALM) signposts reflecting ALM that capture the variety of response, audience, timing, purpose and impact of a scientific article.",
-    "citation-key": "linManyFacesArticlelevel2013",
-    "container-title": "Bulletin of the American Society for Information Science and Technology",
-    "DOI": "10.1002/bult.2013.1720390409",
-    "ISSN": "0095-4403",
-    "issue": "4",
-    "language": "en",
-    "license": "http://onlinelibrary.wiley.com/termsAndConditions#vor",
-    "page": "27-30",
-    "publisher": "Wiley",
-    "title": "The many faces of article‐level metrics",
-    "URL": "https://asistdl.onlinelibrary.wiley.com/doi/10.1002/bult.2013.1720390409",
-    "volume": "39",
-    "author": [
-      {
-        "family": "Lin",
-        "given": "Jennifer"
-      },
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2013",
-          4
-        ]
-      ]
-    }
-  },
-  {
     "id": "jahnPublicationFp7Funding2013",
     "type": "dataset",
     "abstract": "The dataset contains a sample of metadata describing papers published in PLOS and their identified grant agreement number of FP7 projects. A second file shows the frequency of FP7 grants. The sample was created in July 2012.",
@@ -106320,6 +106312,33 @@
           "2010",
           2,
           8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerHappyThirdBirthday2010",
+    "type": "post-weblog",
+    "abstract": "Nature Network turns 3 years old today, and it has been a very interesting ride. I wasn't around when Nature Network started, but posted by first Gobbledygook blog post (the blog had a different name back then) in August 2007. We passed the 50.000 comments milestone just a few weeks ago. And we were told that big changes to the blogging platform underneath are imminent. I have had many, many positive experiences in these 2 1/2 years.",
+    "citation-key": "fennerHappyThirdBirthday2010",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/96be6-8z614",
+    "ISSN": "2749-9952",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Happy third birthday Nature Network!",
+    "URL": "https://blog.front-matter.de/posts/happy-third-birthday-nature-network/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2010",
+          2,
+          14
         ]
       ]
     }
@@ -108512,33 +108531,6 @@
     }
   },
   {
-    "id": "fennerHowUseCitation2011",
-    "type": "post-weblog",
-    "abstract": "One of the annoyances with bibliographies as we use them for scholarly papers is that is usually unclear why a particular paper was cited. It is often possible for readers to gather this information by looking at the citation in the context of the surrounding text, but this is very difficult to automate.",
-    "citation-key": "fennerHowUseCitation2011",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/wvk1a-v0s65",
-    "ISSN": "2749-9952",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "How to use Citation Typing Ontology (CiTO) in your blog posts",
-    "URL": "https://blog.front-matter.de/posts/how-to-use-citation-typing-ontology-cito-in-your-blog-posts/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2011",
-          2,
-          14
-        ]
-      ]
-    }
-  },
-  {
     "id": "fennerTroubleBibliographies2011",
     "type": "post-weblog",
     "abstract": "The bibliography of a scholarly paper is interesting and important reading material. You can see whether the authors have cited the relevant literature, and you often find references to interesting papers you didn't know about. Bibliographies are obviously also needed to count citations, and then do all kinds of useful and not so useful things with them. Unfortunately almost all bibliographies are in the wrong format.",
@@ -109047,6 +109039,33 @@
           "2008",
           4,
           29
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerWhenCallsPapers2008",
+    "type": "post-weblog",
+    "abstract": "Last week I received email invitations from three different journals to submit a research article. I should have felt flattered, but it is unclear why it is me that received invitations to the journals Biomarker Insights, Genomics Insights and International Journal of Medical Sciences. All three journals already exist for a few years, and I wouldn't say that the focus of my research is biomarkers or genomics.",
+    "citation-key": "fennerWhenCallsPapers2008",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/4cspg-vrh12",
+    "ISSN": "2749-9952",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "When calls for papers go wrong",
+    "URL": "https://blog.front-matter.de/posts/when-calls-for-papers-go-wrong/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          5,
+          5
         ]
       ]
     }
@@ -111374,33 +111393,6 @@
     }
   },
   {
-    "id": "fennerHappyThirdBirthday2010",
-    "type": "post-weblog",
-    "abstract": "Nature Network turns 3 years old today, and it has been a very interesting ride. I wasn't around when Nature Network started, but posted by first Gobbledygook blog post (the blog had a different name back then) in August 2007. We passed the 50.000 comments milestone just a few weeks ago. And we were told that big changes to the blogging platform underneath are imminent. I have had many, many positive experiences in these 2 1/2 years.",
-    "citation-key": "fennerHappyThirdBirthday2010",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/96be6-8z614",
-    "ISSN": "2749-9952",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "Happy third birthday Nature Network!",
-    "URL": "https://blog.front-matter.de/posts/happy-third-birthday-nature-network/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2010",
-          2,
-          14
-        ]
-      ]
-    }
-  },
-  {
     "id": "bechhoferResearchObjectsExchange2010",
     "type": "article-journal",
     "abstract": "Abstract What will researchers be publishing in the future? Whilst there is little question that the Web will be the publication platform, as scholars move away from paper towards digital content, there is a need for mechanisms that support the production of self-contained units of knowledge and facilitate the publication, sharing and reuse of such entities. In this paper we discuss the notion of research objects, semantically rich aggregations of resources, that can possess some scientific intent or support some research objective. We present a number of principles that we expect such objects and their associated services to follow.",
@@ -113397,33 +113389,6 @@
     }
   },
   {
-    "id": "fennerWhenCallsPapers2008",
-    "type": "post-weblog",
-    "abstract": "Last week I received email invitations from three different journals to submit a research article. I should have felt flattered, but it is unclear why it is me that received invitations to the journals Biomarker Insights, Genomics Insights and International Journal of Medical Sciences. All three journals already exist for a few years, and I wouldn't say that the focus of my research is biomarkers or genomics.",
-    "citation-key": "fennerWhenCallsPapers2008",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/4cspg-vrh12",
-    "ISSN": "2749-9952",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "When calls for papers go wrong",
-    "URL": "https://blog.front-matter.de/posts/when-calls-for-papers-go-wrong/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2008",
-          5,
-          5
-        ]
-      ]
-    }
-  },
-  {
     "id": "fennerPublishPerishNo2008",
     "type": "post-weblog",
     "abstract": "Google Publish or Perish is a new science writing tool that facilitates paper submissions. The tool was field-tested at the NIH and should be particularly valuable for open access and public access journals. Accepted papers are automatically added to your Researcher ID account. For more information, read this forum post by Matt Brown.",
@@ -113537,6 +113502,43 @@
           "2025",
           11,
           26
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerRogueScholarNewsletter2025s",
+    "type": "post-weblog",
+    "abstract": "This is the July issue of the monthly newsletter from the Rogue Scholar science blog archive. The newsletter reports on new blogs that have joined the platform, important technical updates in Rogue Scholar infrastructure, community updates, and other news relevant to Rogue Scholar users.Blogs added to Rogue Scholar Thirteen blogs have been added in July, making it one of the busiest months yet for Rogue Scholar. Welcome everybody!",
+    "citation-key": "fennerRogueScholarNewsletter2025s",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/eh0m8-aca27",
+    "ISSN": "2749-9952",
+    "language": "en",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Rogue Scholar Newsletter July 2025",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-newsletter-july-2025/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          11,
+          9
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          7,
+          31
         ]
       ]
     }
@@ -115463,43 +115465,6 @@
     }
   },
   {
-    "id": "fennerRogueScholarNewsletter2025s",
-    "type": "post-weblog",
-    "abstract": "This is the July issue of the monthly newsletter from the Rogue Scholar science blog archive. The newsletter reports on new blogs that have joined the platform, important technical updates in Rogue Scholar infrastructure, community updates, and other news relevant to Rogue Scholar users.Blogs added to Rogue Scholar Thirteen blogs have been added in July, making it one of the busiest months yet for Rogue Scholar. Welcome everybody!",
-    "citation-key": "fennerRogueScholarNewsletter2025s",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/eh0m8-aca27",
-    "ISSN": "2749-9952",
-    "language": "en",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "Rogue Scholar Newsletter July 2025",
-    "URL": "https://blog.front-matter.de/posts/rogue-scholar-newsletter-july-2025/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2026",
-          11,
-          9
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2025",
-          7,
-          31
-        ]
-      ]
-    }
-  },
-  {
     "id": "shiodaMsg1NovelMelanocytespecific1996a",
     "type": "article-journal",
     "abstract": "Messenger RNA transcripts of the highly pigmented murine melanoma B16-F1 cells were compared with those from their weakly pigmented derivative B16-F10 cells by differential display. A novel gene called msg1 (melanocyte-specific gene) was found to be expressed at high levels in B16-F1 cells but at low levels in B16-F10 cells. Expression of msg1 was undetectable in the amelanotic K1735 murine melanoma cells. The pigmented murine melanocyte cell line melan-a expressed msg1, as did pigmented primary cultures of murine and human melanocytes; however, seven amelanotic or very weakly pigmented human melanoma cell lines were negative. Transformation of murine melanocytes by transfection with v-Ha-ras or Ela was accompanied by depigmentation and led to complete loss of msg1 expression. The normal tissue distribution of msg1 mRNA transcripts in adult mice was confined to melanocytes and testis. Murine msg1 and human MSG1 genes encode a predicted protein of 27 kDa with 75% overall amino acid identity and 96% identity within the C-terminal acidic domain of 54 amino acids. This C-terminal domain was conserved with 76% amino acid identity in another protein product of a novel human gene, MRG1 (msg1-related gene), isolated from normal human melanocyte cDNA by 5'-rapid amplification of cDNA ends based on the homology to msg1. The msg1 protein was localized to the melanocyte nucleus by immunofluorescence cytochemistry. We conclude that msg1 encodes a nuclear protein, is melanocyte-specific, and appears to be lost in depigmented melanoma cells.",
@@ -115762,11 +115727,10 @@
   },
   {
     "id": "neylonKeepingInformationConnected2026",
-    "type": "article-journal",
+    "type": "post-weblog",
     "abstract": "Keynote Presentation at PIDFest 2026 Leiden\n\nThis keynote looks at how PIDs can serve as a backbone of trust in a world where geopolitical turmoil puts open, neutral knowledge sharing under pressure.\n\nWhat challenges lie ahead for PIDs to keep knowledge connected? In a world where geopolitical turmoil puts strain on knowledge to be shared openly and neutral, PIDs could ba a backbone to trust. But in order to do so (and save the world ) the PID community would need to reflect, adapt and rethink the ways of working.",
     "citation-key": "neylonKeepingInformationConnected2026",
     "DOI": "10.5281/zenodo.23721279",
-    "source": "Zenodo",
     "title": "Keeping information connected in a hostile information environment",
     "URL": "https://zenodo.org/records/23721279",
     "author": [
@@ -115816,43 +115780,6 @@
           "2026",
           11,
           15
-        ]
-      ]
-    }
-  },
-  {
-    "id": "fennerZoteroInterviewTrevor2009",
-    "type": "post-weblog",
-    "abstract": "Zotero is a reference manager built as an extension of the Firefox web browser. The best introduction to Zotero is probably this short video. Last week the newest version (1.5 beta) was announced on the Zotero blog. Among the most exciting new features is the synchronization of library data with the Zotero server, which in the future will allow a lot of interesting social features.",
-    "citation-key": "fennerZoteroInterviewTrevor2009",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/ftm7mbj-jpteh8h",
-    "language": "en",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "Zotero: Interview with Trevor Owens",
-    "title-short": "Zotero",
-    "URL": "https://blog.front-matter.de/posts/zotero-interview-with-trevor-owens/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2026",
-          11,
-          15
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2009",
-          3,
-          4
         ]
       ]
     }
@@ -115925,76 +115852,6 @@
           "2009",
           3,
           15
-        ]
-      ]
-    }
-  },
-  {
-    "id": "neylonKeepingInformationConnected2026a",
-    "type": "post-weblog",
-    "abstract": "Keynote Presentation at PIDFest 2026 Leiden\n\nThis keynote looks at how PIDs can serve as a backbone of trust in a world where geopolitical turmoil puts open, neutral knowledge sharing under pressure.\n\nWhat challenges lie ahead for PIDs to keep knowledge connected? In a world where geopolitical turmoil puts strain on knowledge to be shared openly and neutral, PIDs could ba a backbone to trust. But in order to do so (and save the world ) the PID community would need to reflect, adapt and rethink the ways of working.",
-    "citation-key": "neylonKeepingInformationConnected2026a",
-    "DOI": "10.5281/ZENODO.23721279",
-    "license": "Creative Commons Attribution 4.0 International",
-    "title": "Keeping information connected in a hostile information environment",
-    "URL": "https://zenodo.org/doi/10.5281/zenodo.23721279",
-    "author": [
-      {
-        "family": "Neylon",
-        "given": "Cameron"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2026",
-          11,
-          15
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2026",
-          10,
-          28
-        ]
-      ]
-    }
-  },
-  {
-    "id": "fennerMeetMePIDFest2026",
-    "type": "post-weblog",
-    "abstract": "This week I will be traveling to Leiden in the Netherlands (26.-29. October) to attend PIDFest 2026. I will present a poster on Commonmeta, the metadata standard for scholarly metadata that I have developed over the last three years.",
-    "citation-key": "fennerMeetMePIDFest2026",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/k0rjt-qgs07",
-    "language": "en",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "Meet me at PIDFest in Leiden this week",
-    "URL": "https://blog.front-matter.de/posts/meet-me-at-pidfest-in-leiden-this-week/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2026",
-          11,
-          15
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2026",
-          10,
-          26
         ]
       ]
     }
@@ -116144,78 +116001,6 @@
     }
   },
   {
-    "id": "vigerInvenioRDMV140Released2026",
-    "type": "post-weblog",
-    "abstract": "InvenioRDM v14.0 was just released on August 7th 2026, and it's jam-packed with features, improvements and fixes! This is a big one, so let's get into it. <strong> Try it </strong> Want to see it in action? Go to the demo site. If you want to install it, follow the installation instructions!",
-    "citation-key": "vigerInvenioRDMV140Released2026",
-    "container-title": "Front Matter",
-    "DOI": "10.63517/kshzw-ay335",
-    "language": "en",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "InvenioRDM v14.0 released",
-    "URL": "https://inveniosoftware.org/blog/2026-08-07-invenio-rdm-14/",
-    "author": [
-      {
-        "family": "Viger",
-        "given": "Guillaume"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2026",
-          11,
-          26
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2026",
-          8,
-          7
-        ]
-      ]
-    }
-  },
-  {
-    "id": "fennerRegistrationRogueScholar2026",
-    "type": "post-weblog",
-    "abstract": "Registration for in-person or virtual participation at the inaugural Rogue Scholar General Assembly on December 16 in Berlin is now open.",
-    "citation-key": "fennerRegistrationRogueScholar2026",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/3qz7g-26k21",
-    "language": "en",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "Registration for Rogue Scholar General Assembly on December 16 is open",
-    "URL": "https://blog.front-matter.de/posts/registration-for-rogue-scholar-general-assembly-on-december-16-is-open/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2026",
-          12,
-          2
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2026",
-          10,
-          29
-        ]
-      ]
-    }
-  },
-  {
     "id": "ofieshFeeUpdateLowering2026",
     "type": "post-weblog",
     "abstract": "We have some rather unusual news to share: Crossref fees are going down again.",
@@ -116304,42 +116089,6 @@
       "date-parts": [
         [
           "2026"
-        ]
-      ]
-    }
-  },
-  {
-    "id": "fennerWhatContentCategories2026",
-    "type": "post-weblog",
-    "abstract": "The science blog archive Rogue Scholar has now archived more than 55 thousand science blog posts with full-text content and rich metadata and published over the last 20 years. Time to have a closer look at what kind of scholarly content is published.",
-    "citation-key": "fennerWhatContentCategories2026",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/zvzh7-e8v51",
-    "language": "en",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "What content categories are used in science blogs?",
-    "URL": "https://blog.front-matter.de/posts/what-content-categories-are-used-in-science-blogs/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2026",
-          12,
-          10
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2026",
-          10,
-          19
         ]
       ]
     }
