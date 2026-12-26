@@ -82,19 +82,45 @@ body {
 }
 
 /* Bibliographies rendered by goldmark-citeproc, with Pandoc's markup
-   (div#refs, div.csl-entry). APA asks for a hanging indent. Links look like
-   the other links on the site. */
+   (div#refs, div.csl-entry). The rules are Pandoc's CSS for citations
+   (templates/styles.citations.html), which Quarto uses too. Pandoc sets the
+   space between entries from the style's entry-spacing, 0 for APA. */
 .content #refs {
   margin-top: 1.5rem;
 }
 
-#refs .csl-entry + .csl-entry {
-  margin-top: 1rem;
+#refs div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
 }
 
-#refs.hanging-indent .csl-entry {
-  padding-inline-start: 1.5rem;
-  text-indent: -1.5rem;
+#refs[data-entry-spacing='1'] div.csl-entry {
+  margin-bottom: 1em;
+}
+
+#refs.hanging-indent div.csl-entry {
+  margin-left: 2em;
+  text-indent: -2em;
+}
+
+#refs div.csl-left-margin {
+  min-width: 2em;
+  float: left;
+}
+
+#refs div.csl-right-inline {
+  margin-left: 2em;
+  padding-left: 1em;
+}
+
+#refs div.csl-indent {
+  margin-left: 2em;
+}
+
+/* Links look like the other links on the site. Citations aren't underlined,
+   as in Quarto. */
+.content .citation a {
+  text-decoration: none;
 }
 
 .content .citation a,
