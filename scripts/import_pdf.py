@@ -274,7 +274,6 @@ def front_matter(data: dict[str, Any], html: str) -> dict[str, Any]:
         }
         authors.append({k: v for k, v in author.items() if v})
     tags = blog_tags(html)
-    subjects = [s["subject"] for s in data.get("subjects", [])]
     date = data["date"]
     meta = {
         "title": data["titles"][0]["title"],
@@ -283,7 +282,6 @@ def front_matter(data: dict[str, Any], html: str) -> dict[str, Any]:
         "lastmod": date.get("updated"),
         "authors": authors,
         "tags": tags,
-        "subjects": [s for s in subjects if s not in tags],
         "doi": data["id"].removeprefix(DOI_URL),
         "license": data.get("license", {}).get("id"),
     }

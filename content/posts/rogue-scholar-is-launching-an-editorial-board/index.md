@@ -9,8 +9,6 @@ authors:
   - name: Front Matter
 tags:
 - Rogue Scholar
-subjects:
-- Information Systems
 doi: 10.53731/wtf9v-y0n52
 license: CC-BY-4.0
 image: photo-1613799591389-0160e094db32.jpg

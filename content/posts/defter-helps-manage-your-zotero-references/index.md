@@ -10,10 +10,6 @@ authors:
   - name: Front Matter
 tags:
 - Commonmeta
-subjects:
-- Information Systems
-- Scientific Computing and Data Management
-- Information Systems and Management
 doi: 10.53731/zhd58-b0j59
 license: CC-BY-4.0
 image: Bildschirmfoto-2026-11-15-um-23.09.00-1.png

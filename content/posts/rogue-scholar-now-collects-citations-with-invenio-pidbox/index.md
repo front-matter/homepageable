@@ -11,8 +11,6 @@ tags:
 - Rogue Scholar
 - Commonmeta
 - InvenioRDM
-subjects:
-- Information Systems
 doi: 10.53731/1jbsg-kqm79
 license: CC-BY-4.0
 image: Bildschirmfoto-2026-08-20-um-10.20.31.png

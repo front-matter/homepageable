@@ -9,8 +9,6 @@ authors:
   - name: Front Matter
 tags:
 - Rogue Scholar
-subjects:
-- Information Systems
 doi: 10.53731/srw6n-p3r85
 license: CC-BY-4.0
 image: Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg

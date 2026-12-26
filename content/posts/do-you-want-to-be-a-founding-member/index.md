@@ -9,8 +9,6 @@ authors:
   - name: Front Matter
 tags:
 - Rogue Scholar
-subjects:
-- Information Systems
 doi: 10.53731/9r3yj-zwy78
 license: CC-BY-4.0
 image: Solvay_conference_1927.jpg

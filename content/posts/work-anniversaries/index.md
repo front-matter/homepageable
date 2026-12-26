@@ -13,8 +13,6 @@ tags:
 - InvenioRDM
 - Commonmeta
 - News
-subjects:
-- Information Systems
 doi: 10.53731/t5qvs-sw351
 license: CC-BY-4.0
 image: photo-1783353075506-4ff614a61086.jpg

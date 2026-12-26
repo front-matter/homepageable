@@ -11,8 +11,6 @@ authors:
 tags:
 - Commonmeta
 - Metadata
-subjects:
-- Information Systems
 doi: 10.53731/k0rjt-qgs07
 license: CC-BY-4.0
 image: Bildschirmfoto-2026-10-26-um-07.13.58.png

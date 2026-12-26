@@ -11,8 +11,6 @@ tags:
 - Rogue Scholar
 - Commonmeta
 - InvenioRDM
-subjects:
-- Information Systems
 doi: 10.53731/apaab-tkq88
 license: CC-BY-4.0
 image: 3367901850_3875429813.jpg

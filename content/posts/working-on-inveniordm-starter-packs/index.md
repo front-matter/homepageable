@@ -9,8 +9,6 @@ authors:
   - name: Front Matter
 tags:
 - InvenioRDM
-subjects:
-- Information Systems
 doi: 10.53731/xsm86-jq449
 license: CC-BY-4.0
 image: Bildschirmfoto-2026-11-26-um-15.46.02.png
