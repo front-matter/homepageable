@@ -78,11 +78,6 @@ menu:
       weight: 6
       params:
         type: theme-toggle
-    - name: Codeberg
-      url: https://codeberg.org/front-matter
-      weight: 7
-      params:
-        icon: codeberg
 
 params:
   description: Front Matter offers software development and hosting for the scholarly community.
