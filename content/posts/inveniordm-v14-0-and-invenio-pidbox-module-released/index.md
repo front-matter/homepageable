@@ -14,17 +14,16 @@ tags:
 doi: 10.53731/fqvcp-0bw56
 license: CC-BY-4.0
 image: photo-1443304895043-ef30921332c5.jpg
-bibliography: bibliography/inveniordm-v14-0-and-invenio-pidbox-module-released.json
-nocite: '@researchorganizationregistry2026, @fenner2024'
+nocite: '@researchorganizationregistryRORData2026, @fennerAnnouncingInvenioRDMStarter2024a'
 ---
 
-Last Friday the next major version (v14.0.0) of the InvenioRDM repository software was released [@viger2026] after many months of work involving lots of people (listed in the blog post). The changes and upgrade instructions are documented in detail the post on the Invenio blog. The most important change for the [<u>Rogue Scholar</u>](https://rogue-scholar.org) science blog archive, and the feature that I contributed, is the support added for Crossref DOI registration.
+Last Friday the next major version (v14.0.0) of the InvenioRDM repository software was released [@vigerInvenioRDMV140Released2026] after many months of work involving lots of people (listed in the blog post). The changes and upgrade instructions are documented in detail the post on the Invenio blog. The most important change for the [<u>Rogue Scholar</u>](https://rogue-scholar.org) science blog archive, and the feature that I contributed, is the support added for Crossref DOI registration.
 
 Rogue Scholar was running on v14.0.0 release candidate versions the past few months, so the upgrade to v14.0.0 was easy and happened on [<u>Friday.</u>](http://friday.as) As part of the upgrade I changed the self-hosted web analytics service from [<u>Plausible Analytics</u>](https://plausible.io/) to [<u>Hitkeep</u>](https://hitkeep.com/), mainly because its technology stack (Go, DuckDB) is a better fit for Rogue Scholar than Plausible’s (Elixir, Clickhouse, Postgres).
 
 Please reach out to me if you need help with cloud hosting and/or commercial support, e.g. because you want to start an InvenioRDM repository with Crossref DOI registration for preprints, dissertations or other textual content.
 
-This week I released [<u>invenio-pidbox</u>](https://pypi.org/project/invenio-pidbox/), an invenio module for InvenioRDM v14 that integrates a read-only sqlite database for content that is too large for InvenioRDM vocabularies (typically yaml or json format), in my case the <u>ORCID Public Data File 2025</u> [@orcid2025] with 25 million records. The ORCID data in compressed XML format are converted into commonmeta JSON according to the new <u>Commonmeta v1.0 schema</u> [@fenner2026a], and integrated into InvenioRDM using [<u>commonmeta-py</u>](https://pypi.org/project/commonmeta-py/) and the commonmeta-py extra [<u>commonmeta-rs</u>](https://pypi.org/project/commonmeta-rs/) with Rust bindings and sqlite support. This allows both ORCID metadata lookup as well as ORCID queries from within InvenioRDM.
+This week I released [<u>invenio-pidbox</u>](https://pypi.org/project/invenio-pidbox/), an invenio module for InvenioRDM v14 that integrates a read-only sqlite database for content that is too large for InvenioRDM vocabularies (typically yaml or json format), in my case the <u>ORCID Public Data File 2025</u> [@orcidORCIDPublicData2025] with 25 million records. The ORCID data in compressed XML format are converted into commonmeta JSON according to the new <u>Commonmeta v1.0 schema</u> [@fennerAnnouncingCommonmetaSchema2026], and integrated into InvenioRDM using [<u>commonmeta-py</u>](https://pypi.org/project/commonmeta-py/) and the commonmeta-py extra [<u>commonmeta-rs</u>](https://pypi.org/project/commonmeta-rs/) with Rust bindings and sqlite support. This allows both ORCID metadata lookup as well as ORCID queries from within InvenioRDM.
 
 ![](Bildschirmfoto-2026-08-12-um-12.21.40.png)
 
@@ -40,7 +39,7 @@ Or the search for an author by name:
 
 ![](Bildschirmfoto-2026-08-12-um-11.47.35.png)
 
-As I <u>said before</u> [@fenner2026b], ORCID metadata are used not only for author profiles, but also to handle names with multiple given or family names, and author affiliations – which need the work publication date and affiliation start and end dates.
+As I <u>said before</u> [@fennerRogueScholarImproves2026a], ORCID metadata are used not only for author profiles, but also to handle names with multiple given or family names, and author affiliations – which need the work publication date and affiliation start and end dates.
 
 Affiliations are an important part of author information, and storing Research Organization Registry ([<u>ROR</u>](https://ror.org)) metadata also in sqlite makes for an easier integration. InvenioRDM already supports automatic updates of ROR organization vocabularies, but only uses limited information. Invenio-pidbox knows all relevant information from ROR metadata and can show institution profiles, together with all publications from authors affiliated with that organization:
 

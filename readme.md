@@ -21,7 +21,7 @@ Hugo publishes the CSS that the Tailwind CLI compiles to `assets/css/tailwind.cs
 - `layouts/` holds the Tailwind-styled page layouts and the overrides for Hextra partials (`_partials/custom/` for the head and footer).
 - `assets/css/site.css` is the Tailwind entry point. Tailwind scans `layouts/` and `content/` for class names. Hextra's own styles use the `hx:` prefix, so the two builds don't collide. The compiled `assets/css/tailwind.css` is not committed.
 - `data/` holds team members (`people.yaml`), extra icons (`icons.yaml`), and the committed copies of the defter profiles (`defter/`).
-- `assets/bibliography/` holds CSL-JSON: the references of blog posts, and the featured works of each person, refreshed from defter by the deploy workflow.
+- `assets/bibliography/` holds CSL-JSON: `zotero.json`, the Zotero library that blog posts cite from, and the featured works of each person, refreshed from defter by the deploy workflow.
 - `assets/archive/` holds blog posts archived as PDF/A-3a, the source for `scripts/import_pdf.py`.
 
 ### Writing blog posts
@@ -34,13 +34,13 @@ creates the draft `content/posts/my-post/index.md`, published at `/posts/my-post
 
 The blog has an RSS feed at `/posts/index.xml` and a [JSON Feed](https://jsonfeed.org/version/1.1) at `/posts/feed.json` (`layouts/posts/list.jsonfeed.json`), both with all posts and their full text.
 
-To cite, export the references as CSL-JSON (for example from Zotero) to `assets/bibliography/my-post.json` and name the file in the front matter:
+All posts cite from one bibliography, the Zotero library, using the citation keys that Better BibTeX sets in Zotero, such as `fennerIntroducingPIDGraph2019b`. To cite a work, add it to Zotero, and export the library to `assets/bibliography/zotero.json`:
 
-```yaml
-bibliography: bibliography/my-post.json
+```bash
+make bibliography
 ```
 
-Then use [Pandoc's citation syntax](https://pandoc.org/MANUAL.html#citations), such as `[@fenner2019, p. 2]` or `@fenner2019`. The reference list is added at the end of the post. The style (APA) and its heading are set for all posts in `content/posts/_index.md`, and a post can override them with `csl` and `reference-section-title`. See the draft `content/posts/citations-in-hugo/` for an example.
+This uses `citeproc zotero export` from [citeproc](https://github.com/front-matter/citeproc), which the first run installs into `.bin/` (set by `CITEPROC_VERSION` in the `Makefile`). It reads from the Zotero app, which must be running with "Allow other applications on this computer to communicate with Zotero" turned on (Zotero → Settings → Advanced). Then use [Pandoc's citation syntax](https://pandoc.org/MANUAL.html#citations), such as `[@fennerIntroducingPIDGraph2019b, p. 2]` or `@fennerIntroducingPIDGraph2019b`. The reference list is added at the end of the post, with only the works it cites. The bibliography, the style (APA) and its heading are set for all posts in `content/posts/_index.md`, and a post can override them with `bibliography`, `csl` and `reference-section-title`.
 
 ### Importing archived blog posts
 

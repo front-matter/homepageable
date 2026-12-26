@@ -4,12 +4,16 @@ VERSION := $(shell sed -n 's/^ *GOLDMARK_CITEPROC_VERSION: *//p' .forgejo/workfl
 HUGO := .bin/hugo-citeproc-$(VERSION)
 CSS := tailwindcss -i assets/css/site.css -o assets/css/tailwind.css
 
-.PHONY: serve build post
+.PHONY: serve build post bibliography
 
 # DOI prefix of the blog; commonmeta (Go) encode generates a new DOI with it.
 DOI_PREFIX := 10.53731
 COMMONMETA_VERSION := v0.35.2
 COMMONMETA := .bin/commonmeta-$(COMMONMETA_VERSION)
+CITEPROC_VERSION := v0.2.1
+CITEPROC := .bin/citeproc-$(CITEPROC_VERSION)
+# The posts' bibliography: the Zotero library, with Zotero's citation keys.
+BIBLIOGRAPHY := assets/bibliography/zotero.json
 
 # Serve the site with drafts at http://localhost:1313, and reload on changes.
 serve: $(HUGO)
@@ -30,6 +34,16 @@ post: $(HUGO) $(COMMONMETA)
 	@doi=$$($(COMMONMETA) encode $(DOI_PREFIX) 2>&1) && doi=$${doi#https://doi.org/} && \
 	case "$$doi" in $(DOI_PREFIX)/?*) ;; *) echo "commonmeta encode returned '$$doi'" >&2; exit 1;; esac && \
 	HUGO_DOI=$$doi $(HUGO) new posts/$(NAME)
+
+# Export the Zotero library to $(BIBLIOGRAPHY). Needs the Zotero app, with
+# "Allow other applications on this computer to communicate with Zotero" on.
+bibliography: $(CITEPROC)
+	$(CITEPROC) zotero export -o $(BIBLIOGRAPHY)
+
+$(CITEPROC):
+	@tmp=$$(mktemp -d) && \
+	GOBIN="$$tmp" go install github.com/front-matter/citeproc/cmd/citeproc@$(CITEPROC_VERSION) && \
+	mkdir -p $(@D) && mv "$$tmp/citeproc" $@
 
 $(COMMONMETA):
 	@tmp=$$(mktemp -d) && \
