@@ -6,10 +6,12 @@
 """Turn archived posts (PDF/A-3a with the post as HTML attachment) into Hugo posts.
 
 Reads the metadata with commonmeta (Go) from the Schema.org JSON-LD in the HTML and
-converts the text with Pandoc. The images are downloaded into the post's directory,
-and the references are fetched from Crossref and DataCite as CSL-JSON.
+converts the text with Pandoc. The images are downloaded into the post's directory.
+The references are cited with the citation keys of the Zotero library, exported to
+assets/bibliography/zotero.json (make bibliography). A reference that isn't in the
+library stops the import, unless --add-to-zotero adds it with Zotero's connector API.
 
-Usage: uv run scripts/import_pdf.py [--force] assets/archive/*.pdf
+Usage: uv run scripts/import_pdf.py [--force] [--add-to-zotero] assets/archive/*.pdf
 """
 
 import argparse
@@ -23,6 +25,7 @@ import time
 import unicodedata
 import urllib.parse
 import urllib.request
+import uuid
 from html import unescape
 from pathlib import Path
 from typing import Any
@@ -34,6 +37,10 @@ from pypdf import PdfReader
 ROOT = Path(__file__).resolve().parent.parent
 DOI_URL = "https://doi.org/"
 ORCID_URL = "https://orcid.org/"
+# The Zotero library that all posts cite from (content/posts/_index.md).
+BIBLIOGRAPHY = ROOT / "assets" / "bibliography" / "zotero.json"
+# The Zotero app's connector API.
+ZOTERO_URL = "http://localhost:23119"
 JSON_LD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
 # The reference list is rendered from the bibliography instead.
 REFERENCES = re.compile(r'<h2 id="references">.*?</ol>(\s*<p>\s*</p>)?', re.S)
@@ -106,33 +113,90 @@ def fetch_reference(binary: str, doi: str) -> dict[str, Any]:
     return item
 
 
-def set_keys(references: list[dict[str, Any]]) -> None:
-    """Set citation keys such as eden2026, or fenner2026a, fenner2026b, ..."""
-
-    def issued(item: dict[str, Any]) -> list[int]:
-        return item.get("issued", {}).get("date-parts", [[0]])[0]
-
-    groups: dict[str, list[dict[str, Any]]] = {}
-    for item in sorted(references, key=issued):
-        author = item.get("author", [{}])[0]
-        name = author.get("family") or author.get("literal") or "anonymous"
-        name = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()
-        key = re.sub(r"[^a-z0-9]", "", name.lower()) + str(issued(item)[0] or "nd")
-        groups.setdefault(key, []).append(item)
-    for key, items in groups.items():
-        for n, item in enumerate(items):
-            item["id"] = key if len(items) == 1 else f"{key}{chr(ord('a') + n)}"
+def normalize(title: str) -> str:
+    """Return a title in lowercase, with only letters and digits."""
+    title = unicodedata.normalize("NFKD", title).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", " ", title.lower()).strip()
 
 
-def cite(markdown: str, references: list[dict[str, Any]]) -> tuple[str, list[str]]:
+class Library:
+    """The Zotero library exported to BIBLIOGRAPHY, with its citation keys."""
+
+    def __init__(self, path: Path) -> None:
+        self.path = path
+        self.load()
+
+    def load(self) -> None:
+        """Read the exported library."""
+        items = json.loads(self.path.read_text(encoding="utf-8"))
+        self.by_doi: dict[str, list[dict[str, Any]]] = {}
+        self.by_title: dict[str, list[dict[str, Any]]] = {}
+        for item in items:
+            if not item.get("citation-key"):
+                continue
+            if item.get("DOI"):
+                self.by_doi.setdefault(item["DOI"].lower(), []).append(item)
+            if item.get("title"):
+                self.by_title.setdefault(normalize(item["title"]), []).append(item)
+
+    def key(self, doi: str, title: str | None = None) -> str | None:
+        """Return the citation key of a work, found by DOI, else by title.
+
+        Posts can have two DOIs, and Zotero only one of them, so the title is
+        the fallback. If Zotero has the work twice, it prefers the item with a
+        date, a key with the year, the same DOI prefix, and no letter after the
+        year.
+        """
+        items = self.by_doi.get(doi.lower()) or (
+            self.by_title.get(normalize(title)) if title else None
+        )
+        if not items:
+            return None
+        prefix = doi.lower().split("/")[0] + "/"
+
+        def rank(item: dict[str, Any]) -> tuple[bool, bool, bool, bool]:
+            key = item["citation-key"]
+            return (
+                bool(item.get("issued")),
+                bool(re.search(r"\d{4}[a-z]?$", key)),
+                item.get("DOI", "").lower().startswith(prefix),
+                not re.search(r"\d{4}[a-z]$", key),
+            )
+
+        return max(items, key=rank)["citation-key"]
+
+
+def add_to_zotero(items: list[dict[str, Any]]) -> None:
+    """Add CSL-JSON items to the Zotero app's library, in the selected collection."""
+    request = urllib.request.Request(
+        f"{ZOTERO_URL}/connector/import?session={uuid.uuid4()}",
+        data=json.dumps(items).encode(),
+        headers={"Content-Type": "application/json"},
+        method="POST",
+    )
+    with urllib.request.urlopen(request, timeout=60) as response:
+        if response.status != 201:
+            raise ImportFailedError(f"Zotero import returned HTTP {response.status}")
+
+
+def export_library(citeproc: str) -> None:
+    """Export the Zotero app's library to BIBLIOGRAPHY."""
+    subprocess.run(
+        [citeproc, "zotero", "export", "-o", str(BIBLIOGRAPHY)],
+        check=True,
+        capture_output=True,
+    )
+
+
+def cite(markdown: str, keys: dict[str, str]) -> tuple[str, list[str]]:
     """Replace each link to a reference's DOI with its text and a citation.
 
     As in Pandoc, [text](https://doi.org/...) becomes text [@key]: the citation
     links to the reference, which has the DOI. Punctuation at the end of the
-    text goes after the citation. Also returns the keys of the references that
-    the text doesn't link to.
+    text goes after the citation. keys maps the DOIs of the references, in
+    lowercase, to their citation keys. Also returns the keys of the references
+    that the text doesn't link to.
     """
-    keys = {item["DOI"].lower(): item["id"] for item in references}
     cited = set()
 
     def add(match: re.Match[str]) -> str:
@@ -144,7 +208,7 @@ def cite(markdown: str, references: list[dict[str, Any]]) -> tuple[str, list[str
         return f"{text} [@{key}]{punctuation}" if text else f"[@{key}]{punctuation}"
 
     markdown = DOI_LINK.sub(add, markdown)
-    return markdown, [key for key in keys.values() if key not in cited]
+    return markdown, list(dict.fromkeys(k for k in keys.values() if k not in cited))
 
 
 def download(url: str, directory: Path) -> str:
@@ -306,7 +370,55 @@ def front_matter(data: dict[str, Any], html: str) -> dict[str, Any]:
     return {k: v for k, v in meta.items() if v}
 
 
-def import_post(pdf: Path, binary: str, force: bool) -> Path:
+def citation_keys(
+    dois: list[str], library: Library, binary: str, citeproc: str, add: bool, slug: str
+) -> dict[str, str]:
+    """Return the citation keys of the works with these DOIs (in lowercase).
+
+    A work that isn't in the library by DOI is fetched from Crossref or DataCite
+    and looked up by title. A work that isn't in the library at all is added to
+    Zotero if add is set, and stops the import otherwise.
+    """
+    keys: dict[str, str] = {}
+    missing: dict[str, dict[str, Any]] = {}
+    for doi in dois:
+        key = library.key(doi)
+        if not key:
+            try:
+                item = fetch_reference(binary, doi)
+            except (ImportFailedError, OSError, json.JSONDecodeError) as err:
+                log.warning(
+                    "DOI left without citation", post=slug, doi=doi, error=str(err)
+                )
+                continue
+            key = library.key(doi, item.get("title"))
+            if not key:
+                missing[doi] = item
+        if key:
+            keys[doi] = key
+    if not missing:
+        return keys
+    if not add:
+        raise ImportFailedError(
+            f"{slug}: not in Zotero: {', '.join(missing)}. Add them to Zotero and run "
+            "make bibliography, or use --add-to-zotero"
+        )
+    add_to_zotero(list(missing.values()))
+    # Better BibTeX sets the citation keys of new items shortly after they are saved.
+    for attempt in range(5):
+        export_library(citeproc)
+        library.load()
+        found = {d: library.key(d, i.get("title")) for d, i in missing.items()}
+        if all(found.values()):
+            log.info("added to Zotero", post=slug, keys=list(found.values()))
+            return keys | found
+        time.sleep(2**attempt)
+    raise ImportFailedError(f"{slug}: added to Zotero, but without citation keys")
+
+
+def import_post(
+    pdf: Path, binary: str, force: bool, library: Library, citeproc: str, add: bool
+) -> Path:
     """Write the post archived in a PDF to content/posts/ and return its path."""
     html = attached_html(pdf)
     with tempfile.TemporaryDirectory() as tmp:
@@ -322,12 +434,12 @@ def import_post(pdf: Path, binary: str, force: bool) -> Path:
         raise ImportFailedError(f"{post} exists, use --force to replace it")
 
     meta = front_matter(data, html)
-    references = [
-        fetch_reference(binary, r["id"].removeprefix(DOI_URL))
+    dois = [
+        r["id"].removeprefix(DOI_URL).lower()
         for r in data.get("references", [])
         if r.get("id", "").startswith(DOI_URL)
     ]
-    missing = len(data.get("references", [])) - len(references)
+    missing = len(data.get("references", [])) - len(dois)
     if missing:
         log.warning("references without DOI left out", post=slug, count=missing)
 
@@ -336,25 +448,12 @@ def import_post(pdf: Path, binary: str, force: bool) -> Path:
         meta["image"] = download(data["featureImage"], post)
     markdown = to_markdown(html, post)
     # The text can link to DOIs that the metadata doesn't list as references.
-    known = {item["DOI"].lower() for item in references}
-    for doi in dict.fromkeys(m[2].lower() for m in DOI_LINK.finditer(markdown)):
-        if doi in known:
-            continue
-        try:
-            references.append(fetch_reference(binary, doi))
-            known.add(doi)
-            log.info("reference added for a link in the text", post=slug, doi=doi)
-        except (ImportFailedError, OSError, json.JSONDecodeError) as err:
-            log.warning(
-                "linked DOI left without citation", post=slug, doi=doi, error=str(err)
-            )
-    if references:
-        set_keys(references)
-        markdown, uncited = cite(markdown, references)
-        path = Path("bibliography") / f"{slug}.json"
-        text = json.dumps(references, ensure_ascii=False, indent=2)
-        (ROOT / "assets" / path).write_text(text + "\n", encoding="utf-8")
-        meta["bibliography"] = path.as_posix()
+    dois += [m[2].lower() for m in DOI_LINK.finditer(markdown)]
+    keys = citation_keys(
+        list(dict.fromkeys(dois)), library, binary, citeproc, add, slug
+    )
+    if keys:
+        markdown, uncited = cite(markdown, keys)
         if uncited:
             meta["nocite"] = ", ".join(f"@{key}" for key in uncited)
             log.warning("listed without citation", post=slug, keys=uncited)
@@ -368,12 +467,26 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.partition("\n")[0])
     parser.add_argument("pdf", nargs="+", type=Path)
     parser.add_argument("--commonmeta", default="commonmeta", help="Go binary to use")
+    parser.add_argument("--citeproc", default="citeproc", help="citeproc binary to use")
     parser.add_argument("--force", action="store_true", help="replace existing posts")
+    parser.add_argument(
+        "--add-to-zotero",
+        action="store_true",
+        help="add references that aren't in Zotero, then export the library again",
+    )
     args = parser.parse_args()
+    library = Library(BIBLIOGRAPHY)
     failed = 0
     for pdf in args.pdf:
         try:
-            post = import_post(pdf, args.commonmeta, args.force)
+            post = import_post(
+                pdf,
+                args.commonmeta,
+                args.force,
+                library,
+                args.citeproc,
+                args.add_to_zotero,
+            )
             log.info("imported", pdf=str(pdf), post=str(post.relative_to(ROOT)))
         except (ImportFailedError, OSError, subprocess.CalledProcessError) as err:
             log.error("import failed", pdf=str(pdf), error=str(err))
