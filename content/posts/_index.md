@@ -1,6 +1,6 @@
 ---
 title: Blog
-description: News and articles about scholarly infrastructure, metadata, and science blogging from Front Matter.
+description: The Front Matter Blog covers the intersection of science and technology since 2007.
 # RSS at /posts/index.xml, JSON Feed at /posts/feed.json.
 outputs: [html, rss, jsonfeed]
 # Defaults for all posts; a post can override them. All posts cite from one
