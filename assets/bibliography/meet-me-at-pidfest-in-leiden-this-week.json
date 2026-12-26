@@ -1,0 +1,359 @@
+[
+  {
+    "id": "fenner2017",
+    "type": "software",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "DOI": "10.5438/n138-z3mk",
+    "publisher": "DataCite",
+    "title": "Bolognese: a Ruby library for conversion of DOI Metadata",
+    "URL": "https://github.com/datacite/bolognese",
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          2,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2021",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/r8c26t1-97aq74v-ag66m",
+    "publisher": "Front Matter",
+    "title": "First InvenioRDM Long-Term Support (LTS) version released today – and Front Matter is joining as a participating partner",
+    "URL": "https://blog.front-matter.de/posts/inveniordm-lts-announced/",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          8,
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2023a",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/cbvm43q-qdk3s1s",
+    "publisher": "Front Matter",
+    "title": "Sign up for the science blog archive waitlist",
+    "URL": "https://blog.front-matter.de/posts/science-blog-archive-waitlist/",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2023b",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/cp7apdj-jk5f471",
+    "publisher": "Crossref",
+    "title": "Announcing Commonmeta",
+    "URL": "https://blog.front-matter.de/posts/announcing-commonmeta/",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          3,
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2024b",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/sdazp-kzn55",
+    "publisher": "Front Matter",
+    "title": "Rogue Scholar migrates to InvenioRDM",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-migrates-to-inveniordm-2/",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          9,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2026a",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/kdqkf-nf052",
+    "publisher": "Front Matter",
+    "title": "Announcing the commonmeta schema 1.0 release candidate",
+    "URL": "https://blog.front-matter.de/posts/announcing-commonmeta-schema-1-0rc/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          7,
+          15
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2023c",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/fawv321-14359c4",
+    "publisher": "Crossref",
+    "title": "Announcing commonmeta-ruby",
+    "URL": "https://blog.front-matter.de/posts/announcing-commonmeta-ruby/",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          3,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2024a",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/azg9q-3vn50",
+    "publisher": "Front Matter",
+    "title": "Rogue Scholar is learning a new language",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-new-language/",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          4,
+          23
+        ]
+      ]
+    }
+  },
+  {
+    "id": "viger2026",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Viger",
+        "given": "Guillaume"
+      }
+    ],
+    "container-title": "Invenio Blog",
+    "DOI": "10.63517/kshzw-ay335",
+    "publisher": "Front Matter",
+    "title": "InvenioRDM v14.0 released",
+    "URL": "https://inveniosoftware.org/blog/2026-08-07-invenio-rdm-14/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          7
+        ]
+      ]
+    }
+  },
+  {
+    "id": "orcid2026",
+    "type": "dataset",
+    "author": [
+      {
+        "family": "ORCID",
+        "given": "Developers"
+      },
+      {
+        "family": "ORCID"
+      }
+    ],
+    "DOI": "10.23640/07243.34697766",
+    "publisher": "ORCID",
+    "title": "ORCID Public Data File 2026",
+    "URL": "https://orcid.figshare.com/articles/dataset/ORCID_Public_Data_File_2026/34697766",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2026b",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/1jbsg-kqm79",
+    "publisher": "Front Matter",
+    "title": "Rogue Scholar now collects citations with invenio-pidbox",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-now-collects-citations-with-invenio-pidbox/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "bilder2015",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Bilder",
+        "given": "Geoffrey"
+      }
+    ],
+    "container-title": "Science in the Open",
+    "DOI": "10.59350/b7mtv-gpn88",
+    "publisher": "Front Matter",
+    "title": "Principles for Open Scholarly Infrastructures",
+    "URL": "https://cameronneylon.net/blog/principles-for-open-scholarly-infrastructures/",
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          2,
+          23
+        ]
+      ]
+    }
+  },
+  {
+    "id": "kramer2026",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Kramer",
+        "given": "Bianca"
+      }
+    ],
+    "container-title": "ORION-DBs",
+    "DOI": "10.59350/z9n09-6aa44",
+    "publisher": "Front Matter",
+    "title": "COMET datasets available on ORION-DBs",
+    "URL": "https://orion-dbs.community/blog/posts/comet_datasets/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "neylon2026",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Neylon",
+        "given": "Cameron"
+      },
+      {
+        "family": "Kramer",
+        "given": "Bianca"
+      },
+      {
+        "family": "Mazoni",
+        "given": "Alysson Fernandes"
+      },
+      {
+        "family": "Costas",
+        "given": "Rodrigo"
+      },
+      {
+        "family": "Jahn",
+        "given": "Najko"
+      },
+      {
+        "family": "van Eck",
+        "given": "Nees Jan"
+      }
+    ],
+    "container-title": "ORION-DBs",
+    "DOI": "10.59350/exzjg-tbn68",
+    "publisher": "Front Matter",
+    "title": "Sharing the load: Building an open research information collective",
+    "URL": "https://orion-dbs.community/blog/posts/welcome/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          2,
+          16
+        ]
+      ]
+    }
+  }
+]

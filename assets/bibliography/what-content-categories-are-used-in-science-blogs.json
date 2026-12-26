@@ -1,0 +1,125 @@
+[
+  {
+    "id": "fenner2026",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/76vm1-yme44",
+    "publisher": "Front Matter",
+    "title": "Rogue Scholar is improving subject classification (Version 3)",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-is-improving-subject-classification-version-3/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          1,
+          29
+        ]
+      ]
+    }
+  },
+  {
+    "id": "miller1956",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Miller",
+        "given": "George A."
+      }
+    ],
+    "container-title": "Psychological Review",
+    "DOI": "10.1037/h0043158",
+    "issue": "2",
+    "language": "en",
+    "page": "81-97",
+    "publisher": "American Psychological Association (APA)",
+    "title": "The magical number seven, plus or minus two: Some limits on our capacity for processing information.",
+    "URL": "https://doi.apa.org/doi/10.1037/h0043158",
+    "volume": "63",
+    "issued": {
+      "date-parts": [
+        [
+          1956,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "shema2012",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Shema",
+        "given": "Hadas"
+      },
+      {
+        "family": "Bar-Ilan",
+        "given": "Judit"
+      },
+      {
+        "family": "Thelwall",
+        "given": "Mike"
+      }
+    ],
+    "container-title": "PLoS ONE",
+    "DOI": "10.1371/journal.pone.0035869",
+    "issue": "5",
+    "language": "en",
+    "page": "e35869",
+    "publisher": "Public Library of Science (PLoS)",
+    "title": "Research Blogs and the Discussion of Scholarly Information",
+    "URL": "https://dx.plos.org/10.1371/journal.pone.0035869",
+    "volume": "7",
+    "issued": {
+      "date-parts": [
+        [
+          2012,
+          5,
+          11
+        ]
+      ]
+    }
+  },
+  {
+    "id": "priem2010",
+    "type": "document",
+    "author": [
+      {
+        "family": "Priem",
+        "given": "Jason"
+      },
+      {
+        "family": "Taraborelli",
+        "given": "Dario"
+      },
+      {
+        "family": "Groth",
+        "given": "Paul"
+      },
+      {
+        "family": "Neylon",
+        "given": "Cameron"
+      }
+    ],
+    "DOI": "10.5281/zenodo.12684249",
+    "language": "en",
+    "publisher": "Zenodo",
+    "title": "Altmetrics: A manifesto",
+    "URL": "https://zenodo.org/doi/10.5281/zenodo.12684249",
+    "issued": {
+      "date-parts": [
+        [
+          2010,
+          10,
+          26
+        ]
+      ]
+    }
+  }
+]
