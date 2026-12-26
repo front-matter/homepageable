@@ -39,7 +39,7 @@
         <p class="mt-12 text-sm text-gray-500 dark:text-gray-400">© {{ $.Date.Format "2006" }} {{ with $.Params.authors }}{{ range $i, $a := . }}{{ if $i }}, {{ end }}{{ if reflect.IsMap $a }}{{ $a.name }}{{ else }}{{ $a }}{{ end }}{{ end }}{{ end }}. Published under the <a rel="license" href="{{ $license.url }}" class="text-green-600 dark:text-green-500">{{ $license.name }}</a> license.</p>
       {{- end }}
       {{- /* As Quarto's appendix with `citation` (v1.11, format-html-appendix.ts). */}}
-      <section id="citation" class="mt-8 text-gray-900 dark:text-gray-100">
+      <section id="citation" class="mt-4 text-gray-900 dark:text-gray-100">
         <h2 class="text-base font-semibold opacity-90">Citation</h2>
         <div class="mt-2 mb-[0.4em] text-[0.9em]">For attribution, please cite this work as:</div>
         <div class="csl-entry border border-gray-200 p-[1em] text-[0.9em] dark:border-neutral-700 [&_a]:[overflow-wrap:anywhere] [&_a]:text-green-600 dark:[&_a]:text-green-500">{{ partial "post-citation.html" . }}</div>

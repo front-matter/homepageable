@@ -29,7 +29,7 @@
       {{- .author.name }}
     {{- end }}
     {{- with .author.orcid }}
-      <a href="https://orcid.org/{{ . }}" class="ml-1 inline-block align-[-0.1em] text-[#a6ce39]" aria-label="ORCID profile for {{ $.author.name }}">
+      <a href="https://orcid.org/{{ . }}" class="inline-block align-[-0.1em] text-[#a6ce39]" aria-label="ORCID profile for {{ $.author.name }}">
         {{- partial "utils/icon.html" (dict "name" "orcid" "attributes" `class="inline h-[0.8em] w-[0.8em]"`) -}}
       </a>
     {{- end }}
@@ -77,7 +77,12 @@
     {{- with .Params.doi }}
       <div>
         <div class="{{ $heading }}">DOI</div>
-        <div class="{{ $contents }}"><p class="mb-[0.1em]"><a href="https://doi.org/{{ . }}" class="{{ $link }}">{{ . }}</a></p></div>
+        <div class="{{ $contents }}">
+        <p class="mb-[0.1em]">
+          {{- partial "utils/icon.html" (dict "name" "doi" "attributes" `class="mr-1 inline h-[1em] w-[1em] align-[-0.15em]"`) -}}
+          <a href="https://doi.org/{{ . }}" class="{{ $link }} [overflow-wrap:anywhere]">https://doi.org/{{ . }}</a>
+        </p>
+      </div>
       </div>
     {{- end }}
   </div>
