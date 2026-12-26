@@ -35,6 +35,9 @@ jobs:
       TAILWIND_SHA256: bb050edd13f15006d872a9bb1772b908618a8df6806d30bf095cba26a09e640b
     steps:
       - uses: actions/checkout@v4
+        with:
+          # The images in content/ are stored with Git LFS.
+          lfs: true
 
       # Stock Hugo can't load goldmark extensions, so build Hugo with
       # goldmark-citeproc. Static (no cgo), so it runs on the Alpine image.
