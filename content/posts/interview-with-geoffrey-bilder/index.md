@@ -1,6 +1,6 @@
 ---
 title: 'Author Identifiers: Interview with Geoffrey Bilder'
-description: Almost exactly two years ago, <strong> CrossRef </strong> invited a number of people to discuss unique identifiers for researchers ( <strong> CrossRef Author ID meeting </strong> ). One year ago Thomson Reuters launched <strong> ResearcherID </strong> ( <strong> Thomson Scientific launches ResearcherID to uniquely identify authors </strong> ). And two months ago Phil Bourne and Lynn Fink wrote about this topic in a <strong> PLoS Computational </strong>
+description: Almost exactly two years ago, CrossRef invited a number of people to discuss unique identifiers for researchers. One year ago Thomson Reuters launched ResearcherID. And two months ago Phil Bourne and Lynn Fink wrote about this topic in PLoS Computational Biology.
 date: '2009-02-17T00:00:00Z'
 lastmod: '2022-08-16T16:25:25Z'
 authors:
