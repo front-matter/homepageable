@@ -101,6 +101,12 @@ body {
   margin-bottom: 0em;
 }
 
+/* Citations link to the entries: keep an entry clear of Hextra's sticky navbar
+   when the page scrolls to it. */
+#refs div.csl-entry {
+  scroll-margin-top: var(--hextra-navbar-height);
+}
+
 #refs[data-entry-spacing='1'] div.csl-entry {
   margin-bottom: 1em;
 }
