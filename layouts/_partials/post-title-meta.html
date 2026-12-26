@@ -29,8 +29,8 @@
       {{- .author.name }}
     {{- end }}
     {{- with .author.orcid }}
-      <a href="https://orcid.org/{{ . }}" class="inline-block align-[-0.1em] text-[#a6ce39]" aria-label="ORCID profile for {{ $.author.name }}">
-        {{- partial "utils/icon.html" (dict "name" "orcid" "attributes" `class="inline h-[0.8em] w-[0.8em]"`) -}}
+      <a href="https://orcid.org/{{ . }}" class="text-[#a6ce39]" aria-label="ORCID profile for {{ $.author.name }}">
+        {{- partial "utils/icon.html" (dict "name" "orcid" "attributes" `class="inline-block h-[0.8em] w-[0.8em] align-[-0.05em]"`) -}}
       </a>
     {{- end }}
   </p>
