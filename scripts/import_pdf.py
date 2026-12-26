@@ -1,7 +1,7 @@
 #!/usr/bin/env -S uv run
 # /// script
 # requires-python = ">=3.11"
-# dependencies = ["pypdf>=6", "pyyaml>=6", "structlog>=25"]
+# dependencies = ["pypdf[image]>=6", "pyyaml>=6", "structlog>=25"]
 # ///
 """Turn archived posts (PDF/A-3a with the post as HTML attachment) into Hugo posts.
 
@@ -18,11 +18,13 @@ import argparse
 import json
 import mimetypes
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
 import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 import uuid
@@ -46,6 +48,22 @@ JSON_LD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S
 REFERENCES = re.compile(r'<h2 id="references">.*?</ol>(\s*<p>\s*</p>)?', re.S)
 # Attributes that Markdown can't represent, e.g. of links and images.
 ATTRIBUTES = re.compile(r'\s(rel|class|loading|srcset|sizes|width|height)="[^"]*"')
+# A citation key as Pandoc reads it after @: letters, digits and _, with
+# punctuation inside, or any characters in braces.
+CITATION_KEY = r"(?:\{[^}]*\}|\w(?:\w|[:.#$%&\-+?<>~/](?=\w))*)"
+# An @ that Pandoc would read as the start of a citation: at the start of a
+# line, after a space or an opening parenthesis.
+AT_SIGN = re.compile(r"(?:^|(?<=[\s(]))@(" + CITATION_KEY + ")", re.M)
+# Code, in which @ stays as it is: fenced blocks and inline code.
+CODE = re.compile(r"^```.*?^```|`[^`\n]*`", re.M | re.S)
+# Image formats by content type, for addresses whose extension doesn't match.
+IMAGE_TYPES = {
+    "image/gif": ".gif",
+    "image/jpeg": ".jpg",
+    "image/png": ".png",
+    "image/svg+xml": ".svg",
+    "image/webp": ".webp",
+}
 # A Markdown link to a DOI: the text is the first group, the DOI the second.
 DOI_LINK = re.compile(r"\[([^\]]*)\]\(https://doi\.org/([^)\s]+)\)")
 # Stands for a line break in a table cell: Pandoc writes tables with <br> as HTML.
@@ -81,6 +99,31 @@ def attached_html(pdf: Path) -> str:
         if name.endswith(".html"):
             return files[0].decode("utf-8")
     raise ImportFailedError(f"{pdf}: no HTML attachment")
+
+
+def plain_identifiers(html: str) -> str:
+    """Write the JSON-LD's identifiers as strings, as commonmeta (Go) reads them.
+
+    Some posts have Schema.org PropertyValues, such as {"@type": "PropertyValue",
+    "propertyID": "GUID", "value": "https://doi.org/..."}, which commonmeta
+    can't read.
+    """
+    match = JSON_LD.search(html)
+    if not match:
+        return html
+    data = json.loads(match[1])
+    identifiers = data.get("identifier")
+    if not isinstance(identifiers, list) or all(
+        isinstance(i, str) for i in identifiers
+    ):
+        return html
+    data["identifier"] = [
+        i.get("value") if isinstance(i, dict) else i
+        for i in identifiers
+        if isinstance(i, str) or (isinstance(i, dict) and i.get("value"))
+    ]
+    script = json.dumps(data, ensure_ascii=False)
+    return html[: match.start(1)] + script + html[match.end(1) :]
 
 
 def commonmeta(binary: str, *args: str) -> dict[str, Any]:
@@ -129,6 +172,7 @@ class Library:
     def load(self) -> None:
         """Read the exported library."""
         items = json.loads(self.path.read_text(encoding="utf-8"))
+        self.keys = {item["citation-key"] for item in items if item.get("citation-key")}
         self.by_doi: dict[str, list[dict[str, Any]]] = {}
         self.by_title: dict[str, list[dict[str, Any]]] = {}
         for item in items:
@@ -171,7 +215,8 @@ def add_to_zotero(items: list[dict[str, Any]]) -> None:
     request = urllib.request.Request(
         f"{ZOTERO_URL}/connector/import?session={uuid.uuid4()}",
         data=json.dumps(items).encode(),
-        headers={"Content-Type": "application/json"},
+        # The connector's import takes the data as text, in any format Zotero imports.
+        headers={"Content-Type": "text/plain"},
         method="POST",
     )
     with urllib.request.urlopen(request, timeout=60) as response:
@@ -186,6 +231,31 @@ def export_library(citeproc: str) -> None:
         check=True,
         capture_output=True,
     )
+
+
+def citation(key: str) -> str:
+    """Return @key, with the key in braces if Pandoc needs them, e.g. for a |."""
+    return f"@{key}" if re.fullmatch(CITATION_KEY, key) else f"@{{{key}}}"
+
+
+def escape_at_signs(markdown: str, keys: set[str]) -> str:
+    """Escape each @ that Pandoc would read as a citation, unless it cites a key.
+
+    Every post has a bibliography, so a Fediverse address such as @index@... or
+    a BibTeX type such as @misc in the text would be a citation otherwise. Code
+    is left as it is.
+    """
+
+    def escape(match: re.Match[str]) -> str:
+        return match[0] if match[1].strip("{}") in keys else "\\" + match[0]
+
+    parts, last = [], 0
+    for code in CODE.finditer(markdown):
+        parts.append(AT_SIGN.sub(escape, markdown[last : code.start()]))
+        parts.append(code[0])
+        last = code.end()
+    parts.append(AT_SIGN.sub(escape, markdown[last:]))
+    return "".join(parts)
 
 
 def cite(markdown: str, keys: dict[str, str]) -> tuple[str, list[str]]:
@@ -205,26 +275,121 @@ def cite(markdown: str, keys: dict[str, str]) -> tuple[str, list[str]]:
             return match[0]
         cited.add(key)
         text, punctuation = re.fullmatch(r"(.*?)([.,;:!?]*)", match[1], re.S).groups()
-        return f"{text} [@{key}]{punctuation}" if text else f"[@{key}]{punctuation}"
+        cited_key = citation(key)
+        return (
+            f"{text} [{cited_key}]{punctuation}"
+            if text
+            else f"[{cited_key}]{punctuation}"
+        )
 
     markdown = DOI_LINK.sub(add, markdown)
     return markdown, list(dict.fromkeys(k for k in keys.values() if k not in cited))
 
 
+def image_addresses(url: str) -> list[str]:
+    """Return the address of an image, then other addresses that may have it.
+
+    Old Flickr addresses work on Flickr's current server, and the Wayback
+    Machine may have other captures than the one an address names.
+    """
+    addresses = [url]
+    wayback = re.match(r"https://web\.archive\.org/web/\d+im_/(.*)", url)
+    original = wayback[1] if wayback else url
+    flickr = re.match(
+        r"https?://farm\d+\.static\.flickr\.com/(\d+)/(\w+?)(?:_d)?\.jpg$", original
+    )
+    if flickr:
+        addresses.append(f"https://live.staticflickr.com/{flickr[1]}/{flickr[2]}.jpg")
+    if wayback:
+        query = urllib.parse.quote(original, safe="")
+        cdx = (
+            "https://web.archive.org/cdx/search/cdx?output=json&limit=5"
+            f"&filter=statuscode:200&url={query}"
+        )
+        try:
+            with urllib.request.urlopen(cdx, timeout=60) as response:
+                rows = json.load(response)[1:]
+            addresses += [f"https://web.archive.org/web/{r[1]}im_/{r[2]}" for r in rows]
+        except (OSError, json.JSONDecodeError) as err:
+            log.debug("no Wayback captures", url=original, error=str(err))
+    return list(dict.fromkeys(addresses))
+
+
+def fetch_image(url: str) -> tuple[bytes, str]:
+    """Return an image and its content type, from its address or another one."""
+    if urllib.parse.urlparse(url).scheme != "https":
+        raise ImportFailedError(f"unexpected image address {url}")
+    errors = []
+    for address in image_addresses(url):
+        # The Wayback Machine refuses connections for a while when it gets too
+        # many requests.
+        for attempt in range(5):
+            try:
+                with urllib.request.urlopen(address, timeout=60) as response:
+                    kind = response.headers.get_content_type()
+                    if not kind.startswith("image/"):
+                        raise ImportFailedError(f"{address} is not an image")
+                    return response.read(), kind
+            except urllib.error.HTTPError as err:
+                errors.append(f"{address}: {err}")
+                break
+            except (OSError, ImportFailedError) as err:
+                errors.append(f"{address}: {err}")
+                if isinstance(err, ImportFailedError):
+                    break
+                time.sleep(10 * 2**attempt)
+    raise ImportFailedError("; ".join(errors))
+
+
+# The first bytes of image formats, for servers that send another format than
+# they say, e.g. WebP as image/png.
+IMAGE_MAGIC = [
+    (b"\x89PNG", "image/png"),
+    (b"\xff\xd8\xff", "image/jpeg"),
+    (b"GIF8", "image/gif"),
+]
+
+
+def image_type(data: bytes, kind: str) -> str:
+    """Return the content type of an image from its first bytes, else kind."""
+    if data[:4] == b"RIFF" and data[8:12] == b"WEBP":
+        return "image/webp"
+    return next((t for magic, t in IMAGE_MAGIC if data.startswith(magic)), kind)
+
+
+def image_name(url: str, kind: str) -> str:
+    """Return the file name for an image, with the extension of its format."""
+    name = Path(urllib.parse.unquote(urllib.parse.urlparse(url).path)).name
+    if not name:
+        raise ImportFailedError(f"unexpected image address {url}")
+    # Some addresses, e.g. of Unsplash, have no extension, and some have the
+    # wrong one, e.g. .png for a WebP image.
+    if not Path(name).suffix:
+        return name + (IMAGE_TYPES.get(kind) or mimetypes.guess_extension(kind) or "")
+    if kind in IMAGE_TYPES and Path(name).suffix.lower() not in (
+        IMAGE_TYPES[kind],
+        ".jpeg" if kind == "image/jpeg" else IMAGE_TYPES[kind],
+    ):
+        return Path(name).stem + IMAGE_TYPES[kind]
+    return name
+
+
 def download(url: str, directory: Path) -> str:
     """Download an image into a directory and return its file name."""
-    name = Path(urllib.parse.unquote(urllib.parse.urlparse(url).path)).name
-    if not name or urllib.parse.urlparse(url).scheme != "https":
-        raise ImportFailedError(f"unexpected image address {url}")
-    with urllib.request.urlopen(url, timeout=60) as response:
-        if not response.headers.get_content_type().startswith("image/"):
-            raise ImportFailedError(f"{url} is not an image")
-        # Some addresses, e.g. of Unsplash, have no extension.
-        if not Path(name).suffix:
-            kind = response.headers.get_content_type()
-            name += mimetypes.guess_extension(kind) or ""
-        (directory / name).write_bytes(response.read())
+    data, kind = fetch_image(url)
+    name = image_name(url, image_type(data, kind))
+    (directory / name).write_bytes(data)
     return name
+
+
+def pdf_images(pdf: Path) -> list[tuple[bytes, str]]:
+    """Return the images embedded in a PDF, each once, in order."""
+    images: dict[str, tuple[bytes, str]] = {}
+    for page in PdfReader(pdf).pages:
+        for image in page.images:
+            kind = mimetypes.guess_type(image.name)[0] or "image/png"
+            images.setdefault(image.name, (image.data, kind))
+    return list(images.values())
 
 
 def simplify_table(match: re.Match[str]) -> str:
@@ -273,8 +438,13 @@ def callout(match: re.Match[str]) -> str:
     return "\n".join([header, *lines])
 
 
-def to_markdown(html: str, directory: Path) -> str:
-    """Convert the body of the HTML to Markdown, with local images."""
+def to_markdown(html: str, directory: Path, pdf: Path | None = None) -> str:
+    """Convert the body of the HTML to Markdown, with local images.
+
+    An image that can't be downloaded is taken from the PDF, if the PDF has as
+    many images as the HTML (so that they can be matched by their order), and
+    is left out otherwise.
+    """
     body = html.partition("<body>")[2].partition("</body>")[0]
     body = REFERENCES.sub("", body).replace("&nbsp;", " ").replace("\u00a0", " ")
     # Text pasted from Google Docs has its formatting in styled spans.
@@ -299,8 +469,25 @@ def to_markdown(html: str, directory: Path) -> str:
     # Ghost marks up emphasis twice, as in <i><em>...</em></i>.
     body = re.sub(r"<i>\s*(<em>.*?</em>)\s*</i>", r"\1", body, flags=re.S)
     body = re.sub(r"<b>\s*(<strong>.*?</strong>)\s*</b>", r"\1", body, flags=re.S)
-    for url in dict.fromkeys(re.findall(r'<img[^>]*\ssrc="([^"]+)"', body)):
-        body = body.replace(url, download(url, directory))
+    urls = list(dict.fromkeys(re.findall(r'<img[^>]*\ssrc="([^"]+)"', body)))
+    embedded: list[tuple[bytes, str]] | None = None
+    for n, url in enumerate(urls):
+        try:
+            body = body.replace(url, download(url, directory))
+            continue
+        except (ImportFailedError, OSError) as err:
+            error = str(err)
+        if embedded is None:
+            embedded = pdf_images(pdf) if pdf else []
+        if len(embedded) == len(urls):
+            data, kind = embedded[n]
+            name = image_name(url, image_type(data, kind))
+            (directory / name).write_bytes(data)
+            body = body.replace(url, name)
+            log.warning("image taken from the PDF", url=url, name=name)
+        else:
+            body = re.sub(r'<img[^>]*\ssrc="' + re.escape(url) + r'"[^>]*>', "", body)
+            log.warning("image left out", url=url, error=error)
     # Pandoc writes figures as HTML; one without caption is just an image.
     body = re.sub(r"<figure>(\s*<img[^>]*>\s*)</figure>", r"<p>\1</p>", body)
     # The title is the only h1, so the top level of the text is h2.
@@ -423,7 +610,7 @@ def import_post(
     html = attached_html(pdf)
     with tempfile.TemporaryDirectory() as tmp:
         source = Path(tmp) / "post.html"
-        source.write_text(html, encoding="utf-8")
+        source.write_text(plain_identifiers(html), encoding="utf-8")
         data = commonmeta(binary, str(source), "-f", "schemaorg")
 
     slug = Path(urllib.parse.urlparse(data["url"]).path).name
@@ -443,22 +630,30 @@ def import_post(
     if missing:
         log.warning("references without DOI left out", post=slug, count=missing)
 
-    post.mkdir(parents=True, exist_ok=True)
-    if data.get("featureImage"):
-        meta["image"] = download(data["featureImage"], post)
-    markdown = to_markdown(html, post)
-    # The text can link to DOIs that the metadata doesn't list as references.
-    dois += [m[2].lower() for m in DOI_LINK.finditer(markdown)]
-    keys = citation_keys(
-        list(dict.fromkeys(dois)), library, binary, citeproc, add, slug
-    )
-    if keys:
-        markdown, uncited = cite(markdown, keys)
-        if uncited:
-            meta["nocite"] = ", ".join(f"@{key}" for key in uncited)
-            log.warning("listed without citation", post=slug, keys=uncited)
-    header = yaml.safe_dump(meta, allow_unicode=True, sort_keys=False, width=10**6)
-    (post / "index.md").write_text(f"---\n{header}---\n\n{markdown}", encoding="utf-8")
+    # The post is written to a temporary directory first, so that a failed
+    # import leaves nothing behind in content/posts/.
+    with tempfile.TemporaryDirectory() as tmp:
+        staging = Path(tmp)
+        if data.get("featureImage"):
+            meta["image"] = download(data["featureImage"], staging)
+        markdown = escape_at_signs(to_markdown(html, staging, pdf), library.keys)
+        # The text can link to DOIs that the metadata doesn't list as references.
+        dois += [m[2].lower() for m in DOI_LINK.finditer(markdown)]
+        keys = citation_keys(
+            list(dict.fromkeys(dois)), library, binary, citeproc, add, slug
+        )
+        if keys:
+            markdown, uncited = cite(markdown, keys)
+            if uncited:
+                meta["nocite"] = ", ".join(citation(key) for key in uncited)
+                log.warning("listed without citation", post=slug, keys=uncited)
+        header = yaml.safe_dump(meta, allow_unicode=True, sort_keys=False, width=10**6)
+        (staging / "index.md").write_text(
+            f"---\n{header}---\n\n{markdown}", encoding="utf-8"
+        )
+        post.mkdir(parents=True, exist_ok=True)
+        for f in staging.iterdir():
+            shutil.move(f, post / f.name)
     return post
 
 

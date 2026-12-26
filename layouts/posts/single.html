@@ -1,8 +1,9 @@
 {{ define "main" }}
   {{- /* Hextra's mobile menu; there is no sidebar on larger screens. */}}
   {{- partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
-  {{- /* Stock Hugo leaves citations as plain text such as [@key]: don't publish that. */}}
-  {{- if findRE `\[-?@[\w{]` .Content 1 }}
+  {{- /* Stock Hugo leaves citations as plain text such as [@key]: don't publish
+         that. Examples of citations in code are fine. */}}
+  {{- if findRE `\[-?@[\w{]` (.Content | replaceRE `(?s)<pre.*?</pre>|<code.*?</code>` "") 1 }}
     {{- errorf "%s: has citations that weren't rendered. Build Hugo with goldmark-citeproc (this is Hugo %s), see readme.md" .File.Path hugo.Version }}
   {{- end }}
   <main id="content" class="mx-auto w-full max-w-3xl px-4 py-12 sm:px-6">
@@ -26,7 +27,7 @@
           {{- with $.Resources.Get . }}
             {{- $src := . }}
             {{- if and (reflect.IsImageResourceProcessable .) (gt .Width 1440) }}{{ $src = .Resize "1440x" }}{{ end }}
-            <img class="mt-8 w-full rounded-lg" src="{{ $src.RelPermalink }}" width="{{ $src.Width }}" height="{{ $src.Height }}" alt="{{ $.Params.imageAlt }}" />
+            <img class="mt-8 w-full rounded-lg" src="{{ $src.RelPermalink }}"{{ if reflect.IsImageResourceWithMeta $src }} width="{{ $src.Width }}" height="{{ $src.Height }}"{{ end }} alt="{{ $.Params.imageAlt }}" />
           {{- end }}
         {{- end }}
       </header>
