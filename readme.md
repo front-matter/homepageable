@@ -32,6 +32,8 @@ Hugo publishes the CSS that the Tailwind CLI compiles to `assets/css/tailwind.cs
 
 creates the draft `content/posts/my-post/index.md`, published at `/posts/my-post/` once `draft` is `false`. Images go in the same directory; `image` in the front matter names the cover shown on the blog page.
 
+The blog has an RSS feed at `/posts/index.xml` and a [JSON Feed](https://jsonfeed.org/version/1.1) at `/posts/feed.json` (`layouts/posts/list.jsonfeed.json`), both with all posts and their full text.
+
 To cite, export the references as CSL-JSON (for example from Zotero) to `assets/bibliography/my-post.json` and name the file in the front matter:
 
 ```yaml

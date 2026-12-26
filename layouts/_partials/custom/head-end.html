@@ -2,8 +2,11 @@
 <link rel="preload" href="{{ "fonts/roboto/roboto-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin />
 {{- partial "css.html" . }}
 {{- with site.GetPage "/posts" }}
-  {{- with .OutputFormats.Get "rss" }}
-    <link rel="alternate" type="{{ .MediaType.Type }}" href="{{ .Permalink }}" title="Front Matter Blog" />
+  {{- $blog := . }}
+  {{- range slice "rss" "jsonfeed" }}
+    {{- with $blog.OutputFormats.Get . }}
+      <link rel="alternate" type="{{ .MediaType.Type }}" href="{{ .Permalink }}" title="Front Matter Blog" />
+    {{- end }}
   {{- end }}
 {{- end }}
 {{- if hugo.IsProduction }}

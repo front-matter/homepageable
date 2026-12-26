@@ -1,6 +1,8 @@
 ---
 title: Blog
 description: News and articles about scholarly infrastructure, metadata, and science blogging from Front Matter.
+# RSS at /posts/index.xml, JSON Feed at /posts/feed.json.
+outputs: [html, rss, jsonfeed]
 # Defaults for all posts; a post can override them. The citation settings only
 # apply to posts with a `bibliography`.
 cascade:

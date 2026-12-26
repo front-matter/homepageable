@@ -19,6 +19,18 @@ taxonomies:
 pagination:
   pagerSize: 12
 
+# JSON Feed (https://jsonfeed.org/version/1.1) for the blog, /posts/feed.json.
+mediaTypes:
+  application/feed+json:
+    suffixes: [json]
+
+outputFormats:
+  jsonfeed:
+    mediaType: application/feed+json
+    baseName: feed
+    isPlainText: true
+    rel: alternate
+
 module:
   imports:
     - path: github.com/imfing/hextra
