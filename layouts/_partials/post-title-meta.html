@@ -79,7 +79,6 @@
         <div class="{{ $heading }}">DOI</div>
         <div class="{{ $contents }}">
         <p class="mb-[0.1em]">
-          {{- partial "utils/icon.html" (dict "name" "doi" "attributes" `class="mr-1 inline h-[1em] w-[1em] align-[-0.15em]"`) -}}
           <a href="https://doi.org/{{ . }}" class="{{ $link }} [overflow-wrap:anywhere]">https://doi.org/{{ . }}</a>
         </p>
       </div>
