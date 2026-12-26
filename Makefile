@@ -4,7 +4,12 @@ VERSION := $(shell sed -n 's/^ *GOLDMARK_CITEPROC_VERSION: *//p' .forgejo/workfl
 HUGO := .bin/hugo-citeproc-$(VERSION)
 CSS := tailwindcss -i assets/css/site.css -o assets/css/tailwind.css
 
-.PHONY: serve build
+.PHONY: serve build post
+
+# DOI prefix of the blog; commonmeta (Go) encode generates a new DOI with it.
+DOI_PREFIX := 10.53731
+COMMONMETA_VERSION := v0.35.2
+COMMONMETA := .bin/commonmeta-$(COMMONMETA_VERSION)
 
 # Serve the site with drafts at http://localhost:1313, and reload on changes.
 serve: $(HUGO)
@@ -17,6 +22,19 @@ serve: $(HUGO)
 build: $(HUGO)
 	$(CSS)
 	$(HUGO) --minify $(ARGS)
+
+# Create the draft content/posts/$(NAME)/index.md with a new DOI.
+post: $(HUGO) $(COMMONMETA)
+	@test -n "$(NAME)" || { echo "usage: make post NAME=my-post" >&2; exit 1; }
+	@# commonmeta (Go) prints the DOI on stderr.
+	@doi=$$($(COMMONMETA) encode $(DOI_PREFIX) 2>&1) && doi=$${doi#https://doi.org/} && \
+	case "$$doi" in $(DOI_PREFIX)/?*) ;; *) echo "commonmeta encode returned '$$doi'" >&2; exit 1;; esac && \
+	HUGO_DOI=$$doi $(HUGO) new posts/$(NAME)
+
+$(COMMONMETA):
+	@tmp=$$(mktemp -d) && \
+	GOBIN="$$tmp" go install github.com/front-matter/commonmeta@$(COMMONMETA_VERSION) && \
+	mkdir -p $(@D) && mv "$$tmp/commonmeta" $@
 
 $(HUGO):
 	@tmp=$$(mktemp -d) && \

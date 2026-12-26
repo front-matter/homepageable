@@ -27,10 +27,10 @@ Hugo publishes the CSS that the Tailwind CLI compiles to `assets/css/tailwind.cs
 ### Writing blog posts
 
 ```bash
-.bin/hugo-citeproc-v0.1.1 new posts/my-post
+make post NAME=my-post
 ```
 
-creates the draft `content/posts/my-post/index.md`, published at `/posts/my-post/` once `draft` is `false`. Images go in the same directory; `image` in the front matter names the cover shown on the blog page.
+creates the draft `content/posts/my-post/index.md`, published at `/posts/my-post/` once `draft` is `false`. The post gets a new DOI with the prefix 10.53731, generated with `commonmeta encode 10.53731`, using the Go version of [commonmeta](https://github.com/front-matter/commonmeta) that the first run installs into `.bin/` (set by `COMMONMETA_VERSION` in the `Makefile`). The DOI is only generated, not registered. Images go in the same directory; `image` in the front matter names the cover shown on the blog page.
 
 The blog has an RSS feed at `/posts/index.xml` and a [JSON Feed](https://jsonfeed.org/version/1.1) at `/posts/feed.json` (`layouts/posts/list.jsonfeed.json`), both with all posts and their full text.
 
