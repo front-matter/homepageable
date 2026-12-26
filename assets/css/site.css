@@ -37,6 +37,14 @@
     U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
+/* Hextra's accent color, used for links in Markdown pages: Front Matter green. */
+:root,
+.dark {
+  --primary-hue: 142deg;
+  --primary-saturation: 76%;
+  --primary-lightness: 36%;
+}
+
 body {
   font-family: 'Roboto', Arial, sans-serif;
 }
@@ -75,7 +83,11 @@ body {
 
 /* Bibliographies rendered by goldmark-citeproc, with Pandoc's markup
    (div#refs, div.csl-entry). APA asks for a hanging indent. Links look like
-   the other links on profile pages. */
+   the other links on the site. */
+.content #refs {
+  margin-top: 1.5rem;
+}
+
 #refs .csl-entry + .csl-entry {
   margin-top: 1rem;
 }
@@ -85,19 +97,23 @@ body {
   text-indent: -1.5rem;
 }
 
+.content .citation a,
 #refs a {
   color: var(--color-green-600);
   overflow-wrap: anywhere;
 }
 
+.content .citation a:hover,
 #refs a:hover {
   color: var(--color-green-500);
 }
 
+.dark .content .citation a,
 .dark #refs a {
   color: var(--color-green-500);
 }
 
+.dark .content .citation a:hover,
 .dark #refs a:hover {
   color: var(--color-green-400);
 }

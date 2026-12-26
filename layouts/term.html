@@ -1,0 +1,5 @@
+{{ define "main" }}
+  {{- /* Hextra's mobile menu; there is no sidebar on larger screens. */}}
+  {{- partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
+  {{ partial "post-list.html" . }}
+{{ end }}

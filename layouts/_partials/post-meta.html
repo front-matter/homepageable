@@ -1,0 +1,15 @@
+{{- /* Authors (names, or maps with name and link) and date of a post. */ -}}
+{{- $authors := slice -}}
+{{- range .Params.authors -}}
+  {{- if reflect.IsMap . -}}
+    {{- if .link -}}
+      {{- $authors = $authors | append (printf `<a href="%s" class="hover:text-green-600 dark:hover:text-green-500">%s</a>` (.link | htmlEscape) (.name | htmlEscape)) -}}
+    {{- else -}}
+      {{- $authors = $authors | append (.name | htmlEscape) -}}
+    {{- end -}}
+  {{- else -}}
+    {{- $authors = $authors | append (. | htmlEscape) -}}
+  {{- end -}}
+{{- end -}}
+{{- with $authors }}{{ delimit . ", " | safeHTML }} · {{ end -}}
+<time datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "utils/format-date.html" .Date }}</time> · {{ .ReadingTime }} min read

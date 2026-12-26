@@ -2,7 +2,22 @@ baseURL: https://front-matter.de/
 languageCode: en-us
 title: Front Matter
 enableRobotsTXT: true
-disableKinds: [rss, taxonomy, term]
+
+# Feeds for the blog (/posts/index.xml) and its tags only.
+outputs:
+  home: [html]
+  taxonomy: [html]
+
+# Same paths as the blog on Ghost: /posts/<slug>/ and /tag/<slug>/.
+permalinks:
+  term:
+    tags: /tag/:slug/
+
+taxonomies:
+  tag: tags
+
+pagination:
+  pagerSize: 12
 
 module:
   imports:
@@ -22,6 +37,8 @@ markup:
   goldmark:
     renderer:
       unsafe: true
+  highlight:
+    noClasses: false
 
 menu:
   main:
@@ -39,7 +56,7 @@ menu:
       pageRef: /open-source
       weight: 3
     - name: Blog
-      url: https://blog.front-matter.de
+      pageRef: /posts
       weight: 4
     - name: Search
       weight: 5

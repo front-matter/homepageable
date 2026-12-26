@@ -1,0 +1,25 @@
+{{ define "main" }}
+  {{- /* Hextra's mobile menu; there is no sidebar on larger screens. */}}
+  {{- partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
+  {{- $paginator := .Paginate .RegularPages }}
+  <main id="content" class="grow overflow-hidden bg-gray-50 dark:bg-neutral-900 py-12">
+    <div class="mx-auto max-w-xl px-4 sm:px-6 lg:max-w-7xl lg:px-8">
+      <h1 class="text-center text-3xl font-extrabold tracking-tight text-gray-900 dark:text-gray-100 sm:text-4xl">{{ .Title }}</h1>
+      <p class="mx-auto mt-4 max-w-3xl text-center text-xl text-gray-500 dark:text-gray-400">{{ .Description }}</p>
+      <p class="mt-4 text-center text-base">
+        <a href="{{ (site.GetPage "/tags").RelPermalink }}" class="text-green-600 dark:text-green-500 hover:text-green-500 dark:hover:text-green-400">Tags</a>
+        {{- with .OutputFormats.Get "rss" }}
+          <a href="{{ .RelPermalink }}" class="ml-4 text-green-600 dark:text-green-500 hover:text-green-500 dark:hover:text-green-400">RSS</a>
+        {{- end }}
+      </p>
+      <div class="mt-12 mb-12 grid gap-8 lg:grid-cols-3">
+        {{- range $paginator.Pages }}
+          {{ partial "post-card.html" . }}
+        {{- else }}
+          <p class="text-center text-lg text-gray-500 dark:text-gray-400 lg:col-span-3">No posts yet.</p>
+        {{- end }}
+      </div>
+      {{ partial "components/blog-pager.html" $paginator }}
+    </div>
+  </main>
+{{ end }}

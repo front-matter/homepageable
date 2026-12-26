@@ -1,0 +1,18 @@
+{{- /* All posts with a tag, by year. */ -}}
+<main id="content" class="mx-auto w-full max-w-3xl px-4 py-12 sm:px-6">
+  <h1 class="text-3xl font-extrabold text-green-600 dark:text-green-500">{{ .Title }}</h1>
+  {{- with .Description }}<p class="mt-4 text-lg text-gray-500 dark:text-gray-400">{{ . }}</p>{{ end }}
+  {{- range .RegularPages.GroupByDate "2006" }}
+    <h2 class="mt-10 text-2xl font-extrabold tracking-tight text-gray-900 dark:text-gray-100">{{ .Key }}</h2>
+    <ul class="mt-4 list-none space-y-5">
+      {{- range .Pages }}
+        <li>
+          <a href="{{ .RelPermalink }}" class="text-lg font-bold text-gray-900 dark:text-gray-100 hover:text-green-600 dark:hover:text-green-500">{{ .Title }}</a>
+          <div class="text-sm text-gray-500 dark:text-gray-400">{{ partial "post-meta.html" . }}</div>
+        </li>
+      {{- end }}
+    </ul>
+  {{- else }}
+    <p class="mt-10 text-lg text-gray-500 dark:text-gray-400">No posts yet.</p>
+  {{- end }}
+</main>

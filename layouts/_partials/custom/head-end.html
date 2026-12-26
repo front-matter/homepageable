@@ -1,6 +1,11 @@
 {{- /* Self-hosted Roboto, see assets/css/site.css. Every page uses the Latin subset. */}}
 <link rel="preload" href="{{ "fonts/roboto/roboto-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin />
 {{- partial "css.html" . }}
+{{- with site.GetPage "/posts" }}
+  {{- with .OutputFormats.Get "rss" }}
+    <link rel="alternate" type="{{ .MediaType.Type }}" href="{{ .Permalink }}" title="Front Matter Blog" />
+  {{- end }}
+{{- end }}
 {{- if hugo.IsProduction }}
   <script async src="https://analytics.front-matter.de/hk.js" data-enable-web-vitals="true"></script>
 {{- end }}
