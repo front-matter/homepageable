@@ -39,8 +39,8 @@ JSON_LD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S
 REFERENCES = re.compile(r'<h2 id="references">.*?</ol>(\s*<p>\s*</p>)?', re.S)
 # Attributes that Markdown can't represent, e.g. of links and images.
 ATTRIBUTES = re.compile(r'\s(rel|class|loading|srcset|sizes|width|height)="[^"]*"')
-# A Markdown link to a DOI; the DOI is the first group.
-DOI_LINK = re.compile(r"\[[^\]]*\]\(https://doi\.org/([^)\s]+)\)")
+# A Markdown link to a DOI: the text is the first group, the DOI the second.
+DOI_LINK = re.compile(r"\[([^\]]*)\]\(https://doi\.org/([^)\s]+)\)")
 # Stands for a line break in a table cell: Pandoc writes tables with <br> as HTML.
 CELL_BREAK = "\ue000"
 # Ghost callout cards, which become GitHub-style alerts, drawn as Hextra callouts
@@ -125,19 +125,23 @@ def set_keys(references: list[dict[str, Any]]) -> None:
 
 
 def cite(markdown: str, references: list[dict[str, Any]]) -> tuple[str, list[str]]:
-    """Add a citation after each link to a reference's DOI.
+    """Replace each link to a reference's DOI with its text and a citation.
 
-    Also returns the keys of the references that the text doesn't link to.
+    As in Pandoc, [text](https://doi.org/...) becomes text [@key]: the citation
+    links to the reference, which has the DOI. Punctuation at the end of the
+    text goes after the citation. Also returns the keys of the references that
+    the text doesn't link to.
     """
     keys = {item["DOI"].lower(): item["id"] for item in references}
     cited = set()
 
     def add(match: re.Match[str]) -> str:
-        key = keys.get(match[1].lower())
+        key = keys.get(match[2].lower())
         if not key:
             return match[0]
         cited.add(key)
-        return f"{match[0]} [@{key}]"
+        text, punctuation = re.fullmatch(r"(.*?)([.,;:!?]*)", match[1], re.S).groups()
+        return f"{text} [@{key}]{punctuation}" if text else f"[@{key}]{punctuation}"
 
     markdown = DOI_LINK.sub(add, markdown)
     return markdown, [key for key in keys.values() if key not in cited]
@@ -333,7 +337,7 @@ def import_post(pdf: Path, binary: str, force: bool) -> Path:
     markdown = to_markdown(html, post)
     # The text can link to DOIs that the metadata doesn't list as references.
     known = {item["DOI"].lower() for item in references}
-    for doi in dict.fromkeys(d.lower() for d in DOI_LINK.findall(markdown)):
+    for doi in dict.fromkeys(m[2].lower() for m in DOI_LINK.finditer(markdown)):
         if doi in known:
             continue
         try:

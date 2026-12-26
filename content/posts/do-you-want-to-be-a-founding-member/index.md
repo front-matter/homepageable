@@ -15,7 +15,7 @@ image: Solvay_conference_1927.jpg
 bibliography: bibliography/do-you-want-to-be-a-founding-member.json
 ---
 
-In November 2025 I [reported my intentions](https://doi.org/10.53731/rftfk-qv692) [@fenner2025] of turning [Rogue Scholar](https://rogue-scholar.org) into a German non-profit organization, and the steps needed for that. The first step (needed by German law) is at least seven founding members and I am asking for your support.
+In November 2025 I reported my intentions [@fenner2025] of turning [Rogue Scholar](https://rogue-scholar.org) into a German non-profit organization, and the steps needed for that. The first step (needed by German law) is at least seven founding members and I am asking for your support.
 
 In the November 2025 post I listed the following main steps to formally register a German non-profit:
 
@@ -33,8 +33,8 @@ Every natural person or organization can become a member. The membership fees wi
 
 The Rogue Scholar science blog archive has reached two important milestones this week, so the timing is right to do the next step and launch a non-profit organization:
 
-- with the [integration of blog post parsing](https://doi.org/10.53731/kv08z-vhj21) [@fenner2026], all of the core Rogue Scholar infrastructure now runs on the open source InvenioRDM repository platform,
-- the [200th science blog joined Rogue Scholar](https://doi.org/10.59350/grf7r-jft23) [@ross2025] with **54,694** blog posts archived as of today.
+- with the integration of blog post parsing [@fenner2026], all of the core Rogue Scholar infrastructure now runs on the open source InvenioRDM repository platform,
+- the 200th science blog joined Rogue Scholar [@ross2025] with **54,694** blog posts archived as of today.
 
 The feature image of this post is the famous photograph of the 29 attendees of the fifth Solvay Conference of Physics in October 2027. The conference *contributed extraordinarily to the clarification of the physical foundations of the quantum theory* (Heisenberg). Diversity was still a huge problem, and Marie Curie was the only woman attending.
 

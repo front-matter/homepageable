@@ -15,7 +15,7 @@ image: Bildschirmfoto-2026-11-26-um-15.46.02.png
 bibliography: bibliography/working-on-inveniordm-starter-packs.json
 ---
 
-[InvenioRDM](https://inveniordm.docs.cern.ch/) is an open source repository management platform developed by more than 25 organizations coordinated by [CERN](https://home.cern/) and originally developed for [Zenodo](https://zenodo.org). InvenioRDM Starter, [first announced](https://doi.org/10.53731/jxecm-0me48) [@fenner2024] in June 2024, provides a simple option to get started with InvenioRDM: a prebuilt Docker image and a Docker compose file with reasonable defaults. First released with InvenioRDM v12, it has again been updated to work with [InvenioRDM v14](https://doi.org/10.63517/kshzw-ay335) [@viger2026].
+[InvenioRDM](https://inveniordm.docs.cern.ch/) is an open source repository management platform developed by more than 25 organizations coordinated by [CERN](https://home.cern/) and originally developed for [Zenodo](https://zenodo.org). InvenioRDM Starter, first announced [@fenner2024] in June 2024, provides a simple option to get started with InvenioRDM: a prebuilt Docker image and a Docker compose file with reasonable defaults. First released with InvenioRDM v12, it has again been updated to work with InvenioRDM v14 [@viger2026].
 
 InvenioRDM Starter Packs are the next major step for InvenioRDM Starter: they provide the data and configuration to fill a fresh InvenioRDM instance with data, making it easy to explore and test the repository platform with real data instead of dummy data generated for testing, or manually entering lots of data to get started.
 

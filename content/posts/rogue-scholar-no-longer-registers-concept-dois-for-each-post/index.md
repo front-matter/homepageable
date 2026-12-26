@@ -32,7 +32,7 @@ Already registered blog posts keep their two DOIs for the specific version and a
 
 And this change is unrelated to two other aspects of DOI versioning:
 
-- DOIs have no concept of versions in the DOI suffix such as 10.5555/12345678.v1, this is an arbitrary decision by the publisher. The version information is found in the DOI metadata (and supported for Crossref DOIs since [schema 5.4](https://doi.org/10.53731/nxp08-a9947) [@fenner2025] released March 2025).
+- DOIs have no concept of versions in the DOI suffix such as 10.5555/12345678.v1, this is an arbitrary decision by the publisher. The version information is found in the DOI metadata (and supported for Crossref DOIs since schema 5.4 [@fenner2025] released March 2025).
 - Blog posts and other scholarly content should always link to other versions via relations metadata, e.g. *IsNewVersionOf, or IsPreprintOf.*
 
 Please use [Slack](https://join.slack.com/t/rogue-scholar/shared_invite/zt-2ylpq1yoy-o~TkxDarfz5LSMhGSCYtiA), [email](mailto:info@rogue-scholar.org), [Mastodon](https://wisskomm.social/@rogue_scholar), or [Bluesky](https://bsky.app/profile/rogue-scholar.bsky.social) if you have any questions or comments, in particular with regards to DOI versioning.

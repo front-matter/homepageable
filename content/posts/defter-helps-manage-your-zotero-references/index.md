@@ -18,15 +18,15 @@ bibliography: bibliography/defter-helps-manage-your-zotero-references.json
 
 Today I am announcing [defter](https://crates.io/crates/defter), a new Zotero sync and file storage server that complements [Zotero Storage](https://www.zotero.org/storage) with a hosted Zotero library using SQLite and S3-compatible object storage.
 
-[Zotero](https://www.zotero.org/) is an open source reference manager that helps to *collect, organize, annotate, cite, and share research.* I have written about Zotero [many times](https://rogue-scholar.org/communities/front_matter/records?q=zotero&l=list&p=1&s=10&sort=newest) on this blog, including an [interview with Trevor Owens](https://doi.org/10.53731/ftm7mbj-jpteh8h) [@fenner2009a] in 2009, and a [webinar on writing Zotero translators](https://doi.org/10.53731/r294649-6f79289-8cw02) [@fenner2014] with Sebastian Karcher in 2014.
+[Zotero](https://www.zotero.org/) is an open source reference manager that helps to *collect, organize, annotate, cite, and share research.* I have written about Zotero [many times](https://rogue-scholar.org/communities/front_matter/records?q=zotero&l=list&p=1&s=10&sort=newest) on this blog, including an interview with Trevor Owens [@fenner2009a] in 2009, and a webinar on writing Zotero translators [@fenner2014] with Sebastian Karcher in 2014.
 
 In the early days of this blog I wrote frequently about reference managers, as it was a space with lots of innovation addressing the needs of researchers. In more recent years it seems that this has changed, with innovation slowing down and shifting towards [enshittification](https://en.wikipedia.org/wiki/Enshittification) for commercial products. Zotero was always there and kept moving forward, with recent versions for example adding integrations with [Unpaywall](https://unpaywall.org/) (free scholarly articles) and [Retractionwatch](https://retractionwatch.com/) (tracking retractions).
 
-Comparing Zotero to other references helps to better understand what it does well and it what areas in can learn from other reference managers. [I did this](https://doi.org/10.53731/r294649-6f79289-8cw42) [@fenner2009b] as early as 2009:
+Comparing Zotero to other references helps to better understand what it does well and it what areas in can learn from other reference managers. I did this [@fenner2009b] as early as 2009:
 
 ![](Reference-Manager-Overview.png)
 
-[Zotero Storage](https://www.zotero.org/storage) is the optional add-on service to Zotero that provides online storage space for Zotero files. It is a solid service that has been around for close to 20 years, but it needs rethinking in times when we are increasingly worrying about *Keeping information connected in a hostile information environment* ([Cameron Neylon](https://doi.org/10.5281/ZENODO.23721279) [@neylon2026] keynote at PIDFest 2026)*.* Because Zotero Storage is an optional add-on, Zotero will keep functioning when Zotero Storage would shut down or be blocked, in contrast to for example [CiteULike](https://en.wikipedia.org/wiki/CiteULike), which ceased operations in 2019. But there is no technical reason to have only a single service for online Zotero storage, and in fact there have been numerous attempts to provide alternatives over the years.
+[Zotero Storage](https://www.zotero.org/storage) is the optional add-on service to Zotero that provides online storage space for Zotero files. It is a solid service that has been around for close to 20 years, but it needs rethinking in times when we are increasingly worrying about *Keeping information connected in a hostile information environment* (Cameron Neylon [@neylon2026] keynote at PIDFest 2026)*.* Because Zotero Storage is an optional add-on, Zotero will keep functioning when Zotero Storage would shut down or be blocked, in contrast to for example [CiteULike](https://en.wikipedia.org/wiki/CiteULike), which ceased operations in 2019. But there is no technical reason to have only a single service for online Zotero storage, and in fact there have been numerous attempts to provide alternatives over the years.
 
 Defter is not the first attempt to provide a Zotero sync server and file storage option, but it provides some unique features:
 
@@ -40,7 +40,7 @@ Digital Sovereignty needs simple technical solution to be as widely available as
 
 ## defter improves metadata of publications using DOIs
 
-Defter uses [commonmeta](https://doi.org/10.53731/k0rjt-qgs07) [@fenner2026] (built into the single binary) and SQLite to fetch and store DOI metadata for publications, and uses that to improve Zotero records. This supplements the DOI lookup integration built into Zotero, mainly by reducing the number of needed API calls, and by converting DOI metadata into the native Zotero format (CSL JSON).
+Defter uses commonmeta [@fenner2026] (built into the single binary) and SQLite to fetch and store DOI metadata for publications, and uses that to improve Zotero records. This supplements the DOI lookup integration built into Zotero, mainly by reducing the number of needed API calls, and by converting DOI metadata into the native Zotero format (CSL JSON).
 
 ## defter syncs the publications in your ORCID record with Zotero My Publications
 

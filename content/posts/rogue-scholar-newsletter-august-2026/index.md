@@ -53,17 +53,17 @@ Tracking disruptions to U.S. federal science funding, grant by grant.\
 
 ### Technical Updates
 
-On August 5, Rogue Scholar [launched improved author profiles](https://doi.org/10.53731/ahkac-qfx88) [@fenner2026a]. Author profiles are now generated fully automated from the pubic ORCID profiles and therefore automatically available for all authors with an ORCID, and affiliation profile pages using ROR metadata are now also available.
+On August 5, Rogue Scholar launched improved author profiles [@fenner2026a]. Author profiles are now generated fully automated from the pubic ORCID profiles and therefore automatically available for all authors with an ORCID, and affiliation profile pages using ROR metadata are now also available.
 
-On August 7, Rogue Scholar was upgraded to the next major version (v14.0) of the InvenioRDM repository platform that was [released on the same day](https://doi.org/10.63517/kshzw-ay335) [@viger2026].
+On August 7, Rogue Scholar was upgraded to the next major version (v14.0) of the InvenioRDM repository platform that was released on the same day [@viger2026].
 
-On August 20, Rogue Scholar [launched an improved citation tracking](https://doi.org/10.53731/1jbsg-kqm79) [@fenner2026b]. Instead of the Crossref Cited-By service, Rogue Scholar now tracks all citations of its blog posts with the help of all currently about 300 million Crossref and DataCite DOIs stored in a local SQLite database.
+On August 20, Rogue Scholar launched an improved citation tracking [@fenner2026b]. Instead of the Crossref Cited-By service, Rogue Scholar now tracks all citations of its blog posts with the help of all currently about 300 million Crossref and DataCite DOIs stored in a local SQLite database.
 
 On August 25, Rogue Scholar launched the [invenio-feeds](https://pypi.org/project/invenio-feeds/) Python module, enabling blog feed parsing within InvenioRDM instead of as an external service. As part of this work all blog posts are now also stored as attachments in the archival PDF/A format.
 
 ## Community Updates
 
-On August 27, I [outlined the next steps](https://doi.org/10.53731/9r3yj-zwy78) [@fenner2026d] needed to launch Rogue Scholar as a German non-profit membership organization, with the tentative date of December 9 for the inaugural General Assembly in Berlin.
+On August 27, I outlined the next steps [@fenner2026d] needed to launch Rogue Scholar as a German non-profit membership organization, with the tentative date of December 9 for the inaugural General Assembly in Berlin.
 
 Please reach out via [Slack](https://join.slack.com/t/rogue-scholar/shared_invite/zt-2ylpq1yoy-o~TkxDarfz5LSMhGSCYtiA), [email](mailto:info@rogue-scholar.org), [Mastodon](https://wisskomm.social/@rogue_scholar), or [Bluesky](https://bsky.app/profile/rogue-scholar.bsky.social) if you have any questions or comments
 

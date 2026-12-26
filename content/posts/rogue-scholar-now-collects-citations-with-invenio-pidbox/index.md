@@ -18,7 +18,7 @@ bibliography: bibliography/rogue-scholar-now-collects-citations-with-invenio-pid
 nocite: '@fenner2026'
 ---
 
-Starting this week the [Rogue Scholar](https://rogue-scholar.org) science blog archive collects citations of its blog posts using [invenio-pidbox](https://pypi.org/project/invenio-pidbox/), the Python module for the InvenioRDM repository platform that I launched earlier this month, and replacing the integration that used the Crossref cited-by service [launched in August 2025](https://doi.org/10.53731/zyg15-qv911) [@fenner2025].
+Starting this week the [Rogue Scholar](https://rogue-scholar.org) science blog archive collects citations of its blog posts using [invenio-pidbox](https://pypi.org/project/invenio-pidbox/), the Python module for the InvenioRDM repository platform that I launched earlier this month, and replacing the integration that used the Crossref cited-by service launched in August 2025 [@fenner2025].
 
 The reasons for this change are threefold:
 
@@ -28,7 +28,7 @@ The reasons for this change are threefold:
 
 invenio-pidbox uses a sqlite database to store scholarly metadata and uses the [commonmeta-py](https://pypi.org/project/commonmeta-py/) Python library and its [Rust bindings](https://pypi.org/project/commonmeta-rs/) to query sqlite and integrate with the InvenioRDM repository platform that Rogue Scholar uses. The initial invenio-pidbox versions used the ROR and ORCID regular data dumps (135,710 organizations and 25,048,058 people, respectively) to generate author and organization profiles. With this release I started to also store Crossref and DataCite metadata in sqlite. Initially only the metadata for the blog posts in Rogue Scholar, so only tracking citations by other blog posts archived in Rogue Scholar, but the architecture allows me to scale to all 180 million Crossref DOIs and 120 million DataCite DOIs in their annual data dumps, and the about 2.4 billion references they contain, all in all about 2 TB of data. This sounds like a lot of data, but sqlite can easily handle this, and this is much easier and cheaper than importing all the metadata into Postgres and Opensearch, the database and search index used by InvenioRDM.
 
-invenio-pidbox comes with a [celery](https://docs.celeryq.dev/en/stable/) background worker task to extracts all Rogue Scholar citations out of sqlite and stores them as InvenioRDM metadata so that they can be shown and queried in Rogue Scholar. Blog post citations can be much faster than citations by journal articles, e.g. five days after the publication of the [InvenioRDM v14 announcement](https://doi.org/10.63517/kshzw-ay335) [@viger2026]:
+invenio-pidbox comes with a [celery](https://docs.celeryq.dev/en/stable/) background worker task to extracts all Rogue Scholar citations out of sqlite and stores them as InvenioRDM metadata so that they can be shown and queried in Rogue Scholar. Blog post citations can be much faster than citations by journal articles, e.g. five days after the publication of the InvenioRDM v14 announcement [@viger2026]:
 
 ![](Bildschirmfoto-2026-08-20-um-11.00.02.png)
 
