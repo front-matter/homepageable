@@ -1,0 +1,56 @@
+{{- /* Returns a post as APA (7th edition) reference, as HTML, formatted like the
+  blog posts in the reference lists of goldmark-citeproc:
+  Fenner, M. (2026, October 26). Title. <i>Front Matter</i>. https://doi.org/...
+
+  Authors are maps with name (or family and given) or plain names. The family
+  name is the last word of a name, and a name without spaces is an organization. */ -}}
+{{- $names := slice }}
+{{- range .Params.authors }}
+  {{- $family := "" }}{{ $given := "" }}{{ $literal := "" }}
+  {{- if reflect.IsMap . }}
+    {{- if .family }}{{ $family = .family }}{{ $given = .given | default "" }}{{ else }}{{ $literal = .name }}{{ end }}
+  {{- else }}
+    {{- $literal = . }}
+  {{- end }}
+  {{- if and $literal (in $literal " ") }}
+    {{- $words := split $literal " " }}
+    {{- $family = index $words (sub (len $words) 1) }}
+    {{- $given = delimit (first (sub (len $words) 1) $words) " " }}
+    {{- $literal = "" }}
+  {{- end }}
+  {{- if $family }}
+    {{- $initials := slice }}
+    {{- range split $given " " }}
+      {{- with . }}
+        {{- $parts := slice }}
+        {{- range split . "-" }}{{ with . }}{{ $parts = $parts | append (printf "%s." (substr . 0 1)) }}{{ end }}{{ end }}
+        {{- $initials = $initials | append (delimit $parts "-") }}
+      {{- end }}
+    {{- end }}
+    {{- $names = $names | append (cond (gt (len $initials) 0) (printf "%s, %s" $family (delimit $initials " ")) $family) }}
+  {{- else if $literal }}
+    {{- $names = $names | append $literal }}
+  {{- end }}
+{{- end }}
+{{- /* APA: up to 20 authors, "&" before the last; more: the first 19, …, the last. */}}
+{{- $authors := "" }}
+{{- $n := len $names }}
+{{- if eq $n 1 }}
+  {{- $authors = index $names 0 }}
+{{- else if and (gt $n 1) (le $n 20) }}
+  {{- $authors = printf "%s, & %s" (delimit (first (sub $n 1) $names) ", ") (index $names (sub $n 1)) }}
+{{- else if gt $n 20 }}
+  {{- $authors = printf "%s, . . . %s" (delimit (first 19 $names) ", ") (index $names (sub $n 1)) }}
+{{- end }}
+{{- $title := .Title | plainify | htmlUnescape | strings.TrimSpace }}
+{{- if not (findRE `[.?!]$` $title) }}{{ $title = printf "%s." $title }}{{ end }}
+{{- $url := cond (isset .Params "doi") (printf "https://doi.org/%s" (.Params.doi | lower)) .Permalink }}
+{{- $ref := printf "(%s). %s <i>%s</i>. <a href=\"%s\">%s</a>" (.Date.Format "2006, January 2") ($title | htmlEscape) (site.Title | htmlEscape) $url $url }}
+{{- with $authors }}
+  {{- $authors = cond (findRE `\.$` .) . (printf "%s." .) }}
+  {{- $ref = printf "%s %s" ($authors | htmlEscape) $ref }}
+{{- else }}
+  {{- /* APA: without author, the title comes first. */}}
+  {{- $ref = printf "%s (%s). <i>%s</i>. <a href=\"%s\">%s</a>" ($title | htmlEscape) (.Date.Format "2006, January 2") (site.Title | htmlEscape) $url $url }}
+{{- end }}
+{{- return ($ref | safeHTML) }}
