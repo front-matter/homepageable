@@ -1,15 +1,30 @@
 {{ define "main" }}
   {{- /* Hextra's mobile menu; there is no sidebar on larger screens. */}}
   {{- partial "sidebar.html" (dict "context" . "disableSidebar" true "displayPlaceholder" false) }}
-  <main id="content" class="mx-auto w-full max-w-3xl px-4 py-12 sm:px-6">
-    <h1 class="text-3xl font-extrabold text-green-600 dark:text-green-500">{{ .Title }}</h1>
-    <ul class="mt-8 grid list-none gap-4 sm:grid-cols-2">
-      {{- range .Data.Terms.Alphabetical }}
-        <li>
-          <a href="{{ .Page.RelPermalink }}" class="text-lg font-bold text-gray-900 dark:text-gray-100 hover:text-green-600 dark:hover:text-green-500">{{ .Page.LinkTitle }}</a>
-          <span class="text-sm text-gray-500 dark:text-gray-400">{{ .Count }}</span>
-        </li>
-      {{- end }}
-    </ul>
+  {{- $link := "text-green-600 dark:text-green-500 hover:text-green-500 dark:hover:text-green-400" }}
+  {{- $terms := .Data.Terms.ByCount }}
+  {{- /* The tags as cards with their number of posts, most posts first, like the
+         blog page (_partials/post-grid.html). */}}
+  <main id="content" class="grow overflow-hidden bg-gray-50 dark:bg-neutral-900 py-12">
+    <div class="mx-auto max-w-xl px-4 sm:px-6 lg:max-w-7xl lg:px-8">
+      <h1 class="text-center text-3xl font-extrabold tracking-tight text-gray-900 dark:text-gray-100 sm:text-4xl">{{ .Title }}</h1>
+      <p class="mx-auto mt-4 max-w-3xl text-center text-xl text-gray-500 dark:text-gray-400">
+        {{- len $terms | lang.FormatNumber 0 }} {{ cond (eq (len $terms) 1) "tag" "tags" -}}
+      </p>
+      <p class="mt-4 flex flex-wrap justify-center gap-x-4 text-base">
+        {{- with site.GetPage "/posts" }}<a href="{{ .RelPermalink }}" class="{{ $link }}">All posts</a>{{ end }}
+      </p>
+      <ul class="mt-12 mb-12 grid list-none gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        {{- range $terms }}
+          <li>
+            <a href="{{ .Page.RelPermalink }}" class="group flex h-full flex-col rounded-lg bg-white p-6 shadow-md hover:shadow-lg dark:bg-neutral-800">
+              <span class="text-5xl font-extrabold tracking-tight text-green-600 dark:text-green-500">{{ .Count | lang.FormatNumber 0 }}</span>
+              <span class="mt-1 text-sm uppercase tracking-wide text-gray-500 dark:text-gray-400">{{ cond (eq .Count 1) "post" "posts" }}</span>
+              <span class="mt-4 text-xl font-bold text-gray-900 group-hover:text-green-600 dark:text-gray-100 dark:group-hover:text-green-500">{{ .Page.LinkTitle }}</span>
+            </a>
+          </li>
+        {{- end }}
+      </ul>
+    </div>
   </main>
 {{ end }}
