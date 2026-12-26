@@ -1,0 +1,212 @@
+[
+  {
+    "id": "fenner2026c",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/eeget-tb780",
+    "publisher": "Front Matter",
+    "title": "Documents for the December 16 Rogue Scholar General Assembly",
+    "URL": "https://blog.front-matter.de/posts/documents-for-the-december-16-rogue-scholar-general-assembly/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          12,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2023",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/z9v2s-bh329",
+    "publisher": "Crossref",
+    "title": "The Rogue Scholar is now open for business",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-open-for-business/",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          4,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ofiesh2026",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Ofiesh",
+        "given": "Lucy"
+      },
+      {
+        "family": "Hendricks",
+        "given": "Ginny"
+      },
+      {
+        "family": "McFall",
+        "given": "Ryan"
+      },
+      {
+        "family": "Bartell",
+        "given": "Amanda"
+      },
+      {
+        "family": "Pentz",
+        "given": "Ed"
+      },
+      {
+        "family": "Korzec",
+        "given": "Kornelia"
+      }
+    ],
+    "container-title": "Crossref Blog",
+    "DOI": "10.64000/nvft4-n6x02",
+    "publisher": "Crossref",
+    "title": "Fee update: lowering and removing DOI registration fees in January 2027",
+    "URL": "https://www.crossref.org/blog/fee-update-lowering-and-removing-doi-registration-fees-in-january-2027/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          13
+        ]
+      ]
+    }
+  },
+  {
+    "id": "buys2026",
+    "type": "document",
+    "author": [
+      {
+        "family": "Buys",
+        "given": "Matt"
+      }
+    ],
+    "DOI": "10.5438/gc07-ah64",
+    "language": "en",
+    "publisher": "DataCite",
+    "title": "A New Membership Model for a More Equitable DataCite",
+    "URL": "https://datacite.org/blog/a-new-membership-model-for-a-more-equitable-datacite/",
+    "issued": {
+      "date-parts": [
+        [
+          2026
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2025",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/6kfyy-nq280",
+    "publisher": "Front Matter",
+    "title": "Persistent identifiers, random strings, and checksums",
+    "URL": "https://blog.front-matter.de/posts/persistent-identifiers-random-strings-and-checksums-2/",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          1,
+          16
+        ]
+      ]
+    }
+  },
+  {
+    "id": "eden2026",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Eden",
+        "given": "Terence"
+      }
+    ],
+    "container-title": "Terence Eden's Blog",
+    "DOI": "10.59350/5ck9b-kjv69",
+    "publisher": "Front Matter",
+    "title": "How to get a DOI for your blog posts",
+    "URL": "https://shkspr.mobi/blog/2026/09/how-to-get-a-doi-for-your-blog-posts/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          16
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2026a",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/wtf9v-y0n52",
+    "publisher": "Front Matter",
+    "title": "Rogue Scholar is launching an Editorial Board",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-is-launching-an-editorial-board/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          9,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2026b",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/zvzh7-e8v51",
+    "publisher": "Front Matter",
+    "title": "What content categories are used in science blogs?",
+    "URL": "https://blog.front-matter.de/posts/what-content-categories-are-used-in-science-blogs/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          19
+        ]
+      ]
+    }
+  }
+]
