@@ -1,0 +1,690 @@
+[
+  {
+    "id": "fenner2007",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/r294649-6f79289-8cw1q",
+    "publisher": "Front Matter",
+    "title": "Open access may become mandatory for NIH-funded research",
+    "URL": "https://blog.front-matter.de/posts/open-access-may-become-mandatory-for-nih-funded-research/",
+    "issued": {
+      "date-parts": [
+        [
+          2007,
+          8,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2021a",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/r87krmh-97aq74v-ag5x0",
+    "publisher": "Front Matter",
+    "title": "Front Matter officially launches today",
+    "URL": "https://blog.front-matter.de/posts/front-matter-officially-launches-today/",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          8,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2009b",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/r294649-6f79289-8cw3h",
+    "publisher": "Front Matter",
+    "title": "Increased cancer risk following computed tomography scans",
+    "URL": "https://blog.front-matter.de/posts/increased-cancer-risk-following-computed-tomography-scans/",
+    "issued": {
+      "date-parts": [
+        [
+          2009,
+          12,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2010a",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/r294649-6f79289-8cw4r",
+    "publisher": "Front Matter",
+    "title": "Cancer and the media",
+    "URL": "https://blog.front-matter.de/posts/cancer-and-the-media/",
+    "issued": {
+      "date-parts": [
+        [
+          2010,
+          3,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2008a",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/r294649-6f79289-8cwb6",
+    "publisher": "Front Matter",
+    "title": "Science blogging is the new email",
+    "URL": "https://blog.front-matter.de/posts/science-blogging-is-the-new-email/",
+    "issued": {
+      "date-parts": [
+        [
+          2008,
+          8,
+          31
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2008b",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/8gj67xy-yz5r80q",
+    "publisher": "Front Matter",
+    "title": "Why do we blog and other important questions, answered by 34 science bloggers",
+    "URL": "https://blog.front-matter.de/posts/why-do-we-blog-and-other-important-questions-answered-by-34-science-bloggers/",
+    "issued": {
+      "date-parts": [
+        [
+          2008,
+          11,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "campbell2013",
+    "type": "article-journal",
+    "author": [
+      {
+        "family": "Campbell",
+        "given": "Philip"
+      }
+    ],
+    "container-title": "Nature",
+    "DOI": "10.1038/493013b",
+    "issue": "7430",
+    "language": "en",
+    "page": "13-13",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Maxine Clarke (1954-2012)",
+    "URL": "https://www.nature.com/articles/493013b",
+    "volume": "493",
+    "issued": {
+      "date-parts": [
+        [
+          2013,
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2010b",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/r294649-6f79289-8cw5n",
+    "publisher": "Front Matter",
+    "title": "Welcome to Gobbledygook",
+    "URL": "https://blog.front-matter.de/posts/welcome-to-gobbledygook/",
+    "issued": {
+      "date-parts": [
+        [
+          2010,
+          9,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2009a",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/r294649-6f79289-8cw36",
+    "publisher": "Front Matter",
+    "title": "PLoS One: Interview with Peter Binfield",
+    "URL": "https://blog.front-matter.de/posts/plos-one-interview-with-peter-binfield/",
+    "issued": {
+      "date-parts": [
+        [
+          2009,
+          8,
+          15
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2011",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/r294649-6f79289-8cw6a",
+    "publisher": "Front Matter",
+    "title": "Announcing ScienceCard",
+    "URL": "https://blog.front-matter.de/posts/announcing-sciencecard/",
+    "issued": {
+      "date-parts": [
+        [
+          2011,
+          9,
+          28
+        ]
+      ]
+    }
+  },
+  {
+    "id": "bilder2014",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Bilder",
+        "given": "Geoffrey"
+      }
+    ],
+    "container-title": "Crossref Blog",
+    "DOI": "10.64000/96snc-ye031",
+    "publisher": "Front Matter",
+    "title": "Many Metrics. Such Data. Wow.",
+    "URL": "https://www.crossref.org/blog/many-metrics-such-data-wow/",
+    "issued": {
+      "date-parts": [
+        [
+          2014,
+          2,
+          24
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2015a",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/r79tt01-97aq74v-ag55w",
+    "publisher": "Front Matter",
+    "title": "Data-Driven Development",
+    "URL": "https://blog.front-matter.de/posts/data-driven-development/",
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          8,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2015b",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/r796hz1-97aq74v-ag4f3",
+    "publisher": "Crossref",
+    "title": "Auto-Update Has Arrived!",
+    "URL": "https://blog.front-matter.de/posts/auto-update-has-arrived/",
+    "issued": {
+      "date-parts": [
+        [
+          2015,
+          10,
+          26
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2016",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/r79yhah-97aq74v-ag5fv",
+    "publisher": "Crossref",
+    "title": "Relaunching DataCite Search",
+    "URL": "https://blog.front-matter.de/posts/relaunching-datacite-search/",
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          7,
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2017",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/r7adsah-97aq74v-ag5mp",
+    "publisher": "Crossref",
+    "title": "Announcing DataCite DOI Fabrica",
+    "URL": "https://blog.front-matter.de/posts/announcing-datacite-doi-fabrica/",
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          10,
+          18
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2018",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/r7ae7bh-97aq74v-ag5qn",
+    "publisher": "Crossref",
+    "title": "COUNTER Code of Practice for Research Data Usage Metrics release 1",
+    "URL": "https://blog.front-matter.de/posts/counter-code-of-practice-for-research-data-usage-metrics-release-1/",
+    "issued": {
+      "date-parts": [
+        [
+          2018,
+          9,
+          18
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2019",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/ewrv712-2k7rx6d",
+    "publisher": "Crossref",
+    "title": "Introducing the PID Graph",
+    "URL": "https://blog.front-matter.de/posts/introducing-the-pid-graph/",
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          3,
+          28
+        ]
+      ]
+    }
+  },
+  {
+    "id": "nielsen2019",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Nielsen",
+        "given": "Lars Holm"
+      }
+    ],
+    "container-title": "Invenio Blog",
+    "DOI": "10.63517/jxhdr-c2050",
+    "publisher": "Front Matter",
+    "title": "InvenioRDM: a turn-key open source research data management platform",
+    "URL": "https://inveniosoftware.org/blog/2019-04-29-rdm/",
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          4,
+          29
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2021b",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/r8c26t1-97aq74v-ag66m",
+    "publisher": "Front Matter",
+    "title": "First InvenioRDM Long-Term Support (LTS) version released today – and Front Matter is joining as a participating partner",
+    "URL": "https://blog.front-matter.de/posts/inveniordm-lts-announced/",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          8,
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2021c",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/rb7xw01-97aq74v-ag7qh",
+    "publisher": "Front Matter",
+    "title": "The Front Matter blog now uses DOIs",
+    "URL": "https://blog.front-matter.de/posts/the-front-matter-blog-now-uses-dois/",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          10,
+          14
+        ]
+      ]
+    }
+  },
+  {
+    "id": "chodacki2021",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Chodacki",
+        "given": "John"
+      },
+      {
+        "family": "Hendricks",
+        "given": "Ginny"
+      },
+      {
+        "family": "Ferguson",
+        "given": "Christine"
+      },
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Upstream",
+    "DOI": "10.54900/rckn8ey-1fm76va-qsrnf",
+    "publisher": "Front Matter",
+    "title": "Welcome to Upstream: the new space for scholarly community discussion on all things open",
+    "URL": "https://upstream.force11.org/welcome-to-upstream/",
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          11,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2022",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/bkkzj8g-gd14mb6",
+    "publisher": "Front Matter",
+    "title": "I spent the last five months in the hospital",
+    "URL": "https://blog.front-matter.de/posts/i-spent-the-last-five-months-in-the-hospital/",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          7,
+          28
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2023a",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/z9v2s-bh329",
+    "publisher": "Crossref",
+    "title": "The Rogue Scholar is now open for business",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-open-for-business/",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          4,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2023b",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/hhtx0-wb293",
+    "publisher": "Crossref",
+    "title": "Starting November, all Rogue Scholar blog posts will be archived by the Internet Archive",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-blog-posts-archived-by-internet-archive/",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          10,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2024b",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/sdazp-kzn55",
+    "publisher": "Front Matter",
+    "title": "Rogue Scholar migrates to InvenioRDM",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-migrates-to-inveniordm-2/",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          9,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2024a",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/9yf86-p8541",
+    "publisher": "Front Matter",
+    "title": "Introducing the Rogue Scholar Advisory Board",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-has-an-advisory-board/",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          2,
+          8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2025a",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/m65a8-6sm21",
+    "publisher": "Front Matter",
+    "title": "Rogue Scholar follows the Principles of Open Scholarly Infrastructure (POSI)",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-follows-posi/",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          10,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2025b",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/rftfk-qv692",
+    "publisher": "Front Matter",
+    "title": "Rogue Scholar is becoming a German Non-Profit Organization",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-german-non-profit-organization/",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          11,
+          3
+        ]
+      ]
+    }
+  }
+]

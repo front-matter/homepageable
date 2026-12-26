@@ -1,0 +1,98 @@
+[
+  {
+    "id": "fenner2010",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/r294649-6f79289-8cw7p",
+    "publisher": "Front Matter",
+    "title": "Blogging Beyond the PDF",
+    "URL": "https://blog.front-matter.de/posts/blogging-beyond-the-pdf/",
+    "issued": {
+      "date-parts": [
+        [
+          2010,
+          12,
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2008",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/fy8ppqw-wctn03p",
+    "publisher": "Crossref",
+    "title": "Papers: Interview with Alexander Griekspoor",
+    "URL": "https://blog.front-matter.de/posts/interview-with-alexander-griekspoor/",
+    "issued": {
+      "date-parts": [
+        [
+          2008,
+          10,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2009",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/r294649-6f79289-8cw42",
+    "publisher": "Front Matter",
+    "title": "Reference Manager Overview",
+    "URL": "https://blog.front-matter.de/posts/reference-manager-overview/",
+    "issued": {
+      "date-parts": [
+        [
+          2009,
+          3,
+          15
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2023",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/hhtx0-wb293",
+    "publisher": "Crossref",
+    "title": "Starting November, all Rogue Scholar blog posts will be archived by the Internet Archive",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-blog-posts-archived-by-internet-archive/",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          10,
+          30
+        ]
+      ]
+    }
+  }
+]

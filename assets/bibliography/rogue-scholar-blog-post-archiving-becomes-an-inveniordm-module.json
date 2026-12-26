@@ -1,0 +1,122 @@
+[
+  {
+    "id": "fenner2022",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/br9f5xa-a556w2t",
+    "publisher": "Front Matter",
+    "title": "Building an archive for scholarly blog posts",
+    "URL": "https://blog.front-matter.de/posts/building-an-archive-for-scholarly-blog-posts/",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          12,
+          12
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2024b",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/sdazp-kzn55",
+    "publisher": "Front Matter",
+    "title": "Rogue Scholar migrates to InvenioRDM",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-migrates-to-inveniordm-2/",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          9,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2023",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/hhtx0-wb293",
+    "publisher": "Crossref",
+    "title": "Starting November, all Rogue Scholar blog posts will be archived by the Internet Archive",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-blog-posts-archived-by-internet-archive/",
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          10,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2024a",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/1dfxr-hs665",
+    "publisher": "Crossref",
+    "title": "Every Rogue Scholar blog post now available in Markdown, ePub, and PDF formats",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-blog-posts-markdown-epub-and-pdf-formats/",
+    "issued": {
+      "date-parts": [
+        [
+          2024,
+          1,
+          8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2010",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/r294649-6f79289-8cw7z",
+    "publisher": "Front Matter",
+    "title": "Beyond the PDF – it is time for a workshop",
+    "URL": "https://blog.front-matter.de/posts/beyond-the-pdf-it-is-time-for-a-workshop/",
+    "issued": {
+      "date-parts": [
+        [
+          2010,
+          10,
+          6
+        ]
+      ]
+    }
+  }
+]

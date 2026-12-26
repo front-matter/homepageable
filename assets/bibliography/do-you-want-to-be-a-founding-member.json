@@ -1,0 +1,74 @@
+[
+  {
+    "id": "fenner2025",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/rftfk-qv692",
+    "publisher": "Front Matter",
+    "title": "Rogue Scholar is becoming a German Non-Profit Organization",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-german-non-profit-organization/",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          11,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2026",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/kv08z-vhj21",
+    "publisher": "Front Matter",
+    "title": "Rogue Scholar blog post archiving becomes an InvenioRDM module",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-blog-post-archiving-becomes-an-inveniordm-module/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ross2025",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Ross",
+        "given": "Noam"
+      }
+    ],
+    "container-title": "Grant Witness",
+    "DOI": "10.59350/grf7r-jft23",
+    "publisher": "Front Matter",
+    "title": "Over 700 and $1.7 billion in previously undisclosed grant terminations published by NIH",
+    "URL": "https://grantwitness.org/nih/updates/2025-05-20-700-new-terminations",
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          20
+        ]
+      ]
+    }
+  }
+]

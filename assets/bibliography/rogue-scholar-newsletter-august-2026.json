@@ -1,0 +1,122 @@
+[
+  {
+    "id": "fenner2026a",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/ahkac-qfx88",
+    "publisher": "Front Matter",
+    "title": "Rogue Scholar improves author profiles",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-improves-author-profiles/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "viger2026",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Viger",
+        "given": "Guillaume"
+      }
+    ],
+    "container-title": "Invenio Blog",
+    "DOI": "10.63517/kshzw-ay335",
+    "publisher": "Front Matter",
+    "title": "InvenioRDM v14.0 released",
+    "URL": "https://inveniosoftware.org/blog/2026-08-07-invenio-rdm-14/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          7
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2026b",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/1jbsg-kqm79",
+    "publisher": "Front Matter",
+    "title": "Rogue Scholar now collects citations with invenio-pidbox",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-now-collects-citations-with-invenio-pidbox/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2026c",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/kv08z-vhj21",
+    "publisher": "Front Matter",
+    "title": "Rogue Scholar blog post archiving becomes an InvenioRDM module",
+    "URL": "https://blog.front-matter.de/posts/rogue-scholar-blog-post-archiving-becomes-an-inveniordm-module/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fenner2026d",
+    "type": "post-weblog",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "container-title": "Front Matter",
+    "DOI": "10.53731/9r3yj-zwy78",
+    "publisher": "Front Matter",
+    "title": "Do you want to be a founding member of the Rogue Scholar non-profit?",
+    "URL": "https://blog.front-matter.de/posts/do-you-want-to-be-a-founding-member/",
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          8,
+          27
+        ]
+      ]
+    }
+  }
+]
