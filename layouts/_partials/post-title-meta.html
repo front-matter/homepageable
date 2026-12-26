@@ -3,8 +3,9 @@
   headings in two columns: authors next to their affiliations, if any author
   has one, then the published and modified dates, and the DOI.
 
-  Authors are maps with name, link (an ORCID or other address) and
-  affiliations (maps with name, and ror or url), or plain names. */ -}}
+  Authors are maps with Quarto's keys: name, url (the name links to it),
+  orcid (the bare ORCID, shown as ORCID icon), and affiliations (maps with
+  name, and url or ror), or plain names. */ -}}
 {{- $heading := "mt-4 text-[0.8em] font-normal uppercase opacity-80" }}
 {{- $contents := "mt-0.5 text-[0.9em]" }}
 {{- $link := "text-green-600 dark:text-green-500 hover:text-green-500 dark:hover:text-green-400" }}
@@ -12,25 +13,23 @@
 {{- $authors := slice }}
 {{- $byAffiliation := false }}
 {{- range .Params.authors }}
-  {{- $author := dict "name" . "link" "" "affiliations" slice }}
+  {{- $author := dict "name" . "url" "" "orcid" "" "affiliations" slice }}
   {{- if reflect.IsMap . }}
-    {{- $author = dict "name" .name "link" (.link | default "") "affiliations" (.affiliations | default slice) }}
+    {{- $author = dict "name" .name "url" (.url | default "") "orcid" (.orcid | default "") "affiliations" (.affiliations | default slice) }}
   {{- end }}
   {{- if $author.affiliations }}{{ $byAffiliation = true }}{{ end }}
   {{- $authors = $authors | append $author }}
 {{- end }}
 
 {{- define "_partials/inline/post-author.html" }}
-  {{- $url := .author.link }}
-  {{- $orcid := hasPrefix $url "https://orcid.org/" }}
   <p class="mb-[0.1em]">
-    {{- if and $url (not $orcid) }}
-      <a href="{{ $url }}" class="{{ .link }}">{{ .author.name }}</a>
+    {{- with .author.url }}
+      <a href="{{ . }}" class="{{ $.link }}">{{ $.author.name }}</a>
     {{- else }}
       {{- .author.name }}
     {{- end }}
-    {{- if $orcid }}
-      <a href="{{ $url }}" class="ml-1 inline-block align-[-0.1em] text-[#a6ce39]" aria-label="ORCID profile for {{ .author.name }}">
+    {{- with .author.orcid }}
+      <a href="https://orcid.org/{{ . }}" class="ml-1 inline-block align-[-0.1em] text-[#a6ce39]" aria-label="ORCID profile for {{ $.author.name }}">
         {{- partial "utils/icon.html" (dict "name" "orcid" "attributes" `class="inline h-[0.8em] w-[0.8em]"`) -}}
       </a>
     {{- end }}

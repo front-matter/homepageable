@@ -4,7 +4,7 @@ description: On December 16 at the Einstein Center Digital Future (ECDF) and vir
 date: '2026-12-21T11:05:55Z'
 authors:
 - name: Martin Fenner
-  link: https://orcid.org/0000-0003-1419-2405
+  orcid: 0000-0003-1419-2405
   affiliations:
   - name: Front Matter
 tags:

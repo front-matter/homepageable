@@ -4,7 +4,7 @@ description: Next week Rogue Scholar will have the inaugural General Assembly to
 date: '2026-12-10T22:00:05Z'
 authors:
 - name: Martin Fenner
-  link: https://orcid.org/0000-0003-1419-2405
+  orcid: 0000-0003-1419-2405
   affiliations:
   - name: Front Matter
 tags:

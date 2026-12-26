@@ -5,7 +5,7 @@ date: '2026-10-26T08:00:00Z'
 lastmod: '2026-10-26T07:59:59Z'
 authors:
 - name: Martin Fenner
-  link: https://orcid.org/0000-0003-1419-2405
+  orcid: 0000-0003-1419-2405
   affiliations:
   - name: Front Matter
 tags:

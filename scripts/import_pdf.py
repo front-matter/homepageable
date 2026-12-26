@@ -33,6 +33,7 @@ from pypdf import PdfReader
 
 ROOT = Path(__file__).resolve().parent.parent
 DOI_URL = "https://doi.org/"
+ORCID_URL = "https://orcid.org/"
 JSON_LD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
 # The reference list is rendered from the bibliography instead.
 REFERENCES = re.compile(r'<h2 id="references">.*?</ol>(\s*<p>\s*</p>)?', re.S)
@@ -259,9 +260,16 @@ def front_matter(data: dict[str, Any], html: str) -> dict[str, Any]:
             for a in person.get("affiliations", [])
             if a.get("name")
         ]
+        # As in Quarto: the ORCID as orcid, without https://orcid.org/, and any
+        # other address as url.
+        address = person.get("id", "")
+        orcid = (
+            address.removeprefix(ORCID_URL) if address.startswith(ORCID_URL) else None
+        )
         author = {
             "name": name or person["name"],
-            "link": person.get("id"),
+            "orcid": orcid,
+            "url": None if orcid else address,
             "affiliations": affiliations,
         }
         authors.append({k: v for k, v in author.items() if v})

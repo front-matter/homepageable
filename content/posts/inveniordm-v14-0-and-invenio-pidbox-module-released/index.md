@@ -4,7 +4,7 @@ description: Last Friday the next major version (v14.0.0) of the InvenioRDM repo
 date: '2026-08-12T12:09:07Z'
 authors:
 - name: Martin Fenner
-  link: https://orcid.org/0000-0003-1419-2405
+  orcid: 0000-0003-1419-2405
   affiliations:
   - name: Front Matter
 tags:

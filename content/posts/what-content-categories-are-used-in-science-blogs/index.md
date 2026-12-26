@@ -4,7 +4,7 @@ description: The science blog archive Rogue Scholar has now archived more than 5
 date: '2026-10-19T11:39:11Z'
 authors:
 - name: Martin Fenner
-  link: https://orcid.org/0000-0003-1419-2405
+  orcid: 0000-0003-1419-2405
   affiliations:
   - name: Front Matter
 subjects:

@@ -4,7 +4,7 @@ description: The science blog archive Rogue Scholar is paying for the Internet A
 date: '2026-10-12T11:02:45Z'
 authors:
 - name: Martin Fenner
-  link: https://orcid.org/0000-0003-1419-2405
+  orcid: 0000-0003-1419-2405
   affiliations:
   - name: Front Matter
 tags:

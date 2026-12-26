@@ -4,7 +4,7 @@ description: This week the Rogue Scholar author profiles that were launched in J
 date: '2026-08-05T17:28:22Z'
 authors:
 - name: Martin Fenner
-  link: https://orcid.org/0000-0003-1419-2405
+  orcid: 0000-0003-1419-2405
   affiliations:
   - name: Front Matter
 tags:

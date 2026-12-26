@@ -4,7 +4,7 @@ description: This is the August 2026 issue of the monthly newsletter from the Ro
 date: '2026-08-31T19:30:11Z'
 authors:
 - name: Martin Fenner
-  link: https://orcid.org/0000-0003-1419-2405
+  orcid: 0000-0003-1419-2405
   affiliations:
   - name: Front Matter
 tags:

@@ -29,7 +29,8 @@
   {{- range .Params.authors -}}
     {{- if reflect.IsMap . -}}
       {{- $person := dict "name" .name -}}
-      {{- with .link }}{{ $person = merge $person (dict "url" .) }}{{ end -}}
+      {{- /* Quarto's keys: the author's url, or else their ORCID. */ -}}
+      {{- with .url | default (cond (isset . "orcid") (printf "https://orcid.org/%s" .orcid) "") }}{{ $person = merge $person (dict "url" .) }}{{ end -}}
       {{- $people = $people | append $person -}}
     {{- else -}}
       {{- $people = $people | append (dict "name" .) -}}
