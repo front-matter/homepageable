@@ -7,6 +7,8 @@ authors:
   orcid: 0000-0003-1419-2405
   affiliations:
   - name: Front Matter
+tags:
+- Rogue Scholar
 doi: 10.53731/zvzh7-e8v51
 license: CC-BY-4.0
 image: photo-1472141521881-95d0e87e2e39.jpg
