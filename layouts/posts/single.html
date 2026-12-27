@@ -9,8 +9,9 @@
   <main id="content" class="mx-auto w-full max-w-3xl px-4 py-12 sm:px-6">
     <article>
       <header class="mb-10">
-        {{- /* The cover image, then title, tags, description and metadata in the
-               order of Quarto's title block. */}}
+        {{- /* The cover image, then title, tags and metadata in the order of
+               Quarto's title block. The description is only in the page's metadata,
+               the feeds and the cards. */}}
         {{- with .Params.image }}
           {{- with $.Resources.Get . }}
             {{- $src := . }}
@@ -27,9 +28,6 @@
             {{- end }}
           </ul>
         {{- end }}
-        {{- /* Imported posts often have their first sentences as description: don't repeat them. */}}
-        {{- $start := .Content | replaceRE `(?s)\s*<span class="citation".*?</span>` "" | plainify | htmlUnescape | strings.TrimSpace }}
-        {{- with .Description }}{{ if not (hasPrefix $start .) }}<p class="mt-4 text-xl text-gray-500 dark:text-gray-400">{{ . }}</p>{{ end }}{{ end }}
         <div class="mt-2">{{ partial "post-title-meta.html" . }}</div>
       </header>
       {{- /* Hextra styles Markdown in .content. */}}
