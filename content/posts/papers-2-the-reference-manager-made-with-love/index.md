@@ -16,7 +16,7 @@ license: CC-BY-4.0
 image: papers2-500x475.jpeg
 ---
 
-The reference management software [Papers](https://web.archive.org/web/20120525044214/http://www.mekentosj.com/papers/) has been a regular topic on this blog. I wrote about Papers in one of my first blog posts in May 2008, [interviewed](https://web.archive.org/web/20120525044214/http://blogs.plos.org/mfenner/2008/10/03/interview_with_alexander_griekspoor/) main developer Alex Griekspoor in October 2008, and held a [poetry contest](https://web.archive.org/web/20120525044214/http://blogs.plos.org/mfenner/2009/02/19/papers_for_iphone_released_time_for_more_poetry/) when Papers for iPhone was released in February 2009 (Stephen Curry won the first price for [this poem](https://web.archive.org/web/20120525044214/http://blogs.plos.org/mfenner/2009/02/19/papers_for_iphone_released_time_for_more_poetry/#comment-898)).
+The reference management software [Papers](https://web.archive.org/web/20120525044214/http://www.mekentosj.com/papers/) has been a regular topic on this blog. I wrote about Papers in one of my first blog posts in May 2008, interviewed [@fennerPapersInterviewAlexander2008a] main developer Alex Griekspoor in October 2008, and held a poetry contest [@fennerPapersIPhoneReleased2009a] when Papers for iPhone was released in February 2009 (Stephen Curry won the first price for this poem [@fennerPapersIPhoneReleased2009a]).
 
 ![](Papers-2c.jpg "Papers 2c")
 
@@ -30,7 +30,7 @@ Inserting references into manuscripts is done using a floating window activated 
 
 This feature works similar to the plugins used by Endnote, Mendeley, Zotero, etc., but in typical Papers fashion the implementation is much nicer. The plugin is available to all applications, e.g. other word processors besides Microsoft Word, your blogging software or your email program.
 
-The other big limitation of Papers 1 wasn't so obvious when Papers originally launched in 2007. But today most major reference managers allow users to [share their references](https://web.archive.org/web/20120525044214/http://blogs.plos.org/mfenner/reference-manager-overview/) in private and/or public groups, as most research is done in groups and most manuscripts are written by multiple authors.
+The other big limitation of Papers 1 wasn't so obvious when Papers originally launched in 2007. But today most major reference managers allow users to share their references [@fennerReferenceManagerOverview2009] in private and/or public groups, as most research is done in groups and most manuscripts are written by multiple authors.
 
 The sharing feature of Papers 2 is called ****Livfe****. It is not as complete as the sharing features of some other reference managers (e.g. CiteULike or Mendeley). It is for example not yet possible to upload a complete Papers library to Livfe. And Livfe doesn't have a web interface, but only works through Papers.
 

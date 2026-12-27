@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cw5v
 license: CC-BY-4.0
 ---
 
-In [March 2009](https://web.archive.org/web/20120603140937/http://blogs.nature.com/mfenner/2009/03/15/reference-manager-overview) I posted an overview chart of how popular reference managers have implemented some important features. I've since updated this chart several times, and the chart probably has outgrown the format of a blog post. For that reason I now made the chart available
+In March 2009 [@fennerReferenceManagerOverview2009] I posted an overview chart of how popular reference managers have implemented some important features. I've since updated this chart several times, and the chart probably has outgrown the format of a blog post. For that reason I now made the chart available
 
 - on a dedicated page with an easy to remember URL ([http://bit.ly/refman](https://web.archive.org/web/20120603140937/http://bit.ly/refman)),
 - as PDF file for downloading and printing,

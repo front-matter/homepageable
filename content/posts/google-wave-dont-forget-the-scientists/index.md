@@ -26,7 +26,7 @@ This sounds all rather geeky, but why should a scientist care about Google Wave?
 
 Google Wave will be publicly available later this year. I hope that by that time it will also have the first extensions designed specifically for scientists, e.g. for
 
-- references with [embedded metadata](https://web.archive.org/web/20151003053215/http://network.nature.com/people/mfenner/blog/2009/05/25/oai-pmh-interview-with-tony-hammond) and discussions about these references
+- references with embedded metadata [@fennerOAIPMHInterviewTony2009] and discussions about these references
 - [molecular structures](http://ff.im/3lpdq) and other scientific data types
 - scientific manuscripts in progress (Google Wave has nice tools for collaborative document editing)
 - lab notebooks (again because of the wiki-like editing features)

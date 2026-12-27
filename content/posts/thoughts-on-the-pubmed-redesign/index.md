@@ -66,7 +66,7 @@ After this rather long introduction, what do I like about the PubMed Redesign?
 ## Like
 
 - Clean, uncluttered design
-- Saving a search as RSS is faster and more obvious. I hope that this will make many more people use RSS than email alerts for their regular searches ([why I like RSS](https://web.archive.org/web/20120611025631/http://network.nature.com/people/mfenner/blog/2009/06/21/recipe-receiving-journal-table-of-contents-automatically))
+- Saving a search as RSS is faster and more obvious. I hope that this will make many more people use RSS than email alerts for their regular searches (why I like RSS [@fennerRecipeReceivingJournal2009])
 - Auto suggest: some of the most popular PubMed searches will be displayed based on the terms entered
 - Some use of Javascript/AJAX
 

@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cw7p
 license: CC-BY-4.0
 ---
 
-Four weeks ago I [wrote about](https://web.archive.org/web/20120611081800/http://blogs.plos.org/mfenner/2010/11/06/beyond-the-pdf-it-is-time-for-a-workshop/) the [Beyond the PDF](https://web.archive.org/web/20120611081800/https://sites.google.com/site/beyondthepdf/) workshop that is planned for January in San Diego. The goal of the workshop is to identify a set of requirements, and a group of willing participants to develop open source code to accelerate scientific knowledge sharing. The [Google Group](https://web.archive.org/web/20120611081800/http://groups.google.com/group/beyond-the-pdf?pli=1) for the workshop has already seen a lot of interesting discussions. I have since had more time to think about my contribution and decided to propose the following:
+Four weeks ago I wrote about [@fennerPDFItTime2010] the [Beyond the PDF](https://web.archive.org/web/20120611081800/https://sites.google.com/site/beyondthepdf/) workshop that is planned for January in San Diego. The goal of the workshop is to identify a set of requirements, and a group of willing participants to develop open source code to accelerate scientific knowledge sharing. The [Google Group](https://web.archive.org/web/20120611081800/http://groups.google.com/group/beyond-the-pdf?pli=1) for the workshop has already seen a lot of interesting discussions. I have since had more time to think about my contribution and decided to propose the following:
 
 Evaluate the blogging software ****WordPress**** as a platform to author, review and publish scientific manuscripts. Extend the ****WordPress**** functionality for authors and citations.
 
@@ -39,7 +39,7 @@ Wordpress has good functionality to add figures to articles, including the optio
 
 ## Tables
 
-Wordpress doesn't do tables, but several Plugins add that functionality, including [WP-Table Reloaded](https://web.archive.org/web/20120611081800/http://tobias.baethge.com/wordpress-plugins/wp-table-reloaded-english/). This Plugin adds some very interesting functions, including the option to export table data as CSV or XLS files. This makes it much easier to reuse these data, something that I [find very useful](https://web.archive.org/web/20120611081800/http://blogs.plos.org/mfenner/2010/09/30/why-cant-i-reuse-these-tables-and-figures/).
+Wordpress doesn't do tables, but several Plugins add that functionality, including [WP-Table Reloaded](https://web.archive.org/web/20120611081800/http://tobias.baethge.com/wordpress-plugins/wp-table-reloaded-english/). This Plugin adds some very interesting functions, including the option to export table data as CSV or XLS files. This makes it much easier to reuse these data, something that I find very useful [@fennerWhyCantReuse2010].
 
 ## Citations
 

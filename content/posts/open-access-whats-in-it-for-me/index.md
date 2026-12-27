@@ -41,12 +41,12 @@ fn5. [Open Access Scholarly Publishers Association](https://web.archive.org/web/
 
 fn6. [Why I am an OA Advocate](https://web.archive.org/web/20151003084018/http://mcblawg.blogspot.com/2008/10/why-i-am-oa-advocate.html)
 
-fn7. [Interview with Alexander Griekspoor](https://web.archive.org/web/20151003084018/http://network.nature.com/people/mfenner/blog/2008/10/03/interview-with-alexander-griekspoor)
+fn7. Interview with Alexander Griekspoor [@fennerPapersInterviewAlexander2008a]
 
-fn8. [Public Access Week: Who could read my papers?](https://web.archive.org/web/20151003084018/http://network.nature.com/people/mfenner/blog/2008/04/11/public-access-week-who-could-read-my-papers)
+fn8. Public Access Week: Who could read my papers? [@fennerPublicAccessWeek2008b]
 
-fn9. [Article downloads and citations of open access papers](https://web.archive.org/web/20151003084018/http://network.nature.com/people/mfenner/blog/2008/08/01/article-downloads-and-citations-of-open-access-papers)
+fn9. Article downloads and citations of open access papers [@fennerArticleDownloadsCitations2008]
 
 fn10. PLoS Medicine 2008 [doi:10.1371/journal.pmed.0050191](https://web.archive.org/web/20151003084018/http://dx.doi.org/10.1371/journal.pmed.0050191)
 
-fn11. [FDAAA: Push to open data in clinical medicine](https://web.archive.org/web/20151003084018/http://network.nature.com/people/mfenner/blog/2008/08/02/fdaaa-push-to-open-data-in-clinical-medicine)
+fn11. FDAAA: Push to open data in clinical medicine [@fennerFDAAAPushOpen2008]

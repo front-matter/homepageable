@@ -26,7 +26,7 @@ I was intrigued by the "sequence alignment" in Fig. 1a which clearly demonstrate
 However, the author failed to demonstrate whether the citation mutations had a paper-not-found phenotype or whether they were simply silent mutations. Missing is also an analysis of whether the mutations
 
 - originated with the paper authors (who by now should all be using reference managers that automatically import citations),
-- were introduced by the publisher during manuscript production (many journals use tools such as [eXtyles](https://web.archive.org/web/20120525054056/http://blogs.nature.com/mfenner/2009/05/01/extyles-interview-with-elizabeth-blake-and-bruce-rosenblum) to check and fix citations in manuscripts), or
+- were introduced by the publisher during manuscript production (many journals use tools such as eXtyles [@fennerEXtylesInterviewElizabeth2009] to check and fix citations in manuscripts), or
 - first appeared in the scientific databases that stored the citations (Specht used Web of Science).
 
 Of particular interest would be whether there is a decrease in mutation rate over time, as automated tools have increased the fidelity of the citation process, and whether any citation style was particularly prone to mutations (no citation style uses checksums). As a researcher I suggest that the burden of proofreading should rest not with paper authors, and that journal and database publishers invest in appropriate citation repair mechanisms. And please use the DOI, even the paper by Laemmli [@laemmliCleavageStructuralProteins1970] has one.

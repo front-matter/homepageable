@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cwa7
 license: CC-BY-4.0
 ---
 
-Around Christmas, [mandatory open access for NIH-funded research](https://web.archive.org/web/20120611110624/http://network.nature.com/blogs/user/mfenner/2007/12/26/mandatory-open-access-for-nih-funded-research-signed-into-law) was signed into law:
+Around Christmas, mandatory open access for NIH-funded research [@fennerMandatoryOpenAccess2007] was signed into law:
 
 > **The Director of the National Institutes of Health shall require that all investigators funded by the NIH submit or have submitted for them to the National Library of Medicine*'*s PubMed Central an electronic version of their final, peer-reviewed manuscripts upon acceptance for publication, to be made publicly available no later than 12 months after the official date of publication: Provided, That the NIH shall implement the public access policy in a manner consistent with copyright law.**
 

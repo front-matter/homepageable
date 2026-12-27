@@ -35,7 +35,7 @@ Start a Web 2.0 company. Become a professional chef. Not really.
 
 ## 5. What do you think will science blogging be like in 5 years?
 
-I wrote down some of my thoughts on this in the post [Science blogging is the new email](https://web.archive.org/web/20150924053046/http://network.nature.com/people/mfenner/blog/2008/08/31/science-blogging-is-the-new-email). Science blogging will be very common and at the same time very specialized. Some science bloggers will be able to make enough money to earn a living from it.
+I wrote down some of my thoughts on this in the post Science blogging is the new email [@fennerScienceBloggingNew2008a]. Science blogging will be very common and at the same time very specialized. Some science bloggers will be able to make enough money to earn a living from it.
 
 ## 6. What is the most extraordinary thing that happened to you because of blogging?
 

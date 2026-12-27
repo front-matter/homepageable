@@ -29,14 +29,14 @@ Since the [blog is linked from the meeting website](https://web.archive.org/web/
 
 The following posts have appeared so far:
 
-- [Session I](https://web.archive.org/web/20130719070905/http://network.nature.com/people/mfenner/blog/2009/09/18/german-genetics-society-meeting-2009-session-i)
-- [Session II](https://web.archive.org/web/20130719070905/http://network.nature.com/people/mfenner/blog/2009/09/18/german-genetics-conference-2009-session-ii)
-- [Development Session](https://web.archive.org/web/20130719070905/http://network.nature.com/people/mfenner/blog/2009/09/19/german-genetics-society-meeting-2009-development-session)
-- [Evolution Session](https://web.archive.org/web/20130719070905/http://network.nature.com/people/mfenner/blog/2009/09/20/german-genetics-society-meeting-2009-evolution-session)
-- [Session IV](https://web.archive.org/web/20130719070905/http://network.nature.com/people/mfenner/blog/2009/09/21/german-genetics-society-meeting-2009-session-iv)
-- [Session Cellular Genetic Mechanisms](https://web.archive.org/web/20130719070905/http://network.nature.com/people/mfenner/blog/2009/09/22/german-genetics-society-meeting-2009-session-cellular-genetic-mechanisms)
-- [Session III](https://web.archive.org/web/20130719070905/http://network.nature.com/people/mfenner/blog/2009/09/24/german-genetics-society-meeting-2009-session-iii)
-- [Session Plant Genetics II](https://web.archive.org/web/20130719070905/http://network.nature.com/people/mfenner/blog/2009/09/24/german-genetics-society-meeting-2009-session-plant-genetics-ii)
-- [Session VI](https://web.archive.org/web/20130719070905/http://network.nature.com/people/mfenner/blog/2009/09/25/german-genetics-society-meeting-2009-session-vi)
-- [Session V and VII](https://web.archive.org/web/20130719070905/http://network.nature.com/people/mfenner/blog/2009/09/29/german-genetics-society-meeting-2009-session-v-and-vii)
-- [Interview with Alex Knoll](https://web.archive.org/web/20130719070905/http://network.nature.com/people/mfenner/blog/2009/10/01/conference-blogging-interview-with-alex-knoll)
+- Session I [@fennerGermanGeneticsSociety2009h]
+- Session II [@fennerGermanGeneticsConference2009]
+- Development Session [@fennerGermanGeneticsSociety2009g]
+- Evolution Session [@fennerGermanGeneticsSociety2009f]
+- Session IV [@fennerGermanGeneticsSociety2009e]
+- Session Cellular Genetic Mechanisms [@fennerGermanGeneticsSociety2009d]
+- Session III [@fennerGermanGeneticsSociety2009b]
+- Session Plant Genetics II [@fennerGermanGeneticsSociety2009c]
+- Session VI [@fennerGermanGeneticsSociety2009a]
+- Session V and VII [@fennerGermanGeneticsSociety2009]
+- Interview with Alex Knoll [@fennerConferenceBloggingInterview2009]

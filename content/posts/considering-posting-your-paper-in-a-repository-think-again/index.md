@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cwad
 license: CC-BY-4.0
 ---
 
-Our [recent](https://web.archive.org/web/20120611110637/http://network.nature.com/blogs/user/mfenner/2008/04/11/public-access-week-who-could-read-my-papers) discussion on public access made me have a closer look on the options I have for my own papers. The results aren't pretty.
+Our recent [@fennerPublicAccessWeek2008b] discussion on public access made me have a closer look on the options I have for my own papers. The results aren't pretty.
 
 ## Most journals allow posting post-prints on a university website
 

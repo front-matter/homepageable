@@ -27,7 +27,7 @@ Microformats are an alternative – but of course complimentary – strategy. Mi
 
     <a href="http://creativecommons.org/licenses/by/2.0/">cc by 2.0</a>
 
-In February Google [launched](https://web.archive.org/web/20120525235200/http://microformats.org/2011/02/24/google-launches-microformat-powered-recipe-search) a new Recipe view feature based on the [hRecipe](https://web.archive.org/web/20120525235200/http://microformats.org/wiki/hrecipe) microformat, demonstrating how microformats can help discover content. There is currently no [standard microformat for scholarly citations](https://web.archive.org/web/20120525235200/http://blogs.ch.cam.ac.uk/pmr/2011/03/14/scholarly-html-%E2%80%93-major-progress/). The simplest format would again use the **rel** tag – together with the Citation Typing Ontology ([CiTO](https://web.archive.org/web/20120525235200/http://blogs.plos.org/mfenner/2011/02/14/how-to-use-citation-typing-ontology-cito-in-your-blog-posts/)):
+In February Google [launched](https://web.archive.org/web/20120525235200/http://microformats.org/2011/02/24/google-launches-microformat-powered-recipe-search) a new Recipe view feature based on the [hRecipe](https://web.archive.org/web/20120525235200/http://microformats.org/wiki/hrecipe) microformat, demonstrating how microformats can help discover content. There is currently no [standard microformat for scholarly citations](https://web.archive.org/web/20120525235200/http://blogs.ch.cam.ac.uk/pmr/2011/03/14/scholarly-html-%E2%80%93-major-progress/). The simplest format would again use the **rel** tag – together with the Citation Typing Ontology (CiTO [@fennerHowUseCitation2011]):
 
     <a href="http://dx.doi.org/10.1126/science.1197258">this paper</a>
 

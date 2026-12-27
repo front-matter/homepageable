@@ -17,9 +17,9 @@ license: CC-BY-4.0
 
 Next month I will participate in the [Innovations in Reference Management](https://web.archive.org/web/20120611032215/http://www.open.ac.uk/telstar/event/programmet) event organized by [Owen Stevens](https://web.archive.org/web/20120611032215/http://twitter.com/ostephens) from the Open University. My own presentation has the title Trends in Reference Management, where I will try to focus on three emerging areas:
 
-- Use of mobile devices for reference management (e.g. [Nature.com iPhone App](https://web.archive.org/web/20120611032215/http://blogs.nature.com/mfenner/2010/02/08/nature-com-iphone-app-in-pictures), [Papers for iPad](https://web.archive.org/web/20120611032215/http://mekentosj.com/papers/ipad/), [Scopus Alerts for iPhone](https://web.archive.org/web/20120611032215/http://info.scopus.com/mobile/))
+- Use of mobile devices for reference management (e.g. Nature.com iPhone App [@fennerNaturecomIPhoneApp2010b], [Papers for iPad](https://web.archive.org/web/20120611032215/http://mekentosj.com/papers/ipad/), [Scopus Alerts for iPhone](https://web.archive.org/web/20120611032215/http://info.scopus.com/mobile/))
 - Social networks as discovery tools (using CiteULike, Twitter, FriendFeed, ResearchBlogging.org, etc. for finding relevant references instead of keyword searches in databases)
-- Integration of unique author identifiers (specifically [ORCID](https://web.archive.org/web/20120611032215/http://blogs.nature.com/mfenner/2010/01/03/orcid-or-how-to-build-a-unique-identifier-for-scientists-in-10-easy-steps)) into reference management tools. This will allow many interesting uses of reference lists (e.g. for automated researcher profiles or evaluation)
+- Integration of unique author identifiers (specifically ORCID [@fennerORCIDHowBuild2010a]) into reference management tools. This will allow many interesting uses of reference lists (e.g. for automated researcher profiles or evaluation)
 
 Reference management has obviously come a long way from the desktop applications [created 25 years ago](https://web.archive.org/web/20120611032215/http://dx.doi.org/10.1021/ci00010a601). In 2010 it is difficult to give a good description of the typical functions of reference managers. My 8 answers are below.
 
@@ -49,7 +49,7 @@ Many bibliographic databases (e.g. PubMed or Scopus) now allow user accounts wit
 
 ![](refman7.jpg)
 
-The flow of reference information has become much more complicated than simply from online database to reference manager to manuscript. [Institutional bibliographies](https://web.archive.org/web/20120611032215/http://blogs.nature.com/mfenner/2010/05/03/bibapp-mashups-for-universities) are a good example.
+The flow of reference information has become much more complicated than simply from online database to reference manager to manuscript. Institutional bibliographies [@fennerBibAppMashupsUniversities2010] are a good example.
 
 ![](refman8.jpg)
 

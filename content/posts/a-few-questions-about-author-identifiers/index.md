@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cw3y
 license: CC-BY-4.0
 ---
 
-The scientific articles we write are uniquely identified by [Digital Object Identifiers](https://web.archive.org/web/20151001190903/http://www.doi.org/) (DOI). Many people believe that we also need unique identifiers for the authors of those articles. Some of the arguments why author identifiers could be very helpful are found in this [interview with Geoffrey Bilder](https://web.archive.org/web/20151001190903/http://network.nature.com/people/mfenner/blog/2009/02/17/interview-with-geoffrey-bilder), this [Researcher Identification Primer](https://web.archive.org/web/20151001190903/http://www.gen2phen.org/researcher-identification/researcher-identification-primer), and this [FriendFeed discussion](https://web.archive.org/web/20151001190903/http://friendfeed.com/e/c1fd00ec-15f9-d894-4ea9-4ffeaac5ae28/A-specialist-OpenID-service-to-provide-unique/). There is also an increasing number of scientific papers on the topic, including:
+The scientific articles we write are uniquely identified by [Digital Object Identifiers](https://web.archive.org/web/20151001190903/http://www.doi.org/) (DOI). Many people believe that we also need unique identifiers for the authors of those articles. Some of the arguments why author identifiers could be very helpful are found in this interview with Geoffrey Bilder [@fennerAuthorIdentifiersInterview2009a], this [Researcher Identification Primer](https://web.archive.org/web/20151001190903/http://www.gen2phen.org/researcher-identification/researcher-identification-primer), and this [FriendFeed discussion](https://web.archive.org/web/20151001190903/http://friendfeed.com/e/c1fd00ec-15f9-d894-4ea9-4ffeaac5ae28/A-specialist-OpenID-service-to-provide-unique/). There is also an increasing number of scientific papers on the topic, including:
 
 - [Scientific publishing: Identity crisis](https://web.archive.org/web/20151001190903/http://dx.doi.org/10.1038/451766a) (Nature)
 - [What's in a name?](https://web.archive.org/web/20151001190903/http://dx.doi.org/10.1038/embor.2008.217) (EMBO Reports)
@@ -71,7 +71,7 @@ Those that gain the most from the author identifier system should pay for it. Bu
 - Yes
 - No
 
-I think yes, and for the reasons that Geoffrey Bilder explained in [the interview with me](https://web.archive.org/web/20151001190903/http://network.nature.com/people/mfenner/blog/2009/02/17/interview-with-geoffrey-bilder). In my opinion a distributed system would create too many new problems.
+I think yes, and for the reasons that Geoffrey Bilder explained in the interview with me [@fennerAuthorIdentifiersInterview2009a]. In my opinion a distributed system would create too many new problems.
 
 ## 6. Which organization should manage author identifiers?
 

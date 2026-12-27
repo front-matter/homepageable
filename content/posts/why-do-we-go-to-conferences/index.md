@@ -33,7 +33,7 @@ Most conferences encourage the presentation of unpublished work, but speakers ar
 
 ## Conferences should enable as much active participation of as many participants as possible
 
-If we just want to listen to a presentation, we could do that without going to a conference, thanks to video streaming, [SlideShare](https://web.archive.org/web/20151002134927/http://www.slideshare.net/) and other ways of presenting online. Sometimes a paper is even published on the same the day as the plenary session, as happened recently with the [JUPITER](https://web.archive.org/web/20151002134927/http://network.nature.com/people/mfenner/blog/2008/11/23/what-are-the-right-numbers-for-jupiter) trial.
+If we just want to listen to a presentation, we could do that without going to a conference, thanks to video streaming, [SlideShare](https://web.archive.org/web/20151002134927/http://www.slideshare.net/) and other ways of presenting online. Sometimes a paper is even published on the same the day as the plenary session, as happened recently with the JUPITER [@fennerWhatAreRight2008] trial.
 
 Smaller sessions that leave enough room for discussions, [unconferences](https://web.archive.org/web/20151002134927/http://en.wikipedia.org/wiki/Unconference) and poster sessions are all good formats to encourage active participation. It should be a goal at least for smaller conferences that every attendee has had a chance for active participation in one way or another. But active participation in a session is much more focussed than disussions in coffee breaks between sessions or afterwards in the bar.
 

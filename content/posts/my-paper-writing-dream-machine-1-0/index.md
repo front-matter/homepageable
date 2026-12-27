@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cw1r
 license: CC-BY-4.0
 ---
 
-I've written a similar post [**before**](https://web.archive.org/web/20081014105337/http://network.nature.com/blogs/user/mfenner/2008/03/31/pubmed-and-other-annoyances-in-the-paper-writing-process), put I would like to talk about some of the features that I would like to see in an ideal paper writing application.
+I've written a similar post **before** [@fennerPubmedOtherAnnoyances2008], put I would like to talk about some of the features that I would like to see in an ideal paper writing application.
 
 **Intelligent Formatting**\
 Content and formatting should be separated from each other. A manuscript should require as little formatting as possible, and that formatting (including the format of references) should be defined in a Journal style that is automatically applied to the manuscript. [**Publicon**](https://web.archive.org/web/20081014105337/http://www.wolfram.com/products/publicon/index.html) by Wolfram Research tried to achieve this, but unfortunately appears to be a dead product.

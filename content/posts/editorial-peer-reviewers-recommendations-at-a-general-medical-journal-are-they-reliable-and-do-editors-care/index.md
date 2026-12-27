@@ -52,4 +52,4 @@ Several studies have shown [@hallFateEpidemiologicManuscripts2007] that most rej
 \* [Scrap peer review and beware of top journals](https://web.archive.org/web/20120611094155/http://bit.ly/9YUs0q) (Richard Smith)\
 \* [Peer review: What is it good for?](https://web.archive.org/web/20120611094155/http://cameronneylon.net/blog/peer-review-what-is-it-good-for/) (Cameron Neylon)\
 \* [Peer Review VI](https://web.archive.org/web/20120611094155/http://backreaction.blogspot.com/2010/04/peer-review-vi.html) (Sabine Hossenfelder)\
-\* [The value of peer review](https://web.archive.org/web/20120611094155/http://blogs.nature.com/mfenner/2009/07/13/the-value-of-peer-review) (me)
+\* The value of peer review [@fennerValuePeerReview2009] (me)

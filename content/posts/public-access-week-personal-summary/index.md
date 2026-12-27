@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cwaa
 license: CC-BY-4.0
 ---
 
-The new [NIH Public Access policy](https://web.archive.org/web/20120611110656/http://network.nature.com/blogs/user/mfenner/2008/04/06/public-access-week-new-nih-public-access-policy-starts-today) started this past Monday. Fellow Nature Networker [Graham Steel](https://web.archive.org/web/20120611110656/http://network.nature.com/profile/steelgraham) has [summarized](https://web.archive.org/web/20120611110656/http://mcblawg.blogspot.com/2008/04/open-access-week-highlights-from.html) this week's reaction of the blogosphere. I would like to highlight some of the discussions we had here on Nature Network.
+The new NIH Public Access policy [@fennerPublicAccessWeek2008d] started this past Monday. Fellow Nature Networker [Graham Steel](https://web.archive.org/web/20120611110656/http://network.nature.com/profile/steelgraham) has [summarized](https://web.archive.org/web/20120611110656/http://mcblawg.blogspot.com/2008/04/open-access-week-highlights-from.html) this week's reaction of the blogosphere. I would like to highlight some of the discussions we had here on Nature Network.
 
 Bob O'Hara wonders about the cost of publishing in [Open Access: Show us the Money!](https://web.archive.org/web/20120611110656/http://network.nature.com/blogs/user/boboh/2008/04/09/open-access-show-us-the-money). He argues that shifting the costs from reader to author can create problems. Most authors, especially those with limited resources, would be reluctant to pay submision fees if they can also submit to a journal without those fees. But the reader-pays model could give authors more bargaining power with journals. The post created an interesting discussion about the different aspects of publishing costs
 

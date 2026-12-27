@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cwac
 license: CC-BY-4.0
 ---
 
-A real Web 2.0 application needs a serious [mashup](https://web.archive.org/web/20120611110207/http://en.wikipedia.org/wiki/Mashup_) (web_application_hybrid). At least the folks at ResearcherID thought so. You might [remember](https://web.archive.org/web/20120611110207/http://network.nature.com/blogs/user/mfenner/2008/01/21/thomson-scientific-launches-researcherid-to-uniquely-identify-authors) that ResearcherID creates a unique author ID for each interested scientist and was launched by Thomson Scientific (recently renamed Thomson Reuters) earlier this year.
+A real Web 2.0 application needs a serious [mashup](https://web.archive.org/web/20120611110207/http://en.wikipedia.org/wiki/Mashup_) (web_application_hybrid). At least the folks at ResearcherID thought so. You might remember [@fennerThomsonScientificLaunches2008] that ResearcherID creates a unique author ID for each interested scientist and was launched by Thomson Scientific (recently renamed Thomson Reuters) earlier this year.
 
 The new ResearcherID features include a mashup with Yahoo Maps that shows the location of your collaborators. Here are some examples from fellow Nature Networkers:
 

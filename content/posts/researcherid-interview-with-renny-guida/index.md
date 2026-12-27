@@ -15,7 +15,7 @@ doi: 10.53731/9r1jv8a-aa2ka4w
 license: CC-BY-4.0
 ---
 
-Open Researcher and Contributor ID or [ORCID](https://web.archive.org/web/20120611094015/http://blogs.nature.com/mfenner/2010/01/03/orcid-or-how-to-build-a-unique-identifier-for-scientists-in-10-easy-steps) is a community effort to standardize researcher identification. The initiative was first announced last December, and is supported by a [growing number](https://web.archive.org/web/20120611094015/http://www.orcid.org/gallery.php) of publishers, scholarly societies and academic institutions. [Thomson Reuters](https://web.archive.org/web/20120611094015/http://science.thomsonreuters.com/) is not only one of the founding members of the initiative, but will also provide the [ResearcherID](https://web.archive.org/web/20120611094015/http://www.researcherid.com/) technology as a starting point for building the ORCID platform.
+Open Researcher and Contributor ID or ORCID [@fennerORCIDHowBuild2010a] is a community effort to standardize researcher identification. The initiative was first announced last December, and is supported by a [growing number](https://web.archive.org/web/20120611094015/http://www.orcid.org/gallery.php) of publishers, scholarly societies and academic institutions. [Thomson Reuters](https://web.archive.org/web/20120611094015/http://science.thomsonreuters.com/) is not only one of the founding members of the initiative, but will also provide the [ResearcherID](https://web.archive.org/web/20120611094015/http://www.researcherid.com/) technology as a starting point for building the ORCID platform.
 
 I asked Renny Guida from Thomson Reuters a few questions about his thoughts on unique author identifiers in general, and ResearcherID and ORCID in particular.
 

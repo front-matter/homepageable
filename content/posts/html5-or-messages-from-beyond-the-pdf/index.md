@@ -24,7 +24,7 @@ There are of course many good reasons to use LaTeX for writing, XML for workflow
 
 ![Scholarly Publishing Workflow](5327592909_f00585d28e.jpeg)
 
-All this would be much easier if we just used HTML. With HTML, authors, publishers and readers can all use the same document format. And they will have an endless number of tools at their hands, including of course [WordPress](https://web.archive.org/web/20120611084546/http://blogs.plos.org/mfenner/2010/12/05/blogging-beyond-the-pdf/) for writing and the web browser of choice for reading. HTML in 2010 is very different from HTML in 1990. HTML5 supports new semantic elements such as \<article\>, microdata, embedding of video without plugins, geolocation, and offline web applications.
+All this would be much easier if we just used HTML. With HTML, authors, publishers and readers can all use the same document format. And they will have an endless number of tools at their hands, including of course WordPress [@fennerBloggingPDF2010a] for writing and the web browser of choice for reading. HTML in 2010 is very different from HTML in 1990. HTML5 supports new semantic elements such as \<article\>, microdata, embedding of video without plugins, geolocation, and offline web applications.
 
 An HTML-based scholarly publishing workflow will make it
 

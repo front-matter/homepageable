@@ -21,4 +21,4 @@ Both Adobe and Microsoft today announced free web-based solutions for document s
 
 Why should a scientist care about all this? Because these are excellent tools to share your presentations and to collaborate on manuscripts you are writing. No more emailing Powerpoint, Excel, Word or PDF files back and forth. And with several major players (Microsoft, Google, Adobe and the smaller [Zoho](https://web.archive.org/web/20120630153745/http://www.zoho.com/)) offering web-based document sharing, this will soon become as commonplace as web-based email.
 
-In related news, Adobe today also announced the acquisition of Buzzword, the online word processor that I wrote about [last week](https://web.archive.org/web/20120630153745/http://network.nature.com/blogs/user/mfenner/2007/09/27/more-on-online-writing-tools-buzzword-is-different).
+In related news, Adobe today also announced the acquisition of Buzzword, the online word processor that I wrote about last week [@fennerMoreOnlineWriting2007].

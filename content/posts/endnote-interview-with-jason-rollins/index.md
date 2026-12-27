@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cw5c
 license: CC-BY-4.0
 ---
 
-Reference management is a frequent topic on this blog. The last few years we have seen both a large increase in the number of [available tools](https://web.archive.org/web/20120524201927/http://blogs.nature.com/mfenner/2009/03/15/reference-manager-overview), but also big changes in [how we use reference management software](https://web.archive.org/web/20120524201927/http://blogs.nature.com/mfenner/2010/05/19/post). But for many of us the first reference management software was Endnote.
+Reference management is a frequent topic on this blog. The last few years we have seen both a large increase in the number of available tools [@fennerReferenceManagerOverview2009], but also big changes in how we use reference management software [@fennerWhatReferenceManager2010]. But for many of us the first reference management software was Endnote.
 
 I first used Endnote as a medical student in 1990 (Endnote Plus at that time, published by Niles Software), and I'm still a regular user. I can't say that for many other programs (probably also Microsoft Word, Excel and Powerpoint, Adobe Photoshop, SPSS and until recently Freehand). The latest version – Endnote X4 – was just released/is about to be released (Windows in June, Macintosh in August). This is a good opportunity to look at how Endnote has changed over the years and why it is still such a popular application. For this I interviewed Jason Rollins, who is leading the Endnote development team.
 

@@ -16,7 +16,7 @@ license: CC-BY-4.0
 image: annotum4-406x500.png
 ---
 
-Version 1.0 of [Annotum](https://web.archive.org/web/20120421012848/http://annotum.org/), the free WordPress theme for writing scholarly articles, was [announced](https://web.archive.org/web/20120421012848/http://googleblog.blogspot.com/2011/11/more-spring-cleaning-out-of-season.html) in late November. Back in June I [wrote about](https://web.archive.org/web/20120421012848/http://blogs.plos.org/mfenner/2011/06/30/annotum-publishing-with-wordpress-soon-coming-to-a-journal-near-you/) the first public version of Annotum, but until now using Annotum was experimental. Annotum is available in the [WordPress Themes Directory](https://web.archive.org/web/20120421012848/http://wordpress.org/extend/themes/annotum-base) at WordPress.org (and has been downloaded more than 9,000 times in the past three weeks), and is also available for users of WordPress.com. I have installed Annotum 1.0 [here](https://web.archive.org/web/20120421012848/http://blogs.scienceonlinelondon.org/annotum/), please drop me a note if you want an account.
+Version 1.0 of [Annotum](https://web.archive.org/web/20120421012848/http://annotum.org/), the free WordPress theme for writing scholarly articles, was [announced](https://web.archive.org/web/20120421012848/http://googleblog.blogspot.com/2011/11/more-spring-cleaning-out-of-season.html) in late November. Back in June I wrote about [@fennerAnnotumPublishingWordPress2011] the first public version of Annotum, but until now using Annotum was experimental. Annotum is available in the [WordPress Themes Directory](https://web.archive.org/web/20120421012848/http://wordpress.org/extend/themes/annotum-base) at WordPress.org (and has been downloaded more than 9,000 times in the past three weeks), and is also available for users of WordPress.com. I have installed Annotum 1.0 [here](https://web.archive.org/web/20120421012848/http://blogs.scienceonlinelondon.org/annotum/), please drop me a note if you want an account.
 
 But how is an Annotum blog different from a regular WordPress blog?
 
@@ -36,7 +36,7 @@ Scholarly articles have more structure than blog posts, and you can add this str
 
 ## Annotum can import and export in the NLM-DTD format
 
-More specifically, Annotum supports the [Kipling subset](https://web.archive.org/web/20120421012848/http://dtd.nlm.nih.gov/ncbi/kipling/) of the NLM Journal Publishing DTD. NLM-DTD is the standard XML format for scholarly articles, and you can for example import published articles (with a license that allows reuse) into Annotum to get started. Unfortunately there aren't that many NLM-DTD tools for authors (I haven't tested the[Microsoft Word Article Authoring Add-In](https://web.archive.org/web/20120421012848/http://blogs.nature.com/mfenner/2008/11/07/interview-with-pablo-fernicola) with Annotum), but this is a great way to get content written somewhere else into Annotum.
+More specifically, Annotum supports the [Kipling subset](https://web.archive.org/web/20120421012848/http://dtd.nlm.nih.gov/ncbi/kipling/) of the NLM Journal Publishing DTD. NLM-DTD is the standard XML format for scholarly articles, and you can for example import published articles (with a license that allows reuse) into Annotum to get started. Unfortunately there aren't that many NLM-DTD tools for authors (I haven't tested theMicrosoft Word Article Authoring Add-In [@fennerNLMDTDInterview2008] with Annotum), but this is a great way to get content written somewhere else into Annotum.
 
 ## Annotum knows that articles can have multiple authors
 

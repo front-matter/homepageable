@@ -17,7 +17,7 @@ image: pubmed-500x177.png
 nocite: '@luPubMedSurveyWeb2011, @welchUseWholeGenomeSequencing2011'
 ---
 
-Ten days ago I [mentioned](https://web.archive.org/web/20120610114233/http://blogs.plos.org/mfenner/2011/04/29/web-tools-for-searching-the-biomedical-literature-part-i/) a paper by Zhiyong Lu that gives an overview over the available web tools to search the biomedical literature. Most of these tools enhance the PubMed service, and Zhiyong Lu in fact works for the NCBI, the developer of PubMed. In this post I want to take a more detailed look at the available tools.
+Ten days ago I mentioned [@fennerWebToolsSearching2011a] a paper by Zhiyong Lu that gives an overview over the available web tools to search the biomedical literature. Most of these tools enhance the PubMed service, and Zhiyong Lu in fact works for the NCBI, the developer of PubMed. In this post I want to take a more detailed look at the available tools.
 
 A good starting point is the [companion webpage](https://web.archive.org/web/20120610114233/http://www.ncbi.nlm.nih.gov/CBBresearch/Lu/search/) to the paper, listing 28 services. One of the most painful shortcomings of PubMed is the sorting of results by date. Zhiyong lists 8 tools that can present search results sorted by relevance. Semantic search, seeking relevant concepts, and visualization of search results are all offered by several tools. Three tools will identify similar publications, and three tools will find potential experts, reviewers or collaborators. It is a good sign that there are so many tools that integrate with PubMed – in addition to the reference managers (e.g. Endnote, Papers) that do the same.
 

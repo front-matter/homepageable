@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cw3c
 license: CC-BY-4.0
 ---
 
-This week (October 19-23) is [Open Access Week](https://web.archive.org/web/20120611105548/http://www.openaccessweek.org/) – a good opportunity to think and write about this topic. On Monday I wrote in a [blog post](https://web.archive.org/web/20120611105548/http://network.nature.com/people/mfenner/blog/2009/10/18/open-access-week-a-researchers-perspective):
+This week (October 19-23) is [Open Access Week](https://web.archive.org/web/20120611105548/http://www.openaccessweek.org/) – a good opportunity to think and write about this topic. On Monday I wrote in a blog post [@fennerOpenAccessWeek2009b]:
 
 > Open Access can be looked at from many different angles, including the researcher, the science library, the institution, the funding organization, the journal, the science journalist, and the general public. Most arguments for or against Open Access depend on that angle. As a researcher, I am most interested in whether Open Access will make my work easier. Again, a researcher can look at Open Access from different roles: reader, author, reviewer, editor.
 

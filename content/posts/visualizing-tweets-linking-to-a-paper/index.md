@@ -20,7 +20,7 @@ image: calendarPlot.png
 
 My new job as technical lead for the [PLoS Article Level Metrics (ALM) project](https://web.archive.org/web/20170216233248/http://article-level-metrics.plos.org/) involves thinking about how we can best display the ALM collected for this and other papers. We want these ALM to tell us something important and/or interesting, and it doesn't hurt if the information is displayed in a visually appealing way. There are many different ways this can be done, but here I want to focus on **Twitter** and **CiteULike**, the only two data sources where PLoS is currently storing every single event (tweet or CiteULike bookmark) with a date. Usage data (HTML and XML views, PDF downloads) are aggregated on a monthly basis, and PLoS doesn't store the publication dates of citations.
 
-We know from the [work of Gunter Eysenbach](https://web.archive.org/web/20170216233248/http://blogs.plos.org/mfenner/2011/12/20/crowdometer-or-trying-to-understand-tweets-about-journal-papers/) and others that most tweets linking to scholarly papers are written in the first few days after publication. It therefore makes sense to display this information on a timeline covering the first 30 days after publication, and the tweets about the de Vere paper follow the same pattern.
+We know from the work of Gunter Eysenbach [@fennerCrowdoMeterTryingUnderstand2011a] and others that most tweets linking to scholarly papers are written in the first few days after publication. It therefore makes sense to display this information on a timeline covering the first 30 days after publication, and the tweets about the de Vere paper follow the same pattern.
 
 ![](sparklines.png "sparklines")
 

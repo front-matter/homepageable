@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cw8y
 license: CC-BY-4.0
 ---
 
-Last week I [wrote](http://network.nature.com/blogs/user/mfenner/2007/09/09/could-you-write-your-next-paper-with-google-docs) about web-based writing tools. I believe that these tools are almost there and someone has to put the pieces together to make them work for writing a scientific paper.
+Last week I wrote [@fennerCouldYouWrite2007a] about web-based writing tools. I believe that these tools are almost there and someone has to put the pieces together to make them work for writing a scientific paper.
 
 [EJ Press System](https://web.archive.org/web/20120611101031/http://www.ejpress.com/ejpress.shtml) by EJournal Press, [Manuscript Central](https://web.archive.org/web/20120611101031/http://www.scholarone.com/products_manuscriptcentral_aboutMC.shtml) by ScholarOne and [Editiorial Manager](https://web.archive.org/web/20120611101031/http://www.editorialmanager.com/) by Aries Systems are among the most popular web-based online submission systems. From a technical point of view, it would make a lot of sense if these submission systems are extended to also cover the paper writing process. The major advantage of web-based systems – in contrast to writing your paper in a traditional word processor such as Microsoft Word – is collaboration. And the actual paper submission becomes much easier both for the author and the publisher if the paper is already in the submission system. This could also streamline the peer-review process, as reviewers could (anonymously) write their comments directly into the online text.
 

@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cwaq
 license: CC-BY-4.0
 ---
 
-For my [Paper Writing Dream Machine](https://web.archive.org/web/20120611092952/http://network.nature.com/blogs/user/mfenner/2008/06/14/my-paper-writing-dream-machine-1-0) I obviously need a reference manager. My list of required features includes:
+For my Paper Writing Dream Machine [@fennerMyPaperWriting2008a] I obviously need a reference manager. My list of required features includes:
 
 - Easy addition of references by integration with Pubmed, Google Scholar and other online databases. A special bookmarklet would be a bonus.
 - Commenting on references, e.g. custom tags or free-form text

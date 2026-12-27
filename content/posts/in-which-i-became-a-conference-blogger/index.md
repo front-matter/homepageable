@@ -23,4 +23,4 @@ Another topic debated in the press conference was the use of genetics to treat p
 
 The expectations for the conference were nicely summarized by Oliver Smithies, who said that science happens in unexpected jumps, and that these jumps are often produced by people from whom you don't expect it.
 
-fn1. I previously blogged about how the journal Nature [was banned](https://web.archive.org/web/20120611091433/http://network.nature.com/blogs/user/mfenner/2007/10/23/nature-in-nazi-germany-70-years-ago-no-open-access) in Germany 70 years ago.
+fn1. I previously blogged about how the journal Nature was banned [@fennerNatureNaziGermany2007] in Germany 70 years ago.

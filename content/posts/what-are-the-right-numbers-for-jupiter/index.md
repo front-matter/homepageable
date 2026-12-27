@@ -55,7 +55,7 @@ There are many ways we can learn more about the JUPITER trial, and most of this 
 
 fn1. JUPITER – Crestor 20mg Versus Placebo in Prevention of Cardiovascular (CV) Events. [ClinicalTrials.gov NCT00239681 October 13, 2005](https://web.archive.org/web/20150924053051/http://clinicaltrials.gov/show/NCT00239681)
 
-fn2. [FDAAA: Push to open data in clinical medicine](https://web.archive.org/web/20150924053051/http://network.nature.com/people/mfenner/blog/2008/08/02/fdaaa-push-to-open-data-in-clinical-medicine)
+fn2. FDAAA: Push to open data in clinical medicine [@fennerFDAAAPushOpen2008]
 
 fn3. Crestor Outcomes Study JUPITER Closes Early Due To Unequivocal Evidence Of Benefit. [AstraZeneca Press Release March 31, 2008](https://web.archive.org/web/20150924053051/http://www.astrazeneca.com/pressrelease/5385.aspx)
 

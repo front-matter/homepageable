@@ -20,7 +20,7 @@ This blog occasionally does interviews with people providing interesting tools f
 
 Starting May 16 I will be working full-time as technical lead for the PLoS [Article Level Metrics](https://web.archive.org/web/20161226124822/http://article-level-metrics.plos.org/) (ALM) project. I will help with development of the [PLoS ALM application](https://web.archive.org/web/20161226124822/http://code.google.com/p/alt-metrics/), and will do community developer outreach for this project.
 
-The PLoS ALM application is written in [Ruby on Rails](https://web.archive.org/web/20161226124822/http://rubyonrails.org/), an open-source web framework I have been working with since 2005. The ALM project was launched in 2009, and I first learned about ALM in a July 2009 presentation by Pete Binfield at [SciBarCamp Palo Alto](https://web.archive.org/web/20161226124822/http://blogs.plos.org/mfenner/2009/07/10/i_was_at_scibarcamp_palo_alto/). A month later I did an [interview with Pete](https://web.archive.org/web/20161226124822/http://blogs.plos.org/mfenner/2009/07/10/i_was_at_scibarcamp_palo_alto/) about Article Level Metrics and PLoS ONE.
+The PLoS ALM application is written in [Ruby on Rails](https://web.archive.org/web/20161226124822/http://rubyonrails.org/), an open-source web framework I have been working with since 2005. The ALM project was launched in 2009, and I first learned about ALM in a July 2009 presentation by Pete Binfield at SciBarCamp Palo Alto [@fennerWasSciBarCampPalo2009]. A month later I did an interview with Pete [@fennerWasSciBarCampPalo2009] about Article Level Metrics and PLoS ONE.
 
 ## What is Article Level Metrics?
 
@@ -36,11 +36,11 @@ For personal reasons I will continue to live in Hannover, Germany and work from 
 
 Absolutely. This has not been an easy decision. To make the transition easier, I will continue to spend 10% of my time at Hannover Medical School. I will no longer be seeing patients, but this will allow me to conclude the RADIT [clinical trial](https://web.archive.org/web/20161226124822/http://clinicaltrials.gov/ct2/show/NCT01242631) for testicular cancer patients where I am the principal investigator.
 
-I hope to continue doing research in the new position, but with a focus on information science. There are for example still a lot of things we don't know about altmetrics. A more detailed analysis of our recent [CrowdoMeter](https://web.archive.org/web/20161226124822/http://blogs.plos.org/mfenner/2012/02/19/crowdsourcing-the-analysis-of-scholarly-tweets/) project (a crowdsourced analysis of tweets linking to scholarly papers) would be a good start.
+I hope to continue doing research in the new position, but with a focus on information science. There are for example still a lot of things we don't know about altmetrics. A more detailed analysis of our recent CrowdoMeter [@fennerCrowdsourcingAnalysisScholarly2012] project (a crowdsourced analysis of tweets linking to scholarly papers) would be a good start.
 
 ## What will happen with ScienceCard?
 
-[ScienceCard](https://web.archive.org/web/20161226124822/http://sciencecard.org/) is a website that collects author level metrics and was my entry into the [Mendeley/PLoS Binary Battle API contest](https://web.archive.org/web/20161226124822/http://blogs.plos.org/mfenner/2011/11/20/sciencecard-named-finalist-in-mendeleyplos-api-binary-battle/) last fall. ScienceCard is based on the PLoS ALM code (which is open source and [available via Google Code](https://web.archive.org/web/20161226124822/http://code.google.com/p/alt-metrics/)). I will decide in the coming months what to do with ScienceCard. This depends mainly on how much author level metrics make sense in the PLoS ALM project.
+[ScienceCard](https://web.archive.org/web/20161226124822/http://sciencecard.org/) is a website that collects author level metrics and was my entry into the Mendeley/PLoS Binary Battle API contest [@fennerScienceCardNamedFinalist2011a] last fall. ScienceCard is based on the PLoS ALM code (which is open source and [available via Google Code](https://web.archive.org/web/20161226124822/http://code.google.com/p/alt-metrics/)). I will decide in the coming months what to do with ScienceCard. This depends mainly on how much author level metrics make sense in the PLoS ALM project.
 
 ## And what will happen to your other scholarly communication activities?
 

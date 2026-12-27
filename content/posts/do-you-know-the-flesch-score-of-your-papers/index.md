@@ -17,7 +17,7 @@ license: CC-BY-4.0
 
 We just had a very interesting discussion in the [Ask the Nature Editor](https://web.archive.org/web/20120630154317/http://network.nature.com/forums/askthenatureeditor/567) Forum about scientific writing. Most people agreed that the quality of the writing in the end doesn't really influence the decision to accept or reject a paper. But good writing, especially in the first paragraph, certainly helps.
 
-But what is good scientific writing? Two weeks ago I suggested a few good books on the subject in a [blog post](https://web.archive.org/web/20120630154317/http://network.nature.com/blogs/user/mfenner/2007/09/30/books-about-scientific-writing). Once you have written the paper using the advice in these books, you can use a number of tools to measure the readability of your paper.
+But what is good scientific writing? Two weeks ago I suggested a few good books on the subject in a blog post [@fennerBooksScientificWriting2007]. Once you have written the paper using the advice in these books, you can use a number of tools to measure the readability of your paper.
 
 Flesch Reading Ease Score:
 

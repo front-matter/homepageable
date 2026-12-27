@@ -58,7 +58,7 @@ PY  - 2011/01/23 \
 UR  - https://blog.front-matter.io/posts/beyond-the-pdf-is-epub/ \
 ER  -\
 
-**BibTeX** and **RIS** both predate the web. A modern reference format should use HTML or XML so that it can be embedded directly in the blog post. The recently announced [Schema.org](https://web.archive.org/web/20170913072431/http://blogs.plos.org/mfenner/2011/06/07/schema-org-for-scholarly-html/) micro data format is a strong candidate for this [Scholarly HTML](https://web.archive.org/web/20170913072431/http://scholarlyhtml.org/), and it has a [BlogPosting](https://web.archive.org/web/20170913072431/http://schema.org/BlogPosting) format:
+**BibTeX** and **RIS** both predate the web. A modern reference format should use HTML or XML so that it can be embedded directly in the blog post. The recently announced Schema.org [@fennerSchemaorgScholarlyHTML2011] micro data format is a strong candidate for this [Scholarly HTML](https://web.archive.org/web/20170913072431/http://scholarlyhtml.org/), and it has a [BlogPosting](https://web.archive.org/web/20170913072431/http://schema.org/BlogPosting) format:
 
 \<div itemscope itemtype="http://schema.org/BlogPosting"\> \<span itemprop="author" itemscope itemtype="http://schema.org/Person"\> \<span itemprop="name"\>Fenner, Martin\</span\> \</span\> \<span itemprop="name"\>Beyond the PDF … is ePub\</span\> \<span itemprop="publisher"\>Gobbledygook\</span\> \<time datetime="2011-01-23"\>01/23/11\</time\> \<a href="[https://blog.front-matter.io/posts/beyond-the-pdf-is-epub/](https://blog.front-matter.de/posts/beyond-the-pdf-is-epub/)" itemprop="url"\>[https://blog.front-matter.io/posts/beyond-the-pdf-is-epub/](https://blog.front-matter.de/posts/beyond-the-pdf-is-epub/)\</a\> \</div\>
 

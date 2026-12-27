@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cw4g
 license: CC-BY-4.0
 ---
 
-[ScienceOnline2010](https://web.archive.org/web/20120611111833/http://www.scienceonline2010.com/) just finished a few hours ago, and from what everyone was saying it was yet another wonderful meeting. I attended last year and moderated a session called [Providing public health and medical information to all](https://web.archive.org/web/20120611111833/http://network.nature.com/people/mfenner/blog/2009/01/16/scienceonline09-providing-public-health-and-medical-information-to-all), but unfortunately could not come this year. News about ScienceOnline2010 are [all over the place](https://web.archive.org/web/20120611111833/http://www.scienceonline2010.com/index.php/wiki/BlogMedia_Coverage/), including [from](https://web.archive.org/web/20120611111833/http://network.nature.com/people/henrygee/blog/2010/01/16/the-beowulf-effect) our own Henry Gee.
+[ScienceOnline2010](https://web.archive.org/web/20120611111833/http://www.scienceonline2010.com/) just finished a few hours ago, and from what everyone was saying it was yet another wonderful meeting. I attended last year and moderated a session called Providing public health and medical information to all [@fennerScienceOnline09ProvidingPublic2009], but unfortunately could not come this year. News about ScienceOnline2010 are [all over the place](https://web.archive.org/web/20120611111833/http://www.scienceonline2010.com/index.php/wiki/BlogMedia_Coverage/), including [from](https://web.archive.org/web/20120611111833/http://network.nature.com/people/henrygee/blog/2010/01/16/the-beowulf-effect) our own Henry Gee.
 
 <figure>
 <img src="4077980037_193311abe6_d.jpg" />

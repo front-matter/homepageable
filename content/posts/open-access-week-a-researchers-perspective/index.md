@@ -58,7 +58,7 @@ As most subscription-based journals retain the copyright to the paper, you have 
 
 ## Added services
 
-This category has great potential, but is currently not yet that relevant in my daily work. Open Access to fulltext articles allows things that aren't possible or much more complicated with subscription-based access. This includes fulltext searches (to find information not in the title, abstract or keywords), semantically enhanced articles, and article-level metrics ([recently introduced by PLoS](https://web.archive.org/web/20120611105124/http://network.nature.com/people/mfenner/blog/2009/08/15/plos-one-interview-with-peter-binfield)).
+This category has great potential, but is currently not yet that relevant in my daily work. Open Access to fulltext articles allows things that aren't possible or much more complicated with subscription-based access. This includes fulltext searches (to find information not in the title, abstract or keywords), semantically enhanced articles, and article-level metrics (recently introduced by PLoS [@fennerPLoSOneInterview2009]).
 
 ## Summary
 

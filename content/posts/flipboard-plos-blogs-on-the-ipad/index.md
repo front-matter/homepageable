@@ -19,4 +19,4 @@ The iPad owners among the PLoS BLOGs readers can use the free Flipboard applicat
 
 ![PLoS Blogs on Flipboard](4959511883_06a51c32ce.jpg)
 
-There are of course many other ways Flipboard can be used to follow science blogs, e.g. by following the \@researchblogs Twitter account. More info can be found in [this blog](https://web.archive.org/web/20120604164119/http://blogs.nature.com/mfenner/2010/08/01/flipboard-changes-the-way-we-use-twitter) posts I wrote last month.
+There are of course many other ways Flipboard can be used to follow science blogs, e.g. by following the \@researchblogs Twitter account. More info can be found in this blog [@fennerFlipboardChangesWay2010] posts I wrote last month.
