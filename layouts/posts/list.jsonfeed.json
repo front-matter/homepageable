@@ -1,6 +1,7 @@
 {{- /* JSON Feed 1.1 (https://jsonfeed.org/version/1.1) of all blog posts, newest
   first, with the full text. Relative addresses in the text, such as images in
-  the post's directory, are made absolute for feed readers. */ -}}
+  the post's directory, are made absolute for feed readers. The id is the DOI as
+  URL, which Rogue Scholar registers the post with. */ -}}
 {{- $items := slice -}}
 {{- range .RegularPages.ByDate.Reverse -}}
   {{- $permalink := .Permalink -}}
@@ -9,7 +10,7 @@
   {{- $html = $html | replaceRE `(src|href)="/([^/"][^"]*)?"` (printf `$1="%s$2"` site.BaseURL) -}}
   {{- $html = $html | replaceRE `(src|href)="([^"#/:]+(/[^"]*)?)"` (printf `$1="%s$2"` $permalink) -}}
   {{- $item := dict
-    "id" $permalink
+    "id" (cond (isset .Params "doi") (printf "https://doi.org/%s" .Params.doi) $permalink)
     "url" $permalink
     "title" .Title
     "content_html" $html
