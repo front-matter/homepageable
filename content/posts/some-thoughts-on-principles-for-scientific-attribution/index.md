@@ -16,4 +16,4 @@ license: CC-BY-4.0
 image: photo-1562412692-26406e1bf600.jpg
 ---
 
-Today [I posted a document](https://web.archive.org/web/20101124191031/http://blogs.plos.org/mfenner/scientific-attribution-principles/) that should help define a set of principles for scientific attribution. These principles will be presented and discussed at the National Science Foundation workshop ****Changing the Conduct of Science in the Information Age**** on November 12. Many people helped me with this document ([Cameron Neylon](https://web.archive.org/web/20101124191031/http://cameronneylon.net/) in particular), and I welcome comments and suggestions.
+Today I posted a document [@fennerScientificAttributionPrinciples2010] that should help define a set of principles for scientific attribution. These principles will be presented and discussed at the National Science Foundation workshop ****Changing the Conduct of Science in the Information Age**** on November 12. Many people helped me with this document ([Cameron Neylon](https://web.archive.org/web/20101124191031/http://cameronneylon.net/) in particular), and I welcome comments and suggestions.

@@ -120143,5 +120143,1083 @@
         ]
       ]
     }
+  },
+  {
+    "id": "fennerScientificAttributionPrinciples2010",
+    "type": "webpage",
+    "citation-key": "fennerScientificAttributionPrinciples2010",
+    "container-title": "Gobbledygook",
+    "title": "Scientific Attribution Principles",
+    "URL": "https://web.archive.org/web/20101124191031/http://blogs.plos.org/mfenner/scientific-attribution-principles/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2010",
+          10,
+          28
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerAuthorIdentifierOverview2011a",
+    "type": "webpage",
+    "citation-key": "fennerAuthorIdentifierOverview2011a",
+    "container-title": "Gobbledygook",
+    "title": "Author Identifier Overview (preprint)",
+    "URL": "https://web.archive.org/web/20120611042244/http://blogs.plos.org/mfenner/author-identifier-overview/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2011",
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerReferenceManagerOverview2010",
+    "type": "webpage",
+    "citation-key": "fennerReferenceManagerOverview2010",
+    "container-title": "Gobbledygook",
+    "title": "Reference Manager Overview (chart)",
+    "URL": "https://web.archive.org/web/20150905233309/http://blogs.plos.org/mfenner/reference-manager-overview/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2010",
+          9,
+          19
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerScholarlyCommunicationCookbook2011",
+    "type": "webpage",
+    "citation-key": "fennerScholarlyCommunicationCookbook2011",
+    "container-title": "Gobbledygook",
+    "title": "Scholarly Communication Cookbook: Create a Researcher Profile Page",
+    "URL": "https://web.archive.org/web/20120610120856/http://blogs.plos.org/mfenner/scholarly-communication-cookbook-create-a-researcher-profile-page/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2011",
+          10,
+          31
+        ]
+      ]
+    }
+  },
+  {
+    "id": "goldacreMyPlaceboProgramme2008",
+    "type": "post-weblog",
+    "citation-key": "goldacreMyPlaceboProgramme2008",
+    "container-title": "Bad Science",
+    "title": "My Placebo programme on BBC Radio 4",
+    "URL": "https://web.archive.org/web/20150922174108/http://www.badscience.net/2008/08/my-placebo-programme-on-bbc-radio-4/",
+    "author": [
+      {
+        "family": "Goldacre",
+        "given": "Ben"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          8,
+          18
+        ]
+      ]
+    }
+  },
+  {
+    "id": "hammondXMPLabellingNature2008",
+    "type": "post-weblog",
+    "citation-key": "hammondXMPLabellingNature2008",
+    "container-title": "Nascent",
+    "title": "XMP Labelling for Nature",
+    "URL": "https://web.archive.org/web/20100405101403/http://blogs.nature.com/wp/nascent/2008/12/xmp_labelling_for_nature.html",
+    "author": [
+      {
+        "family": "Hammond",
+        "given": "Tony"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          12,
+          19
+        ]
+      ]
+    }
+  },
+  {
+    "id": "lindenbaumThereAnyXMP2007",
+    "type": "post-weblog",
+    "citation-key": "lindenbaumThereAnyXMP2007",
+    "container-title": "YOKOFAKUN",
+    "title": "Is there any XMP in scientific pdf ? (No)",
+    "URL": "https://web.archive.org/web/20151003053153/http://plindenbaum.blogspot.com/2007/05/is-there-any-xmp-in-scientific-pdf-no.html",
+    "author": [
+      {
+        "family": "Lindenbaum",
+        "given": "Pierre"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2007",
+          5,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "hammondMetadataPDF12007",
+    "type": "post-weblog",
+    "citation-key": "hammondMetadataPDF12007",
+    "container-title": "Crossref Blog",
+    "DOI": "10.64000/bedsx-j0y76",
+    "title": "Metadata in PDF: 1. Strategies",
+    "URL": "https://doi.org/10.64000/bedsx-j0y76",
+    "author": [
+      {
+        "family": "Hammond",
+        "given": "Tony"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2007",
+          8,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "hammondMetadataPDF22007",
+    "type": "post-weblog",
+    "citation-key": "hammondMetadataPDF22007",
+    "container-title": "Crossref Blog",
+    "DOI": "10.64000/h8etp-6mk50",
+    "title": "Metadata in PDF: 2. Use Cases",
+    "URL": "https://doi.org/10.64000/h8etp-6mk50",
+    "author": [
+      {
+        "family": "Hammond",
+        "given": "Tony"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2007",
+          8,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "hammondMetadataPDF32007",
+    "type": "post-weblog",
+    "citation-key": "hammondMetadataPDF32007",
+    "container-title": "Crossref Blog",
+    "DOI": "10.64000/642pq-mcd13",
+    "title": "Metadata in PDF: 3. Deployment",
+    "URL": "https://doi.org/10.64000/642pq-mcd13",
+    "author": [
+      {
+        "family": "Hammond",
+        "given": "Tony"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2007",
+          8,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "zivkovicOpenAccessDay2008",
+    "type": "post-weblog",
+    "citation-key": "zivkovicOpenAccessDay2008",
+    "container-title": "A Blog Around The Clock",
+    "title": "Open Access Day – the blog posts",
+    "URL": "https://web.archive.org/web/20151003084018/http://scienceblogs.com/clock/2008/10/open_access_day_the_blog_posts.php",
+    "author": [
+      {
+        "family": "Zivkovic",
+        "given": "Bora"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "id": "oranskyOpenAccessPublisher2008",
+    "type": "post-weblog",
+    "citation-key": "oranskyOpenAccessPublisher2008",
+    "container-title": "Scientific American",
+    "title": "Open access publisher BioMed Central sold to Springer",
+    "URL": "https://web.archive.org/web/20151003084018/http://www.sciam.com/blog/60-second-science/post.cfm?id=open-access-publisher-biomed-centra-2008-10-07",
+    "author": [
+      {
+        "family": "Oransky",
+        "given": "Ivan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          10,
+          7
+        ]
+      ]
+    }
+  },
+  {
+    "id": "steelWhyAmOA2008",
+    "type": "post-weblog",
+    "citation-key": "steelWhyAmOA2008",
+    "container-title": "McBlawg",
+    "title": "Why I am an OA Advocate",
+    "URL": "https://web.archive.org/web/20151003084018/http://mcblawg.blogspot.com/2008/10/why-i-am-oa-advocate.html",
+    "author": [
+      {
+        "family": "Steel",
+        "given": "Graham"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          10,
+          13
+        ]
+      ]
+    }
+  },
+  {
+    "id": "lenschNobelRedux2007",
+    "type": "post-weblog",
+    "citation-key": "lenschNobelRedux2007",
+    "container-title": "Nature Network",
+    "title": "Nobel Redux",
+    "URL": "https://web.archive.org/web/20150922174101/http://network.nature.com/people/U113B3294/blog/2007/09/15/nobel-redux",
+    "author": [
+      {
+        "family": "Lensch",
+        "given": "M. William"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2007",
+          9,
+          15
+        ]
+      ]
+    }
+  },
+  {
+    "id": "lenschNobels20082008",
+    "type": "post-weblog",
+    "citation-key": "lenschNobels20082008",
+    "container-title": "Nature Network",
+    "title": "Nobels 2008",
+    "URL": "https://web.archive.org/web/20150922174101/http://network.nature.com/people/U113B3294/blog/2008/10/03/nobels-2008",
+    "author": [
+      {
+        "family": "Lensch",
+        "given": "M. William"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          10,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "thomsonreuters2008NobelPredictions2008",
+    "type": "webpage",
+    "citation-key": "thomsonreuters2008NobelPredictions2008",
+    "title": "2008 Nobel Predictions",
+    "URL": "https://web.archive.org/web/20150922174101/http://scientific.thomsonreuters.com/nobel/",
+    "author": [
+      {
+        "literal": "Thomson Reuters"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "folkmanTumorAngiogenesisTherapeutic1971",
+    "type": "article-journal",
+    "citation-key": "folkmanTumorAngiogenesisTherapeutic1971",
+    "container-title": "New England Journal of Medicine",
+    "DOI": "10.1056/nejm197111182852108",
+    "issue": "21",
+    "page": "1182-1186",
+    "title": "Tumor Angiogenesis: Therapeutic Implications",
+    "URL": "https://doi.org/10.1056/nejm197111182852108",
+    "volume": "285",
+    "author": [
+      {
+        "family": "Folkman",
+        "given": "Judah"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "1971",
+          11,
+          18
+        ]
+      ]
+    }
+  },
+  {
+    "id": "andersonEndTheoryData2008",
+    "type": "article-magazine",
+    "citation-key": "andersonEndTheoryData2008",
+    "container-title": "Wired",
+    "title": "The End of Theory: The Data Deluge Makes the Scientific Method Obsolete",
+    "URL": "https://web.archive.org/web/20150922174101/http://www.wired.com/science/discoveries/magazine/16-07/pb_theory",
+    "author": [
+      {
+        "family": "Anderson",
+        "given": "Chris"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          6,
+          23
+        ]
+      ]
+    }
+  },
+  {
+    "id": "nobelfoundationNobelPrizePhysiology2006",
+    "type": "webpage",
+    "citation-key": "nobelfoundationNobelPrizePhysiology2006",
+    "title": "The Nobel Prize in Physiology or Medicine 2006",
+    "URL": "https://web.archive.org/web/20150922174101/http://nobelprize.org/nobel_prizes/medicine/laureates/2006/index.html",
+    "author": [
+      {
+        "literal": "Nobel Foundation"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2006"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "nobelfoundationNobelPrizePhysiology2005",
+    "type": "webpage",
+    "citation-key": "nobelfoundationNobelPrizePhysiology2005",
+    "title": "The Nobel Prize in Physiology or Medicine 2005",
+    "URL": "https://web.archive.org/web/20150922174101/http://nobelprize.org/nobel_prizes/medicine/laureates/2005/index.html",
+    "author": [
+      {
+        "literal": "Nobel Foundation"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2005"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "astrazenecaJUPITERCrestor20mg2005",
+    "type": "webpage",
+    "citation-key": "astrazenecaJUPITERCrestor20mg2005",
+    "container-title": "ClinicalTrials.gov",
+    "title": "JUPITER - Crestor 20mg Versus Placebo in Prevention of Cardiovascular (CV) Events (NCT00239681)",
+    "URL": "https://web.archive.org/web/20150924053051/http://clinicaltrials.gov/show/NCT00239681",
+    "author": [
+      {
+        "literal": "AstraZeneca"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2005",
+          10,
+          13
+        ]
+      ]
+    }
+  },
+  {
+    "id": "astrazenecaCrestorOutcomesStudy2008",
+    "type": "webpage",
+    "citation-key": "astrazenecaCrestorOutcomesStudy2008",
+    "title": "Crestor Outcomes Study JUPITER Closes Early Due To Unequivocal Evidence Of Benefit",
+    "URL": "https://web.archive.org/web/20150924053051/http://www.astrazeneca.com/pressrelease/5385.aspx",
+    "author": [
+      {
+        "literal": "AstraZeneca"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          3,
+          31
+        ]
+      ]
+    }
+  },
+  {
+    "id": "astrazenecaCRESTORDemonstratesDramatic2008",
+    "type": "webpage",
+    "citation-key": "astrazenecaCRESTORDemonstratesDramatic2008",
+    "title": "CRESTOR Demonstrates Dramatic CV Risk Reduction in a Large Statin Outcomes Study",
+    "URL": "https://web.archive.org/web/20150924053051/http://www.astrazeneca.com/pressrelease/5412.aspx",
+    "author": [
+      {
+        "literal": "AstraZeneca"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          11,
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "butcherAHA2008Should2008",
+    "type": "post-weblog",
+    "citation-key": "butcherAHA2008Should2008",
+    "container-title": "In the Field",
+    "title": "AHA 2008: Should statins be put in the water?",
+    "URL": "https://web.archive.org/web/20150924053051/http://blogs.nature.com/news/blog/2008/11/should_statins_be_put_in_the_w.html",
+    "author": [
+      {
+        "family": "Butcher",
+        "given": "James"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          11,
+          11
+        ]
+      ]
+    }
+  },
+  {
+    "id": "americanheartassociationLatebreakingAbstracts2008",
+    "type": "webpage",
+    "citation-key": "americanheartassociationLatebreakingAbstracts2008",
+    "title": "Late-breaking abstracts",
+    "URL": "https://web.archive.org/web/20150924053051/http://americanheart.mediaroom.com/index.php?s=54&item=212",
+    "author": [
+      {
+        "literal": "American Heart Association"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          11,
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "americanheartassociationAmericanHeartAssociation2008",
+    "type": "webpage",
+    "citation-key": "americanheartassociationAmericanHeartAssociation2008",
+    "title": "American Heart Association Comment on JUPITER trial",
+    "URL": "https://web.archive.org/web/20150924053051/http://americanheart.mediaroom.com/index.php?s=43&item=582",
+    "author": [
+      {
+        "literal": "American Heart Association"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          11,
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "newenglandjournalofmedicineJUPITERTrialWill2008",
+    "type": "webpage",
+    "citation-key": "newenglandjournalofmedicineJUPITERTrialWill2008",
+    "container-title": "Clinical Directions",
+    "title": "The JUPITER Trial: Will You Change Your Practice?",
+    "URL": "https://web.archive.org/web/20150924053051/http://www.nejm.org/clinical-directions/jupiter-statins-trial/?query=TOC",
+    "author": [
+      {
+        "literal": "New England Journal of Medicine"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "belluckCholesterolFightingDrugsShow2008",
+    "type": "article-newspaper",
+    "citation-key": "belluckCholesterolFightingDrugsShow2008",
+    "container-title": "The New York Times",
+    "title": "Cholesterol-Fighting Drugs Show Wider Benefit",
+    "URL": "https://web.archive.org/web/20150924053051/http://www.nytimes.com/2008/11/10/health/10heart.html",
+    "author": [
+      {
+        "family": "Belluck",
+        "given": "Pam"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          11,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "id": "pbsnewshourStudyFindsStatins2008",
+    "type": "webpage",
+    "citation-key": "pbsnewshourStudyFindsStatins2008",
+    "title": "Study Finds Statins Benefit Patients With no History of Heart Problems",
+    "URL": "https://web.archive.org/web/20150924053051/http://www.pbs.org/newshour/bb/health/july-dec08/statins_11-10.html",
+    "author": [
+      {
+        "literal": "PBS NewsHour"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          11,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "id": "sandersonShouldHealthyPeople2008",
+    "type": "article-journal",
+    "citation-key": "sandersonShouldHealthyPeople2008",
+    "container-title": "Nature",
+    "DOI": "10.1038/news.2008.1218",
+    "title": "Should healthy people take statins too?",
+    "URL": "https://doi.org/10.1038/news.2008.1218",
+    "author": [
+      {
+        "family": "Sanderson",
+        "given": "Katharine"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          11,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "id": "hallStatinsAreBetter2008",
+    "type": "post-weblog",
+    "citation-key": "hallStatinsAreBetter2008",
+    "container-title": "Science-Based Medicine",
+    "title": "Statins Are Better on JUPITER",
+    "URL": "https://web.archive.org/web/20150924053051/http://www.sciencebasedmedicine.org/?p=282",
+    "author": [
+      {
+        "family": "Hall",
+        "given": "Harriet"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          11,
+          11
+        ]
+      ]
+    }
+  },
+  {
+    "id": "goldacreYouAre802008",
+    "type": "post-weblog",
+    "citation-key": "goldacreYouAre802008",
+    "container-title": "Bad Science",
+    "title": "You are 80% less likely to die from a meteor landing on your head if you wear a bicycle helmet all day",
+    "URL": "https://web.archive.org/web/20150924053051/http://www.badscience.net/2008/11/you-are-80-less-likely-to-die-from-a-meteor-landing-on-your-head-if-you-wear-a-bicycle-helmet-all-day/",
+    "author": [
+      {
+        "family": "Goldacre",
+        "given": "Ben"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          11,
+          15
+        ]
+      ]
+    }
+  },
+  {
+    "id": "deutscheforschungsgemeinschaftChangeWeCan2008",
+    "type": "webpage",
+    "citation-key": "deutscheforschungsgemeinschaftChangeWeCan2008",
+    "container-title": "EurekAlert!",
+    "title": "Change we can believe in: The GAIN Annual Meeting in Boston encourages young researchers to return to Germany",
+    "URL": "https://web.archive.org/web/20080921133726/http://www.eurekalert.org/pub_releases/2008-09/df-wc091008.php",
+    "author": [
+      {
+        "literal": "Deutsche Forschungsgemeinschaft"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          9,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "id": "grosseLockrufeDeutschenForschung2008",
+    "type": "article-newspaper",
+    "citation-key": "grosseLockrufeDeutschenForschung2008",
+    "container-title": "Hamburger Abendblatt",
+    "title": "Lockrufe der deutschen Forschung",
+    "URL": "https://web.archive.org/web/20080921133726/http://www.abendblatt.de/daten/2008/09/15/937232.html",
+    "author": [
+      {
+        "family": "Grosse",
+        "given": "Angela"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          9,
+          15
+        ]
+      ]
+    }
+  },
+  {
+    "id": "suddeutschezeitungBostonWerbenPolitiker2008",
+    "type": "article-newspaper",
+    "citation-key": "suddeutschezeitungBostonWerbenPolitiker2008",
+    "container-title": "jetzt.de",
+    "title": "In Boston werben Politiker für deutsche Unis",
+    "URL": "https://web.archive.org/web/20080921133726/http://jetzt.sueddeutsche.de/texte/anzeigen/446385",
+    "author": [
+      {
+        "literal": "Süddeutsche Zeitung"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          9,
+          7
+        ]
+      ]
+    }
+  },
+  {
+    "id": "amsenHowGetScientists2008",
+    "type": "post-weblog",
+    "citation-key": "amsenHowGetScientists2008",
+    "container-title": "Nature Network",
+    "title": "How to get scientists to adopt web 2.0 technologies",
+    "URL": "https://web.archive.org/web/20080920001317/http://network.nature.com/blogs/user/U27CE62BB/2008/08/19/how-to-get-scientists-to-adopt-web-2-0-technologies",
+    "author": [
+      {
+        "family": "Amsen",
+        "given": "Eva"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          8,
+          19
+        ]
+      ]
+    }
+  },
+  {
+    "id": "neylonOpenLetterDevelopers2008",
+    "type": "post-weblog",
+    "citation-key": "neylonOpenLetterDevelopers2008",
+    "container-title": "Science in the Open",
+    "title": "An open letter to the developers of social network and web 2.0 tools for scientists",
+    "URL": "https://web.archive.org/web/20080920001317/http://blog.openwetware.org/scienceintheopen/2008/08/06/an-open-letter-to-the-developers-of-social-network-and-%E2%80%98web-20%E2%80%99-tools-for-scientists",
+    "author": [
+      {
+        "family": "Neylon",
+        "given": "Cameron"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          8,
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "id": "henningLastfmResearch2008",
+    "type": "motion_picture",
+    "citation-key": "henningLastfmResearch2008",
+    "title": "A Last.fm for Research",
+    "URL": "https://web.archive.org/web/20080920001317/http://www.youtube.com/watch?v=UzJbrA9EY7A",
+    "director": [
+      {
+        "family": "Henning",
+        "given": "Victor"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "oreillyWhatWeb202005",
+    "type": "webpage",
+    "citation-key": "oreillyWhatWeb202005",
+    "container-title": "O'Reilly Media",
+    "title": "What is Web 2.0",
+    "URL": "https://web.archive.org/web/20080929012015/http://oreilly.com/pub/a/oreilly/tim/news/2005/09/30/what-is-web-20.html",
+    "author": [
+      {
+        "family": "O'Reilly",
+        "given": "Tim"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2005",
+          9,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fostWelcomeConference202008",
+    "type": "article-magazine",
+    "citation-key": "fostWelcomeConference202008",
+    "container-title": "Fortune",
+    "title": "Welcome to Conference 2.0",
+    "URL": "https://web.archive.org/web/20080929012015/http://money.cnn.com/2008/03/11/technology/fost_conference.fortune/",
+    "author": [
+      {
+        "family": "Fost",
+        "given": "Dan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          3,
+          11
+        ]
+      ]
+    }
+  },
+  {
+    "id": "rohnWhichAmUtterly2008",
+    "type": "post-weblog",
+    "citation-key": "rohnWhichAmUtterly2008",
+    "container-title": "Nature Network",
+    "title": "In which I am utterly Fooed",
+    "URL": "https://web.archive.org/web/20080929012015/http://network.nature.com/blogs/user/UE19877E8/2008/08/11/in-which-i-am-utterly-fooed",
+    "author": [
+      {
+        "family": "Rohn",
+        "given": "Jennifer"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          8,
+          11
+        ]
+      ]
+    }
+  },
+  {
+    "id": "orzelMicroBloggingConferenceTalks2008",
+    "type": "post-weblog",
+    "citation-key": "orzelMicroBloggingConferenceTalks2008",
+    "container-title": "Uncertain Principles",
+    "title": "Micro-Blogging Conference Talks",
+    "URL": "https://web.archive.org/web/20080929012015/http://scienceblogs.com/principles/2008/09/microblogging_conference_talks.php",
+    "author": [
+      {
+        "family": "Orzel",
+        "given": "Chad"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          9,
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "balkanBuildingConference202008",
+    "type": "post-weblog",
+    "citation-key": "balkanBuildingConference202008",
+    "container-title": "InsideRIA",
+    "title": "Building Conference 2.0",
+    "URL": "https://web.archive.org/web/20080929012015/http://www.insideria.com/2008/06/building-conference-20.html",
+    "author": [
+      {
+        "family": "Balkan",
+        "given": "Aral"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          6,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "geePowerpointPeople2008",
+    "type": "post-weblog",
+    "citation-key": "geePowerpointPeople2008",
+    "container-title": "Nature Network",
+    "title": "Powerpoint to the People",
+    "URL": "https://web.archive.org/web/20080929085351/http://network.nature.com/people/henrygee/blog/2008/04/18/power-point-to-the-people",
+    "author": [
+      {
+        "family": "Gee",
+        "given": "Henry"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          4,
+          18
+        ]
+      ]
+    }
+  },
+  {
+    "id": "dubnerDontHatePowerPoint2007",
+    "type": "post-weblog",
+    "citation-key": "dubnerDontHatePowerPoint2007",
+    "container-title": "Freakonomics",
+    "title": "Don't Hate PowerPoint; Hate the PowerPointers",
+    "URL": "https://web.archive.org/web/20080929085351/http://freakonomics.blogs.nytimes.com/2007/06/20/dont-hate-powerpoint-hate-the-powerpointers/",
+    "author": [
+      {
+        "family": "Dubner",
+        "given": "Stephen J."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2007",
+          6,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "scicuriousNowPowerpointPresentation2008",
+    "type": "post-weblog",
+    "citation-key": "scicuriousNowPowerpointPresentation2008",
+    "container-title": "Are you Scicurious?",
+    "title": "And Now, a Powerpoint Presentation",
+    "URL": "https://web.archive.org/web/20080929085351/http://scicurious.wordpress.com/2008/08/12/and-now-a-powerpoint-presentation/",
+    "author": [
+      {
+        "literal": "Scicurious"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          8,
+          12
+        ]
+      ]
+    }
+  },
+  {
+    "id": "clarkeHowGiveGood2008",
+    "type": "post-weblog",
+    "citation-key": "clarkeHowGiveGood2008",
+    "container-title": "Nautilus",
+    "title": "How to give a good presentation",
+    "URL": "https://web.archive.org/web/20080929085351/http://blogs.nature.com/nautilus/2008/05/how_to_give_a_good_presentatio.html",
+    "author": [
+      {
+        "family": "Clarke",
+        "given": "Maxine"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "sunGoogleDocsNow2007",
+    "type": "post-weblog",
+    "citation-key": "sunGoogleDocsNow2007",
+    "container-title": "Nature Network",
+    "title": "Google Docs – Now with Presentation",
+    "URL": "https://web.archive.org/web/20080929085351/http://network.nature.com/people/andrewsun/blog/2007/10/01/google-docs-now-with-presentation",
+    "author": [
+      {
+        "family": "Sun",
+        "given": "Andrew"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2007",
+          10,
+          1
+        ]
+      ]
+    }
   }
 ]

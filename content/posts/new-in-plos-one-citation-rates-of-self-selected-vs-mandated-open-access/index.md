@@ -23,7 +23,7 @@ The paper studied the citation rates of papers from four institutions with the l
 
 <figure>
 <img src="journal.pone_.0013636.g001.png" title="journal.pone.0013636.g001" />
-<figcaption><em>Fig 1. Open Access Self-archiving percentages for institutions with self-archiving mandates compared to non-mandated, self-selected controls. doi:</em><a href="https://web.archive.org/web/20101114042817/http://blogs.plos.org/mfenner/2010/10/18/new-in-plos-one-citation-rates-of-self-selected-vs-mandated-open-access/10.1371/journal.pone.00136363.g001"><em>10.1371/journal.pone.00136363.g001</em></a></figcaption>
+<figcaption><em>Fig 1. Open Access Self-archiving percentages for institutions with self-archiving mandates compared to non-mandated, self-selected controls. doi:</em><a href="https://doi.org/10.1371/journal.pone.0013636.g001"><em>10.1371/journal.pone.00136363.g001</em></a></figcaption>
 </figure>
 
 The authors then compared the citation rates of self-archived papers from the four institutions published in non-Open Access (OA) journals ([mandated OA](https://web.archive.org/web/20101114042817/http://www.sherpa.ac.uk/romeoinfo.html)) to matched papers from the same non-OA journal, volume and year (non-OA). 15% of the latter papers were also available from repositories (self-selected OA). Overall the study examined the citations of 27,197 papers from 1,984 non-OA journals. The study also looked at the influence of other factors that affect citation rates, e.g. article age, journal impact factor or number of references.

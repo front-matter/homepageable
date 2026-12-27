@@ -26,4 +26,4 @@ image: Reference-Manager-Overview.jpg
 
 6 August 2010: Added Mendeley API and iPhone app, EndNote X4 features.
 
-19 September 2010: Moved chart to [different location](https://web.archive.org/web/20150905233309/http://blogs.plos.org/mfenner/reference-manager-overview/), PDF download, Creative Commons license.
+19 September 2010: Moved chart to different location [@fennerReferenceManagerOverview2010], PDF download, Creative Commons license.

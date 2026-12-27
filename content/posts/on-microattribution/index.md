@@ -40,7 +40,7 @@ For the first time we now seem to have both the technology and willingness to en
 
 My simplified view of the scholarly record, updated
 
-I [have said before](https://web.archive.org/web/20120610133410/http://blogs.plos.org/mfenner/scientific-attribution-principles/) that I think that attribution should be separated from evaluation, and I think is also true for microattribution. The main reason is that evaluation is something we still know very little about, and a scholarly record available to everybody will make it much easier to make progress here. I don't think anybody knows yet what distinguishes a good from a bad microattribution, or whether it is possible to compare the scientific impact of 10 or 100 microattributions to one scholarly paper.
+I have said before [@fennerScientificAttributionPrinciples2010] that I think that attribution should be separated from evaluation, and I think is also true for microattribution. The main reason is that evaluation is something we still know very little about, and a scholarly record available to everybody will make it much easier to make progress here. I don't think anybody knows yet what distinguishes a good from a bad microattribution, or whether it is possible to compare the scientific impact of 10 or 100 microattributions to one scholarly paper.
 
 Disclaimer: I sit on the Board of Directors of the Open Researcher & Contributor ID (ORCID) initiative which aims to help solve this and related problems.
 

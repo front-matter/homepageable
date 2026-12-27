@@ -17,7 +17,7 @@ license: CC-BY-4.0
 
 The just finished conference [Science Blogging 2008: London](https://web.archive.org/web/20150906080125/http://www.nature.com/natureconferences/sciblog2008/index.html) was a wonderful chance for real-life socialising networking. I started to upload some fotos to Flickr (e.g. [Scott Keir explaining sign language](https://web.archive.org/web/20150906080125/http://www.flickr.com/photos/mfenner/2813527160/), see all fotos tagged sciblog [here](https://web.archive.org/web/20150906080125/http://www.flickr.com/photos/tags/sciblog/)), some of them are too embarrassing and I will keep them for bribes reference later on.
 
-The meeting was also a great opportunity to think about where we are today with scienceblogging. Having a conference is a good sign that the field is evolving<sup>[1](https://web.archive.org/web/20150906080125/http://blogs.plos.org/mfenner/2008/08/31/science_blogging_is_the_new_email/#fn1)</sup>, and you can see several subdisciplines evolving:
+The meeting was also a great opportunity to think about where we are today with scienceblogging. Having a conference is a good sign that the field is evolving[^1], and you can see several subdisciplines evolving:
 
 - conference blogging (also includes event blogging)
 - edublogging
@@ -37,4 +37,4 @@ We ended the conference with a challenge to recruit more senior faculty for scie
 
 I finally get to the title of this post. Henry Gee made some [very thoughtful comments](https://web.archive.org/web/20150906080125/http://network.nature.com/blogs/user/henrygee/2008/08/30/professor-steve-steve-to-claim-political-asylum-shock-horror-probe) in the plenary session at the end. Blogging is much closer to the informal discussions you have in the hallway or via email than it is to peer-reviewed papers. We have to convince faculty members (and other people involved in science) that blogging is the new email. Just as email was either unknown or looked at in a funny way 20 years ago, blogging will become a tool of daily life for most scientists. We can wait until the current generation of children and young students is old enough to become faculty members themselves, or we can promote the use of science blogging to shorten this time.
 
-fn1. Will we soon have a discussion about starting a journal?
+[^1]: Will we soon have a discussion about starting a journal?

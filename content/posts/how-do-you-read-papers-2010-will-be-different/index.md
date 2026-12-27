@@ -25,11 +25,11 @@ Holding the printed journal in your hands is probably still the most satisfying 
 
 ## Photocopy
 
-This used to be the most common way to read papers 20 years ago. But the quality of photocopies is usually worse than a printout of an electronic version, and photocopies are far more inconvenient to obtain. Reading photocopied papers will only be necessary for the small number of journals that produce no electronic version, or for older papers.<sup>[1](https://web.archive.org/web/20120611111551/http://blogs.plos.org/mfenner/2010/01/10/how_do_you_read_papers_2010_will_be_different/#fn1)</sup>
+This used to be the most common way to read papers 20 years ago. But the quality of photocopies is usually worse than a printout of an electronic version, and photocopies are far more inconvenient to obtain. Reading photocopied papers will only be necessary for the small number of journals that produce no electronic version, or for older papers.[^1]
 
 ## PDF printout
 
-This is the way most people read scientific papers today, unless they just want to look up small parts of it. Quality color printers have become affordable, and the reading experience is similar to the printed journal with the added convenience of electronic distribution. Most people use PDF printouts for reading, and later discard the paper copy, sometimes even the same day. This is not only more expensive than reading on an electronic device, but also not very friendly to the environment.<sup>[2](https://web.archive.org/web/20120611111551/http://blogs.plos.org/mfenner/2010/01/10/how_do_you_read_papers_2010_will_be_different/#fn2)</sup>
+This is the way most people read scientific papers today, unless they just want to look up small parts of it. Quality color printers have become affordable, and the reading experience is similar to the printed journal with the added convenience of electronic distribution. Most people use PDF printouts for reading, and later discard the paper copy, sometimes even the same day. This is not only more expensive than reading on an electronic device, but also not very friendly to the environment.[^2]
 
 ## Reading PDFs on a computer
 
@@ -63,6 +63,6 @@ Whereas the Article of the Future tries to make navigation with a paper easier, 
 
 I'm most excited about projects that enhance the scientific paper instead of recreating an exact electronic version of the traditional paper. And HTML is a more promising format than PDF for these approaches. Michael Clarke (with whom I had the pleasure to do a session at SciFoo 2009) reminded us that Tim Berners-Lee invented the WWW in 1991 to facilitate scientific communication (with HTML and navigation both within and between documents as central concepts), but papers and journals have changed surprisingly little in the last 18 years ([Why Hasn't Scientific Publishing Been Disrupted Already?](https://web.archive.org/web/20120611111551/http://scholarlykitchen.sspnet.org/2010/01/04/why-hasnt-scientific-publishing-been-disrupted-already/)).
 
-fn1. Many journals are scanning their older papers and make them available in electronic form, e.g. Nature. The first issue of Nature from 1869 can be seen [here](https://web.archive.org/web/20120611111551/http://www.nature.com/nature/about/first/index.html).
+[^1]: Many journals are scanning their older papers and make them available in electronic form, e.g. Nature. The first issue of Nature from 1869 can be seen [here](https://web.archive.org/web/20120611111551/http://www.nature.com/nature/about/first/index.html).
 
-fn2. We all know that computers haven't brought us the paperless office, but that we all use more paper than 10 years ago.
+[^2]: We all know that computers haven't brought us the paperless office, but that we all use more paper than 10 years ago.

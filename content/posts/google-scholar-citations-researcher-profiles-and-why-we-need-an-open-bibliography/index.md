@@ -24,7 +24,7 @@ The problem? We have this service already. ****Scopus****, ****Researcher ID****
 
 ![](SafariSnapshot002-500x349.jpeg "SafariSnapshot002")
 
-Will we soon see a similar offering from ****Mendeley**** or ****ResearchGate****? There is of course nothing wrong with competition, and there is no reason why we can't have more than one place that provides researcher profiles. But as I have [argued before](https://web.archive.org/web/20120610140256/http://blogs.plos.org/mfenner/scientific-attribution-principles/),
+Will we soon see a similar offering from ****Mendeley**** or ****ResearchGate****? There is of course nothing wrong with competition, and there is no reason why we can't have more than one place that provides researcher profiles. But as I have argued before [@fennerScientificAttributionPrinciples2010],
 
 ****Systems that measure and evaluate scientific contributions can and should be separate from the databases that hold the scholarly record.****
 

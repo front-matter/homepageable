@@ -27,7 +27,7 @@ Announce the papers that you want to discuss in the journal club via a FriendFee
 
 Use FriendFeed comments to capture the discussion about the paper in the journal club. The comments can also contain links to other relevant papers and the slides you may have prepaped for the journal club. This is helpful for those unable to attend the journal club in person, or to look back at the journal club a few months later.
 
-[Nature Network forums](https://web.archive.org/web/20150922174148/http://network.nature.com/forums), [CiteULike](https://web.archive.org/web/20150922174148/http://www.citeulike.org/), [Labmeeting](https://web.archive.org/web/20150922174148/http://www.labmeeting.com/) and [Basecamp](https://web.archive.org/web/20150922174148/http://blogs.plos.org/mfenner/2009/08/08/recipe_distributing_papers_for_a_journal_club/http//www.basecamphq.com) (and probably some other tools) offer similar functionality, so use the service you are most comfortable with. Of the tools mentioned, FriendFeed for me is the easiest to set up and use.
+[Nature Network forums](https://web.archive.org/web/20150922174148/http://network.nature.com/forums), [CiteULike](https://web.archive.org/web/20150922174148/http://www.citeulike.org/), [Labmeeting](https://web.archive.org/web/20150922174148/http://www.labmeeting.com/) and [Basecamp](https://web.archive.org/web/20150922174148/http://www.basecamphq.com) (and probably some other tools) offer similar functionality, so use the service you are most comfortable with. Of the tools mentioned, FriendFeed for me is the easiest to set up and use.
 
 ## Discussion
 

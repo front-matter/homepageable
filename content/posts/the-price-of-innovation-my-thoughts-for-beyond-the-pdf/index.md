@@ -16,7 +16,7 @@ license: CC-BY-4.0
 image: 291798596_dbfcfc26d7_c-1.jpg
 ---
 
-The [Beyond the PDF Conference](https://web.archive.org/web/20170731155123/http://www.force11.org/taxonomy/term/27) is currently taking place in Amsterdam. Unfortunately, I am unable to attend in person this time (I took part in the first Beyond the PDF in January 2011), but I was watching the [livestream](https://web.archive.org/web/20170731155123/http://www.force11.org/beyondthepdf2/live) of the [Business Case](https://web.archive.org/web/20170731155123/http://blogs.plos.org/mfenner/2013/03/20/the-price-of-innovation-my-thoughts-for-beyond-the-pdf/ww.force11.org/Business_Case) panel discussion yesterday afternoon.
+The [Beyond the PDF Conference](https://web.archive.org/web/20170731155123/http://www.force11.org/taxonomy/term/27) is currently taking place in Amsterdam. Unfortunately, I am unable to attend in person this time (I took part in the first Beyond the PDF in January 2011), but I was watching the [livestream](https://web.archive.org/web/20170731155123/http://www.force11.org/beyondthepdf2/live) of the [Business Case](https://web.archive.org/web/20170731155123/http://www.force11.org/Business_Case) panel discussion yesterday afternoon.
 
 How to pay for the development of new scientific infrastructure and tools is something that I think a lot about science moving away from academia to become a developer of scientific software last year. I would assume three things:
 

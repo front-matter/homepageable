@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cw49
 license: CC-BY-4.0
 ---
 
-This Sunday I will moderate a session called [Providing public health and medical information to all](https://web.archive.org/web/20151003022812/http://www.scienceonline09.com/index.php/wiki/Public_health_and_medical_information/) at [ScienceOnline09](https://web.archive.org/web/20151003022812/http://www.scienceonline09.com/index.php/wiki). I didn't pick the title, but it is a topic I care a lot about. Because the session is intended as an open discussion, I thought that a blog post would be good way to organize my thoughts and ideas that I have for this session<sup>[1](https://web.archive.org/web/20151003022812/http://blogs.plos.org/mfenner/2009/01/16/scienceonline09_providing_public_health_and_medical_information_to_all/#fn1)</sup>. And even though there are only two days left, I might even get some valuable feedback.
+This Sunday I will moderate a session called [Providing public health and medical information to all](https://web.archive.org/web/20151003022812/http://www.scienceonline09.com/index.php/wiki/Public_health_and_medical_information/) at [ScienceOnline09](https://web.archive.org/web/20151003022812/http://www.scienceonline09.com/index.php/wiki). I didn't pick the title, but it is a topic I care a lot about. Because the session is intended as an open discussion, I thought that a blog post would be good way to organize my thoughts and ideas that I have for this session[^1]. And even though there are only two days left, I might even get some valuable feedback.
 
 We science bloggers have many recurring themes, and this session is again about access to information and filtering out the important information.
 
@@ -50,4 +50,4 @@ Obviously there are often important financial interests behind the outcome of me
 
 I've updated the [Slideshare Presentation](https://web.archive.org/web/20151003022812/http://www.slideshare.net/mfenner/providing-public-health-and-medical-information-to-all-presentation-924116) that I want to give as an introduction to the session. And the conference Wiki page for the session is [here](https://web.archive.org/web/20151003022812/http://www.scienceonline09.com/index.php/wiki/Public_health_and_medical_information/).
 
-fn1. Yet another argument for the usefulness of science blogging.
+[^1]: Yet another argument for the usefulness of science blogging.

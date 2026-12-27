@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cw9j
 license: CC-BY-4.0
 ---
 
-The [Deutsche Ärzteblatt](https://web.archive.org/web/20120611092755/http://www.aerzteblatt.de/) is the official journal of the German Medical Association, just as the [British Medical Journal](https://web.archive.org/web/20120611092755/http://blogs.plos.org/mfenner/2008/01/16/should_all_papers_be_published_in_english/http.//ww.bmj.com) (BMJ) and the [Journal of the American Medical Association](https://web.archive.org/web/20120611092755/http://jama.ama-assn.org/) (JAMA). Starting January 21, an [English language version](https://web.archive.org/web/20120611092755/http://www.aerzteblatt-international.de/) of the journal will be available.
+The [Deutsche Ärzteblatt](https://web.archive.org/web/20120611092755/http://www.aerzteblatt.de/) is the official journal of the German Medical Association, just as the [British Medical Journal](https://web.archive.org/web/20120611092755/http://www.bmj.com) (BMJ) and the [Journal of the American Medical Association](https://web.archive.org/web/20120611092755/http://jama.ama-assn.org/) (JAMA). Starting January 21, an [English language version](https://web.archive.org/web/20120611092755/http://www.aerzteblatt-international.de/) of the journal will be available.
 
 The publisher and editors of the journal decided to make this step to have the journal articles better indexed in databases such as [PubMed](https://web.archive.org/web/20120611092755/http://www.pubmed.gov/) and available to more readers. This should lead to more citations of journal articles, resulting in a better Impact Factor and reputation of the journal.
 

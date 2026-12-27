@@ -15,7 +15,7 @@ doi: 10.53731/e18npj3-3akbqq0
 license: CC-BY-4.0
 ---
 
-The Article Authoring Tag Set of the National Library of Medicine (NLM DTD for short) creates a standardized format for new journal articles that can be used by authors to submit publications to journals and to archives such as PubMed Central.\[1\] The Microsoft Word Article Authoring Add-in that was released earlier this year reads and writes this format. [Pablo Fernicola](https://web.archive.org/web/20150924053041/http://network.nature.com/people/pablofe/profile) from Microsoft first explains the Add-in in a video and then answers a few questions.
+The [Article Authoring Tag Set](https://web.archive.org/web/20150924053041/http://dtd.nlm.nih.gov/articleauthoring/) of the National Library of Medicine (NLM DTD for short) creates a standardized format for new journal articles that can be used by authors to submit publications to journals and to archives such as PubMed Central.\[1\] The Microsoft Word Article Authoring Add-in that was released earlier this year reads and writes this format. [Pablo Fernicola](https://web.archive.org/web/20150924053041/http://network.nature.com/people/pablofe/profile) from Microsoft first explains the Add-in in a video and then answers a few questions.
 
 ## 1. Can you describe what the Microsoft Word Article Authoring Add-in is and does?
 
@@ -23,9 +23,9 @@ There is an already ongoing transition to digital workflows for journals, as wel
 
 It is important to realize that the content we generate today is what we will be accessing, and relying on as reference material, in the future. It is imperative that we generate content that is best suited for the way it will be consumed. Also, it would be ideal if this transition could be done in a non-intrusive and low-cost approach as possible.
 
-The Article Authoring Add-in for Word 2007<sup>[2](https://web.archive.org/web/20150924053041/http://blogs.plos.org/mfenner/2008/11/07/interview_with_pablo_fernicola/#fn2)</sup> is a free download, which provides new capabilities to the Word application, focused on Scholarly Publishing. The overall goal for the Authoring Add-in project is to help improve the scholarly publishing process for workflows that rely on Microsoft Word or Word generated content, covering the authoring experience, editorial workflow, and archiving of STM articles, with an eye towards generating content that is best suited for preservation, digital consumption, and search. A core capability provided by the add-in is the ability to open and save files in the NLM XML format.
+The [Article Authoring Add-in for Word 2007](https://web.archive.org/web/20150924053041/http://www.microsoft.com/downloads/details.aspx?familyid=09c55527-0759-4d6d-ae02-51e90131997e&displaylang=en) is a free download, which provides new capabilities to the Word application, focused on Scholarly Publishing. The overall goal for the Authoring Add-in project is to help improve the scholarly publishing process for workflows that rely on Microsoft Word or Word generated content, covering the authoring experience, editorial workflow, and archiving of STM articles, with an eye towards generating content that is best suited for preservation, digital consumption, and search. A core capability provided by the add-in is the ability to open and save files in the NLM XML format.
 
-## 2. How is the Authoring Add-in different from commercial tools such as eXtyles from Inera?
+## 2. How is the Authoring Add-in different from commercial tools such as [eXtyles](https://web.archive.org/web/20150908031524/http://www.inera.com/extylesinfo.shtml) from Inera?
 
 The add-in differs in at least the following ways:
 
@@ -46,11 +46,11 @@ Many journals already use the NLM format as part of their publishing workflow, a
 
 We have tried to take a very end-user-centric approach in the project. We would like for authors not to have to be aware of the underlying format. We don't want authors to think of XML, for example, as formats should be something that happens in the background, which the authoring tools handle for the authors, and just make the authors' work easier, and their content more easily searchable and relevant.
 
-In our work with the journals, publishers, and repositories we focus a lot on interoperability based on formats and protocols commonly used in the community, not only in the form of the NLM format itself, but also by incorporating technologies such as SWORD<sup>[4](https://web.archive.org/web/20150924053041/http://blogs.plos.org/mfenner/2008/11/07/interview_with_pablo_fernicola/#fn4)</sup> and OAI-ORE<sup>[5](https://web.archive.org/web/20150924053041/http://blogs.plos.org/mfenner/2008/11/07/interview_with_pablo_fernicola/#fn5)</sup>.
+In our work with the journals, publishers, and repositories we focus a lot on interoperability based on formats and protocols commonly used in the community, not only in the form of the NLM format itself, but also by incorporating technologies such as [SWORD](https://web.archive.org/web/20150924053041/http://www.jisc.ac.uk/whatwedo/programmes/reppres/tools/sword) and [OAI-ORE](https://web.archive.org/web/20150924053041/http://www.openarchives.org/ore/).
 
 ## 5. What is your job at Microsoft? What did you do before working on the Authoring Add-in?
 
-I have always been involved in software development, working and managing both small and large teams. Currently I am a group manager at Microsoft, in charge of running this overall project, which also includes an online service focused on the peer review process. I drive the development, the technology direction and architecture, and community engagement as it relates to scholarly publishing<sup>[6](https://web.archive.org/web/20150924053041/http://blogs.plos.org/mfenner/2008/11/07/interview_with_pablo_fernicola/#fn6)</sup>. Before starting this effort, I worked for many years on developer platform technologies related to text, reading, graphics, and multimedia, both at Microsoft and at Apple, as well as being the Program Manager in charge of the web developer platform in Internet Explorer for a couple of versions of the browser.
+I have always been involved in software development, working and managing both small and large teams. Currently I am a group manager at Microsoft, in charge of running this overall project, which also includes an online service focused on the peer review process. I drive the development, the technology direction and architecture, and [community engagement as it relates to scholarly publishing](https://web.archive.org/web/20150924053041/http://blogs.msdn.com/exscientia/). Before starting this effort, I worked for many years on developer platform technologies related to text, reading, graphics, and multimedia, both at Microsoft and at Apple, as well as being the Program Manager in charge of the web developer platform in Internet Explorer for a couple of versions of the browser.
 
 ## 6. Do you plan to also release an Add-in for Microsoft Word 2008 for Macintosh?
 
@@ -58,7 +58,7 @@ We are investigating how we can best bring the authoring focused features to Wor
 
 ## 7. Do you want to talk about future plans for the Authoring Add-in?
 
-We got a lot of feedback on our version 1 of the add-in, which we made available this past July, from folks involved in the back-end of the publishing workflow, such as folks at journals, publishers, and repositories, as well as from companies that provide the software tools and services in support of this work (of note is the integration work we did with Design Science for their MathType package[7](https://web.archive.org/web/20150924053041/http://blogs.plos.org/mfenner/2008/11/07/interview_with_pablo_fernicola/#fn7)).
+We got a lot of feedback on our version 1 of the add-in, which we made available this past July, from folks involved in the back-end of the publishing workflow, such as folks at journals, publishers, and repositories, as well as from companies that provide the software tools and services in support of this work (of note is the integration work we did with Design Science for their [MathType package](https://web.archive.org/web/20150924053041/http://www.dessci.com/en/products/mathtype/)).
 
 Development work on version 2 is currently underway and we expect to make available a Technology Preview soon, with the final release of version 2 in 2009. In version 1 we focused quite a bit on the architecture and getting the basic infrastructure in place to provide support for the NLM format. In version 2 there is a greater focus on the author experience, as well as on continuing to improve the support for the format.
 
@@ -68,17 +68,3 @@ Some of the driving questions that we would like to address are:
 - Can we make the author and article metadata more reliable and consistent, thereby reducing the roundtrips between authors and the journals, as well as reducing the cost for cleaning up the data?
 
 And overall, the philosophy is to simplify, simplify, simplify. Especially for authors, help them get the content into the article, and keep the technology in the background. For the staff at journals and repositories, provide them with access to all the richness of the NLM format, and the flexibility that they will need to build their own solutions.
-
-fn1. [Article Authoring Tag Set](https://web.archive.org/web/20150924053041/http://dtd.nlm.nih.gov/articleauthoring/)
-
-fn2. [Article Authoring Add-in for Microsoft Office Word 2007](https://web.archive.org/web/20150924053041/http://www.microsoft.com/downloads/details.aspx?familyid=09c55527-0759-4d6d-ae02-51e90131997e&displaylang=en)
-
-fn3. [eXtyles Product Information](https://web.archive.org/web/20150924053041/http://www.inera.com/extylesinfo.shtml)
-
-fn4. [SWORD](https://web.archive.org/web/20150924053041/http://www.jisc.ac.uk/whatwedo/programmes/reppres/tools/sword)
-
-fn5. [Open Archives Initiative Object Reuse and Exchange](https://web.archive.org/web/20150924053041/http://www.openarchives.org/ore/)
-
-fn6. [ex Scientia](https://web.archive.org/web/20150924053041/http://blogs.msdn.com/exscientia/)
-
-fn7. [MathType](https://web.archive.org/web/20150924053041/http://www.dessci.com/en/products/mathtype/)

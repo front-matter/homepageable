@@ -18,7 +18,7 @@ image: ioi90119f2.jpg
 
 ![ResearchBlogging.org](rb2_large_gray.png)
 
-Two papers (this [@smith-bindmanRadiationDoseAssociated2009] and this [@berringtondegonzalezProjectedCancerRisks2009]) and an editorial [@redbergCancerRisksRadiation2009] in the latest issue of *Archives of Internal Medicine* examine the cancer risks associated with the use of computed tomography (CT) examinations.[<sup>1</sup>](https://web.archive.org/web/20150922174153/http://blogs.plos.org/mfenner/2009/12/20/increased_cancer_risk_following_computed_tomography_scans/#fn1)
+Two papers (this [@smith-bindmanRadiationDoseAssociated2009] and this [@berringtondegonzalezProjectedCancerRisks2009]) and an editorial [@redbergCancerRisksRadiation2009] in the latest issue of *Archives of Internal Medicine* examine the cancer risks associated with the use of computed tomography (CT) examinations.[^1]
 
 Ionizing radiation increases the risk for developing cancer. There is direct evidence from atomic bomb survivors in Japan in 1945 and from nuclear accidents such as the one in Chernobyl in 1986. There are no studies directly demonstrating an increased cancer risk from the diagnostic use of X-rays (either conventional radiographs or computed tomography), as this would require long-term follow-up of a very large number of people. This risk can only be estimated, based on the assumption that there is no lower radiation threshold dose for cancer risk and that a linear correlation exists between dose and cancer risk. Similarly, we know very little about the actual radiation doses that patients receive during a diagnostic CT scan.
 
@@ -32,4 +32,4 @@ CT scans have dramatically improved patient care and the conclusions of these tw
 
 More blog posts discussing these papers can be found on [Nature Blogs](https://web.archive.org/web/20150922174153/http://blogs.nature.com/stories/2049) and [Dr. Len's Cancer Blog](https://web.archive.org/web/20150922174153/http://www.cancer.org/aspx/Blog/Comments.aspx?id=336).
 
-<sup>1</sup> All three papers are available as full-text without a subscription. And none of the papers displays its DOI, which makes linking to them unnecessarily difficult.
+[^1]: All three papers are available as full-text without a subscription. And none of the papers displays its DOI, which makes linking to them unnecessarily difficult.
