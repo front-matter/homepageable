@@ -1,6 +1,6 @@
 ---
 title: It's all about Relations
-description: In a guest post two weeks ago Elizabeth Hull explained that only 6% of Dryad datasets associated with a journal article are found in the reference list of that article, data she also presented at the IDCC conference in February (Mayo, Hull, &amp; Vision, 2015). This number has increased from 4% to 8% between 2011-2014, but is still low.
+description: In a guest post two weeks ago Elizabeth Hull explained that only 6% of Dryad datasets associated with a journal article are found in the reference list of that article, data she also presented at the IDCC conference in February (Mayo, Hull, & Vision, 2015). This number has increased from 4% to 8% between 2011-2014, but is still low.
 date: '2016-04-14T00:00:00Z'
 lastmod: '2023-09-07T08:20:33Z'
 authors:

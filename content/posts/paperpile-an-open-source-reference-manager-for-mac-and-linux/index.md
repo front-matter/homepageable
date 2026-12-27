@@ -1,6 +1,6 @@
 ---
 title: 'Paperpile: an open source reference manager for Mac and Linux'
-description: 'Last week the first public beta (version 0.5) of Paperpile was released (available for Mac and Linux). Paperpile is a desktop reference manager with typical features: search in PubMed, Google Scholar or ArXiv, import PDF files, support for BibTex and other standard file formates, etc. Paperpile currently doesn&#39;t sync with a web-based version, and Paperpile doesn&#39;t insert citations into manuscripts.'
+description: 'Last week the first public beta (version 0.5) of Paperpile was released (available for Mac and Linux). Paperpile is a desktop reference manager with typical features: search in PubMed, Google Scholar or ArXiv, import PDF files, support for BibTex and other standard file formates, etc. Paperpile currently doesn''t sync with a web-based version, and Paperpile doesn''t insert citations into manuscripts.'
 date: '2010-12-23T00:00:00Z'
 lastmod: '2022-08-17T13:14:31Z'
 authors:

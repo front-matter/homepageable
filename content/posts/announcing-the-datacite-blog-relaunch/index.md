@@ -1,6 +1,6 @@
 ---
 title: Announcing the DataCite Blog Relaunch
-description: The DataCite blog has migrated to a new platform, from a hosted version at Ghost to a self-hosted version using Jekyll. The main reason for this change is that it gives us more control over the formatting of blog posts. The migration was easy as both Ghost and Jekyll use markdown to format blog posts, and the blog post URLs haven&#39;t changed.
+description: The DataCite blog has migrated to a new platform, from a hosted version at Ghost to a self-hosted version using Jekyll. The main reason for this change is that it gives us more control over the formatting of blog posts. The migration was easy as both Ghost and Jekyll use markdown to format blog posts, and the blog post URLs haven't changed.
 date: '2015-12-28T00:00:00Z'
 lastmod: '2023-09-07T08:29:33Z'
 authors:

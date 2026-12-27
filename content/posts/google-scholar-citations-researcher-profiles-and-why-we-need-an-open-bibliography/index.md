@@ -1,6 +1,6 @@
 ---
 title: Google Scholar Citations, Researcher Profiles, and why we need an Open Bibliography
-description: 'Last week Google Scholar announced a new feature on the Google Scholar Blog: <strong> <strong> Google Scholar Citations </strong> </strong> . The stated purpose of this tool is to allow researchers to calculate their citation metrics, e.g. their Hirsch index (H-index). This is an interesting new service, that not only helps with calculating citation metrics, but also shows you who is citing your papers – a great discovery tool.'
+description: 'Last week Google Scholar announced a new feature on the Google Scholar Blog: Google Scholar Citations. The stated purpose of this tool is to allow researchers to calculate their citation metrics, e.g. their Hirsch index (H-index). This is an interesting new service, that not only helps with calculating citation metrics, but also shows you who is citing your papers – a great discovery tool.'
 date: '2011-07-27T00:00:00Z'
 lastmod: '2022-08-17T10:48:11Z'
 authors:

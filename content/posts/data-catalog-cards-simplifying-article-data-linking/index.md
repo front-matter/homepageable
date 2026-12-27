@@ -1,6 +1,6 @@
 ---
 title: 'Data catalog cards: simplifying article/data linking'
-description: Data citation is core to DataCite&#39;s mission and DataCite is involved in several projects that try to facilitate data citation, including THOR, Data Citation Implementation Pilot (DCIP), Research Data Alliance (RDA), and COPDESS. The biggest roadblock for wider data citation adoption might be insufficient incentives for individual researchers, but another major challenge is that implementing data citation is still too complicated.
+description: Data citation is core to DataCite's mission and DataCite is involved in several projects that try to facilitate data citation, including THOR, Data Citation Implementation Pilot (DCIP), Research Data Alliance (RDA), and COPDESS. The biggest roadblock for wider data citation adoption might be insufficient incentives for individual researchers, but another major challenge is that implementing data citation is still too complicated.
 date: '2016-05-13T00:00:00Z'
 lastmod: '2025-04-15T21:40:38Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: Mutation, selection and metastasis
-description: Mutation and selection are important concepts in cancer biology. One well-known example is hereditary colon cancer. Patients with mutations in the DNA mismatch repair genes <em> MLH1 </em> or <em> MSH2 </em> develop colon cancer because of an increased rate of mutations. And tumors in patients with familial polyposis coli have a growth advantage because of a mutation in the tumor suppressor gene APC.
+description: Mutation and selection are important concepts in cancer biology. One well-known example is hereditary colon cancer. Patients with mutations in the DNA mismatch repair genes MLH1 or MSH2 develop colon cancer because of an increased rate of mutations. And tumors in patients with familial polyposis coli have a growth advantage because of a mutation in the tumor suppressor gene APC.
 date: '2009-02-14T00:00:00Z'
 lastmod: '2025-08-17T06:27:36Z'
 authors:

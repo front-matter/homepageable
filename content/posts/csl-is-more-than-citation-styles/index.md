@@ -1,6 +1,6 @@
 ---
 title: CSL is more than citation styles
-description: According to the description on the Citation Style Language (CSL) website, CSL <em> is an open XML-based language to describe the formatting of citations and bibliographies </em> . We use reference managers such as <strong> Zotero </strong> , <strong> <strong> Mendeley </strong> </strong> , or <strong> <strong> Papers </strong> </strong> to format our references in manuscripts we submit for publication, and underneath a CSL processor such as Citeproc-js -
+description: According to the description on the Citation Style Language (CSL) website, CSL is an open XML-based language to describe the formatting of citations and bibliographies. We use reference managers such as Zotero, Mendeley, or Papers to format our references in manuscripts we submit for publication, and underneath a CSL processor such as Citeproc-js -
 date: '2013-08-08T00:00:00Z'
 lastmod: '2025-01-09T23:03:59Z'
 authors:

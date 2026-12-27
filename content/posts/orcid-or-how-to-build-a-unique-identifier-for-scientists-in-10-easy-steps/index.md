@@ -1,6 +1,6 @@
 ---
 title: ORCID or how to build a unique identifier for scientists in 10 easy steps
-description: ORCID stands for <em> <em> Open Researcher and Contributor ID </em> </em> and was announced in early December.
+description: ORCID stands for Open Researcher and Contributor ID and was announced in early December.
 date: '2010-01-03T00:00:00Z'
 lastmod: '2022-07-31T07:58:42Z'
 authors:

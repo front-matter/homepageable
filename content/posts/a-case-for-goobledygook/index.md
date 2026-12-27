@@ -1,6 +1,6 @@
 ---
 title: A case for Goobledygook
-description: Today I decided to rename my blog from <em> <em> Publish or Perish 2.0 </em> </em> to <em> <em> Goobledygook </em> </em> . The old name explained the topics of this blog pretty well, so why the change after only 4 months of blogging on Nature Network? And there are already many blogs with the same name. I simply like the new name.
+description: Today I decided to rename my blog from Publish or Perish 2.0 to Goobledygook. The old name explained the topics of this blog pretty well, so why the change after only 4 months of blogging on Nature Network? And there are already many blogs with the same name. I simply like the new name.
 date: '2007-11-11T00:00:00Z'
 lastmod: '2022-07-30T07:00:12Z'
 authors:

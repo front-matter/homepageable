@@ -1,6 +1,6 @@
 ---
 title: Bibliographic Management meets Web 2.0
-description: 'Regular readers of this blog know that I often talk about bibliographic management tools (most recently here and here), and it was probably for this reason that I was invited to an interesting full-day workshop last week at the Royal Free Hospital Medical Library in London: <em> <em> Bibliographic Management meets Web 2.0 </em> </em> . The event was organized by science librarians Frank Norman, Nathalie Cornee and Betsy Anagnostelis, and was attended'
+description: 'Regular readers of this blog know that I often talk about bibliographic management tools (most recently here and here), and it was probably for this reason that I was invited to an interesting full-day workshop last week at the Royal Free Hospital Medical Library in London: Bibliographic Management meets Web 2.0. The event was organized by science librarians Frank Norman, Nathalie Cornee and Betsy Anagnostelis, and was attended'
 date: '2009-08-01T00:00:00Z'
 lastmod: '2022-08-19T08:58:11Z'
 authors:

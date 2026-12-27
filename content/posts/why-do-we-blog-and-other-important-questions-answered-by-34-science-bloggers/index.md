@@ -1,6 +1,6 @@
 ---
 title: Why do we blog and other important questions, answered by 34 science bloggers
-description: What started out as a few questions to science bloggers in the <em> <em> Nature Network Bloggers Forum </em> </em> , has turned into a collection of more than 30 blog posts not limited to <em> <em> Nature Network </em> </em> (big thanks to Bora and others for spreading the word). The following science bloggers answered a set of 10 questions about their blogging (roughly in chronological order):Henry GeeEva AmsenSteffi SuhrStephen CurryMaxine ClarkeMartin
+description: What started out as a few questions to science bloggers in the Nature Network Bloggers Forum, has turned into a collection of more than 30 blog posts not limited to Nature Network (big thanks to Bora and others for spreading the word). The following science bloggers answered a set of 10 questions about their blogging (roughly in chronological order):Henry GeeEva AmsenSteffi SuhrStephen CurryMaxine ClarkeMartin
 date: '2008-11-30T00:00:00Z'
 lastmod: '2022-08-14T15:03:21Z'
 authors:

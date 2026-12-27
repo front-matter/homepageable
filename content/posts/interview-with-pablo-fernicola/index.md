@@ -1,6 +1,6 @@
 ---
 title: 'NLM DTD: Interview with Pablo Fernicola'
-description: The Article Authoring Tag Set of the National Library of Medicine (NLM DTD for short) <em> <em> creates a standardized format for new journal articles that can be used by authors to submit publications to journals and to archives such as PubMed Central. </em> </em> [1] The Microsoft Word Article Authoring Add-in that was released earlier this year reads and writes this format.
+description: The Article Authoring Tag Set of the National Library of Medicine (NLM DTD for short) creates a standardized format for new journal articles that can be used by authors to submit publications to journals and to archives such as PubMed Central. [1] The Microsoft Word Article Authoring Add-in that was released earlier this year reads and writes this format.
 date: '2008-11-07T00:00:00Z'
 lastmod: '2022-08-14T15:35:58Z'
 authors:

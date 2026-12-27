@@ -1,6 +1,6 @@
 ---
 title: Standards for the Conduct of Science in the Information Age
-description: Assuming our airports are again open next weekend, I will be attending a meeting organized by the NSF (National Science Foundation) and EuroHORCS (European Heads of Research Councils) on <em> <em> Changing the Conduct of Science in the Information Age </em> </em> in Washington on April 26. We have been asked to submit a one page white paper in advance of the meeting. <sup> 1 </sup> I decided to focus on the importance of standards, obviously leaving
+description: Assuming our airports are again open next weekend, I will be attending a meeting organized by the NSF (National Science Foundation) and EuroHORCS (European Heads of Research Councils) on Changing the Conduct of Science in the Information Age in Washington on April 26. We have been asked to submit a one page white paper in advance of the meeting. I decided to focus on the importance of standards, obviously leaving
 date: '2010-04-17T00:00:00Z'
 lastmod: '2022-08-18T08:10:46Z'
 authors:

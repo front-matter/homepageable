@@ -1,6 +1,6 @@
 ---
 title: Working on the Rogue Scholar dashboard
-description: The Rogue Scholar dashboard is taking shape. The statistics page has been renamed to <em> dashboard </em> , still linked from the Rogue Scholar footer. More work has been done to expose key indicators of the science blog archive, focussing on OpenSearch Search Facets.
+description: The Rogue Scholar dashboard is taking shape. The statistics page has been renamed to dashboard, still linked from the Rogue Scholar footer. More work has been done to expose key indicators of the science blog archive, focussing on OpenSearch Search Facets.
 date: '2025-03-10T00:00:00Z'
 lastmod: '2025-03-29T13:05:26Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: Fragment Identifiers and DOIs
-description: 'Before all our content turned digital, we already used <strong> <strong> page numbers </strong> </strong> to describe a specific section of a book or longer document, with older manuscripts using the folio before that. Page numbers have transitioned to electronic books with readers such as the Kindle supporting them eventually. For content on the web we can use the # fragment identifier, e.g.'
+description: 'Before all our content turned digital, we already used page numbers to describe a specific section of a book or longer document, with older manuscripts using the folio before that. Page numbers have transitioned to electronic books with readers such as the Kindle supporting them eventually. For content on the web we can use the # fragment identifier, e.g.'
 date: '2014-08-02T00:00:00Z'
 lastmod: '2022-08-19T08:05:49Z'
 authors:

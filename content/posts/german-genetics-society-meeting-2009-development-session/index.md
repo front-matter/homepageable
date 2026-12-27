@@ -1,6 +1,6 @@
 ---
 title: 'German Genetics Society Meeting 2009: Development Session'
-description: <em> <em> Another guest post by Alex Knoll reporting from the German Genetics Society Meeting in Cologne. </em> </em> This time I had to decide between two parallel sessions for the first time at this meeting. Plant genetics or Development? Coming from plant molecular genetics myself, there perhaps was a ready-made decision, but I decided otherwise.
+description: Another guest post by Alex Knoll reporting from the German Genetics Society Meeting in Cologne. This time I had to decide between two parallel sessions for the first time at this meeting. Plant genetics or Development? Coming from plant molecular genetics myself, there perhaps was a ready-made decision, but I decided otherwise.
 date: '2009-09-19T00:00:00Z'
 lastmod: '2022-08-01T06:00:58Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: Visualizing tweets linking to a paper
-description: DNA Barcoding the Native Flowering Plants and Conifers of Wales has been one of the most popular new <em> PLoS ONE </em> papers in June. In the paper Natasha de Vere <em> et al. </em> describe a DNA barcode resource that covers the 1143 native Welsh flowering plants and conifers. My new job as technical lead for the PLoS Article Level Metrics (ALM) project involves thinking about how we can best display the ALM collected for this and other papers.
+description: DNA Barcoding the Native Flowering Plants and Conifers of Wales has been one of the most popular new PLoS ONE papers in June. In the paper Natasha de Vere et al. describe a DNA barcode resource that covers the 1143 native Welsh flowering plants and conifers. My new job as technical lead for the PLoS Article Level Metrics (ALM) project involves thinking about how we can best display the ALM collected for this and other papers.
 date: '2012-07-14T00:00:00Z'
 lastmod: '2022-08-17T09:27:01Z'
 authors:

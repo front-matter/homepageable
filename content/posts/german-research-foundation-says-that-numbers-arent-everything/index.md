@@ -1,6 +1,6 @@
 ---
 title: German Research Foundation says that numbers aren't everything
-description: Last Tuesday the <em> <em> German Research Foundation </em> </em> (DFG) announced changes to the grant application process, going in effect in July. Researchers are no longer allowed to list all their publications in their grant proposals.
+description: Last Tuesday the German Research Foundation (DFG) announced changes to the grant application process, going in effect in July. Researchers are no longer allowed to list all their publications in their grant proposals.
 date: '2010-03-01T00:00:00Z'
 lastmod: '2022-08-18T08:27:43Z'
 authors:

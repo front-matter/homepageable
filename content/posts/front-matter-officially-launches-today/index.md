@@ -1,6 +1,6 @@
 ---
 title: Front Matter officially launches today
-description: Front Matter describes the content preceding the main text of a book or journal. In science, several research journals, including <em> PLOS Biology </em> , <em> Nature, </em> and <em> Science </em> , have Front Matter sections, used for news, opinions, and other content that are not research articles.
+description: Front Matter describes the content preceding the main text of a book or journal. In science, several research journals, including PLOS Biology, Nature, and Science, have Front Matter sections, used for news, opinions, and other content that are not research articles.
 date: '2021-08-02T00:00:00Z'
 lastmod: '2023-07-24T11:16:19Z'
 authors:

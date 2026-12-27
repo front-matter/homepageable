@@ -1,6 +1,6 @@
 ---
 title: Data citation how-to guide released by Digital Curation Centre
-description: Earlier this week <strong> <strong> Alex Ball </strong> </strong> and <strong> <strong> Monica Duke </strong> </strong> from the Digital Curation Centre released the how-to guide Cite Datasets and Link to Publications. The guide is highly recommended reading for everyone interested in data citation.
+description: Earlier this week Alex Ball and Monica Duke from the Digital Curation Centre released the how-to guide Cite Datasets and Link to Publications. The guide is highly recommended reading for everyone interested in data citation.
 date: '2011-10-19T00:00:00Z'
 lastmod: '2022-08-14T14:34:48Z'
 authors:

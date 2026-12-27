@@ -1,6 +1,6 @@
 ---
 title: BioMed Central drafts position statement on open data
-description: Last week <strong> <strong> BioMed Central </strong> </strong> published a draft position statement on open data (PDF). <strong> <strong> Iain Hrynaszkiewicz </strong> </strong> explained the statement on the BioMed Central Blog, including the five Ws of open data:Why make data more open?What data to make more open?Where to make data more open?When to make data more open?How to make data more open? Please comment on the statement.
+description: Last week BioMed Central published a draft position statement on open data (PDF). Iain Hrynaszkiewicz explained the statement on the BioMed Central Blog, including the five Ws of open data:Why make data more open?What data to make more open?Where to make data more open?When to make data more open?How to make data more open? Please comment on the statement.
 date: '2010-09-08T00:00:00Z'
 lastmod: '2022-07-30T07:47:31Z'
 authors:

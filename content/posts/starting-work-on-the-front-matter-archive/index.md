@@ -1,6 +1,6 @@
 ---
 title: Starting Work on the Front Matter Archive
-description: In August 2021 I joined the InvenioRDM project to help develop and host a modern repository platform for scholarly content. Things didn&#39;t exactly go as planned at the beginning of 2022, and I spent five months in the hospital with serious personal health issues. Since returning home in early June, my health has improved considerably, and in September I was able to slowly start working again.
+description: In August 2021 I joined the InvenioRDM project to help develop and host a modern repository platform for scholarly content. Things didn't exactly go as planned at the beginning of 2022, and I spent five months in the hospital with serious personal health issues. Since returning home in early June, my health has improved considerably, and in September I was able to slowly start working again.
 date: '2022-09-28T00:00:00Z'
 lastmod: '2024-02-07T19:58:58Z'
 authors:

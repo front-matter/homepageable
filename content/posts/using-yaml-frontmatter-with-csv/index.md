@@ -1,6 +1,6 @@
 ---
 title: Using YAML Frontmatter with CSV
-description: 'CSV (comma-separated values) is a popular file format for data. It is popular because it is very simple: CSV is text-based and any application that can open text files can read or write CSV. This makes it a good fit for digital preservation. We don&#39;t know how many of the datasets in DataCite use CSV because the format metadata attribute is not used much (this query gives you some examples), but we know that the number is big.'
+description: 'CSV (comma-separated values) is a popular file format for data. It is popular because it is very simple: CSV is text-based and any application that can open text files can read or write CSV. This makes it a good fit for digital preservation. We don''t know how many of the datasets in DataCite use CSV because the format metadata attribute is not used much (this query gives you some examples), but we know that the number is big.'
 date: '2015-09-03T00:00:00Z'
 lastmod: '2025-01-09T23:00:07Z'
 authors:

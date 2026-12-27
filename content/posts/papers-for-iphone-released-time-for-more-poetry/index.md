@@ -1,6 +1,6 @@
 ---
 title: Papers for iPhone released – time for more poetry
-description: Papers is a great Macintosh program to manage the PDF files of scientific papers on your (Macintosh) computer. I&#39;ve mentioned several times that I like the program and I interviewed the author Alex Griekspoor back in October.
+description: Papers is a great Macintosh program to manage the PDF files of scientific papers on your (Macintosh) computer. I've mentioned several times that I like the program and I interviewed the author Alex Griekspoor back in October.
 date: '2009-02-19T00:00:00Z'
 lastmod: '2022-07-30T07:36:59Z'
 authors:

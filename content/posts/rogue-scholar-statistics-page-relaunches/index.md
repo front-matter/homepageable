@@ -1,6 +1,6 @@
 ---
 title: Rogue Scholar statistics page relaunches
-description: The statistics page for the Rogue Scholar science blog archive was relaunched today, as Rogue Scholar reaches the major milestone of 25,000 archived science blog posts later this week, and the work on updating all blog posts to content type <strong> blog post </strong> and including each of them in a subject area community has been concluded.Blog Posts by Year This page is new and shows the number of blog posts by year.
+description: The statistics page for the Rogue Scholar science blog archive was relaunched today, as Rogue Scholar reaches the major milestone of 25,000 archived science blog posts later this week, and the work on updating all blog posts to content type blog post and including each of them in a subject area community has been concluded.Blog Posts by Year This page is new and shows the number of blog posts by year.
 date: '2025-02-25T00:00:00Z'
 lastmod: '2025-03-29T13:07:41Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: Is Wikipedia for Scientists?
-description: 'Participation in a social network can have it&#39;s perks. Thanks to the O&#39;Reilly Group on Facebook (that other social network), I received a review copy of Wikipedia: The Missing Manual. But why would a scientist want to know how to write and edit articles on Wikipedia? Wikipedia has become a respectable source of information that rivals the more traditional encylopedias such as the Encyclopaedia Britannica.'
+description: 'Participation in a social network can have it''s perks. Thanks to the O''Reilly Group on Facebook (that other social network), I received a review copy of Wikipedia: The Missing Manual. But why would a scientist want to know how to write and edit articles on Wikipedia? Wikipedia has become a respectable source of information that rivals the more traditional encylopedias such as the Encyclopaedia Britannica.'
 date: '2008-03-21T00:00:00Z'
 lastmod: '2022-07-31T07:32:06Z'
 authors:

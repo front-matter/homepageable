@@ -1,6 +1,6 @@
 ---
 title: On giving a talk about Open Access in my department
-description: 'Earlier this month I gave this talk in my department. It is basically a summary of two blog posts that I wrote in October during <strong> <strong> Open Access Week </strong> </strong> (Open Access Week: a researcher&#39;s perspective part I and part II), and I had given a similar talk in November in an Open Access workshop organized by the Helmholtz Association.'
+description: 'Earlier this month I gave this talk in my department. It is basically a summary of two blog posts that I wrote in October during Open Access Week (Open Access Week: a researcher''s perspective part I and part II), and I had given a similar talk in November in an Open Access workshop organized by the Helmholtz Association.'
 date: '2009-12-13T00:00:00Z'
 lastmod: '2022-08-12T07:37:21Z'
 authors:

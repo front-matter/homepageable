@@ -1,6 +1,6 @@
 ---
 title: Flipboard changes the way we use Twitter
-description: Flipboard is a <em> <em> personalized social magazine </em> </em> for the iPad. The free application was released on July 22, and instantly created a lot of buzz. Because of the overwhelming interest, they had to create a waitlist for the personal features and I could only sign up for and start using them a few days ago. Flipboard is a true iPad application, it would not work the same on a laptop computer or mobile phone.
+description: Flipboard is a personalized social magazine for the iPad. The free application was released on July 22, and instantly created a lot of buzz. Because of the overwhelming interest, they had to create a waitlist for the personal features and I could only sign up for and start using them a few days ago. Flipboard is a true iPad application, it would not work the same on a laptop computer or mobile phone.
 date: '2010-08-01T00:00:00Z'
 lastmod: '2022-08-18T08:01:26Z'
 authors:

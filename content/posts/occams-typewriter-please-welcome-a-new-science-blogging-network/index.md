@@ -1,6 +1,6 @@
 ---
 title: 'Occam''s Typewriter: please welcome a new science blogging network'
-description: 'Last Friday the latest science blogging network officially launched: Occam&#39;s Typewriter. The independent blogging network started out with eight bloggers and one guest blog, all of them well characterized by Bob O&#39;Hara. Most of the bloggers have moved their blogs from Nature Network, where I wrote next to them from 2007 until September this year.'
+description: 'Last Friday the latest science blogging network officially launched: Occam''s Typewriter. The independent blogging network started out with eight bloggers and one guest blog, all of them well characterized by Bob O''Hara. Most of the bloggers have moved their blogs from Nature Network, where I wrote next to them from 2007 until September this year.'
 date: '2010-12-13T00:00:00Z'
 lastmod: '2022-08-17T13:17:46Z'
 authors:

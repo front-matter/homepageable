@@ -1,6 +1,6 @@
 ---
 title: Bye-bye Google Reader
-description: Yesterday Google announced that they will shut down Google Reader July 1st. In a way this announcement didn&#39;t surprise me, as my own use of RSS readers has gone down in favor of news readers such as Flipboard and using Twitter as a discovery tool.
+description: Yesterday Google announced that they will shut down Google Reader July 1st. In a way this announcement didn't surprise me, as my own use of RSS readers has gone down in favor of news readers such as Flipboard and using Twitter as a discovery tool.
 date: '2013-03-14T00:00:00Z'
 lastmod: '2022-07-30T17:20:06Z'
 authors:

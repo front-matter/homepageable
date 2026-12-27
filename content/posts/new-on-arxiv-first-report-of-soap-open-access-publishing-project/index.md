@@ -1,6 +1,6 @@
 ---
 title: 'New on Arxiv: first report of SOAP open access publishing project'
-description: Practically all papers in high-energy physics (&gt; 90% since the late 1990s) are first published on the ArXiv preprint server. Several related disciplines also have a long ArXiv tradition.
+description: Practically all papers in high-energy physics (> 90% since the late 1990s) are first published on the ArXiv preprint server. Several related disciplines also have a long ArXiv tradition.
 date: '2010-10-09T00:00:00Z'
 lastmod: '2025-08-16T08:41:36Z'
 authors:

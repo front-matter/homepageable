@@ -1,6 +1,6 @@
 ---
 title: Mendeley 1.0 released Today
-description: Version 1.0 of the reference manager Mendeley was released today. In good Web 2.0 tradition it took three years from the first Beta release to the first &#34;finished&#34; product. I interviewed co-founder Victor Henning back in September 2008, and both the software and the company have gone a long way since then. Congratulations. Mendeley has changed reference management in many ways.
+description: Version 1.0 of the reference manager Mendeley was released today. In good Web 2.0 tradition it took three years from the first Beta release to the first "finished" product. I interviewed co-founder Victor Henning back in September 2008, and both the software and the company have gone a long way since then. Congratulations. Mendeley has changed reference management in many ways.
 date: '2011-07-27T00:00:00Z'
 lastmod: '2025-01-09T23:32:27Z'
 authors:

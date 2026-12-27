@@ -1,6 +1,6 @@
 ---
 title: German Max Planck Society cancels licensing agreement with Springer
-description: Last week the German Max Planck Society (MPG) cancelled their licensing agreement with Springer. Starting January 1st, MPG scientists no longer have access to the 1200 Springer journals through the <em> <em> SpringerLink </em> </em> interface. This is an important announcement, because the MPG is one of the largest research organizations in Germany and Springer the second largest STM (Science, Technology, Medicine) publisher after Elsevier.
+description: Last week the German Max Planck Society (MPG) cancelled their licensing agreement with Springer. Starting January 1st, MPG scientists no longer have access to the 1200 Springer journals through the SpringerLink interface. This is an important announcement, because the MPG is one of the largest research organizations in Germany and Springer the second largest STM (Science, Technology, Medicine) publisher after Elsevier.
 date: '2007-10-22T00:00:00Z'
 lastmod: '2022-07-30T06:55:09Z'
 authors:

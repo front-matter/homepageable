@@ -1,6 +1,6 @@
 ---
 title: DOI registration workflow for a science blog (version 2)
-description: <em> This post is an updated version of the </em> <em> DOI registration workflow for a science blog </em> <em> post I published in September 2023. It reflects the best practices used by the Rogue Scholar science blog archive and contains one important announcement. </em> In previous blog posts such as the one published earlier, I discussed the various elements involved in registering a DOI for a science blog post.
+description: This post is an updated version of the DOI registration workflow for a science blog post I published in September 2023. It reflects the best practices used by the Rogue Scholar science blog archive and contains one important announcement. In previous blog posts such as the one published earlier, I discussed the various elements involved in registering a DOI for a science blog post.
 date: '2025-04-24T00:00:00Z'
 lastmod: '2025-04-30T16:12:32Z'
 authors:

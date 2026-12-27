@@ -1,6 +1,6 @@
 ---
 title: 'Starting 2022 with a new feature: full-text search for the Front Matter blog'
-description: 'Fresh into 2022, the Front Matter blog today is launching an important new feature: a full-text search of all blog posts. An example query would be for <strong> reference manager. </strong> As the Front Matter blog has a lot of posts about reference managers, a tag would also have worked in this particular case, but tags are much less flexible and become overwhelming when used too frequently.'
+description: 'Fresh into 2022, the Front Matter blog today is launching an important new feature: a full-text search of all blog posts. An example query would be for reference manager. As the Front Matter blog has a lot of posts about reference managers, a tag would also have worked in this particular case, but tags are much less flexible and become overwhelming when used too frequently.'
 date: '2022-01-03T00:00:00Z'
 lastmod: '2022-07-30T16:13:58Z'
 authors:

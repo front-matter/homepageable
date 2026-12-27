@@ -1,6 +1,6 @@
 ---
 title: Increased cancer risk following computed tomography scans
-description: Two papers (this and this) and an editorial in the latest issue of <em> Archives of Internal Medicine </em> examine the cancer risks associated with the use of computed tomography (CT) examinations. <sup> 1 </sup> Ionizing radiation increases the risk for developing cancer. There is direct evidence from atomic bomb survivors in Japan in 1945 and from nuclear accidents such as the one in Chernobyl in 1986.
+description: Two papers (this and this) and an editorial in the latest issue of Archives of Internal Medicine examine the cancer risks associated with the use of computed tomography (CT) examinations. Ionizing radiation increases the risk for developing cancer. There is direct evidence from atomic bomb survivors in Japan in 1945 and from nuclear accidents such as the one in Chernobyl in 1986.
 date: '2009-12-20T00:00:00Z'
 lastmod: '2025-01-09T21:23:02Z'
 authors:

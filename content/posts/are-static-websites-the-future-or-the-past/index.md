@@ -1,6 +1,6 @@
 ---
 title: Are static Websites the Future or the Past?
-description: 'Last week I had a little discussion on Twitter about a great blog post by Zach Holman: Only 90s Web Developers Remember This. The post is not only fun to read, but also reminded me that it is now almost 20 years (1995) that I built my first website - of course using some of the techniques (the one pixel gif!, the &amp;nbsp; tag!) described in the post.'
+description: 'Last week I had a little discussion on Twitter about a great blog post by Zach Holman: Only 90s Web Developers Remember This. The post is not only fun to read, but also reminded me that it is now almost 20 years (1995) that I built my first website - of course using some of the techniques (the one pixel gif!, the &nbsp; tag!) described in the post.'
 date: '2014-03-05T00:00:00Z'
 lastmod: '2022-08-15T13:10:58Z'
 authors:

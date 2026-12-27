@@ -1,6 +1,6 @@
 ---
 title: How does the article of the future look like?
-description: Last year <em> <em> Elsevier </em> </em> started the Article 2.0 Contest and asked for the best ideas on how research articles should be presented on the web.
+description: Last year Elsevier started the Article 2.0 Contest and asked for the best ideas on how research articles should be presented on the web.
 date: '2009-07-26T00:00:00Z'
 lastmod: '2023-07-27T15:48:49Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: Science blogging is the new email
-description: 'The just finished conference Science Blogging 2008: London was a wonderful chance for real-life socialising networking. I started to upload some fotos to Flickr (e.g. Scott Keir explaining sign language, see all fotos tagged <em> <em> sciblog </em> </em> here), some of them are too embarrassing and I will keep them for bribes reference later on. The meeting was also a great opportunity to think about where we are today with scienceblogging.'
+description: 'The just finished conference Science Blogging 2008: London was a wonderful chance for real-life socialising networking. I started to upload some fotos to Flickr (e.g. Scott Keir explaining sign language, see all fotos tagged sciblog here), some of them are too embarrassing and I will keep them for bribes reference later on. The meeting was also a great opportunity to think about where we are today with scienceblogging.'
 date: '2008-08-31T00:00:00Z'
 lastmod: '2022-08-01T05:41:24Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: Auto-Update Has Arrived!
-description: <em> We will follow up with a blog post later this week explaining the DataCite auto-update implementation. </em> Since ORCID&#39;s inception, our key goal has been to unambiguously identify researchers and provide tools to automate the connection between researchers and their creative works. We are taking a big step towards achieving this goal today, with the launch of Auto-Update functionality in collaboration with Crossref and DataCite.
+description: We will follow up with a blog post later this week explaining the DataCite auto-update implementation. Since ORCID's inception, our key goal has been to unambiguously identify researchers and provide tools to automate the connection between researchers and their creative works. We are taking a big step towards achieving this goal today, with the launch of Auto-Update functionality in collaboration with Crossref and DataCite.
 date: '2015-10-26T00:00:00Z'
 lastmod: '2023-09-20T08:09:13Z'
 authors:

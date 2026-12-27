@@ -1,6 +1,6 @@
 ---
 title: My Paper Writing Dream Machine 1.0
-description: I&#39;ve written a similar post <strong> before </strong> , put I would like to talk about some of the features that I would like to see in an ideal paper writing application. <strong> Intelligent Formatting </strong> Content and formatting should be separated from each other.
+description: I've written a similar post before, put I would like to talk about some of the features that I would like to see in an ideal paper writing application. Intelligent Formatting Content and formatting should be separated from each other.
 date: '2008-06-14T00:00:00Z'
 lastmod: '2022-08-03T05:04:18Z'
 authors:

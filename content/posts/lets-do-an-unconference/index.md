@@ -1,6 +1,6 @@
 ---
 title: Let's do an unconference
-description: This year&#39;s SpotOn London conference takes place November 14-15 and the registration has opened this Monday. I am helping organize this conference since 2009, and I again look forward to the sessions, and - more importantly - the discussions with people in and between sessions this year.
+description: This year's SpotOn London conference takes place November 14-15 and the registration has opened this Monday. I am helping organize this conference since 2009, and I again look forward to the sessions, and - more importantly - the discussions with people in and between sessions this year.
 date: '2014-10-14T00:00:00Z'
 lastmod: '2022-08-18T16:02:35Z'
 authors:

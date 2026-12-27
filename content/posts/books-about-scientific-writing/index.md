@@ -1,6 +1,6 @@
 ---
 title: Books about scientific writing
-description: Last weekend I visited my brother-in-law in Cambridge (UK). In the Cambridge University Press bookstore I found the wonderful little book <em> <em> How to Write and Illustrate a Scientific Paper </em> </em> by Björn Gustavii (Cambridge University Press 2003). On less than 150 pages B. Gustavii gives a good summary of the typical problems and their solutions.
+description: Last weekend I visited my brother-in-law in Cambridge (UK). In the Cambridge University Press bookstore I found the wonderful little book How to Write and Illustrate a Scientific Paper by Björn Gustavii (Cambridge University Press 2003). On less than 150 pages B. Gustavii gives a good summary of the typical problems and their solutions.
 date: '2007-09-30T00:00:00Z'
 lastmod: '2022-08-15T14:19:29Z'
 authors:

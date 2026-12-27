@@ -1,6 +1,6 @@
 ---
 title: When calls for papers go wrong
-description: Last week I received email invitations from three different journals to submit a research article. I should have felt flattered, but it is unclear why it is me that received invitations to the journals <em> Biomarker Insights </em> , <em> Genomics Insights </em> and <em> International Journal of Medical Sciences </em> . All three journals already exist for a few years, and I wouldn&#39;t say that the focus of my research is biomarkers or genomics.
+description: Last week I received email invitations from three different journals to submit a research article. I should have felt flattered, but it is unclear why it is me that received invitations to the journals Biomarker Insights, Genomics Insights and International Journal of Medical Sciences. All three journals already exist for a few years, and I wouldn't say that the focus of my research is biomarkers or genomics.
 date: '2008-05-05T00:00:00Z'
 lastmod: '2022-08-01T11:54:14Z'
 authors:

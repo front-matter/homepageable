@@ -1,6 +1,6 @@
 ---
 title: 'Supplementary Information: should I stay or should I go?'
-description: 'On August 11, the <em> <em> Journal of Neuroscience </em> </em> published an Announcement Regarding Supplemental Material by Editor-in-Chief John Maunsell. In it John Maunsell announces that the journal in November will stop accepting supplementary material in article submissions. The announcement has lead to an extensive discussion in the science blogosphere with a number of relevant posts listed below[^1]: <em> Drugmonkey </em> : Yay!'
+description: 'On August 11, the Journal of Neuroscience published an Announcement Regarding Supplemental Material by Editor-in-Chief John Maunsell. In it John Maunsell announces that the journal in November will stop accepting supplementary material in article submissions. The announcement has lead to an extensive discussion in the science blogosphere with a number of relevant posts listed below[^1]: Drugmonkey: Yay!'
 date: '2010-08-27T00:00:00Z'
 lastmod: '2022-07-30T07:45:15Z'
 authors:

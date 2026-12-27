@@ -1,6 +1,6 @@
 ---
 title: I spent the last five months in the hospital
-description: In January I woke up one day and couldn&#39;t move my right arm and leg properly. As I have high blood pressure, and my father had a stroke the exact day seven years earlier, I worried that I might have a stroke and went to the emergency room of the local university hospital.
+description: In January I woke up one day and couldn't move my right arm and leg properly. As I have high blood pressure, and my father had a stroke the exact day seven years earlier, I worried that I might have a stroke and went to the emergency room of the local university hospital.
 date: '2022-07-28T00:00:00Z'
 lastmod: '2025-01-23T17:57:18Z'
 authors:

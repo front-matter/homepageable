@@ -1,6 +1,6 @@
 ---
 title: Launching the Front Matter Gazette
-description: On Wednesday this week I am launching the <em> Front Matter Gazette </em> , a weekly newsletter that highlights exciting science stories from around the web. The linked content highlighted in the newsletter is published elsewhere and is free to read whenever possible. The newsletter requires a paid subscription (available here), 5 €/month or 50 €/year with a thirty-day free trial and free subscriptions on request.
+description: On Wednesday this week I am launching the Front Matter Gazette, a weekly newsletter that highlights exciting science stories from around the web. The linked content highlighted in the newsletter is published elsewhere and is free to read whenever possible. The newsletter requires a paid subscription (available here), 5 €/month or 50 €/year with a thirty-day free trial and free subscriptions on request.
 date: '2023-01-30T00:00:00Z'
 lastmod: '2024-02-07T20:00:00Z'
 authors:

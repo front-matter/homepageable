@@ -1,6 +1,6 @@
 ---
 title: Visualizing Scholarly Content
-description: One topic I will cover this Sunday in a presentation on Open Scholarship Tools at <em> Wikimania 2014 </em> together with Ian Mulvany is visualization. Data visualization is all about <em> telling stories with data </em> , something that is of course not only important for scholarly content, but for example increasingly common in journalism.
+description: One topic I will cover this Sunday in a presentation on Open Scholarship Tools at Wikimania 2014 together with Ian Mulvany is visualization. Data visualization is all about telling stories with data, something that is of course not only important for scholarly content, but for example increasingly common in journalism.
 date: '2014-08-09T00:00:00Z'
 lastmod: '2022-08-15T12:54:57Z'
 authors:

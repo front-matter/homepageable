@@ -1,6 +1,6 @@
 ---
 title: Some thoughts on principles for scientific attribution
-description: Today I posted a document that should help define a set of principles for scientific attribution. These principles will be presented and discussed at the National Science Foundation workshop <strong> <strong> Changing the Conduct of Science in the Information Age </strong> </strong> on November 12. Many people helped me with this document (Cameron Neylon in particular), and I welcome comments and suggestions.
+description: Today I posted a document that should help define a set of principles for scientific attribution. These principles will be presented and discussed at the National Science Foundation workshop Changing the Conduct of Science in the Information Age on November 12. Many people helped me with this document (Cameron Neylon in particular), and I welcome comments and suggestions.
 date: '2010-10-28T00:00:00Z'
 lastmod: '2022-08-01T11:43:39Z'
 authors:

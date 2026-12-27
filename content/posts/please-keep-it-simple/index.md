@@ -1,6 +1,6 @@
 ---
 title: Please keep it simple
-description: Doing scientific research is becoming increasingly complex, both in terms of the tools and technologies used, and in the collaboration across disciplines and locations that is increasingly commonplace. While the way we write up and publish research is of course also very different from 25 years ago, I would argue that our tools and services haven&#39;t quite evolved at the same pace.
+description: Doing scientific research is becoming increasingly complex, both in terms of the tools and technologies used, and in the collaboration across disciplines and locations that is increasingly commonplace. While the way we write up and publish research is of course also very different from 25 years ago, I would argue that our tools and services haven't quite evolved at the same pace.
 date: '2014-09-16T00:00:00Z'
 lastmod: '2025-01-09T23:51:20Z'
 authors:

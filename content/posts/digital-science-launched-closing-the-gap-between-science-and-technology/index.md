@@ -1,6 +1,6 @@
 ---
 title: 'Digital Science launched: closing the gap between science and technology?'
-description: 'Two weeks ago <strong> <strong> Eva Amsen </strong> </strong> wrote in a thoughtful blog post: Eva argues that – contrary to popular belief – there is actually a divide between science and technology. Scientists are on average not really comfortable using technology, and many computing tools aimed for scientists really miss the point of what scientists really care about.'
+description: 'Two weeks ago Eva Amsen wrote in a thoughtful blog post: Eva argues that – contrary to popular belief – there is actually a divide between science and technology. Scientists are on average not really comfortable using technology, and many computing tools aimed for scientists really miss the point of what scientists really care about.'
 date: '2010-12-18T00:00:00Z'
 lastmod: '2022-08-17T13:16:18Z'
 authors:

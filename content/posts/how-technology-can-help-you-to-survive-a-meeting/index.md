@@ -1,6 +1,6 @@
 ---
 title: How technology can help you to survive a meeting
-description: I&#39;m currently in Chicago at the annual meeting of the American Society of Clinical Oncology (ASCO). This is a large meeting on clinical cancer research with about 30.000 people attending. Rather than writing about the specific research presented and discussed at the meeting, I would like to talk about how (web) technology can help in having a better conference.
+description: I'm currently in Chicago at the annual meeting of the American Society of Clinical Oncology (ASCO). This is a large meeting on clinical cancer research with about 30.000 people attending. Rather than writing about the specific research presented and discussed at the meeting, I would like to talk about how (web) technology can help in having a better conference.
 date: '2008-06-02T00:00:00Z'
 lastmod: '2022-08-15T14:39:28Z'
 authors:

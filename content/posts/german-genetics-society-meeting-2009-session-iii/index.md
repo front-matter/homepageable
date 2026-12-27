@@ -1,6 +1,6 @@
 ---
 title: 'German Genetics Society Meeting 2009: Session III'
-description: <em> <em> Another guest post by Alex Knoll reporting from the German Genetics Society Meeting in Cologne. </em> </em> The last session on Thursday was split into two talks by Philippe Sansonetti from the Institute Pasteur in Paris and Julian Parkhill from the Sanger Institute in Hinxton, Great Britain. Both talked about pathogenic microbes, but from a different perspective.
+description: Another guest post by Alex Knoll reporting from the German Genetics Society Meeting in Cologne. The last session on Thursday was split into two talks by Philippe Sansonetti from the Institute Pasteur in Paris and Julian Parkhill from the Sanger Institute in Hinxton, Great Britain. Both talked about pathogenic microbes, but from a different perspective.
 date: '2009-09-24T00:00:00Z'
 lastmod: '2022-08-01T06:07:28Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: The Value of Peer Review
-description: This weekend I was at SciFoo, an invitation-only unconference by <em> O&#39;Reilly Media </em> , <em> Nature </em> and <em> Google </em> that took place at Google.
+description: This weekend I was at SciFoo, an invitation-only unconference by O'Reilly Media, Nature and Google that took place at Google.
 date: '2009-07-13T00:00:00Z'
 lastmod: '2022-08-01T05:54:16Z'
 authors:

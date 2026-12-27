@@ -1,6 +1,6 @@
 ---
 title: 'ScienceFeed: Interview with Ijad Madisch'
-description: Microblogging is blogging of short text messages, photos or other media and is best exemplified by <em> <em> Twitter </em> </em> . Twitter use has grown tremendously in 2009, and this also includes many scientists. <sup> 1 </sup> <em> <em> FriendFeed </em> </em> is a another microblogging tool that not only allows sending of short text messages, but connects them together in groups and discussions threads similar to what you can do in online forums.
+description: Microblogging is blogging of short text messages, photos or other media and is best exemplified by Twitter. Twitter use has grown tremendously in 2009, and this also includes many scientists. FriendFeed is a another microblogging tool that not only allows sending of short text messages, but connects them together in groups and discussions threads similar to what you can do in online forums.
 date: '2010-02-15T00:00:00Z'
 lastmod: '2023-07-05T18:02:30Z'
 authors:

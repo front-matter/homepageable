@@ -1,6 +1,6 @@
 ---
 title: 'Including DOIs in RSS Feeds: Implementation'
-description: Last week I wrote about the options we have for including DOIs in RSS feeds. This week is implementation time. Starting today, the Atom feed of this blog includes the DOI in the Atom&lt;id&gt; metadata field.
+description: Last week I wrote about the options we have for including DOIs in RSS feeds. This week is implementation time. Starting today, the Atom feed of this blog includes the DOI in the Atom<id> metadata field.
 date: '2025-01-13T00:00:00Z'
 lastmod: '2025-01-23T16:34:01Z'
 authors:

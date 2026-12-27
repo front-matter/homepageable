@@ -1,6 +1,6 @@
 ---
 title: Elsevier launches SciVerse, integrates ScienceDirect + Scopus + More
-description: Elsevier on Saturday launched SciVerse, the new Elsevier platform that combines <em> <em> ScienceDirect </em> </em> (full-text journal articles) and <em> <em> Scopus </em> </em> (abstract and citation database of peer-reviewed literature). In 2011 <em> <em> SciTopics </em> </em> (research summaries) will also be integrated and outside developers will be able to build SciVerse <em> <em> applications </em> </em> (Elsevier and 3rd party tools that integrate with
+description: Elsevier on Saturday launched SciVerse, the new Elsevier platform that combines ScienceDirect (full-text journal articles) and Scopus (abstract and citation database of peer-reviewed literature). In 2011 SciTopics (research summaries) will also be integrated and outside developers will be able to build SciVerse applications (Elsevier and 3rd party tools that integrate with
 date: '2010-08-29T00:00:00Z'
 lastmod: '2022-08-14T14:41:18Z'
 authors:

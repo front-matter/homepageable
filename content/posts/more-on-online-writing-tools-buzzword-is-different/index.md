@@ -1,6 +1,6 @@
 ---
 title: More on online writing tools – Buzzword is different
-description: I recently wrote about the potential of Google Docs and Zoho Writer als online writing tools for scientists. <em> <em> Buzzword </em> </em> is another web-based writing tool and last week was opened for new users. Buzzword is different, because it is based on Adobe Flash, which makes for a much nicer user interface. As expected, Buzzword doesn&#39;t handle references as flexible as Microsoft Word.
+description: I recently wrote about the potential of Google Docs and Zoho Writer als online writing tools for scientists. Buzzword is another web-based writing tool and last week was opened for new users. Buzzword is different, because it is based on Adobe Flash, which makes for a much nicer user interface. As expected, Buzzword doesn't handle references as flexible as Microsoft Word.
 date: '2007-09-27T00:00:00Z'
 lastmod: '2022-07-30T18:53:21Z'
 authors:

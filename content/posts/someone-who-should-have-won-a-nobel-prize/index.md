@@ -1,6 +1,6 @@
 ---
 title: Someone who should have won a Nobel Prize
-description: The 2008 Nobel Prizes will be announced next week, starting with the Nobel Prize in Physiology or Medicine on Monday. There will be a live webcast on Monday at 9:30 AM GMT for those interested <sup> 1 </sup> . As every year just before the announcement, speculation about this year&#39;s winners is in full swing. M. William Lensch, here on Nature Network correctly predicted last year&#39;s winners <sup> 2 </sup> , and this year he is trying it again <sup> 3 </sup> .
+description: The 2008 Nobel Prizes will be announced next week, starting with the Nobel Prize in Physiology or Medicine on Monday. There will be a live webcast on Monday at 9:30 AM GMT for those interested. As every year just before the announcement, speculation about this year's winners is in full swing. M. William Lensch, here on Nature Network correctly predicted last year's winners, and this year he is trying it again.
 date: '2008-10-05T00:00:00Z'
 lastmod: '2022-08-15T14:57:42Z'
 authors:

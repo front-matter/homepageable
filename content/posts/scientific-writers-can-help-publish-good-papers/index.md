@@ -1,6 +1,6 @@
 ---
 title: Scientific writers can help publish good papers
-description: Advice by your supervisor, books, workshops and <em> <em> a lot </em> </em> of experience can improve the quality of your scientific writing. But when you are about to submit your paper and don&#39;t want to take any chances – especially when English is not your first language – a scientific writer can be helpful.
+description: Advice by your supervisor, books, workshops and a lot of experience can improve the quality of your scientific writing. But when you are about to submit your paper and don't want to take any chances – especially when English is not your first language – a scientific writer can be helpful.
 date: '2008-01-23T00:00:00Z'
 lastmod: '2022-08-01T11:57:01Z'
 authors:

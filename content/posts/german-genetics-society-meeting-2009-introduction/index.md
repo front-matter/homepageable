@@ -1,6 +1,6 @@
 ---
 title: 'German Genetics Society Meeting 2009: Introduction'
-description: <em> <em> This is the first of several posts by guest science blogger Alexander Knoll, who will report from the Annual Meeting of the German Genetics Society. I will be back from my summer vacation on Sunday. </em> </em> Away from my usually blogging grounds at Alles was lebt at the German Scienceblogs, I want to bring you impressions from the Annual Meeting of the German Genetics Society in Cologne.
+description: This is the first of several posts by guest science blogger Alexander Knoll, who will report from the Annual Meeting of the German Genetics Society. I will be back from my summer vacation on Sunday. Away from my usually blogging grounds at Alles was lebt at the German Scienceblogs, I want to bring you impressions from the Annual Meeting of the German Genetics Society in Cologne.
 date: '2009-09-17T00:00:00Z'
 lastmod: '2022-08-01T05:58:05Z'
 authors:

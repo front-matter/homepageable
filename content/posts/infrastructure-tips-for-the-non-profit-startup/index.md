@@ -1,6 +1,6 @@
 ---
 title: Infrastructure Tips for the Non-Profit Startup
-description: When I started as DataCite Technical Director four months ago, my first post (Fenner, 2015) on this blog was about what I called <strong> Data-Driven Development </strong> . The post included a lot of ideas on how to approach development and technical infrastructure. In this post I want to take a second look.
+description: When I started as DataCite Technical Director four months ago, my first post (Fenner, 2015) on this blog was about what I called Data-Driven Development. The post included a lot of ideas on how to approach development and technical infrastructure. In this post I want to take a second look.
 date: '2015-12-23T00:00:00Z'
 lastmod: '2025-04-15T21:45:19Z'
 authors:

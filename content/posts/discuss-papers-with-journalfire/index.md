@@ -1,6 +1,6 @@
 ---
 title: Discuss Papers with JournalFire
-description: 'About a year ago I wrote a blog post about how to use Web 2.0 tools for a journal club (Recipe: Distributing papers for a journal club). Although reference management tools such as <em> <em> CiteULike </em> </em> and <em> <em> Mendeley </em> </em> can be used for journal clubs, discussion features are often more of an afterthought. At the time I therefore recommended FriendFeed.'
+description: 'About a year ago I wrote a blog post about how to use Web 2.0 tools for a journal club (Recipe: Distributing papers for a journal club). Although reference management tools such as CiteULike and Mendeley can be used for journal clubs, discussion features are often more of an afterthought. At the time I therefore recommended FriendFeed.'
 date: '2010-07-05T00:00:00Z'
 lastmod: '2022-07-30T07:44:23Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: Discussing WordPress for Scientists
-description: Regular readers of this blog know about my current interest in WordPress as a tool to create scholarly content. In the last few weeks I have released several WordPress plugins for reference management and to create ePub files. Obviously I&#39;m not the only person having this idea.
+description: Regular readers of this blog know about my current interest in WordPress as a tool to create scholarly content. In the last few weeks I have released several WordPress plugins for reference management and to create ePub files. Obviously I'm not the only person having this idea.
 date: '2011-02-04T00:00:00Z'
 lastmod: '2022-07-31T08:26:35Z'
 authors:

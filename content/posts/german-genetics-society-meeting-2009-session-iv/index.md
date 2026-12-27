@@ -1,6 +1,6 @@
 ---
 title: 'German Genetics Society Meeting 2009: Session IV'
-description: <em> <em> Another guest post by Alex Knoll reporting from the German Genetics Society Meeting in Cologne. </em> </em> The first session on Friday started with a talk by Frauke Melchior from the ZMBP in Heidelberg on SUMO. Apart from being interesting to work with, it also is good for some rather funny paper titles At the start, she gave a short introduction on the proterties of SUMO.
+description: Another guest post by Alex Knoll reporting from the German Genetics Society Meeting in Cologne. The first session on Friday started with a talk by Frauke Melchior from the ZMBP in Heidelberg on SUMO. Apart from being interesting to work with, it also is good for some rather funny paper titles At the start, she gave a short introduction on the proterties of SUMO.
 date: '2009-09-21T00:00:00Z'
 lastmod: '2022-08-01T06:02:57Z'
 authors:

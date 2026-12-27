@@ -1,6 +1,6 @@
 ---
 title: 'Book Review: Visualize This by Nathan Yau'
-description: In July Wiley published the book <strong> <strong> Visualize This – The Flowing Data Guide to Design, Visualization and Statistics </strong> </strong> . The book is written by <em> <em> Nathan Yau </em> </em> , and he is of course also behind the popular FlowingData blog about the same topic. This is a short review of the book. Please keep in mind that I&#39;m no expert in data visualization.
+description: In July Wiley published the book Visualize This – The Flowing Data Guide to Design, Visualization and Statistics. The book is written by Nathan Yau, and he is of course also behind the popular FlowingData blog about the same topic. This is a short review of the book. Please keep in mind that I'm no expert in data visualization.
 date: '2011-08-13T00:00:00Z'
 lastmod: '2022-08-17T10:45:08Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: Is Google Scholar use declining?
-description: I&#39;m a regular reader of TechCrunch, a popular blog about internet products and companies. But somehow I missed the article just before christmas that talks about the popularity of different Google products. In this analysis, traffic for Google Scholar was down 32% compared to 2006. I haven&#39;t seen this information reproduced somewhere else, but the number for most of the other Google products were higher than 2006, as expected.
+description: I'm a regular reader of TechCrunch, a popular blog about internet products and companies. But somehow I missed the article just before christmas that talks about the popularity of different Google products. In this analysis, traffic for Google Scholar was down 32% compared to 2006. I haven't seen this information reproduced somewhere else, but the number for most of the other Google products were higher than 2006, as expected.
 date: '2008-01-12T00:00:00Z'
 lastmod: '2022-07-30T19:25:47Z'
 authors:

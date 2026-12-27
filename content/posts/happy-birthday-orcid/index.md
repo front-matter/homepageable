@@ -1,6 +1,6 @@
 ---
 title: Happy Birthday ORCID
-description: 'Three years ago today Open Researcher &amp; Contributor ID (ORCID) launched its service at the Outreach Meeting in Berlin. One of many tweets from the launch day: Executive Director Laure Haak was written a nice blog post summarizing the achievements in the past few years, going from 0 to 1.7 million registered users, 400 members, and a staff of 20. Congratulations!'
+description: 'Three years ago today Open Researcher & Contributor ID (ORCID) launched its service at the Outreach Meeting in Berlin. One of many tweets from the launch day: Executive Director Laure Haak was written a nice blog post summarizing the achievements in the past few years, going from 0 to 1.7 million registered users, 400 members, and a staff of 20. Congratulations!'
 date: '2015-10-16T00:00:00Z'
 lastmod: '2024-01-13T10:52:02Z'
 authors:

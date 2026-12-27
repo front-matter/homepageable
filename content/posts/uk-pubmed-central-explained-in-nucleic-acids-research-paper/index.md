@@ -1,6 +1,6 @@
 ---
 title: UK PubMed Central explained in Nucleic Acids Research Paper
-description: Last Tuesday <em> <em> Nucleic Acids Research </em> </em> published a nice paper describing the UK PubMed Central (UKPMC) database (McEntyre 2010). UKPMC was started in 2007, the enhanced version described in the paper was launched January 2010. In November 2009 I published an interview with Phil Vaughan, the senior author of the paper.
+description: Last Tuesday Nucleic Acids Research published a nice paper describing the UK PubMed Central (UKPMC) database (McEntyre 2010). UKPMC was started in 2007, the enhanced version described in the paper was launched January 2010. In November 2009 I published an interview with Phil Vaughan, the senior author of the paper.
 date: '2010-11-14T00:00:00Z'
 lastmod: '2023-07-05T18:25:54Z'
 authors:

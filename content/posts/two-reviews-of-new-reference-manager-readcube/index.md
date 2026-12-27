@@ -1,6 +1,6 @@
 ---
 title: Two reviews of new reference manager ReadCube
-description: Today, Digital Science announced an investment in startup Labtiva. And Labtiva released a &#34;community preview&#34; of their reference manager ReadCube. The community preview is a free download for Windows and Mac, and this is the summary of my first impressions. You could write two different reviews about ReadCube. The first version would mention the really slick interface, and the fun you have using the program.
+description: Today, Digital Science announced an investment in startup Labtiva. And Labtiva released a "community preview" of their reference manager ReadCube. The community preview is a free download for Windows and Mac, and this is the summary of my first impressions. You could write two different reviews about ReadCube. The first version would mention the really slick interface, and the fun you have using the program.
 date: '2011-10-11T00:00:00Z'
 lastmod: '2022-08-17T10:36:09Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: It is time for a blog post content type
-description: In a few weeks, the Rogue Scholar science blog archive will reach the milestone of 25,000 archived science blog posts, each with a DOI and metadata and searchable via full-text search. With this number of blog posts, it is now time to start using a dedicated content type, and last week Rogue Scholar started the migration to the B <strong> logPost </strong> content type.
+description: In a few weeks, the Rogue Scholar science blog archive will reach the milestone of 25,000 archived science blog posts, each with a DOI and metadata and searchable via full-text search. With this number of blog posts, it is now time to start using a dedicated content type, and last week Rogue Scholar started the migration to the BlogPost content type.
 date: '2025-02-10T00:00:00Z'
 lastmod: '2025-03-29T13:08:54Z'
 authors:

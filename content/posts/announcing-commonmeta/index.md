@@ -1,6 +1,6 @@
 ---
 title: Announcing Commonmeta
-description: This week I launched <strong> Commonmeta </strong> , a new scholarly metadata standard described at https://commonmeta.org. Commonmeta is the result of working on conversion tools for scholarly metadata for many years. One conclusion early on was that these conversions are many-to-many, so it becomes much easier to have an internal format that is the intermediate step for these conversions.
+description: This week I launched Commonmeta, a new scholarly metadata standard described at https://commonmeta.org. Commonmeta is the result of working on conversion tools for scholarly metadata for many years. One conclusion early on was that these conversions are many-to-many, so it becomes much easier to have an internal format that is the intermediate step for these conversions.
 date: '2023-03-09T00:00:00Z'
 lastmod: '2025-01-09T22:09:30Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: First authorship by women in a German medical journal
-description: The German medical journal <em> <em> Deutsches </em> Ä <em> rzteblatt </em> </em> did an analysis of the percentage of female first authors over the last 50 years. The number was 0-4% as recently as 25 years ago, but there has been a yearly increase to 18% last year (see this figure), both for submitted and accepted manuscripts.
+description: The German medical journal Deutsches Ärzteblatt did an analysis of the percentage of female first authors over the last 50 years. The number was 0-4% as recently as 25 years ago, but there has been a yearly increase to 18% last year (see this figure), both for submitted and accepted manuscripts.
 date: '2008-07-27T00:00:00Z'
 lastmod: '2022-07-31T07:34:59Z'
 authors:

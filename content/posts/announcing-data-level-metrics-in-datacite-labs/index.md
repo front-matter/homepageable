@@ -1,6 +1,6 @@
 ---
 title: Announcing Data-Level Metrics in DataCite Labs
-description: Last week Jennifer Lin shared information on the <strong> Making Data Count </strong> (MDC) project on this blog. MDC is a project funded by the U.S. National Science Foundation (NSF) to design and develop metrics that track and measure data use – <strong> data-level metrics </strong> (DLM). Funding for the 12 month project ends October 1st, with a no-cost extension until March 1st.
+description: Last week Jennifer Lin shared information on the Making Data Count (MDC) project on this blog. MDC is a project funded by the U.S. National Science Foundation (NSF) to design and develop metrics that track and measure data use – data-level metrics (DLM). Funding for the 12 month project ends October 1st, with a no-cost extension until March 1st.
 date: '2015-09-09T00:00:00Z'
 lastmod: '2023-09-18T08:08:49Z'
 authors:

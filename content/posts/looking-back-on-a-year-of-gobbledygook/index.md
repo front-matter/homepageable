@@ -1,6 +1,6 @@
 ---
 title: Looking back on a year of gobbledygook
-description: 'A year ago today I wrote my first blog post on Nature Network ( <strong> Open access may become mandatory for NIH-funded research </strong> ). This is blog post #84 one year later and a good time to reflect on the experience. In May of last year I started the science blog <strong> in a nutshell </strong> , hosted on my own server and written just for fun.'
+description: 'A year ago today I wrote my first blog post on Nature Network (Open access may become mandatory for NIH-funded research). This is blog post #84 one year later and a good time to reflect on the experience. In May of last year I started the science blog in a nutshell, hosted on my own server and written just for fun.'
 date: '2008-08-03T00:00:00Z'
 lastmod: '2025-08-16T12:06:13Z'
 authors:

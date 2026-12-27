@@ -1,6 +1,6 @@
 ---
 title: Data is the new soil
-description: One of the main themes at the Science Online London Conference last weekend was <strong> <strong> data </strong> </strong> , with several sessions devoted to publishing primary research data, connecting scientific data from various resources, and a scientific experiment taking place before and during the conference (Green Chain reaction). David McCandless talked about Data Visualization, a fascinating way to filter and make sense of the enormous
+description: One of the main themes at the Science Online London Conference last weekend was data, with several sessions devoted to publishing primary research data, connecting scientific data from various resources, and a scientific experiment taking place before and during the conference (Green Chain reaction). David McCandless talked about Data Visualization, a fascinating way to filter and make sense of the enormous
 date: '2010-09-13T00:00:00Z'
 lastmod: '2022-08-01T06:27:19Z'
 authors:

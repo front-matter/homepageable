@@ -1,6 +1,6 @@
 ---
 title: Action points
-description: Last weekend was <em> <em> BibCamp Hannover </em> </em> , a &#34;BarCamp for librarians and other hackers&#34;. If you understand German, you can read about the sessions, discussions and people in the Blog, Wiki, and FriendFeed Room. And Steffi Suhr wrote a nice post about The most beautiful library in the world in her <em> <em> Nature Network </em> </em> blog.
+description: Last weekend was BibCamp Hannover, a "BarCamp for librarians and other hackers". If you understand German, you can read about the sessions, discussions and people in the Blog, Wiki, and FriendFeed Room. And Steffi Suhr wrote a nice post about The most beautiful library in the world in her Nature Network blog.
 date: '2010-05-11T00:00:00Z'
 lastmod: '2022-08-19T07:56:29Z'
 authors:

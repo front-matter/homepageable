@@ -1,6 +1,6 @@
 ---
 title: Citations are links, so where is the problem?
-description: Citations are a fundamental concept of scholarly works. Unfortunately they are also difficult to do. Traditional writing tools such as Microsoft Word can&#39;t really handle them in a way that is appropriate for a scientific manuscript, and that is why we have reference managers such as Endnote, Zotero or Mendeley.
+description: Citations are a fundamental concept of scholarly works. Unfortunately they are also difficult to do. Traditional writing tools such as Microsoft Word can't really handle them in a way that is appropriate for a scientific manuscript, and that is why we have reference managers such as Endnote, Zotero or Mendeley.
 date: '2010-12-11T00:00:00Z'
 lastmod: '2022-08-17T13:18:52Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: RSS Feeds for Scholarly Authors
-description: Open Researcher &amp; Contributor ID (ORCID) provides a persistent identifier for researchers and lets them claim their research outputs in the ORCID Registry. I have been involved with ORCID since early 2010 and I am happy to see that nine months after launch 200,000 researchers have signed up for the service, and the organization has more than 70 member organizations.
+description: Open Researcher & Contributor ID (ORCID) provides a persistent identifier for researchers and lets them claim their research outputs in the ORCID Registry. I have been involved with ORCID since early 2010 and I am happy to see that nine months after launch 200,000 researchers have signed up for the service, and the organization has more than 70 member organizations.
 date: '2013-07-26T00:00:00Z'
 lastmod: '2022-07-31T11:01:47Z'
 authors:

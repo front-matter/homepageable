@@ -1,6 +1,6 @@
 ---
 title: Having an impact (factor) and other stories from Gregory Petsko
-description: 'Biologist Gregory Petsko has written a monthly column for the journal <em> <em> Genome Biology </em> </em> since the journal launched in 2000. To mark the 10th anniversary of the column and the journal, <em> <em> Genome Biology </em> </em> created an eBook (iPad/iPhone: free, Kindle: 99 c) containing all columns up to August 2010. I downloaded the iBooks version for iPad/iPhone.'
+description: 'Biologist Gregory Petsko has written a monthly column for the journal Genome Biology since the journal launched in 2000. To mark the 10th anniversary of the column and the journal, Genome Biology created an eBook (iPad/iPhone: free, Kindle: 99 c) containing all columns up to August 2010. I downloaded the iBooks version for iPad/iPhone.'
 date: '2010-10-24T00:00:00Z'
 lastmod: '2022-07-30T13:16:07Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: 'Repositories: Researcher Perspective'
-description: Earlier today I gave this presentation at the DINI/Helmholtz Repositories Workshop in Berlin. I&#39;m looking forward to the second day tomorrow.
+description: Earlier today I gave this presentation at the DINI/Helmholtz Repositories Workshop in Berlin. I'm looking forward to the second day tomorrow.
 date: '2010-11-30T00:00:00Z'
 lastmod: '2022-08-29T10:14:33Z'
 authors:

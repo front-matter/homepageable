@@ -509,6 +509,21 @@ def shorten(description: str, html: str) -> str:
     return first if first and description.startswith(first) else description
 
 
+def plain_text(description: str) -> str:
+    """Remove the HTML from a description: tags, footnote numbers and entities.
+
+    The tags have spaces around them, which don't belong before punctuation or
+    inside brackets.
+    """
+    text = re.sub(r"<sup>(?:\s|\d|</?strong>)*</sup>", "\x01", description)
+    text = re.sub(r"</[a-zA-Z][^>]*>", "\x01", text)
+    text = re.sub(r"<[a-zA-Z][^>]*>", "\x02", text)
+    text = unescape(text)
+    text = re.sub(r"\s*\x01[\s\x01]*(?=[.,;:!?)\]”’…]|['\"](?:\W|s\b))", "", text)
+    text = re.sub(r"(?<=[(\[“‘])\s*\x02[\s\x02]*", "", text)
+    return re.sub(r"\s*[\x01\x02][\s\x01\x02]*", " ", text).strip()
+
+
 def blog_tags(html: str) -> list[str]:
     """Return the blog's own tags: subjects from OpenAlex have an @id."""
     match = JSON_LD.search(html)
@@ -544,7 +559,9 @@ def front_matter(data: dict[str, Any], html: str) -> dict[str, Any]:
     date = data["date"]
     meta = {
         "title": data["titles"][0]["title"],
-        "description": shorten(data["descriptions"][0]["description"], html),
+        "description": plain_text(
+            shorten(data["descriptions"][0]["description"], html)
+        ),
         "date": date["published"],
         "lastmod": date.get("updated"),
         "authors": authors,

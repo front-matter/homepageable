@@ -1,6 +1,6 @@
 ---
 title: Rogue Scholar launches project plan for grant-funded projects
-description: 'The Rogue Scholar science blog archive is launching a new pricing plan this week: <strong> Project </strong> . Blogs that participate in the <strong> Project </strong> plan get all the benefits of the existing <strong> Team </strong> plan – unlimited blog posts with DOI registration, full-text search, and long-term archiving with the Internet Archive – for a one-time fee of $150.'
+description: 'The Rogue Scholar science blog archive is launching a new pricing plan this week: Project. Blogs that participate in the Project plan get all the benefits of the existing Team plan – unlimited blog posts with DOI registration, full-text search, and long-term archiving with the Internet Archive – for a one-time fee of $150.'
 date: '2024-03-13T00:00:00Z'
 lastmod: '2025-01-23T16:51:08Z'
 authors:

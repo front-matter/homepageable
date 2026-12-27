@@ -1,6 +1,6 @@
 ---
 title: Update of Reference Manager Overview Chart
-description: In March 2009 I posted an overview chart of how popular reference managers have implemented some important features. I&#39;ve since updated this chart several times, and the chart probably has outgrown the format of a blog post.
+description: In March 2009 I posted an overview chart of how popular reference managers have implemented some important features. I've since updated this chart several times, and the chart probably has outgrown the format of a blog post.
 date: '2010-09-19T00:00:00Z'
 lastmod: '2022-07-30T07:49:17Z'
 authors:

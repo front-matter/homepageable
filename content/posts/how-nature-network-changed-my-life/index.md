@@ -1,6 +1,6 @@
 ---
 title: How Nature Network changed my life
-description: Nature Network turns one year old today and it&#39;s time to celebrate. We already have a number of interesting – and entertaining – birthday celebrations. I want to contribute with my personal experience at Nature Network. During the day I treat cancer patients and do cancer research at a German University hospital.
+description: Nature Network turns one year old today and it's time to celebrate. We already have a number of interesting – and entertaining – birthday celebrations. I want to contribute with my personal experience at Nature Network. During the day I treat cancer patients and do cancer research at a German University hospital.
 date: '2008-02-14T00:00:00Z'
 lastmod: '2022-07-30T07:05:28Z'
 authors:

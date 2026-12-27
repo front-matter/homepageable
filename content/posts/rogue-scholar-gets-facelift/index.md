@@ -1,6 +1,6 @@
 ---
 title: Rogue Scholar gets a facelift
-description: The science blog archive Rogue Scholar relaunched on a new platform today. Now running on the InvenioRDM repository platform, Rogue Scholar continues to <em> improve science blogs in important ways, including full-text search, long-term archiving, DOIs and metadata, and <strong> now also </strong> communities </em> . The fundamental services that Rogue Scholar provides have not changed.
+description: The science blog archive Rogue Scholar relaunched on a new platform today. Now running on the InvenioRDM repository platform, Rogue Scholar continues to improve science blogs in important ways, including full-text search, long-term archiving, DOIs and metadata, and now also communities. The fundamental services that Rogue Scholar provides have not changed.
 date: '2024-11-04T00:00:00Z'
 lastmod: '2025-01-23T16:38:44Z'
 authors:

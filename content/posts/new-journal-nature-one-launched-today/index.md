@@ -1,6 +1,6 @@
 ---
 title: New journal "Nature ONE" launched today
-description: It&#39;s very unusual for me to post two blog posts in a single day, and even more so when both posts are based on press releases by the same organization. But this is important news for everybody interested in scholarly publishing.
+description: It's very unusual for me to post two blog posts in a single day, and even more so when both posts are based on press releases by the same organization. But this is important news for everybody interested in scholarly publishing.
 date: '2011-01-06T00:00:00Z'
 lastmod: '2022-07-26T13:12:44Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: Do you know the Flesch score of your papers?
-description: We just had a very interesting discussion in the Ask the Nature Editor Forum about scientific writing. Most people agreed that the quality of the writing in the end doesn&#39;t really influence the decision to accept or reject a paper. But good writing, especially in the first paragraph, certainly helps. But what is good scientific writing? Two weeks ago I suggested a few good books on the subject in a blog post.
+description: We just had a very interesting discussion in the Ask the Nature Editor Forum about scientific writing. Most people agreed that the quality of the writing in the end doesn't really influence the decision to accept or reject a paper. But good writing, especially in the first paragraph, certainly helps. But what is good scientific writing? Two weeks ago I suggested a few good books on the subject in a blog post.
 date: '2007-10-14T00:00:00Z'
 lastmod: '2022-07-30T18:55:07Z'
 authors:

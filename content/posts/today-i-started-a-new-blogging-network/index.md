@@ -1,6 +1,6 @@
 ---
 title: Today I started a new blogging network
-description: In the last few weeks I haven&#39;t seen any announcement for a new science blogging network (the last one was probably Scientific American in September). So I thought today would be a good day to start a new one. Earlier today I wrote the first post on the first blog hosted by my institution.
+description: In the last few weeks I haven't seen any announcement for a new science blogging network (the last one was probably Scientific American in September). So I thought today would be a good day to start a new one. Earlier today I wrote the first post on the first blog hosted by my institution.
 date: '2010-10-15T00:00:00Z'
 lastmod: '2022-08-17T13:31:51Z'
 authors:

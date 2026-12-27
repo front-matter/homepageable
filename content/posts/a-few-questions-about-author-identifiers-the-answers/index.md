@@ -1,6 +1,6 @@
 ---
 title: 'A few questions about author identifiers: the answers'
-description: I&#39;ve recently asked a few questions about author identifiers for scientists. Here are the results (based on 48 responses). The results are also available as .xls file.
+description: I've recently asked a few questions about author identifiers for scientists. Here are the results (based on 48 responses). The results are also available as .xls file.
 date: '2009-04-26T00:00:00Z'
 lastmod: '2022-07-30T07:38:19Z'
 authors:

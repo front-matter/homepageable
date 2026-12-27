@@ -1,6 +1,6 @@
 ---
 title: Twitter for Peer Review
-description: 'A recent <em> Nature News </em> article by Geoff Brumfiel (Science journalism: Supplanting the old media?) has stirred up many interesting discussions about the relationship of science blogging and traditional science journalism. Good starting places to follow these discussions (and engage in them) are Technorati, Nature.com Blogs and FriendFeed. Science blogging extends, but also threatens traditional science journalism.'
+description: 'A recent Nature News article by Geoff Brumfiel (Science journalism: Supplanting the old media?) has stirred up many interesting discussions about the relationship of science blogging and traditional science journalism. Good starting places to follow these discussions (and engage in them) are Technorati, Nature.com Blogs and FriendFeed. Science blogging extends, but also threatens traditional science journalism.'
 date: '2009-03-31T00:00:00Z'
 lastmod: '2025-08-17T06:33:18Z'
 authors:

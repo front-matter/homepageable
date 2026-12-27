@@ -1,6 +1,6 @@
 ---
 title: Adding References to the DataCite Blog
-description: We launched this blog six weeks ago on a hosted version of Ghost, the open source blogging platform. Ghost doesn&#39;t have all the features of Wordpress or other more mature blogging platforms, but it is a pleasure to use. The other alternative would have been to put the blog up on the Drupal-based main DataCite website, but Drupal is really a content-management system and usually not the best choice for a serious blog.
+description: We launched this blog six weeks ago on a hosted version of Ghost, the open source blogging platform. Ghost doesn't have all the features of Wordpress or other more mature blogging platforms, but it is a pleasure to use. The other alternative would have been to put the blog up on the Drupal-based main DataCite website, but Drupal is really a content-management system and usually not the best choice for a serious blog.
 date: '2015-09-16T00:00:00Z'
 lastmod: '2022-08-15T09:45:39Z'
 authors:

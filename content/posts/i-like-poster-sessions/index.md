@@ -1,6 +1,6 @@
 ---
 title: I like poster sessions
-description: As I said before on this blog, I do like poster sessions. The poster sessions at the just finished American Society of Clinical Oncology meeting didn&#39;t offer food and drink, but were otherwise very enjoyable. The meeting is probably special because a lot of high quality research will be presented as poster, as there is just not enough time for enough oral sessions. Many of the poster presenters were senior faculty.
+description: As I said before on this blog, I do like poster sessions. The poster sessions at the just finished American Society of Clinical Oncology meeting didn't offer food and drink, but were otherwise very enjoyable. The meeting is probably special because a lot of high quality research will be presented as poster, as there is just not enough time for enough oral sessions. Many of the poster presenters were senior faculty.
 date: '2008-06-04T00:00:00Z'
 lastmod: '2022-08-19T08:59:09Z'
 authors:

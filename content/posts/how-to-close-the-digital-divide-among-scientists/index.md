@@ -1,6 +1,6 @@
 ---
 title: How to close the digital divide among scientists
-description: The term <em> <em> digital divide </em> </em> usually describes <em> <em> the troubling gap between those who use computers and the Internet and those who do not </em> </em> (Wikipedia). Many if not most scientists are experienced users of computers and the internet, and use email or public databases such as <em> <em> PubMed </em> </em> on a daily basis.
+description: The term digital divide usually describes the troubling gap between those who use computers and the Internet and those who do not (Wikipedia). Many if not most scientists are experienced users of computers and the internet, and use email or public databases such as PubMed on a daily basis.
 date: '2009-06-14T00:00:00Z'
 lastmod: '2022-07-31T07:53:14Z'
 authors:

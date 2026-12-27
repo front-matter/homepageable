@@ -1,6 +1,6 @@
 ---
 title: Mouse models of human cancer and the need for more translational research
-description: 'One of the opening lectures this Saturday of the International Congress of Genetics was held by Mario Capecchi. His talked was entitled <em> Modeling human disease in the mouse: from cancer to neuropsychiatric disorders </em> . In the first half he described his mouse model of synovial sarcoma. Synovial sarcoma is an aggressive and often fatal soft tissue tumor.'
+description: 'One of the opening lectures this Saturday of the International Congress of Genetics was held by Mario Capecchi. His talked was entitled Modeling human disease in the mouse: from cancer to neuropsychiatric disorders. In the first half he described his mouse model of synovial sarcoma. Synovial sarcoma is an aggressive and often fatal soft tissue tumor.'
 date: '2008-07-14T00:00:00Z'
 lastmod: '2025-08-16T12:03:44Z'
 authors:

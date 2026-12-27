@@ -1,6 +1,6 @@
 ---
 title: Speaker Deck for Sharing Presentations
-description: It has become common practice to make presentation slides available for those unable to attend in person, or for more in-depth review later. The most popular service to do this is of course Slideshare. Slideshare is a fine service, but the website has become fairly cluttered over the years, and visuals are of course important when it comes to presentations. Speaker Deck is an alternative to Slideshare with a focus on &#34;simplicity and beauty&#34;.
+description: It has become common practice to make presentation slides available for those unable to attend in person, or for more in-depth review later. The most popular service to do this is of course Slideshare. Slideshare is a fine service, but the website has become fairly cluttered over the years, and visuals are of course important when it comes to presentations. Speaker Deck is an alternative to Slideshare with a focus on "simplicity and beauty".
 date: '2012-05-29T00:00:00Z'
 lastmod: '2022-08-12T07:49:24Z'
 authors:

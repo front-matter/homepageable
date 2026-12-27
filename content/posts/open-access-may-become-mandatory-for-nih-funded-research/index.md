@@ -1,6 +1,6 @@
 ---
 title: Open access may become mandatory for NIH-funded research
-description: The National Institutes of Health (NIH) is currently recommending public access of all papers from NIH-funded research. <strong> Fewer than 5% of research papers </strong> have gone this route since the policy went into effect in 2005.
+description: The National Institutes of Health (NIH) is currently recommending public access of all papers from NIH-funded research. Fewer than 5% of research papers have gone this route since the policy went into effect in 2005.
 date: '2007-08-03T00:00:00Z'
 lastmod: '2022-07-29T20:21:59Z'
 authors:

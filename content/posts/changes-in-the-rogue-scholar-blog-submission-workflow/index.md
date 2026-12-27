@@ -1,6 +1,6 @@
 ---
 title: Changes in the Rogue Scholar blog submission workflow
-description: Submitting a blog to the Rogue Scholar science blog archive requires filling out a simple form, and sometimes answering a few additional questions via email. In recent months I haven&#39;t caught up with the submissions and decided to implement a few changes. Participating in Rogue Scholar doesn&#39;t cost anything to authors or readers.
+description: Submitting a blog to the Rogue Scholar science blog archive requires filling out a simple form, and sometimes answering a few additional questions via email. In recent months I haven't caught up with the submissions and decided to implement a few changes. Participating in Rogue Scholar doesn't cost anything to authors or readers.
 date: '2026-05-21T09:19:55Z'
 authors:
 - name: Martin Fenner

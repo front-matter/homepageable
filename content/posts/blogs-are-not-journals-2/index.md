@@ -1,6 +1,6 @@
 ---
 title: Blogs are not Journals
-description: This week I updated the submission form for the Rogue Scholar science blog archive to clarify that participating blogs can&#39;t be journals (or books). Journals and journal articles have many similarities to blogs and blog posts, but they are something different, and out of scope for the Rogue Scholar science blog archive. One feature that can differentiate a journal from a blog is that journals often have volumes and issues.
+description: This week I updated the submission form for the Rogue Scholar science blog archive to clarify that participating blogs can't be journals (or books). Journals and journal articles have many similarities to blogs and blog posts, but they are something different, and out of scope for the Rogue Scholar science blog archive. One feature that can differentiate a journal from a blog is that journals often have volumes and issues.
 date: '2024-05-23T00:00:00Z'
 lastmod: '2025-01-23T16:46:18Z'
 authors:

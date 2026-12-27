@@ -1,6 +1,6 @@
 ---
 title: PRISM – lobbying against open access
-description: On August 23, the Partnership for Research Integrity in Science and Medicine or PRISM was announced. PRISM is a lobbying organisation created by the Professional &amp; Scholarly Publishing Division (PSP) of the Association of American Publishers (AAP). The main purpose of PRISM appears to lobby legislators in Washington to not sign legislation that would require public access to all scientific papers within 12 months after publication.
+description: On August 23, the Partnership for Research Integrity in Science and Medicine or PRISM was announced. PRISM is a lobbying organisation created by the Professional & Scholarly Publishing Division (PSP) of the Association of American Publishers (AAP). The main purpose of PRISM appears to lobby legislators in Washington to not sign legislation that would require public access to all scientific papers within 12 months after publication.
 date: '2007-08-26T00:00:00Z'
 lastmod: '2022-07-29T20:32:06Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: Metadata in Microsoft Word documents
-description: Metadata such as author, title, journal or persistent identifier are essential for scholarly documents, and some of us are spending a significant part of our time adding or fixing metadata. Unfortunately we sometimes don&#39;t pay enough attention to the flow of metadata, i.e. we ignore already existing metadata, or reinvent the wheel in how we describe or store them. Storing metadata in text-based formats is usually straightforward.
+description: Metadata such as author, title, journal or persistent identifier are essential for scholarly documents, and some of us are spending a significant part of our time adding or fixing metadata. Unfortunately we sometimes don't pay enough attention to the flow of metadata, i.e. we ignore already existing metadata, or reinvent the wheel in how we describe or store them. Storing metadata in text-based formats is usually straightforward.
 date: '2015-03-20T00:00:00Z'
 lastmod: '2025-01-09T21:59:07Z'
 authors:

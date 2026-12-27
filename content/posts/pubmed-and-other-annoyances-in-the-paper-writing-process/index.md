@@ -1,6 +1,6 @@
 ---
 title: Pubmed and other Annoyances in the Paper Writing Process
-description: Anna&#39;s recent post about her struggles with Pubmed searches reminded me that there is still a lot that could and should be done to improve the paper (or thesis) writing process.
+description: Anna's recent post about her struggles with Pubmed searches reminded me that there is still a lot that could and should be done to improve the paper (or thesis) writing process.
 date: '2008-03-31T00:00:00Z'
 lastmod: '2022-08-03T05:12:06Z'
 authors:

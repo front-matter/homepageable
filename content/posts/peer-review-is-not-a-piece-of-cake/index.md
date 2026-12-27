@@ -1,6 +1,6 @@
 ---
 title: Peer review is not a piece of cake
-description: 'On Monday <strong> <strong> Jenny Rohn </strong> </strong> published a blog post Peer review is no picnic that concludes: As always with Jenny&#39;s blog posts, the discussion is as interesting as the blog post itself.'
+description: 'On Monday Jenny Rohn published a blog post Peer review is no picnic that concludes: As always with Jenny''s blog posts, the discussion is as interesting as the blog post itself.'
 date: '2010-09-09T00:00:00Z'
 lastmod: '2022-08-03T05:01:16Z'
 authors:

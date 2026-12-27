@@ -1,6 +1,6 @@
 ---
 title: Moving article-level metrics forward
-description: 'In September <em> <em> PLoS </em> </em> started to show usage data (downloads, citations, but also use of social bookmarking services and blog posts) for all their published papers (article-level metrics at PLoS: addition of usage data). <em> <em> PLoS </em> </em> is not the first publisher to do that, but certainly the largest to date.'
+description: 'In September PLoS started to show usage data (downloads, citations, but also use of social bookmarking services and blog posts) for all their published papers (article-level metrics at PLoS: addition of usage data). PLoS is not the first publisher to do that, but certainly the largest to date.'
 date: '2009-11-11T00:00:00Z'
 lastmod: '2022-08-19T08:54:37Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: Notes of a scientist from RailsConf Europe
-description: Earlier this month I attended RailsConf Europe in Berlin. RailsConf is a conference about Ruby on Rails, a programming framework to produce websites. I&#39;m a part-time Ruby on Rails programmer and had a very interesting conference. Others have already written about RailsConf, so I want to focus on how it was like from a scientist&#39;s perspective.
+description: Earlier this month I attended RailsConf Europe in Berlin. RailsConf is a conference about Ruby on Rails, a programming framework to produce websites. I'm a part-time Ruby on Rails programmer and had a very interesting conference. Others have already written about RailsConf, so I want to focus on how it was like from a scientist's perspective.
 date: '2007-09-30T00:00:00Z'
 lastmod: '2022-08-01T05:30:17Z'
 authors:

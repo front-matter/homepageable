@@ -1,6 +1,6 @@
 ---
 title: 'German Genetics Society Meeting 2009: Session Plant Genetics II'
-description: '<em> <em> Another guest post by Alex Knoll reporting from the German Genetics Society Meeting in Cologne. </em> </em> As promised, I attended the second Plant Genetics session of the meeting, thus missing the Epigenetics session. I learned an important lesson at the first talk by Juliette de Meaux from the Max Planck Institute for Plant Breeding Research: Bring sweets for the audience, and you have everyone on your side!'
+description: 'Another guest post by Alex Knoll reporting from the German Genetics Society Meeting in Cologne. As promised, I attended the second Plant Genetics session of the meeting, thus missing the Epigenetics session. I learned an important lesson at the first talk by Juliette de Meaux from the Max Planck Institute for Plant Breeding Research: Bring sweets for the audience, and you have everyone on your side!'
 date: '2009-09-24T00:00:00Z'
 lastmod: '2022-08-01T06:06:01Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: 'German Genetics Conference 2009: Session II'
-description: <em> <em> Another guest post from Alex Knoll reporting from the German Genetics Conference in Cologne. </em> </em> Dusko Ehrlich fom Jouy en Josas in France started off the second session of the meeting. He is working with the MetaHIT project, which tries to do a metagenomic analysis of the human intestinal tract.
+description: Another guest post from Alex Knoll reporting from the German Genetics Conference in Cologne. Dusko Ehrlich fom Jouy en Josas in France started off the second session of the meeting. He is working with the MetaHIT project, which tries to do a metagenomic analysis of the human intestinal tract.
 date: '2009-09-18T00:00:00Z'
 lastmod: '2022-08-01T05:58:59Z'
 authors:

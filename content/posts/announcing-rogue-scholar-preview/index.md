@@ -1,6 +1,6 @@
 ---
 title: Announcing Rogue Scholar Preview
-description: 'Today the Rogue Scholar science blog archive launched a new feature: <strong> Rogue Scholar Preview </strong> . This new functionality enables the import of new science blogs into the preview version of the production service, located at https://preview.rogue-scholar.org. This allows users to see how their blog posts will look like in the Rogue Scholar service, and to resolve issues if necessary.'
+description: 'Today the Rogue Scholar science blog archive launched a new feature: Rogue Scholar Preview. This new functionality enables the import of new science blogs into the preview version of the production service, located at https://preview.rogue-scholar.org. This allows users to see how their blog posts will look like in the Rogue Scholar service, and to resolve issues if necessary.'
 date: '2024-02-12T00:00:00Z'
 lastmod: '2025-01-09T19:59:04Z'
 authors:

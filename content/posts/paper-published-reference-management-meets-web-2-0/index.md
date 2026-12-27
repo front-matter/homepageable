@@ -1,6 +1,6 @@
 ---
 title: 'Paper published: Reference Management meets Web 2.0'
-description: <em> <em> Cellular Therapy and Transplantation </em> </em> today published my paper Reference Management meets Web 2.0. Regular readers of this blog probably know about most of the things I talk about in the paper, but I hope it is a good introduction for those new to reference management.
+description: Cellular Therapy and Transplantation today published my paper Reference Management meets Web 2.0. Regular readers of this blog probably know about most of the things I talk about in the paper, but I hope it is a good introduction for those new to reference management.
 date: '2010-10-08T00:00:00Z'
 lastmod: '2022-07-30T07:53:00Z'
 authors:

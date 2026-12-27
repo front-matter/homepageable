@@ -1,6 +1,6 @@
 ---
 title: WordPress for Reference Management
-description: One of the more complicated aspects of scientific writing is reference management – an important limitation of online collaborative tools such as <em> <em> Google Docs </em> </em> . I have argued before that WordPress has the potential to become a great scientific writing tool. Wordpress can&#39;t do reference management out of the box, and the available plugins are somewhat limited.
+description: One of the more complicated aspects of scientific writing is reference management – an important limitation of online collaborative tools such as Google Docs. I have argued before that WordPress has the potential to become a great scientific writing tool. Wordpress can't do reference management out of the box, and the available plugins are somewhat limited.
 date: '2010-12-28T00:00:00Z'
 lastmod: '2022-07-31T08:24:05Z'
 authors:

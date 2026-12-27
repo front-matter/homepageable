@@ -1,6 +1,6 @@
 ---
 title: ORCID has launched. What's next?
-description: Last week has been busy. I went to Berlin for the launch of the Open Researcher &amp; Contributor ID (ORCID) service. ORCID allows researchers to obtain a persistent identifier that can be used to claim publications and other scholarly works.
+description: Last week has been busy. I went to Berlin for the launch of the Open Researcher & Contributor ID (ORCID) service. ORCID allows researchers to obtain a persistent identifier that can be used to claim publications and other scholarly works.
 date: '2012-10-22T00:00:00Z'
 lastmod: '2025-01-09T23:56:56Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: 'Recipe: Distributing papers for a journal club'
-description: Problem You want to distribute papers for a regular journal club in your department.Solution Create a group for your journal club in FriendFeed. You can create a either a private group, where only group member can read and post messages, or a public group that is open to everyone. Then invite all regular participants of your journal club to <em> <em> FriendFeed </em> </em> and make them join the group.
+description: Problem You want to distribute papers for a regular journal club in your department.Solution Create a group for your journal club in FriendFeed. You can create a either a private group, where only group member can read and post messages, or a public group that is open to everyone. Then invite all regular participants of your journal club to FriendFeed and make them join the group.
 date: '2009-08-08T00:00:00Z'
 lastmod: '2022-08-13T15:18:00Z'
 authors:

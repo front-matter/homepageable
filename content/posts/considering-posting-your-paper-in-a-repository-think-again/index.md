@@ -1,6 +1,6 @@
 ---
 title: Considering posting your paper in a repository? Think again
-description: Our recent discussion on public access made me have a closer look on the options I have for my own papers. The results aren&#39;t pretty.Most journals allow posting post-prints on a university website The copyright agreement with the journal is the easy part. Most publishers allow posting of post-prints (after peer-review, but not the journal PDF) in a non-commercial repository, usually the repository of your institution.
+description: Our recent discussion on public access made me have a closer look on the options I have for my own papers. The results aren't pretty.Most journals allow posting post-prints on a university website The copyright agreement with the journal is the easy part. Most publishers allow posting of post-prints (after peer-review, but not the journal PDF) in a non-commercial repository, usually the repository of your institution.
 date: '2008-04-29T00:00:00Z'
 lastmod: '2022-08-13T13:38:30Z'
 authors:

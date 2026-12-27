@@ -1,6 +1,6 @@
 ---
 title: Author Identifier Overview
-description: 'Today I posted the pre-print of a paper titled <strong> <strong> Author Identifier Overview </strong> </strong> that I submitted to the journal Libreas. This is the abstract: The paper was of course written with WordPress. I wish you all a Happy New Year.'
+description: 'Today I posted the pre-print of a paper titled Author Identifier Overview that I submitted to the journal Libreas. This is the abstract: The paper was of course written with WordPress. I wish you all a Happy New Year.'
 date: '2011-01-02T00:00:00Z'
 lastmod: '2022-07-31T08:25:16Z'
 authors:

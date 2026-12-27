@@ -1,6 +1,6 @@
 ---
 title: Hacking the PLoS Article-Level Metrics API Server
-description: The Science Online London 2011 Conference was a great event that took place last Friday and Saturday. I was able to celebrate the first <em> PLoS Blogs </em> anniversary together with community manager <strong> Brian Mossop </strong> , but a detailed conference post will follow later. The blog posts covering the event are here, and the list is growing by the hour.
+description: The Science Online London 2011 Conference was a great event that took place last Friday and Saturday. I was able to celebrate the first PLoS Blogs anniversary together with community manager Brian Mossop, but a detailed conference post will follow later. The blog posts covering the event are here, and the list is growing by the hour.
 date: '2011-09-05T00:00:00Z'
 lastmod: '2025-01-09T22:45:42Z'
 authors:

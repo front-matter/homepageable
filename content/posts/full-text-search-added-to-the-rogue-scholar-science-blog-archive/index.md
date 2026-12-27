@@ -1,6 +1,6 @@
 ---
 title: Full-text search added to the Rogue Scholar science blog archive
-description: In January I started the Rogue Scholar blog archive with the slogan &#34;science blogging on steroids&#34;, promising to enhance science blogs in important ways. Earlier this month I began DOI registrations for blog posts, and I am well on track to complete this for the included 35 blogs with more than 1,000 blog posts in the next few weeks.
+description: In January I started the Rogue Scholar blog archive with the slogan "science blogging on steroids", promising to enhance science blogs in important ways. Earlier this month I began DOI registrations for blog posts, and I am well on track to complete this for the included 35 blogs with more than 1,000 blog posts in the next few weeks.
 date: '2023-06-27T00:00:00Z'
 lastmod: '2024-02-07T19:53:39Z'
 authors:

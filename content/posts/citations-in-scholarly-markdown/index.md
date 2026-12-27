@@ -1,6 +1,6 @@
 ---
 title: Citations in Scholarly Markdown
-description: In the comments on Monday&#39;s blog post about the Markdown for Science workshop, Carl Boettiger had some good arguments against the proposal for how to do citations that we came up with during the workshop. As this is a complex topic, I decided to write this blog post. Citations of the scholarly literature are an essential part of scholarly texts and therefore have to be supported by scholarly markdown.
+description: In the comments on Monday's blog post about the Markdown for Science workshop, Carl Boettiger had some good arguments against the proposal for how to do citations that we came up with during the workshop. As this is a complex topic, I decided to write this blog post. Citations of the scholarly literature are an essential part of scholarly texts and therefore have to be supported by scholarly markdown.
 date: '2013-06-19T00:00:00Z'
 lastmod: '2025-03-07T17:58:52Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: Designer debacles and other misdemeanors
-description: In the last issue of Nature, a news feature and research highlight look at two recent high-profile paper retractions. The two papers by biochemist Homme Hellinga delt with rational enzyme design. A second group couldn&#39;t reproduce the results, ultimately leading to the paper retractions. Then a third group was able to demonstrate that rational enzyme design is indeed possible.
+description: In the last issue of Nature, a news feature and research highlight look at two recent high-profile paper retractions. The two papers by biochemist Homme Hellinga delt with rational enzyme design. A second group couldn't reproduce the results, ultimately leading to the paper retractions. Then a third group was able to demonstrate that rational enzyme design is indeed possible.
 date: '2008-05-15T00:00:00Z'
 lastmod: '2022-07-31T07:32:58Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: One Ring to Rule them All
-description: Yesterday 60 years ago the first volume of the <em> Lord of the Rings </em> trilogy by <em> J.R.R. Tolkien </em> was published. The quote above obviously doesn&#39;t quiet apply to scholarly publishing, but one recurring theme that I have often heard in the last few years is that of a need for a canonical digital document format for scholarly content that rules all other formats.
+description: Yesterday 60 years ago the first volume of the Lord of the Rings trilogy by J.R.R. Tolkien was published. The quote above obviously doesn't quiet apply to scholarly publishing, but one recurring theme that I have often heard in the last few years is that of a need for a canonical digital document format for scholarly content that rules all other formats.
 date: '2014-07-30T00:00:00Z'
 lastmod: '2022-08-15T13:00:15Z'
 authors:

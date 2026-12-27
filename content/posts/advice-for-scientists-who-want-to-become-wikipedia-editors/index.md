@@ -1,6 +1,6 @@
 ---
 title: Advice for scientists who want to become Wikipedia editors
-description: 'This week <em> <em> PLoS Computational Biology </em> </em> published another helpful editorial in their 10 Simple Rules collection (https://doi.org/10.1371/journal.pcbi.1000941): <em> Ten Simple Rules for Editing Wikipedia. </em> I have very rarely edited Wikipedia articles myself, and I suspect this behavior is the rule and not the exception among science bloggers.'
+description: 'This week PLoS Computational Biology published another helpful editorial in their 10 Simple Rules collection (https://doi.org/10.1371/journal.pcbi.1000941): Ten Simple Rules for Editing Wikipedia. I have very rarely edited Wikipedia articles myself, and I suspect this behavior is the rule and not the exception among science bloggers.'
 date: '2010-10-02T00:00:00Z'
 lastmod: '2022-07-31T08:16:40Z'
 authors:

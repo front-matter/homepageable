@@ -1,6 +1,6 @@
 ---
 title: 'Annotum: Publishing with WordPress soon coming to a journal near you'
-description: Last week the first Alpha version of <strong> <strong> Annotum </strong> </strong> was released. Annotum is &#34;a scholarly authoring and publishing platform based on WordPress&#34;. I first learned about Annotum at the Beyond the PDF workshop in January. One of the themes of the workshop was that we need better tools for authoring, reviewing and publishing of scholarly articles.
+description: Last week the first Alpha version of Annotum was released. Annotum is "a scholarly authoring and publishing platform based on WordPress". I first learned about Annotum at the Beyond the PDF workshop in January. One of the themes of the workshop was that we need better tools for authoring, reviewing and publishing of scholarly articles.
 date: '2011-06-30T00:00:00Z'
 lastmod: '2022-07-30T13:42:01Z'
 authors:

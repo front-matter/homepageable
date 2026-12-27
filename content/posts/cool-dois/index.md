@@ -1,6 +1,6 @@
 ---
 title: Cool DOIs
-description: In 1998 Tim Berners-Lee coined the term cool URIs (1998), that is URIs that don&#39;t change. We know that URLs referenced in the scholarly literature are often not cool, leading to link rot (Klein et al., 2014) and making it hard or impossible to find the referenced resource.
+description: In 1998 Tim Berners-Lee coined the term cool URIs (1998), that is URIs that don't change. We know that URLs referenced in the scholarly literature are often not cool, leading to link rot (Klein et al., 2014) and making it hard or impossible to find the referenced resource.
 date: '2016-12-15T00:00:00Z'
 lastmod: '2025-04-15T21:35:26Z'
 authors:

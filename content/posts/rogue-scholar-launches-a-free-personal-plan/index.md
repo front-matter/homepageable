@@ -1,6 +1,6 @@
 ---
 title: Rogue Scholar launches a free personal plan
-description: 'The Rogue Scholar science blog archive today has launched a new free <strong> Personal Plan </strong> : similar to the <strong> Starter Plan </strong> launched last year, but only for personal (single-author) blogs, and with no limitations on the number of blog posts that can be archived and registered with a DOI per year.'
+description: 'The Rogue Scholar science blog archive today has launched a new free Personal Plan: similar to the Starter Plan launched last year, but only for personal (single-author) blogs, and with no limitations on the number of blog posts that can be archived and registered with a DOI per year.'
 date: '2024-02-26T00:00:00Z'
 lastmod: '2025-01-23T16:51:51Z'
 authors:

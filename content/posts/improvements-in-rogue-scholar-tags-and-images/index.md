@@ -1,6 +1,6 @@
 ---
 title: 'Improvements in Rogue Scholar: tags and images'
-description: The Rogue Scholar science blog archive adds important functionality to existing blogs, namely long-term archiving, full-text search, and DOI registration. In this week&#39;s update, I focussed on improving functionality that is specific for blogs and not really found regularly with other formats for scholarly content.Tags Tags are a common way to categorize blog posts and help find content of interest.
+description: The Rogue Scholar science blog archive adds important functionality to existing blogs, namely long-term archiving, full-text search, and DOI registration. In this week's update, I focussed on improving functionality that is specific for blogs and not really found regularly with other formats for scholarly content.Tags Tags are a common way to categorize blog posts and help find content of interest.
 date: '2023-08-02T00:00:00Z'
 lastmod: '2025-01-23T17:18:27Z'
 authors:

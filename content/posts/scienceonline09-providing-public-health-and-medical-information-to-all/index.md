@@ -1,6 +1,6 @@
 ---
 title: 'ScienceOnline09: Providing public health and medical information to all'
-description: This Sunday I will moderate a session called Providing public health and medical information to all at ScienceOnline09. I didn&#39;t pick the title, but it is a topic I care a lot about. Because the session is intended as an open discussion, I thought that a blog post would be good way to organize my thoughts and ideas that I have for this session <sup> 1 </sup> . And even though there are only two days left, I might even get some valuable feedback.
+description: This Sunday I will moderate a session called Providing public health and medical information to all at ScienceOnline09. I didn't pick the title, but it is a topic I care a lot about. Because the session is intended as an open discussion, I thought that a blog post would be good way to organize my thoughts and ideas that I have for this session. And even though there are only two days left, I might even get some valuable feedback.
 date: '2009-01-16T00:00:00Z'
 lastmod: '2022-08-01T05:46:01Z'
 authors:

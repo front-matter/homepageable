@@ -1,6 +1,6 @@
 ---
 title: Open Access – what's in it for me?
-description: Today is Open Access Day <sup> 1 </sup> , intended to broaden awareness and understanding of Open Access.
+description: Today is Open Access Day, intended to broaden awareness and understanding of Open Access.
 date: '2008-10-14T00:00:00Z'
 lastmod: '2022-08-13T13:48:01Z'
 authors:

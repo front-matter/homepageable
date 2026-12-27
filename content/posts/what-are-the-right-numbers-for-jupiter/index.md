@@ -1,6 +1,6 @@
 ---
 title: What are the right numbers for JUPITER?
-description: 'Results of clinical trials can sometimes not only change our understanding of the condition studied, but may also affect the way we practice medicine. The Justification for the Use of Statins in Primary Prevention: an Intervention Trial Evaluating Rosuvastatin ( <em> <em> JUPITER </em> </em> ) is such a study.'
+description: 'Results of clinical trials can sometimes not only change our understanding of the condition studied, but may also affect the way we practice medicine. The Justification for the Use of Statins in Primary Prevention: an Intervention Trial Evaluating Rosuvastatin (JUPITER) is such a study.'
 date: '2008-11-23T00:00:00Z'
 lastmod: '2022-07-31T07:41:46Z'
 authors:

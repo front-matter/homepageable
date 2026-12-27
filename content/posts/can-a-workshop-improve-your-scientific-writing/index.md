@@ -1,6 +1,6 @@
 ---
 title: Can a workshop improve your scientific writing?
-description: How could you improve your scientific writing skills? Two months ago I talked about books. Another idea would be a scientific writing workshop. This weekend I attended such a workshop, organized by Julia Klapproth and Barry Drees from Trilogy Writing &amp; Consulting. The workshop was organized as a 1½ day course with many group exercises.
+description: How could you improve your scientific writing skills? Two months ago I talked about books. Another idea would be a scientific writing workshop. This weekend I attended such a workshop, organized by Julia Klapproth and Barry Drees from Trilogy Writing & Consulting. The workshop was organized as a 1½ day course with many group exercises.
 date: '2007-11-16T00:00:00Z'
 lastmod: '2022-07-30T19:18:05Z'
 authors:

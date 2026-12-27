@@ -1,6 +1,6 @@
 ---
 title: Using Jupyter Notebooks with GraphQL and the PID Graph
-description: Two weeks ago DataCite announced the pre-release version of a GraphQL API [Fenner (2019)]. GraphQL simplifies complex queries that for example want to retrieve information about the authors, funding and data citations for a dataset with a DataCite DOI. These connections together form the PID Graph [Fenner &amp;
+description: Two weeks ago DataCite announced the pre-release version of a GraphQL API [Fenner (2019)]. GraphQL simplifies complex queries that for example want to retrieve information about the authors, funding and data citations for a dataset with a DataCite DOI. These connections together form the PID Graph [Fenner &
 date: '2019-05-27T00:00:00Z'
 lastmod: '2025-08-16T08:47:05Z'
 authors:

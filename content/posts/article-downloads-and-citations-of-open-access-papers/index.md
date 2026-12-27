@@ -1,6 +1,6 @@
 ---
 title: Article downloads and citations of open access papers
-description: 'The <em> <em> British Medical Journal </em> </em> this week published Open access publishing, article downloads, and citations: randomised controlled trial by Phlip Davis et al. There are already several publications that looked at the full paper downloads and citations of open access papers compared to closed access papers.'
+description: 'The British Medical Journal this week published Open access publishing, article downloads, and citations: randomised controlled trial by Phlip Davis et al. There are already several publications that looked at the full paper downloads and citations of open access papers compared to closed access papers.'
 date: '2008-08-01T00:00:00Z'
 lastmod: '2022-07-31T07:35:56Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: 'German Genetics Society Meeting 2009: Session Cellular Genetic Mechanisms'
-description: <em> <em> Another guest post by Alex Knoll reporting from the German Genetics Society Meeting in Cologne. </em> </em> Both sessions had some interesting talks, so it was really hard to decide between attending Cellular Genetic Mechanisms or Human Genetics, but in the end I went to the former. The first talk by Marina Rodnina from the Max Planck Institute for Biophysical Chemistry is not easy to put into words.
+description: Another guest post by Alex Knoll reporting from the German Genetics Society Meeting in Cologne. Both sessions had some interesting talks, so it was really hard to decide between attending Cellular Genetic Mechanisms or Human Genetics, but in the end I went to the former. The first talk by Marina Rodnina from the Max Planck Institute for Biophysical Chemistry is not easy to put into words.
 date: '2009-09-22T00:00:00Z'
 lastmod: '2022-08-01T06:04:25Z'
 authors:

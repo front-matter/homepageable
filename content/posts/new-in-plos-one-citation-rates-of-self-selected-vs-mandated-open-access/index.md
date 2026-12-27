@@ -1,6 +1,6 @@
 ---
 title: 'New in PLoS ONE: Citation rates of self-selected vs. mandated Open Access'
-description: '<em> PLoS ONE </em> today published a paper very relevant to Open Access Week (which started today): <strong> Gargouri Y, Hajjem C, Larivière V, Gingras Y, Carr L, Brody T, Harnad S </strong> . Self-Selected or Mandated, Open Access Increases Citation Impact for Higher Quality Research. <em> PLoS ONE </em> . 2010;5(10):e13636+. doi:10.1371/journal.pone.0013636.'
+description: 'PLoS ONE today published a paper very relevant to Open Access Week (which started today): Gargouri Y, Hajjem C, Larivière V, Gingras Y, Carr L, Brody T, Harnad S. Self-Selected or Mandated, Open Access Increases Citation Impact for Higher Quality Research. PLoS ONE. 2010;5(10):e13636+. doi:10.1371/journal.pone.0013636.'
 date: '2010-10-18T00:00:00Z'
 lastmod: '2025-08-16T08:27:42Z'
 authors:

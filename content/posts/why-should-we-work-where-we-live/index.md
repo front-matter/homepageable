@@ -1,6 +1,6 @@
 ---
 title: Why should we work where we live?
-description: At the SciFoo Camp this weekend Erin McKiernan and I moderated an unconference session on the topic <strong> Why should we work where we live? </strong> This was a spontaneous idea after we had talked about this topic on Friday (Erin lives in Mexico with a job in Canada, I live in Germany and work for an organization in San Francisco). We quickly realized that this situation is far from uncommon in the space we work in (science and science
+description: At the SciFoo Camp this weekend Erin McKiernan and I moderated an unconference session on the topic Why should we work where we live? This was a spontaneous idea after we had talked about this topic on Friday (Erin lives in Mexico with a job in Canada, I live in Germany and work for an organization in San Francisco). We quickly realized that this situation is far from uncommon in the space we work in (science and science
 date: '2015-06-28T00:00:00Z'
 lastmod: '2025-01-08T23:28:10Z'
 authors:

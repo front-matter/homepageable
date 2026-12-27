@@ -1,6 +1,6 @@
 ---
 title: Some Thoughts on Beyond the Paper
-description: Today the journal <em> Nature </em> has released a special on the Future of Publishing. It includes a lot of interesting reading, but I want to focus on the comment Beyond the Paper by Jason Priem.
+description: Today the journal Nature has released a special on the Future of Publishing. It includes a lot of interesting reading, but I want to focus on the comment Beyond the Paper by Jason Priem.
 date: '2013-03-20T00:00:00Z'
 lastmod: '2022-07-31T10:54:59Z'
 authors:

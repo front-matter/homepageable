@@ -1,6 +1,6 @@
 ---
 title: Making your study public before you start can be fun
-description: On Monday I was finally able to start the clinical trial <strong> <strong> Everolimus for patients with relapsed/refractory germ cell cancer </strong> </strong> (RADIT), and I&#39;m now looking forward to recruit the first patient. We aim to treat 25 patients with cancer of the testis with the mTOR inhibitor everolimus in this phase II trial, and eight German hospitals are participating.
+description: On Monday I was finally able to start the clinical trial Everolimus for patients with relapsed/refractory germ cell cancer (RADIT), and I'm now looking forward to recruit the first patient. We aim to treat 25 patients with cancer of the testis with the mTOR inhibitor everolimus in this phase II trial, and eight German hospitals are participating.
 date: '2010-11-27T00:00:00Z'
 lastmod: '2022-07-31T08:22:12Z'
 authors:

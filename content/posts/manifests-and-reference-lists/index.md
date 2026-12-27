@@ -1,6 +1,6 @@
 ---
 title: Manifests and Reference Lists
-description: Last month at the Force15 conference in Oxford Ian Mulvany and I ran a workshop on data citation support in reference managers. The report of that workshop isn&#39;t done yet, but I can say that it was a success - we now have a pretty good idea what the problems are and what needs to be done to fix them. The short summary of the workshop is in this slide deck of the presentation that summarized the workshop for the other Force15 attendees.
+description: Last month at the Force15 conference in Oxford Ian Mulvany and I ran a workshop on data citation support in reference managers. The report of that workshop isn't done yet, but I can say that it was a success - we now have a pretty good idea what the problems are and what needs to be done to fix them. The short summary of the workshop is in this slide deck of the presentation that summarized the workshop for the other Force15 attendees.
 date: '2015-02-05T00:00:00Z'
 lastmod: '2022-08-18T15:52:45Z'
 authors:

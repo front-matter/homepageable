@@ -1,6 +1,6 @@
 ---
 title: 'German Genetics Society Meeting 2009: Session V and VII'
-description: <em> <em> The final guest post by Alex Knoll reporting from the German Genetics Society Meeting in Cologne. </em> </em> Session V Friday ended with two talks in session V, the first by Tony Hyman from the Max Planck Institute for Cell Biology and Genetics in Dresden. He looked at the ways that cells structure and organize their cytoplasm by comparison with non-biological systems.
+description: The final guest post by Alex Knoll reporting from the German Genetics Society Meeting in Cologne. Session V Friday ended with two talks in session V, the first by Tony Hyman from the Max Planck Institute for Cell Biology and Genetics in Dresden. He looked at the ways that cells structure and organize their cytoplasm by comparison with non-biological systems.
 date: '2009-09-29T00:00:00Z'
 lastmod: '2022-08-01T06:09:31Z'
 authors:

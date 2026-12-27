@@ -1,6 +1,6 @@
 ---
 title: Why is genetics so difficult for students to learn?
-description: 'This Sunday morning at the International Congress of Genetics, Tony Griffiths gave an interesting presentation with the above title. He identified 12 possible reasons why students have problems learning genetics. His main argument: students should learn concepts and principles and apply them creatively in novel situations (the <em> <em> research mode </em> </em> ). Instead, too many details are often crammed into seminars and textbooks.'
+description: 'This Sunday morning at the International Congress of Genetics, Tony Griffiths gave an interesting presentation with the above title. He identified 12 possible reasons why students have problems learning genetics. His main argument: students should learn concepts and principles and apply them creatively in novel situations (the research mode). Instead, too many details are often crammed into seminars and textbooks.'
 date: '2008-07-15T00:00:00Z'
 lastmod: '2022-08-01T05:37:57Z'
 authors:

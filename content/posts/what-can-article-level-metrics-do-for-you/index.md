@@ -1,6 +1,6 @@
 ---
 title: What Can Article-Level Metrics Do for You?
-description: <em> Article-level metrics (ALMs) provide a wide range of metrics about the uptake of an individual journal article by the scientific community after publication. They include citations, usage statistics, discussions in online comments and social media, social bookmarking, and recommendations. </em>
+description: Article-level metrics (ALMs) provide a wide range of metrics about the uptake of an individual journal article by the scientific community after publication. They include citations, usage statistics, discussions in online comments and social media, social bookmarking, and recommendations.
 date: '2013-12-11T00:00:00Z'
 lastmod: '2025-03-07T17:55:04Z'
 authors:

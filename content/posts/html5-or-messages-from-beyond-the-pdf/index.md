@@ -1,6 +1,6 @@
 ---
 title: HTML5 or messages from beyond the PDF
-description: In 1990 Tim Berners-Lee and others started HTML and the world wide web to facilitate scientific communications at CERN, the world&#39;s largest particle physics laboratory. Although the world wide web profoundly changed scholarly publishing (and of course many other things), HTML did not become the standard document format for scientific papers. In fact, there is no standard document format.
+description: In 1990 Tim Berners-Lee and others started HTML and the world wide web to facilitate scientific communications at CERN, the world's largest particle physics laboratory. Although the world wide web profoundly changed scholarly publishing (and of course many other things), HTML did not become the standard document format for scientific papers. In fact, there is no standard document format.
 date: '2011-01-05T00:00:00Z'
 lastmod: '2022-08-17T13:10:14Z'
 authors:

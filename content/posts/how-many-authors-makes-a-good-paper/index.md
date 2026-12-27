@@ -1,6 +1,6 @@
 ---
 title: How many authors makes a good paper?
-description: A recent Nature article, repeated in a Nautilus blog post, talks about author accountability. The article suggests that at least one author per collaborative group signs a statement with reference to Nature&#39;s publication policies. This policy would certainly help avoid <em> honorary authorship </em> , but it can be difficult to enforce in large research projects. I would like to make another suggestion.
+description: A recent Nature article, repeated in a Nautilus blog post, talks about author accountability. The article suggests that at least one author per collaborative group signs a statement with reference to Nature's publication policies. This policy would certainly help avoid honorary authorship, but it can be difficult to enforce in large research projects. I would like to make another suggestion.
 date: '2007-11-20T00:00:00Z'
 lastmod: '2025-08-16T11:53:36Z'
 authors:

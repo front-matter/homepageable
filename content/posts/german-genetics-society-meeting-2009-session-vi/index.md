@@ -1,6 +1,6 @@
 ---
 title: 'German Genetics Society Meeting 2009: Session VI'
-description: <em> <em> Another guest post by Alex Knoll reporting from the German Genetics Society Meeting in Cologne. </em> </em> Saturday had two more sessions before the end of the meeting. Irina Stancheva from the Wellcome Trust Centre for Cell Biology at the University of Edinburgh started us into the day with a talk on epigenetics in mouse development. One form of epigenetic silencing is methylation of cytosine bases in DNA.
+description: Another guest post by Alex Knoll reporting from the German Genetics Society Meeting in Cologne. Saturday had two more sessions before the end of the meeting. Irina Stancheva from the Wellcome Trust Centre for Cell Biology at the University of Edinburgh started us into the day with a talk on epigenetics in mouse development. One form of epigenetic silencing is methylation of cytosine bases in DNA.
 date: '2009-09-25T00:00:00Z'
 lastmod: '2022-08-01T06:08:22Z'
 authors:

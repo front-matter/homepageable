@@ -1,6 +1,6 @@
 ---
 title: An ORCID discussion group for researchers
-description: The Open Researcher &amp; Contributor ID (ORCID) initiative is working on a unique researcher identifier for the creation of a clear and unambiguous scholarly record. The initiative is supported by more than 140 universities, research institutes, funding organizations, publishers and other organizations interested in scholarly communication. The ORCID system will become publicly available in the first half of 2011.
+description: The Open Researcher & Contributor ID (ORCID) initiative is working on a unique researcher identifier for the creation of a clear and unambiguous scholarly record. The initiative is supported by more than 140 universities, research institutes, funding organizations, publishers and other organizations interested in scholarly communication. The ORCID system will become publicly available in the first half of 2011.
 date: '2010-11-02T00:00:00Z'
 lastmod: '2022-07-30T13:18:50Z'
 authors:

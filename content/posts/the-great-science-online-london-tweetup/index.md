@@ -1,6 +1,6 @@
 ---
 title: The Great Science Online London Tweetup
-description: The 3rd Annual Science Online London Conference took place last Friday and Saturday. For me it was again a fantastic event. Matt Brown is collecting all blog posts, pictures, videos, etc. over at this Nature Network post. As one of the organizers of the conference (mainly helping with the program) I was pretty nervous, and I have to admit that I didn&#39;t sleep well Thursday and Friday. And much better Saturday.
+description: The 3rd Annual Science Online London Conference took place last Friday and Saturday. For me it was again a fantastic event. Matt Brown is collecting all blog posts, pictures, videos, etc. over at this Nature Network post. As one of the organizers of the conference (mainly helping with the program) I was pretty nervous, and I have to admit that I didn't sleep well Thursday and Friday. And much better Saturday.
 date: '2010-09-06T00:00:00Z'
 lastmod: '2022-08-01T06:24:06Z'
 authors:

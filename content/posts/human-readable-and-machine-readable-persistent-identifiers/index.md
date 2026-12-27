@@ -1,6 +1,6 @@
 ---
 title: Human-readable and machine-readable Persistent Identifiers
-description: 'Yesterday Julie McMurry and co-authors published a preprint <strong> <strong> 10 Simple rules for design, provision, and reuse of persistent identifiers for life science data </strong> </strong> . This is an important paper trying to address a fundamental problem: how can we make persistent identifiers both human-readable and machine-readable?'
+description: 'Yesterday Julie McMurry and co-authors published a preprint 10 Simple rules for design, provision, and reuse of persistent identifiers for life science data. This is an important paper trying to address a fundamental problem: how can we make persistent identifiers both human-readable and machine-readable?'
 date: '2015-05-27T00:00:00Z'
 lastmod: '2025-01-09T23:05:41Z'
 authors:

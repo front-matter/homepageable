@@ -1,6 +1,6 @@
 ---
 title: Just DOI it!
-description: With the December 18 issue <em> <em> Nature </em> </em> started to support XMP markup in article PDFs (reported last week on the <em> <em> Nascent </em> </em> blog by <em> <em> Tony Hammond </em> </em> ) <sup> 1 </sup> . XMP stands for Extensible Metadata Platform and is a technology to embed metadata in files, including PDFs <sup> 2 </sup> . XMP was created by Adobe (with XMP support in PDF files since 2001), but is an open standard with backing by others,
+description: With the December 18 issue Nature started to support XMP markup in article PDFs (reported last week on the Nascent blog by Tony Hammond). XMP stands for Extensible Metadata Platform and is a technology to embed metadata in files, including PDFs. XMP was created by Adobe (with XMP support in PDF files since 2001), but is an open standard with backing by others,
 date: '2008-12-22T00:00:00Z'
 lastmod: '2022-07-31T07:43:20Z'
 authors:

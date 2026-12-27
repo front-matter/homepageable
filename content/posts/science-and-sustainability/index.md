@@ -1,6 +1,6 @@
 ---
 title: Science and Sustainability
-description: 'Sustainability in science is nothing new. The term sustainability science was probably first used in 2001 (see Wikipedia entry), and the title of this blog post was already used by a 2002 editorial in <em> <em> Science </em> </em> . There are both journals (Sustainability: Science, Practice &amp; Policy, Sustainability Science) and conferences (e.g. here and here) about this topic and you can get a degree in sustainability science.'
+description: 'Sustainability in science is nothing new. The term sustainability science was probably first used in 2001 (see Wikipedia entry), and the title of this blog post was already used by a 2002 editorial in Science. There are both journals (Sustainability: Science, Practice & Policy, Sustainability Science) and conferences (e.g. here and here) about this topic and you can get a degree in sustainability science.'
 date: '2009-12-27T00:00:00Z'
 lastmod: '2022-08-03T05:09:24Z'
 authors:

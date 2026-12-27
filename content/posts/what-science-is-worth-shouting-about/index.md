@@ -1,6 +1,6 @@
 ---
 title: What science is worth shouting about?
-description: A few weeks ago I wrote about the different ways results of a clinical trial can be reported (What are the right numbers for JUPITER). Inspired by blog posts by <em> Eva Amsen </em> (Failure) and <em> Sally Church </em> (Over hyped cancer drugs or sensational journalism?), I thought more about what makes scientific findings worth talking about outside of your immediate research community.
+description: A few weeks ago I wrote about the different ways results of a clinical trial can be reported (What are the right numbers for JUPITER). Inspired by blog posts by Eva Amsen (Failure) and Sally Church (Over hyped cancer drugs or sensational journalism?), I thought more about what makes scientific findings worth talking about outside of your immediate research community.
 date: '2009-01-10T00:00:00Z'
 lastmod: '2025-08-16T12:11:49Z'
 authors:

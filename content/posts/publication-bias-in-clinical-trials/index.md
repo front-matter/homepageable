@@ -1,6 +1,6 @@
 ---
 title: Publication bias in clinical trials
-description: Last week the <em> New England Journal of Medicine </em> ( <em> NEJM </em> ) published a paper on selective outcome reporting in clinical trials (Vedula et al. 2009). The primary and secondary outcome(s) of a clinical trial could for example be survival in cancer patients or rate of heart attacks and other cardiovascular events in patients taking cholesterol-lowering drugs.
+description: Last week the New England Journal of Medicine (NEJM) published a paper on selective outcome reporting in clinical trials (Vedula et al. 2009). The primary and secondary outcome(s) of a clinical trial could for example be survival in cancer patients or rate of heart attacks and other cardiovascular events in patients taking cholesterol-lowering drugs.
 date: '2009-11-18T00:00:00Z'
 lastmod: '2024-03-30T20:45:24Z'
 authors:

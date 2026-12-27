@@ -1,6 +1,6 @@
 ---
 title: Do online journals narrow science and scholarship?
-description: 'James Evans, a sociologist from the University of Chicago, reports his research on the kind and frequency of citations over the last 60 years in the latest issue of <em> <em> Science </em> </em> . He found a change in citation behavior as more and more journals became electronically available: fewer journals and articles were cited and the cited articles were more recent.'
+description: 'James Evans, a sociologist from the University of Chicago, reports his research on the kind and frequency of citations over the last 60 years in the latest issue of Science. He found a change in citation behavior as more and more journals became electronically available: fewer journals and articles were cited and the cited articles were more recent.'
 date: '2008-07-19T00:00:00Z'
 lastmod: '2022-07-31T07:33:59Z'
 authors:

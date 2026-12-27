@@ -1,6 +1,6 @@
 ---
 title: 'Lanyrd: a new Twitter mashup for conferences'
-description: Lanyrd is a new social directory for conferences launched just a few days ago. It integrates with Twitter to allow you to list conferences you are organizing, speaking at, attending, or just following. It is a social directory in the sense that everyone can edit this information (I don&#39;t know who started the Science Online London 2010 page), and that you can see the conferences of your Twitter contacts.
+description: Lanyrd is a new social directory for conferences launched just a few days ago. It integrates with Twitter to allow you to list conferences you are organizing, speaking at, attending, or just following. It is a social directory in the sense that everyone can edit this information (I don't know who started the Science Online London 2010 page), and that you can see the conferences of your Twitter contacts.
 date: '2010-09-12T00:00:00Z'
 lastmod: '2022-08-01T06:26:21Z'
 authors:

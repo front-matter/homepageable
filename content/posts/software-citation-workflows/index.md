@@ -1,6 +1,6 @@
 ---
 title: Software Citation Workflows
-description: <em> This blog post provides more detail for a short presentation I will give today at the <em> Software Credit Workshop </em> in London. </em>
+description: This blog post provides more detail for a short presentation I will give today at the Software Credit Workshop in London.
 date: '2015-10-15T00:00:00Z'
 lastmod: '2023-09-07T08:27:06Z'
 authors:

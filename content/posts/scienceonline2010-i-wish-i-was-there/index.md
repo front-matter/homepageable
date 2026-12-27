@@ -1,6 +1,6 @@
 ---
 title: ScienceOnline2010 – I wish I was there
-description: ScienceOnline2010 just finished a few hours ago, and from what everyone was saying it was yet another wonderful meeting. I attended last year and moderated a session called Providing public health and medical information to all, but unfortunately could not come this year. News about <em> <em> ScienceOnline2010 </em> </em> are all over the place, including from our own Henry Gee.
+description: ScienceOnline2010 just finished a few hours ago, and from what everyone was saying it was yet another wonderful meeting. I attended last year and moderated a session called Providing public health and medical information to all, but unfortunately could not come this year. News about ScienceOnline2010 are all over the place, including from our own Henry Gee.
 date: '2010-01-17T00:00:00Z'
 lastmod: '2022-08-01T06:10:59Z'
 authors:

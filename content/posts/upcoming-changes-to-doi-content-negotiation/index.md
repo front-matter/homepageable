@@ -1,6 +1,6 @@
 ---
 title: Upcoming Changes to DOI Content Negotiation
-description: 'DOI content negotiation is one of the oldest DataCite services, launched in 2012. Content negotiation makes it easy to fetch DataCite metadata in other metadata formats, for example <em> BibTeX </em> or <em> schema.org </em> , or as formatted citation in one of more than 5,000 citation styles. For example:curl -LH &#34;Accept: application/x-bibtex&#34; https://doi.org/10.5438/0000-0C2G In 2017 we updated the service, both adding new content types (e.g.'
+description: 'DOI content negotiation is one of the oldest DataCite services, launched in 2012. Content negotiation makes it easy to fetch DataCite metadata in other metadata formats, for example BibTeX or schema.org, or as formatted citation in one of more than 5,000 citation styles. For example:curl -LH "Accept: application/x-bibtex" https://doi.org/10.5438/0000-0C2G In 2017 we updated the service, both adding new content types (e.g.'
 date: '2019-07-26T00:00:00Z'
 lastmod: '2025-01-09T22:23:49Z'
 authors:

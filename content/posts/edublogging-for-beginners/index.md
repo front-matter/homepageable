@@ -1,6 +1,6 @@
 ---
 title: Edublogging for beginners
-description: This blog entry is primarily intended for science educators that are interested in starting a blog for their teaching activities. Some of them will not be familiar with blogging and other web 2.0 tools. Not the typical audience of this blog, but I would greatly appreciate feedback, as I&#39;m in the process of writing an article about this topic (in German).What is blogging and all this web 2.0 stuff?
+description: This blog entry is primarily intended for science educators that are interested in starting a blog for their teaching activities. Some of them will not be familiar with blogging and other web 2.0 tools. Not the typical audience of this blog, but I would greatly appreciate feedback, as I'm in the process of writing an article about this topic (in German).What is blogging and all this web 2.0 stuff?
 date: '2008-08-24T00:00:00Z'
 lastmod: '2022-07-31T07:39:41Z'
 authors:

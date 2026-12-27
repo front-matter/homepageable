@@ -1,6 +1,6 @@
 ---
 title: Thomson Scientific launches ResearcherID to uniquely identify authors
-description: Thomson Scientific last week announced <em> <em> ResearcherID </em> </em> . ResearcherID tries to solve a problem that has annoyed me for many years. In contrast to papers and journals, authors are not associated with a unique ID in databases such as PubMed. You are lucky if you have an uncommon last name that contains only letters from the English alphabet.
+description: Thomson Scientific last week announced ResearcherID. ResearcherID tries to solve a problem that has annoyed me for many years. In contrast to papers and journals, authors are not associated with a unique ID in databases such as PubMed. You are lucky if you have an uncommon last name that contains only letters from the English alphabet.
 date: '2008-01-21T00:00:00Z'
 lastmod: '2022-08-01T11:56:02Z'
 authors:

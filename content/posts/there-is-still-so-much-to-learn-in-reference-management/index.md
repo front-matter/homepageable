@@ -1,6 +1,6 @@
 ---
 title: There is still so much to learn in reference management
-description: Last week Lambert Heller and myself did a two-day workshop <em> Reference Management in Times of Web 2.0 </em> for a group of German librarians. We introduced and tested the following five programs:RefWorksZoteroCiteULikeMendeleyEndnote The goal of the workshop was to introduce the participants to the Web 2.0 aspects of these reference managers. We briefly talked about Papers and Citavi, but neither of them offers any Web 2.0 functionality.
+description: Last week Lambert Heller and myself did a two-day workshop Reference Management in Times of Web 2.0 for a group of German librarians. We introduced and tested the following five programs:RefWorksZoteroCiteULikeMendeleyEndnote The goal of the workshop was to introduce the participants to the Web 2.0 aspects of these reference managers. We briefly talked about Papers and Citavi, but neither of them offers any Web 2.0 functionality.
 date: '2010-02-22T00:00:00Z'
 lastmod: '2025-08-16T09:09:51Z'
 authors:

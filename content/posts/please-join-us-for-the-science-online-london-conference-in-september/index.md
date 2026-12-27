@@ -1,6 +1,6 @@
 ---
 title: Please join us for the Science Online London Conference in September
-description: The Science Online London 2011 Conference takes place September 2-3 at the British Library. I am again one of the organizers (together with <em> <em> Lou Woodley </em> </em> from Nature.com and <em> <em> Kaitlin Thaney </em> </em> from Digital Science), and I&#39;m getting both excited and nervous the closer we get to September. We have recently posted a first draft of the conference program, and you can see that we are trying something new.
+description: The Science Online London 2011 Conference takes place September 2-3 at the British Library. I am again one of the organizers (together with Lou Woodley from Nature.com and Kaitlin Thaney from Digital Science), and I'm getting both excited and nervous the closer we get to September. We have recently posted a first draft of the conference program, and you can see that we are trying something new.
 date: '2011-06-13T00:00:00Z'
 lastmod: '2022-08-14T14:36:27Z'
 authors:

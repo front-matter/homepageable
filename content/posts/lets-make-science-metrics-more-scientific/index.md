@@ -1,6 +1,6 @@
 ---
 title: Let's make science metrics more scientific
-description: In the March 25 edition of <em> <em> Nature </em> </em> , Julia Lane, Program Director of the Science of Science and Innovation Policy Program at the National Science Foundation, wrote an interesting opinion piece about the assessment of scientific performance. She argues that the current systems of measurement are inadequate, as they have several inherent problems and do not capture the full spectrum of scientific activities.
+description: In the March 25 edition of Nature, Julia Lane, Program Director of the Science of Science and Innovation Policy Program at the National Science Foundation, wrote an interesting opinion piece about the assessment of scientific performance. She argues that the current systems of measurement are inadequate, as they have several inherent problems and do not capture the full spectrum of scientific activities.
 date: '2010-03-29T00:00:00Z'
 lastmod: '2023-07-05T17:51:02Z'
 authors:

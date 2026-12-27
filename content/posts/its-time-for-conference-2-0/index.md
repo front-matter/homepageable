@@ -1,6 +1,6 @@
 ---
 title: It's time for Conference 2.0
-description: <em> <strong> Conference 2.0 </strong> – A scheduled meeting of people sharing a common interest that takes advantage of Web 2.0 <sup> <strong> 1 </strong> </sup> concepts. </em> Scientific conferences are essential both for the exchange of ideas and for networking. But they don&#39;t have to be organized the same way as 10-20 years ago. Web 2.0 tools now allow much broader user participation before, during and after the conference.
+description: Conference 2.0 – A scheduled meeting of people sharing a common interest that takes advantage of Web 2.0 concepts. Scientific conferences are essential both for the exchange of ideas and for networking. But they don't have to be organized the same way as 10-20 years ago. Web 2.0 tools now allow much broader user participation before, during and after the conference.
 date: '2008-09-12T00:00:00Z'
 lastmod: '2022-08-01T05:42:49Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: Is Schema.org about a technical standard or about something else?
-description: At the beginning of the month Google, Bing and Yahoo announced schema.org, a new initiative for structured markup on the web. Richard MacManus responded with a critical piece at ReadWriteWeb (Is Schema.org really a Google Land Grab?), mainly criticizing that the initiative didn&#39;t use RDFa and didn&#39;t seem to have consulted with the web standards body W3C.
+description: At the beginning of the month Google, Bing and Yahoo announced schema.org, a new initiative for structured markup on the web. Richard MacManus responded with a critical piece at ReadWriteWeb (Is Schema.org really a Google Land Grab?), mainly criticizing that the initiative didn't use RDFa and didn't seem to have consulted with the web standards body W3C.
 date: '2011-06-19T00:00:00Z'
 lastmod: '2022-08-13T14:09:46Z'
 authors:

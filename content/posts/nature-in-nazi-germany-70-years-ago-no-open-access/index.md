@@ -1,6 +1,6 @@
 ---
 title: 'Nature in Nazi Germany 70 years ago: no open access'
-description: Uwe Hossfeld and Lennart Olsson have just added a story from a dark time in German science to the History of Nature website. This article extends an earlier report from September 2006 that uncovered the story of how <em> <em> Nature </em> </em> was banned in Germany in November 1937. The arguments used by the German science minister Bernhard Rust at the time are not worth repeating – they are ideological rather than scientific arguments.
+description: Uwe Hossfeld and Lennart Olsson have just added a story from a dark time in German science to the History of Nature website. This article extends an earlier report from September 2006 that uncovered the story of how Nature was banned in Germany in November 1937. The arguments used by the German science minister Bernhard Rust at the time are not worth repeating – they are ideological rather than scientific arguments.
 date: '2007-10-23T00:00:00Z'
 lastmod: '2022-07-30T18:57:17Z'
 authors:

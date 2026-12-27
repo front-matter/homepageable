@@ -1,6 +1,6 @@
 ---
 title: Where I simplified ROR affiliation metadata handling
-description: The InvenioRDM project partners met in Hamburg two weeks ago, and we discussed a wide range of topics over five days. InvenioRDM is the open source repository platform that also powers the Rogue Scholar science blog archive, and one priority for me is to keep the repository platform&#39;s maintenance simple while adding the features I need.
+description: The InvenioRDM project partners met in Hamburg two weeks ago, and we discussed a wide range of topics over five days. InvenioRDM is the open source repository platform that also powers the Rogue Scholar science blog archive, and one priority for me is to keep the repository platform's maintenance simple while adding the features I need.
 date: '2025-04-07T00:00:00Z'
 lastmod: '2025-04-09T21:32:24Z'
 authors:

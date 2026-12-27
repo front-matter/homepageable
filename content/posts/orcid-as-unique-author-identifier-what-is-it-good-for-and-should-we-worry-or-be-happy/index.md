@@ -1,6 +1,6 @@
 ---
 title: 'ORCID as unique author identifier: what is it good for and should we worry or be happy?'
-description: This was the title of the session with <strong> <strong> Geoff Bilder </strong> </strong> , <strong> <strong> Gudmundur Thorisson </strong> </strong> and myself at the Science Online London Conference last Saturday. Geoff first introduced the ORCID initiative, including several principles. We then talked about two use cases for ORCID.
+description: This was the title of the session with Geoff Bilder, Gudmundur Thorisson and myself at the Science Online London Conference last Saturday. Geoff first introduced the ORCID initiative, including several principles. We then talked about two use cases for ORCID.
 date: '2010-09-07T00:00:00Z'
 lastmod: '2022-08-17T13:53:12Z'
 authors:

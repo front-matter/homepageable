@@ -1,6 +1,6 @@
 ---
 title: Could you write your next paper within the manuscript submission system?
-description: Last week I wrote about web-based writing tools. I believe that these tools are <em> <em> almost </em> </em> there and someone has to put the pieces together to make them work for writing a scientific paper. EJ Press System by EJournal Press, Manuscript Central by ScholarOne and Editiorial Manager by Aries Systems are among the most popular web-based online submission systems.
+description: Last week I wrote about web-based writing tools. I believe that these tools are almost there and someone has to put the pieces together to make them work for writing a scientific paper. EJ Press System by EJournal Press, Manuscript Central by ScholarOne and Editiorial Manager by Aries Systems are among the most popular web-based online submission systems.
 date: '2007-09-16T00:00:00Z'
 lastmod: '2022-08-03T05:06:13Z'
 authors:

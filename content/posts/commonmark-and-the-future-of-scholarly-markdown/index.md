@@ -1,6 +1,6 @@
 ---
 title: CommonMark and the Future of Scholarly Markdown
-description: One of the important outcomes of the Markdown for Science workshop that took place in June 2013 was a decision on a name - <em> Scholarly Markdown </em> - and a brief definition:Markdown that supports the requirements of scientific textsMarkdown as format that glues open scientific text resources togetherA reference implementation with documentation and testsA community In my eyes this is still a great definition.
+description: One of the important outcomes of the Markdown for Science workshop that took place in June 2013 was a decision on a name - Scholarly Markdown - and a brief definition:Markdown that supports the requirements of scientific textsMarkdown as format that glues open scientific text resources togetherA reference implementation with documentation and testsA community In my eyes this is still a great definition.
 date: '2014-09-07T00:00:00Z'
 lastmod: '2025-01-09T23:06:55Z'
 authors:

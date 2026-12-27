@@ -1,6 +1,6 @@
 ---
 title: What is a DOI?
-description: 'This Sunday Ian Mulvany and I will do a presentation on Open Scholarship Tools at <em> Wikimania 2014 </em> in London. From the abstract: One of the four broad topics we have picked are <em> digital object identifiers (DOI)s </em> . We want to introduce them to people new to them, and we want to show some tricks and cool things to people who already now them.'
+description: 'This Sunday Ian Mulvany and I will do a presentation on Open Scholarship Tools at Wikimania 2014 in London. From the abstract: One of the four broad topics we have picked are digital object identifiers (DOI)s. We want to introduce them to people new to them, and we want to show some tricks and cool things to people who already now them.'
 date: '2014-08-06T00:00:00Z'
 lastmod: '2022-08-29T09:53:01Z'
 authors:

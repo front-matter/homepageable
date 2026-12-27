@@ -1,6 +1,6 @@
 ---
 title: A Content Negotiation Update
-description: 'While it is a best practice for DOIs (expressed as URL) to send the user to the landing page for that resource (Starr et al., 2015), sometimes we want something else: <strong> metadata </strong> , e.g. to generate a citation, or to go to the <strong> content </strong> itself. The easiest way to do that is to use DOI content negotiation.'
+description: 'While it is a best practice for DOIs (expressed as URL) to send the user to the landing page for that resource (Starr et al., 2015), sometimes we want something else: metadata, e.g. to generate a citation, or to go to the content itself. The easiest way to do that is to use DOI content negotiation.'
 date: '2017-04-28T00:00:00Z'
 lastmod: '2023-09-07T08:23:26Z'
 authors:

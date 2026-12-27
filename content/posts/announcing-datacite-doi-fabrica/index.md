@@ -1,6 +1,6 @@
 ---
 title: Announcing DataCite DOI Fabrica
-description: Today DataCite is launching DOI Fabrica, the next generation of DataCite&#39;s DOI registration service, replacing the Metadata Store (MDS). This is the biggest and most important product release DataCite has done in many years, and the result of nine months of hard work by the entire DataCite team. DOI registration is the core service that DataCite is providing to its members and the data centers they work with.
+description: Today DataCite is launching DOI Fabrica, the next generation of DataCite's DOI registration service, replacing the Metadata Store (MDS). This is the biggest and most important product release DataCite has done in many years, and the result of nine months of hard work by the entire DataCite team. DOI registration is the core service that DataCite is providing to its members and the data centers they work with.
 date: '2017-10-18T00:00:00Z'
 lastmod: '2025-01-09T23:22:16Z'
 authors:

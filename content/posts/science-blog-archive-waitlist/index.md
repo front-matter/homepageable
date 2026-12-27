@@ -1,6 +1,6 @@
 ---
 title: Sign up for the science blog archive waitlist
-description: 'The science blog archive that I have started to work on (see previous posts) finally has a name: the <em> Rogue Scholar </em> . I picked this name because I liked the description in the Urban Dictionary.'
+description: 'The science blog archive that I have started to work on (see previous posts) finally has a name: the Rogue Scholar. I picked this name because I liked the description in the Urban Dictionary.'
 date: '2023-01-02T00:00:00Z'
 lastmod: '2024-02-07T19:57:19Z'
 authors:

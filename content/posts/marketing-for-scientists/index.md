@@ -1,6 +1,6 @@
 ---
 title: Marketing for Scientists
-description: The April issue of <em> Nature Materials </em> contains three articles that discuss marketing strategies for scientists. The Editorial (&#34;The scientific marketplace&#34;) introduces the topic and explains why scientists should consider marketing their work.
+description: The April issue of Nature Materials contains three articles that discuss marketing strategies for scientists. The Editorial ("The scientific marketplace") introduces the topic and explains why scientists should consider marketing their work.
 date: '2012-03-27T00:00:00Z'
 lastmod: '2023-07-05T18:15:52Z'
 authors:

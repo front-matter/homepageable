@@ -1,6 +1,6 @@
 ---
 title: ePub WordPress plugin released today
-description: The Beyond the PDF workshop took place a little over a week ago. One take-home message for me was that ePub is a very interesting document format for scholarly publishing and has several advantages over PDF. The workshop had a wonderful spirit <em> <em> to do something </em> </em> , and in this spirit I wrote a WordPress plugin that automatically creates ePub files from blog posts.
+description: The Beyond the PDF workshop took place a little over a week ago. One take-home message for me was that ePub is a very interesting document format for scholarly publishing and has several advantages over PDF. The workshop had a wonderful spirit to do something, and in this spirit I wrote a WordPress plugin that automatically creates ePub files from blog posts.
 date: '2011-02-01T00:00:00Z'
 lastmod: '2022-08-17T12:57:59Z'
 authors:

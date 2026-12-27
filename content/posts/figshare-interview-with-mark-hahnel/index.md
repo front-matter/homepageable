@@ -1,6 +1,6 @@
 ---
 title: 'Figshare: Interview with Mark Hahnel'
-description: fig <strong> share </strong> <em> allows researchers to publish all of their research outputs in seconds in an easily citable, sharable and discoverable manner </em> . The service was started by Mark Hahnel last year while still a PhD student. Mark joined Digital Science to work on fig <strong> share </strong> in September and last month relaunched a much improved version of the service. I asked Mark a few questions about fig <strong> share </strong> below.
+description: figshare allows researchers to publish all of their research outputs in seconds in an easily citable, sharable and discoverable manner. The service was started by Mark Hahnel last year while still a PhD student. Mark joined Digital Science to work on figshare in September and last month relaunched a much improved version of the service. I asked Mark a few questions about figshare below.
 date: '2012-02-16T00:00:00Z'
 lastmod: '2025-01-09T19:46:37Z'
 authors:

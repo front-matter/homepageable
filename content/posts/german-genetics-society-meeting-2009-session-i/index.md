@@ -1,6 +1,6 @@
 ---
 title: 'German Genetics Society Meeting 2009: Session I'
-description: <em> <em> The second guest post from fellow science blogger Alex Knoll reporting from the German Genetics Conference currently held in Cologne. </em> </em> The first session was all over the place in terms of topics. Starting off the meeting, Linda Partridge from the Institute of Healthy Ageing in London and the Max Planck Institute for Biology of Ageing in Cologne told us about the Genetics of Ageing.
+description: The second guest post from fellow science blogger Alex Knoll reporting from the German Genetics Conference currently held in Cologne. The first session was all over the place in terms of topics. Starting off the meeting, Linda Partridge from the Institute of Healthy Ageing in London and the Max Planck Institute for Biology of Ageing in Cologne told us about the Genetics of Ageing.
 date: '2009-09-18T00:00:00Z'
 lastmod: '2022-08-01T05:59:56Z'
 authors:

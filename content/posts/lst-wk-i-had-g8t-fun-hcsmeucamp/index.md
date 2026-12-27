@@ -1,6 +1,6 @@
 ---
 title: 'Lst wk I had g8t fun @ #hcsmeucamp'
-description: 'Last Wednesday I attended the Health Care Social Media Camp in Berlin. Healthcare Social Media in Europe – <em> <em> #hcsmeu </em> </em> for short – is a community of healthcare twitterers and social media users from Europe, started in August 2009 by Silja Chouquet and Andrew Spong.'
+description: 'Last Wednesday I attended the Health Care Social Media Camp in Berlin. Healthcare Social Media in Europe – #hcsmeu for short – is a community of healthcare twitterers and social media users from Europe, started in August 2009 by Silja Chouquet and Andrew Spong.'
 date: '2010-04-05T00:00:00Z'
 lastmod: '2022-08-01T06:17:10Z'
 authors:

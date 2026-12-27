@@ -1,6 +1,6 @@
 ---
 title: Cancer and the media
-description: Last Tuesday the <em> Archives of Internal Medicine </em> released a study that analyzed the news reporting about cancer in 8 large-readership newspapers and 5 national magazines in the United States. The authors identified 2228 cancer-focused articles published between 2005-2007 and did a more detailed analysis on a random sample of 436 (20%) articles.
+description: Last Tuesday the Archives of Internal Medicine released a study that analyzed the news reporting about cancer in 8 large-readership newspapers and 5 national magazines in the United States. The authors identified 2228 cancer-focused articles published between 2005-2007 and did a more detailed analysis on a random sample of 436 (20%) articles.
 date: '2010-03-22T00:00:00Z'
 lastmod: '2025-01-09T21:22:17Z'
 authors:

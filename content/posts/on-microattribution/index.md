@@ -1,6 +1,6 @@
 ---
 title: On Microattribution
-description: At the Science Online London Conference later this week I will moderate a session on <strong> <strong> microattribution </strong> </strong> , together with Mike Peel, Bora Zivkovic and Scott Edmunds. I thought that microattribution would be an established concept, so I was surprised to find so little information about it. Wikipedia doesn&#39;t know about microattribution.
+description: At the Science Online London Conference later this week I will moderate a session on microattribution, together with Mike Peel, Bora Zivkovic and Scott Edmunds. I thought that microattribution would be an established concept, so I was surprised to find so little information about it. Wikipedia doesn't know about microattribution.
 date: '2011-08-28T00:00:00Z'
 lastmod: '2022-08-12T07:41:48Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: Serving shortDOIs
-description: The shortDOI service was launched by the International DOI Foundation (IDF) in May 2010. The service creates short versions of the often long DOIs, e.g. <strong> <strong> 10/dvq </strong> </strong> instead of <strong> <strong> 10.1093/hmg/ddp202 </strong> </strong> – written as URL this would be http://doi.org/dvq instead of http://doi.org/10.1093/hmg/ddp202.
+description: The shortDOI service was launched by the International DOI Foundation (IDF) in May 2010. The service creates short versions of the often long DOIs, e.g. 10/dvq instead of 10.1093/hmg/ddp202 – written as URL this would be http://doi.org/dvq instead of http://doi.org/10.1093/hmg/ddp202.
 date: '2011-10-17T00:00:00Z'
 lastmod: '2022-08-17T10:34:30Z'
 authors:

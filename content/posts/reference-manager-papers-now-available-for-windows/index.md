@@ -1,6 +1,6 @@
 ---
 title: Reference Manager Papers now available for Windows
-description: Regular readers of this blog know that I&#39;m a big fan of the reference manager Papers – three years ago we even had a poetry contest when the iPhone version was first released. The strength of Papers has always been the very nice user interface, and Papers 2 released last March was a major update that added many more reference types, collaboration and a word processor plugin.
+description: Regular readers of this blog know that I'm a big fan of the reference manager Papers – three years ago we even had a poetry contest when the iPhone version was first released. The strength of Papers has always been the very nice user interface, and Papers 2 released last March was a major update that added many more reference types, collaboration and a word processor plugin.
 date: '2012-02-17T00:00:00Z'
 lastmod: '2022-07-30T17:12:38Z'
 authors:

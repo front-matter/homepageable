@@ -1,6 +1,6 @@
 ---
 title: Medical Information Matters
-description: In December I am hosting the blog carnival Medical Information Matters, a blog carnival about – <strong> <strong> medical information </strong> </strong> . The deadline for submissions is next Tuesday, and I have already received a number of interesting posts.
+description: In December I am hosting the blog carnival Medical Information Matters, a blog carnival about – medical information. The deadline for submissions is next Tuesday, and I have already received a number of interesting posts.
 date: '2010-12-03T00:00:00Z'
 lastmod: '2022-07-30T13:21:46Z'
 authors:

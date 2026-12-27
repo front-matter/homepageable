@@ -1,6 +1,6 @@
 ---
 title: How to lure (German) researchers back to Germany
-description: The <strong> German Academic International Network (GAIN) </strong> <sup> <strong> 1 </strong> </sup> informs German researchers working in North America about research opportunities in Germany. The implied intention is to lure German researchers back to Germany.
+description: The German Academic International Network (GAIN) informs German researchers working in North America about research opportunities in Germany. The implied intention is to lure German researchers back to Germany.
 date: '2008-09-19T00:00:00Z'
 lastmod: '2022-08-01T05:43:48Z'
 authors:

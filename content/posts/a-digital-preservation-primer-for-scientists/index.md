@@ -1,6 +1,6 @@
 ---
 title: A digital preservation primer for scientists
-description: <em> This weeks&#39;s blog post is a guest post on the Biomedicine on Display blog – I was kindly invited by Thomas Soderqvist from the Medical Museum of the University of Copenhagen. </em> As we have moved to digital formats both for primary research data and scientific publications, digital preservation has become critical to secure permanent access to scientific information.
+description: This weeks's blog post is a guest post on the Biomedicine on Display blog – I was kindly invited by Thomas Soderqvist from the Medical Museum of the University of Copenhagen. As we have moved to digital formats both for primary research data and scientific publications, digital preservation has become critical to secure permanent access to scientific information.
 date: '2010-02-01T00:00:00Z'
 lastmod: '2022-07-31T08:00:34Z'
 authors:

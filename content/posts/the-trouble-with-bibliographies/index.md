@@ -1,6 +1,6 @@
 ---
 title: The Trouble with Bibliographies
-description: The bibliography of a scholarly paper is interesting and important reading material. You can see whether the authors have cited the relevant literature, and you often find references to interesting papers you didn&#39;t know about. Bibliographies are obviously also needed to count citations, and then do all kinds of useful and not so useful things with them. Unfortunately almost all bibliographies are in the wrong format.
+description: The bibliography of a scholarly paper is interesting and important reading material. You can see whether the authors have cited the relevant literature, and you often find references to interesting papers you didn't know about. Bibliographies are obviously also needed to count citations, and then do all kinds of useful and not so useful things with them. Unfortunately almost all bibliographies are in the wrong format.
 date: '2011-03-07T00:00:00Z'
 lastmod: '2022-08-17T12:54:16Z'
 authors:

@@ -1,6 +1,6 @@
 ---
 title: Goodbye PLOS Blogs, Welcome Github Pages
-description: This is the last Gobbledygook post on PLOS Blogs, and at the same time the first post at the new Github blog location. I have been blogging at PLOS Blogs since the PLOS Blogs Network was launched in September 2010, so this step wasn&#39;t easy. But I have two good reasons. In May 2012 I started to work as technical lead for the PLOS Article-Level Metrics project.
+description: This is the last Gobbledygook post on PLOS Blogs, and at the same time the first post at the new Github blog location. I have been blogging at PLOS Blogs since the PLOS Blogs Network was launched in September 2010, so this step wasn't easy. But I have two good reasons. In May 2012 I started to work as technical lead for the PLOS Article-Level Metrics project.
 date: '2013-06-15T00:00:00Z'
 lastmod: '2023-09-07T08:08:12Z'
 authors:

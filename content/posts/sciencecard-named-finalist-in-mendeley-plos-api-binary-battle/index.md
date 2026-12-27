@@ -1,6 +1,6 @@
 ---
 title: ScienceCard named Finalist in Mendeley/PLoS API Binary Battle
-description: I&#39;m very proud to report that ScienceCard last week has been named finalist in the Mendeley/PLoS API Binary Battle. Not bad for a project that started only two months ago in a hackathon following the Science Online London conference and is done in my spare time. The winners of the contest will be named on November 30, but I&#39;m more than happy that the project has even gotten this far.
+description: I'm very proud to report that ScienceCard last week has been named finalist in the Mendeley/PLoS API Binary Battle. Not bad for a project that started only two months ago in a hackathon following the Science Online London conference and is done in my spare time. The winners of the contest will be named on November 30, but I'm more than happy that the project has even gotten this far.
 date: '2011-11-20T00:00:00Z'
 lastmod: '2023-09-02T09:19:49Z'
 authors:

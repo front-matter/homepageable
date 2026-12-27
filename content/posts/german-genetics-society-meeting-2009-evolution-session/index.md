@@ -1,6 +1,6 @@
 ---
 title: 'German Genetics Society Meeting 2009: Evolution Session'
-description: '<em> <em> Another guest post by Alex Knoll reporting from the German Genetics Society Meeting in Cologne. </em> </em> Just after lunch the next decision: Neurogenetics or Evolution? Here I went with the topic that is less far from my field, and attended the evolution session.'
+description: 'Another guest post by Alex Knoll reporting from the German Genetics Society Meeting in Cologne. Just after lunch the next decision: Neurogenetics or Evolution? Here I went with the topic that is less far from my field, and attended the evolution session.'
 date: '2009-09-20T00:00:00Z'
 lastmod: '2022-08-01T06:01:58Z'
 authors:

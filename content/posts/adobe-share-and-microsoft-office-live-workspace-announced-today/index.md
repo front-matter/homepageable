@@ -1,6 +1,6 @@
 ---
 title: Adobe Share and Microsoft Office Live Workspace announced today
-description: Both Adobe and Microsoft today announced free web-based solutions for document sharing. Adobe Share uses the Flash technology to display various document formats. Tim O&#39;Reilly has a nice writeup of the new service. Microsoft Office Live Workspace allows the sharing of Microsoft Office documents. Just as with Adobe Share, and in contrast to Google Docs, you can&#39;t directly edit documents online. Why should a scientist care about all this?
+description: Both Adobe and Microsoft today announced free web-based solutions for document sharing. Adobe Share uses the Flash technology to display various document formats. Tim O'Reilly has a nice writeup of the new service. Microsoft Office Live Workspace allows the sharing of Microsoft Office documents. Just as with Adobe Share, and in contrast to Google Docs, you can't directly edit documents online. Why should a scientist care about all this?
 date: '2007-10-01T00:00:00Z'
 lastmod: '2022-07-29T20:35:18Z'
 authors:

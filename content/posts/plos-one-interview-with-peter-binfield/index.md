@@ -1,6 +1,6 @@
 ---
 title: 'PLoS One: Interview with Peter Binfield'
-description: At SciBar Camp Palo Alto last month, Peter Binfield from PLoS ONE gave a very interesting presentation on Article-level metrics from the PLoS perspective. Particularly interesting was his announcement that <em> <em> PLoS </em> </em> journals will provide usage data (HTML pageviews, PDF and XML downloads) for all their articles in September.
+description: At SciBar Camp Palo Alto last month, Peter Binfield from PLoS ONE gave a very interesting presentation on Article-level metrics from the PLoS perspective. Particularly interesting was his announcement that PLoS journals will provide usage data (HTML pageviews, PDF and XML downloads) for all their articles in September.
 date: '2009-08-15T00:00:00Z'
 lastmod: '2022-08-16T16:28:21Z'
 authors:

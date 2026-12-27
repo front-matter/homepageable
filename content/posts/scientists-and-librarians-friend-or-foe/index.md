@@ -1,6 +1,6 @@
 ---
 title: 'Scientists and librarians: friend or foe?'
-description: 'Following the <em> ScienceOnline2010 </em> conference, librarian Dorothea Salo wrote on her blog: These are serious questions, and of course I don&#39;t have the answers. But I would like to add my thoughts from a researcher perspective. The role of libraries in providing teaching material for students (textbooks, etc.) is another story that I will not touch today.'
+description: 'Following the ScienceOnline2010 conference, librarian Dorothea Salo wrote on her blog: These are serious questions, and of course I don''t have the answers. But I would like to add my thoughts from a researcher perspective. The role of libraries in providing teaching material for students (textbooks, etc.) is another story that I will not touch today.'
 date: '2010-01-24T00:00:00Z'
 lastmod: '2023-09-07T08:07:04Z'
 authors:

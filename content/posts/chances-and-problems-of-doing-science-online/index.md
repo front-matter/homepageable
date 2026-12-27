@@ -1,6 +1,6 @@
 ---
 title: Chances and problems of doing science online
-description: 'Last month (shortly after ScienceOnline2010) <em> <em> David Crotty </em> </em> wrote in a blog post Science and Web 2.0: Talking About Science vs. Doing Science: The blog post is required reading for everybody interested in science and Web 2.0 and has attracted a lot of thoughtful comments (on the blog and on FriendFeed). In another discussion <em> <em> Thomas S </em> ö <em> derquist </em> </em> from the Medical Museion in Copenhagen reminded me that there'
+description: 'Last month (shortly after ScienceOnline2010) David Crotty wrote in a blog post Science and Web 2.0: Talking About Science vs. Doing Science: The blog post is required reading for everybody interested in science and Web 2.0 and has attracted a lot of thoughtful comments (on the blog and on FriendFeed). In another discussion Thomas S ö derquist from the Medical Museion in Copenhagen reminded me that there'
 date: '2010-03-15T00:00:00Z'
 lastmod: '2023-07-10T13:02:06Z'
 authors:

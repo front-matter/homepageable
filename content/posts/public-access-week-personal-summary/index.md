@@ -1,6 +1,6 @@
 ---
 title: 'Public Access Week: Personal Summary'
-description: 'The new NIH Public Access policy started this past Monday. Fellow Nature Networker Graham Steel has summarized this week&#39;s reaction of the blogosphere. I would like to highlight some of the discussions we had here on Nature Network. Bob O&#39;Hara wonders about the cost of publishing in Open Access: Show us the Money!. He argues that shifting the costs from reader to author can create problems.'
+description: 'The new NIH Public Access policy started this past Monday. Fellow Nature Networker Graham Steel has summarized this week''s reaction of the blogosphere. I would like to highlight some of the discussions we had here on Nature Network. Bob O''Hara wonders about the cost of publishing in Open Access: Show us the Money!. He argues that shifting the costs from reader to author can create problems.'
 date: '2008-04-13T00:00:00Z'
 lastmod: '2022-08-13T13:35:31Z'
 authors:

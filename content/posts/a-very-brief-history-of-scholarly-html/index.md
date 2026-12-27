@@ -1,6 +1,6 @@
 ---
 title: A very brief history of Scholarly HTML
-description: The history of HTML begins 1989 at CERN, the European Laboratory for Particle Physics in Geneva. <strong> <strong> Tim Berners-Lee </strong> </strong> , <strong> <strong> Robert Cailliau </strong> </strong> and colleagues invented HTML (as well as the transport protocol HTTP and the web browser) to facilitate collaboration between CERN physicists.
+description: The history of HTML begins 1989 at CERN, the European Laboratory for Particle Physics in Geneva. Tim Berners-Lee, Robert Cailliau and colleagues invented HTML (as well as the transport protocol HTTP and the web browser) to facilitate collaboration between CERN physicists.
 date: '2011-03-19T00:00:00Z'
 lastmod: '2022-08-17T12:50:57Z'
 authors:

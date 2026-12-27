@@ -1,6 +1,6 @@
 ---
 title: Reference Manager Overview
-description: '<em> <em> 18 April 2009: I&#39;ve updated the chart and added 2collab, the &#34;Read&#34; category, sharing of PDF files, and the Mendeley bookmarklet and full-text search. </em> </em> <em> <em> 15 July 2009: I&#39;ve updated the chart to indicate that Mendeley and </em> L <em> abmeeting have integrated PDF viewers and that 2collab can search Scopus. </em> </em> <em> <em> 20 July 2009: I&#39;ve added the offline version of RefWorks for Windows, EndNote OpenOffice plugin, and </em> </em>'
+description: '18 April 2009: I''ve updated the chart and added 2collab, the "Read" category, sharing of PDF files, and the Mendeley bookmarklet and full-text search. 15 July 2009: I''ve updated the chart to indicate that Mendeley and Labmeeting have integrated PDF viewers and that 2collab can search Scopus. 20 July 2009: I''ve added the offline version of RefWorks for Windows, EndNote OpenOffice plugin, and'
 date: '2009-03-15T00:00:00Z'
 lastmod: '2022-08-17T07:39:44Z'
 authors:

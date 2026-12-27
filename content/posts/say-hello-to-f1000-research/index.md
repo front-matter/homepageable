@@ -1,6 +1,6 @@
 ---
 title: Say Hello to F1000 Research
-description: Faculty 1000 today announced <strong> F1000 Research </strong> , <em> a new fully Open Access publishing program across biology and medicine, that will start publishing later this year </em> . The default open access license is CC-BY, and CC0 for data.
+description: Faculty 1000 today announced F1000 Research, a new fully Open Access publishing program across biology and medicine, that will start publishing later this year. The default open access license is CC-BY, and CC0 for data.
 date: '2012-01-30T00:00:00Z'
 lastmod: '2022-07-30T17:10:34Z'
 authors:
