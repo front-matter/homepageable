@@ -74,6 +74,22 @@ Set `HUGO_PARAMS_DEFTER_URL` to use another defter server.
 
 The site is published to [Codeberg Pages](https://docs.codeberg.org/codeberg-pages/) at <https://front-matter.de/> by the Forgejo Actions workflow in `.forgejo/workflows/pages.yaml`. It downloads Hugo with goldmark-citeproc from the [releases of goldmark-citeproc](https://github.com/front-matter/goldmark-citeproc/releases), builds the site on Codeberg's hosted runner and uploads `public/` with the [git-pages action](https://codeberg.org/git-pages/action), on every push to `main`, daily (to pick up changes in defter), and when started by hand from the Actions tab. It also publishes the small site in `www/` to <https://www.front-matter.de/>, which only redirects to <https://front-matter.de/>.
 
+To publish from your computer instead, for example when Codeberg's runners are busy:
+
+```bash
+make deploy DEPLOY_ARGS=--dry-run   # only checks the authorization
+make deploy
+```
+
+This builds the last commit and uploads it with [git-pages-cli](https://codeberg.org/git-pages/git-pages-cli), which the first run installs into `.bin/` (set by `GIT_PAGES_VERSION` in the `Makefile`). It stops if there are uncommitted changes, or commits on Codeberg that are missing locally. It doesn't push, so push as well: the next run of the workflow publishes what is on Codeberg.
+
+It needs a Codeberg access token in `GIT_PAGES_TOKEN`, from an account that can push to this repository. Create it under Settings → Applications, with the permissions `user: read` and `repository: read and write`. Such a token can change all your repositories, so keep it in the macOS keychain rather than in a file. The first command asks for the token:
+
+```bash
+security add-generic-password -a "$USER" -s git-pages-token -w
+export GIT_PAGES_TOKEN=$(security find-generic-password -s git-pages-token -w)
+```
+
 To update goldmark-citeproc, set `GOLDMARK_CITEPROC_VERSION` in the workflow, and `HUGO_CITEPROC_SHA256` to the checksum in the release's `checksums.txt`.
 
 One-time setup:

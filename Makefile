@@ -4,7 +4,7 @@ VERSION := $(shell sed -n 's/^ *GOLDMARK_CITEPROC_VERSION: *//p' .forgejo/workfl
 HUGO := .bin/hugo-citeproc-$(VERSION)
 CSS := tailwindcss -i assets/css/site.css -o assets/css/tailwind.css
 
-.PHONY: serve build post bibliography
+.PHONY: serve build deploy post bibliography
 
 # DOI prefix of the blog; commonmeta (Go) encode generates a new DOI with it.
 DOI_PREFIX := 10.53731
@@ -14,6 +14,9 @@ CITEPROC_VERSION := v0.2.1
 CITEPROC := .bin/citeproc-$(CITEPROC_VERSION)
 # The posts' bibliography: the Zotero library, with Zotero's citation keys.
 BIBLIOGRAPHY := assets/bibliography/zotero.json
+GIT_PAGES_VERSION := v1.13.2
+GIT_PAGES := .bin/git-pages-cli-$(GIT_PAGES_VERSION)
+SITE := https://front-matter.de/
 
 # Serve the site with drafts at http://localhost:1313, and reload on changes.
 serve: $(HUGO)
@@ -26,6 +29,22 @@ serve: $(HUGO)
 build: $(HUGO)
 	$(CSS)
 	$(HUGO) --minify $(ARGS)
+
+# Build the last commit and publish it to Codeberg Pages from this computer,
+# as the deploy workflow does. Needs a Codeberg access token in GIT_PAGES_TOKEN
+# (see readme.md). DEPLOY_ARGS=--dry-run only checks the authorization.
+# Builds in a new temporary directory, as public/ can have pages that were
+# deleted since; the system cleans it up.
+deploy: $(HUGO) $(GIT_PAGES)
+	@test -n "$$GIT_PAGES_TOKEN" || { echo "set GIT_PAGES_TOKEN to a Codeberg access token, see readme.md" >&2; exit 1; }
+	@test -z "$$(git status --porcelain)" || { echo "commit your changes first, or the next push deploys the site without them" >&2; exit 1; }
+	@git fetch -q origin main
+	@git merge-base --is-ancestor origin/main HEAD || { echo "pull first, Codeberg has commits that are missing here" >&2; exit 1; }
+	$(CSS)
+	@out=$$(mktemp -d) && \
+	$(HUGO) --minify -d "$$out" && \
+	$(GIT_PAGES) $(SITE) --server=codeberg.page --parents \
+		--comment="$$(git rev-parse HEAD)" --upload-dir="$$out" $(DEPLOY_ARGS)
 
 # Create the draft content/posts/$(NAME)/index.md with a new DOI.
 post: $(HUGO) $(COMMONMETA)
@@ -44,6 +63,11 @@ $(CITEPROC):
 	@tmp=$$(mktemp -d) && \
 	GOBIN="$$tmp" go install github.com/front-matter/citeproc/cmd/citeproc@$(CITEPROC_VERSION) && \
 	mkdir -p $(@D) && mv "$$tmp/citeproc" $@
+
+$(GIT_PAGES):
+	@tmp=$$(mktemp -d) && \
+	GOBIN="$$tmp" go install codeberg.org/git-pages/git-pages-cli@$(GIT_PAGES_VERSION) && \
+	mkdir -p $(@D) && mv "$$tmp/git-pages-cli" $@
 
 $(COMMONMETA):
 	@tmp=$$(mktemp -d) && \
