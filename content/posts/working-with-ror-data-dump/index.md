@@ -14,6 +14,7 @@ tags:
 doi: 10.53731/f0g5b-68326
 license: CC-BY-4.0
 image: photo-1561990975-6cfff5661206.jpg
+nocite: '@fennerFrontmatterCommonmetaV01942025'
 ---
 
 The [commonmeta](https://github.com/front-matter/commonmeta) Go library has seen a major update this week that dramatically simplifies working with the Research Organization Registry ([ROR](https://ror.org)) data dump, including conversion to other serialization formats (e.g. JSON Lines) and metadata formats (InvenioRDM), and integrated affiliation matching.
@@ -93,13 +94,3 @@ More work is also needed to decide on the best file format for storing scholarly
 Finally, this work demonstrates that a good proportion of metadata work can be done locally, working with data dumps rather than high frequencies of API calls.
 
 *Update (April 24): I refactored the commonmeta Go library (version v0.21.0 and later) to a) have all ROR metadata embedded (no need to download them and also faster, increases the size of the binary by 15 MB), and b) using a different data structure (map instead of slice, or dict instead of array in Python language). This makes lookup by identifier (one of the important use cases) faster, e.g. when fetching affiliation information of scholarly works in bulk.*
-
-## References
-
-Research Organization Registry. (2025). *ROR Data* (Version v1.63) \[Dataset\]. Zenodo. <https://doi.org/10.5281/ZENODO.6347574>
-
-Martin Fenner. (2025). *front-matter/commonmeta: V0.19.4* (Version v0.19.4) \[Computer software\]. Zenodo. <https://doi.org/10.5281/ZENODO.15256488>
-
-Fenner, M. (2025, April 7). Where I simplified ROR affiliation metadata handling. *Front Matter*. <https://doi.org/10.53731/ymbv8-7jm78>
-
-Fenner, M. (2025, March 19). Rogue Scholar meets the InvenioRDM community. *Front Matter*. <https://doi.org/10.53731/1aw0b-pr243>

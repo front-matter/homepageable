@@ -14,10 +14,7 @@ tags:
 doi: 10.53731/r294649-6f79289-8cw7s
 license: CC-BY-4.0
 image: swan-1.jpeg
+nocite: '@swanCultureOpenAccess2006'
 ---
 
 When we want to change something, we have to look at the incentives for those involved.
-
-## References
-
-Swan, A. (2006) The culture of Open Access: researchers' views and responses. In: Open Access: Key Strategic, Technical and Economic Aspects, Chandos. [http://eprints.ecs.soton.ac.uk/12428](https://web.archive.org/web/20120611024948/http://eprints.ecs.soton.ac.uk/12428)

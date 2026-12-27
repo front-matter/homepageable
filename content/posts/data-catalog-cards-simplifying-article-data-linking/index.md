@@ -14,7 +14,6 @@ tags:
 doi: 10.53731/r79xk11-97aq74v-ag5ca
 license: CC-BY-4.0
 image: medium_message.webp
-nocite: '@fennerReferenceListsTables2016'
 ---
 
 Data citation is core to DataCite's mission and DataCite is involved in several projects that try to facilitate data citation, including [THOR](https://project-thor.eu/), [Data Citation Implementation Pilot (DCIP)](https://www.force11.org/group/dcip), [Research Data Alliance (RDA)](https://rd-alliance.org/), and [COPDESS](http://www.copdess.org/). The biggest roadblock for wider data citation adoption might be insufficient incentives for individual researchers, but another major challenge is that implementing data citation is still too complicated.
@@ -44,7 +43,7 @@ The publisher then links to this data catalog card via the article metadata and 
 
 Several general purpose data repositories already provide most or all of this functionality, I am most familiar with [Dryad](https://www.datadryad.org/), BioStudies [@mcentyreBioStudiesDatabase2015] and Figshare [@hyndmanUnveilingFigshareCollections2016]. Data catalog cards probably work best for repositories that a flexible in the kinds of data they take, and repositories that already have integrations with publishers. Not every data repository needs to support this functionality. Data catalog cards are also an opportunity for differentiation, e.g. by providing data curation, help with data review, etc.
 
-My thinking about this topic was triggered by a conversation with [Tim Clark](https://researchers.mgh.harvard.edu/profile?profile_id=1667831) in the context of the DCIP project. The guest post by Dan S. Katz [@katzBetterUnderstandResearch2016b] and the discussion around it was another important motivation, and a DataCite blog post from last August (Fenner, [2015](https://blog.datacite.org/data-catalog-cards-simplifying-article-data-linking/#ref-https://blog.datacite.org/reference-lists-and-tables-of-content)) contains some of the ideas expressed here. Obviously this topic is of great interest to DataCite, as we hope that data catalog cards use DataCite DOIs, and that we can help both with making article/data publishing workflows easier, and with discovering data associated with an article.
+My thinking about this topic was triggered by a conversation with [Tim Clark](https://researchers.mgh.harvard.edu/profile?profile_id=1667831) in the context of the DCIP project. The guest post by Dan S. Katz [@katzBetterUnderstandResearch2016b] and the discussion around it was another important motivation, and a DataCite blog post from last August [@fennerReferenceListsTables2016] contains some of the ideas expressed here. Obviously this topic is of great interest to DataCite, as we hope that data catalog cards use DataCite DOIs, and that we can help both with making article/data publishing workflows easier, and with discovering data associated with an article.
 
 ## Acknowledgments
 

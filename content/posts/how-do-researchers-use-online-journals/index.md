@@ -14,7 +14,7 @@ tags:
 doi: 10.53731/r294649-6f79289-8cw4t
 license: CC-BY-4.0
 image: 17071467_11820b826c.jpeg
-nocite: '@fennerOnlineJournalsNarrow2008, @nicholasOnlineUseInformation2009'
+nocite: '@nicholasOnlineUseInformation2009, @ciberEvaluatingUsageImpact'
 ---
 
 ![ResearchBlogging.org](rb2_large_gray-3.png)
@@ -33,7 +33,7 @@ In the paper, the use of [Oxford Journals](https://web.archive.org/web/201206111
 
 In 2004 Oxford Journals opened up to Google for indexing. I didn't expect this important role that Google seems to play in finding scholarly papers, and I would be very interested in feedback from blog readers. Only 4% of sessions originated from Google Scholar (22% in economics). These results probably explain why Google Scholar hasn't seen that much development since it was launched. The search function at Oxford Journals was rarely used.
 
-43% of users of history journals, but only 16% of users of life sciences journals used navigational tools (table of contents, etc.) provided by the journal. This statistic obviously doesn't look at users getting the table of contents via email or RSS, but it again shows that access via search now probably is more common than via browsing.[<sup>1</sup>](https://web.archive.org/web/20120611102310/http://blogs.plos.org/mfenner/2010/03/08/evaluating_usage_patterns_of_online_journals/#fn1)
+43% of users of history journals, but only 16% of users of life sciences journals used navigational tools (table of contents, etc.) provided by the journal. This statistic obviously doesn't look at users getting the table of contents via email or RSS, but it again shows that access via search now probably is more common than via browsing [@fennerOnlineJournalsNarrow2008].
 
 ### Most users spend little time on journal webpages, but return often
 
@@ -48,11 +48,3 @@ In the life sciences only 25% of the articles were no more than 16 months old, b
 This should not come as a surprise, as life sciences users typically read abstracts in specialized databases, particularly **PubMed**. But maybe Journal publishers should stop displaying papers in an abstract view, saving users and themselves some effort. *PLoS* journals don't have an abstract view, but the *Biomed Central* journals (which are also Open Access) do. Subscription journals (including *Nature*) typically display the abstract instead of full-text to users without subscription access, so there is also no need for a separate abstract view for them.
 
 The number of PDF views was higher than the number of full-text HTML views (178,152 vs. 106,582). This difference was much more pronounced in economics and history journals, probably indicating that here most papers were printed out and [not read on the computer](https://web.archive.org/web/20120611102310/http://blogs.nature.com/mfenner/2010/01/10/how-do-you-read-papers-2010-will-be-different).
-
-## References
-
-Nicholas, D., Clark, D., Rowlands, I., & Jamali, H. (2009). Online use and information seeking behaviour: institutional and subject comparisons of UK researchers *Journal of Information Science, 35* (6), 660-676 https://doi.org/[10.1177/0165551509338341](https://web.archive.org/web/20120611102310/http://dx.doi.org/10.1177/0165551509338341)
-
-<sup>1</sup> My July 2008 blog post [Do online journals narrow science and scholarship?](https://blog.front-matter.de/posts/do-online-journals-narrow-science-and-scholarship) discussed potential consequences.
-
-<sup>2</sup> CIBER, Evaluating the usage and impact of e-journals in the UK. Working paper 5. Available at [http://www.ucl.ac.uk/infostudies/research/ciber/](https://web.archive.org/web/20120611102310/http://www.ucl.ac.uk/infostudies/research/ciber/)

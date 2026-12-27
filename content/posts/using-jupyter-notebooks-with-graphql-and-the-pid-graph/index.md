@@ -14,7 +14,7 @@ tags:
 doi: 10.53731/r79s7a1-97aq74v-ag4tq
 license: CC-BY-4.0
 image: download-3-.png
-nocite: '@fennerMysteriesReferenceLists2016, @fennerDataCiteGraphQLAPI2019a'
+nocite: '@fennerDataCiteGraphQLAPI2019a'
 ---
 
 Two weeks ago DataCite announced the pre-release version of a GraphQL API [@fennerDataCiteGraphQLAPI2019]. GraphQL simplifies complex queries that for example want to retrieve information about the authors, funding and data citations for a dataset with a DataCite DOI. These connections together form the PID Graph [@fennerIntroducingPIDGraph2019], and DataCite is working with the other partners in the EC-funded [FREYA project](https://www.project-freya.eu/) on making it easier to contribute to the PID Graph, and consume information in the PID Graph.
@@ -46,7 +46,7 @@ This query will return the first 50 publications with DataCite DOIs linked to my
 - two reference lists of all publications, and of all their references, using the APA citation style and the [DOI citation formatter service](https://citation.crosscite.org/).
 - a network graph of all publications and their references (blue circles), with a node (green circle) representing the author of these publications (me).
 
-Even with only 50 publications the graph already is rather complicated. Many of my publications with DataCite DOIs are for the DataCite Blog, and you see them connected to a blue node in the top part of the graph. In the lower left corner you see a blog post with an unusually high number of references (Fenner, [2016](https://blog.datacite.org/using-jupyter-notebooks-with-graphql-and-the-pid-graph/#ref-https://doi.org/10.5438/ct8b-x1ce)). A number of publications appear as pairs linked to each other, reflecting the figshare approach to versioning.
+Even with only 50 publications the graph already is rather complicated. Many of my publications with DataCite DOIs are for the DataCite Blog, and you see them connected to a blue node in the top part of the graph. In the lower left corner you see a blog post with an unusually high number of references [@fennerMysteriesReferenceLists2016]. A number of publications appear as pairs linked to each other, reflecting the figshare approach to versioning.
 
 This is only the starting point of what can be done with Jupyter notebooks and GraphQL, but it is clear that the possibilities are almost endless. You can use the above notebook as a starting point, e.g. to generate the graph of publications (with DataCite DOIs) using your ORCID ID. Or you do something very different, or use Python instead of R as programming language. You can of course contribute interesting notebooks to the above GitHub repository using a pull request.
 

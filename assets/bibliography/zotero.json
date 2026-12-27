@@ -118051,5 +118051,105 @@
         ]
       ]
     }
+  },
+  {
+    "id": "evansOpenAccessGlobal2009",
+    "type": "article-journal",
+    "citation-key": "evansOpenAccessGlobal2009",
+    "container-title": "Science",
+    "DOI": "10.1126/science.1154562",
+    "issue": "5917",
+    "language": "en",
+    "page": "1025-1025",
+    "publisher": "American Association for the Advancement of Science (AAAS)",
+    "title": "Open Access and Global Participation in Science",
+    "URL": "https://www.science.org/doi/10.1126/science.1154562",
+    "volume": "323",
+    "author": [
+      {
+        "family": "Evans",
+        "given": "James A."
+      },
+      {
+        "family": "Reimer",
+        "given": "Jacob"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          2,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerFrontmatterCommonmetaV01942025",
+    "type": "book",
+    "citation-key": "fennerFrontmatterCommonmetaV01942025",
+    "DOI": "10.5281/zenodo.15256488",
+    "publisher": "Zenodo",
+    "title": "front-matter/commonmeta: v0.19.4",
+    "URL": "https://zenodo.org/doi/10.5281/zenodo.15256488",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          4,
+          21
+        ]
+      ]
+    }
+  },
+  {
+    "id": "swanCultureOpenAccess2006",
+    "type": "chapter",
+    "citation-key": "swanCultureOpenAccess2006",
+    "container-title": "Open Access: Key Strategic, Technical and Economic Aspects",
+    "publisher": "Chandos Publishing",
+    "title": "The culture of Open Access: researchers’ views and responses",
+    "URL": "https://eprints.soton.ac.uk/262428/",
+    "author": [
+      {
+        "family": "Swan",
+        "given": "Alma"
+      }
+    ],
+    "editor": [
+      {
+        "family": "Jacobs",
+        "given": "Neil"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2006"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ciberEvaluatingUsageImpact",
+    "type": "report",
+    "citation-key": "ciberEvaluatingUsageImpact",
+    "genre": "Working paper",
+    "number": "5",
+    "publisher": "University College London",
+    "title": "Evaluating the usage and impact of e-journals in the UK",
+    "URL": "http://www.ucl.ac.uk/infostudies/research/ciber/",
+    "author": [
+      {
+        "literal": "CIBER"
+      }
+    ]
   }
 ]
