@@ -1,0 +1,15 @@
+# The site published to blog.front-matter.de, the address of the blog when it
+# was hosted on Ghost: it only redirects to https://front-matter.de/. Posts
+# (/posts/<slug>/) and tags (/tag/<slug>/) have the same paths there; the other
+# pages of the old blog have rules of their own. The first match wins.
+# The rules are forced (!) as in www/_redirects.
+/rss/* https://front-matter.de/posts/index.xml 301!
+/atom/* https://front-matter.de/posts/index.xml 301!
+/feed/* https://front-matter.de/posts/feed.json 301!
+/explore-our-tags/* https://front-matter.de/tags/ 301!
+/author/* https://front-matter.de/mfenner/ 301!
+/subscribe/* https://front-matter.de/about/ 301!
+/supporter/* https://front-matter.de/about/ 301!
+/gazette/* https://front-matter.de/tag/newsletter/ 301!
+/ https://front-matter.de/posts/ 301!
+/* https://front-matter.de/:splat 301!

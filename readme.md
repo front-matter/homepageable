@@ -72,7 +72,7 @@ Set `HUGO_PARAMS_DEFTER_URL` to use another defter server.
 
 ### Deployment
 
-The site is published to [Codeberg Pages](https://docs.codeberg.org/codeberg-pages/) at <https://front-matter.de/> by the Forgejo Actions workflow in `.forgejo/workflows/pages.yaml`. It downloads Hugo with goldmark-citeproc from the [releases of goldmark-citeproc](https://github.com/front-matter/goldmark-citeproc/releases), builds the site on Codeberg's hosted runner and uploads `public/` with the [git-pages action](https://codeberg.org/git-pages/action), on every push to `main`, daily (to pick up changes in defter), and when started by hand from the Actions tab. It also publishes the small site in `www/` to <https://www.front-matter.de/>, which only redirects to <https://front-matter.de/>.
+The site is published to [Codeberg Pages](https://docs.codeberg.org/codeberg-pages/) at <https://front-matter.de/> by the Forgejo Actions workflow in `.forgejo/workflows/pages.yaml`. It downloads Hugo with goldmark-citeproc from the [releases of goldmark-citeproc](https://github.com/front-matter/goldmark-citeproc/releases), builds the site on Codeberg's hosted runner and uploads `public/` with the [git-pages action](https://codeberg.org/git-pages/action), on every push to `main`, daily (to pick up changes in defter), and when started by hand from the Actions tab. It also publishes the small site in `www/` to <https://www.front-matter.de/>, which only redirects to <https://front-matter.de/>, and the one in `blog/` to `https://blog.front-matter.de/` (see [below](#redirecting-blogfront-matterde)).
 
 To publish from your computer instead, for example when Codeberg's runners are busy:
 
@@ -108,17 +108,10 @@ The DNS records for front-matter.de are managed with Terraform in the `configura
 
 The workflow can publish before step 3; the site is then served from Codeberg Pages once DNS points there. See [Using custom domains](https://docs.codeberg.org/codeberg-pages/using-custom-domain/) for details, such as CAA records.
 
-### Moving blog.front-matter.de here
+### Redirecting blog.front-matter.de
 
-The blog is at <https://front-matter.de/posts/>. Posts and tags have the same paths as on Ghost, so once all posts are imported, `blog.front-matter.de` can redirect here the way `www` does:
+The blog is at <https://front-matter.de/posts/>. The workflow also publishes the small site in `blog/` to `https://blog.front-matter.de/`, the blog's address on Ghost, which only redirects here. Posts and tags have the same paths as on Ghost; the other pages have rules of their own in `blog/_redirects`. The order matters when setting it up:
 
-1. Add a directory like `www/`, with these rules in `_redirects`, and a step in the workflow that publishes it to `https://blog.front-matter.de/`:
-
-   ```
-   / https://front-matter.de/posts/ 301!
-   /rss/* https://front-matter.de/posts/index.xml 301!
-   /* https://front-matter.de/:splat 301!
-   ```
-
-2. Add the TXT record `_git-pages-forge-allowlist.blog.front-matter.de`, with the same value as the ones above.
+1. Add the TXT record `_git-pages-forge-allowlist.blog.front-matter.de`, with the same value as the ones above. Without it, the last step of the workflow fails.
+2. Push to `main` and wait for the workflow to publish the redirects.
 3. Change the DNS record `blog` from Ghost to `CNAME codeberg.page.`

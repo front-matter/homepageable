@@ -89,3 +89,12 @@ jobs:
           server: codeberg.page
           token: ${{ forge.token }}
           source: www/
+
+      # Only redirects from the blog's old address, see blog/_redirects.
+      - name: Publish the blog redirects to Codeberg Pages
+        uses: https://codeberg.org/git-pages/action@v2.2.0
+        with:
+          site: https://blog.front-matter.de/
+          server: codeberg.page
+          token: ${{ forge.token }}
+          source: blog/
