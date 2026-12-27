@@ -14,7 +14,7 @@ tags:
 doi: 10.53731/r294649-6f79289-8cw4t
 license: CC-BY-4.0
 image: 17071467_11820b826c.jpeg
-nocite: '@nicholasOnlineUseInformation2009, @ciberEvaluatingUsageImpact'
+nocite: '@nicholasOnlineUseInformation2009'
 ---
 
 ![ResearchBlogging.org](rb2_large_gray-3.png)
@@ -41,7 +41,7 @@ The average number of articles viewed per session was 1.1, and the average sessi
 
 ### The median age of articles was 48 months (life sciences), 73 months (economics), and 90 months (history)
 
-In the life sciences only 25% of the articles were no more than 16 months old, but another 25% were over 104 months old. I would have expected that the median age of articles would be much lower in the life sciences (it was two years in a similar study with ScienceDirect[2](https://web.archive.org/web/20120611102310/http://blogs.plos.org/mfenner/2010/03/08/evaluating_usage_patterns_of_online_journals/#fn2)). It seems as if most papers are not accessed when they are published (in the first few months after publication), but rather as the result of a search strategy, e.g. when writing a paper.
+In the life sciences only 25% of the articles were no more than 16 months old, but another 25% were over 104 months old. I would have expected that the median age of articles would be much lower in the life sciences (it was two years in a similar study with ScienceDirect [@ciberEvaluatingUsageImpact]). It seems as if most papers are not accessed when they are published (in the first few months after publication), but rather as the result of a search strategy, e.g. when writing a paper.
 
 ### Life sciences users rarely read abstracts on publisher platforms
 
