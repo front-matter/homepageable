@@ -72,7 +72,9 @@ Set `HUGO_PARAMS_DEFTER_URL` to use another defter server.
 
 ### Deployment
 
-The site is published to [Codeberg Pages](https://docs.codeberg.org/codeberg-pages/) at <https://front-matter.de/> by the Forgejo Actions workflow in `.forgejo/workflows/pages.yaml`. It builds Hugo with goldmark-citeproc, then the site, on Codeberg's hosted runner and uploads `public/` with the [git-pages action](https://codeberg.org/git-pages/action), on every push to `main`, daily (to pick up changes in defter), and when started by hand from the Actions tab. It also publishes the small site in `www/` to <https://www.front-matter.de/>, which only redirects to <https://front-matter.de/>.
+The site is published to [Codeberg Pages](https://docs.codeberg.org/codeberg-pages/) at <https://front-matter.de/> by the Forgejo Actions workflow in `.forgejo/workflows/pages.yaml`. It downloads Hugo with goldmark-citeproc from the [releases of goldmark-citeproc](https://github.com/front-matter/goldmark-citeproc/releases), builds the site on Codeberg's hosted runner and uploads `public/` with the [git-pages action](https://codeberg.org/git-pages/action), on every push to `main`, daily (to pick up changes in defter), and when started by hand from the Actions tab. It also publishes the small site in `www/` to <https://www.front-matter.de/>, which only redirects to <https://front-matter.de/>.
+
+To update goldmark-citeproc, set `GOLDMARK_CITEPROC_VERSION` in the workflow, and `HUGO_CITEPROC_SHA256` to the checksum in the release's `checksums.txt`.
 
 One-time setup:
 

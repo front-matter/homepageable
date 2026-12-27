@@ -17,20 +17,20 @@ concurrency:
 
 jobs:
   deploy:
-    runs-on: codeberg-small
+    # codeberg-small stops jobs after 5 minutes, this one after 10.
+    runs-on: codeberg-medium
     # Go and Git (for the Hextra Hugo module) and Node.js (for
     # actions/checkout). The image's own Hugo is older than HUGO_VERSION and
-    # is replaced by a build of Hugo with citations below.
+    # is replaced by Hugo with citations below.
     container:
       image: hugomods/hugo:exts-0.147.9
     env:
-      # Hugo v0.170.0 with Pandoc-style citations, built from the hugo/
-      # directory of this goldmark-citeproc release (see readme.md).
-      GOLDMARK_CITEPROC_REPO: https://github.com/front-matter/goldmark-citeproc.git
+      # Hugo v0.170.0 with Pandoc-style citations, from this release of
+      # goldmark-citeproc (see readme.md). The checksum is of its archive
+      # for linux_amd64.
       GOLDMARK_CITEPROC_VERSION: v0.1.1
+      HUGO_CITEPROC_SHA256: a29d72ca650dfade01f25b6fc8c74f32fd81750f46dd350ee3fd9e7921fa22ed
       HUGO_VERSION: 0.170.0
-      # The image's Go is older than the 1.27 that Hugo needs; Go fetches it.
-      GOTOOLCHAIN: auto
       TAILWIND_VERSION: 4.3.5
       TAILWIND_SHA256: bb050edd13f15006d872a9bb1772b908618a8df6806d30bf095cba26a09e640b
     steps:
@@ -48,15 +48,14 @@ jobs:
           git lfs install --local
           git lfs pull --exclude "assets/archive/**"
 
-      # Stock Hugo can't load goldmark extensions, so build Hugo with
+      # Stock Hugo can't load goldmark extensions, so use Hugo built with
       # goldmark-citeproc. Static (no cgo), so it runs on the Alpine image.
-      - name: Build Hugo with citations
+      - name: Install Hugo with citations
         run: |
-          # git clone, not a fetch into a fresh `git init`: the repository
-          # uses SHA-256 object names, which clone detects.
-          git -c advice.detachedHead=false clone -q --depth 1 \
-            --branch "$GOLDMARK_CITEPROC_VERSION" "$GOLDMARK_CITEPROC_REPO" /tmp/goldmark-citeproc
-          /tmp/goldmark-citeproc/hugo/build.sh /usr/local/bin/hugo
+          wget -qO /tmp/hugo.tar.gz \
+            "https://github.com/front-matter/goldmark-citeproc/releases/download/${GOLDMARK_CITEPROC_VERSION}/hugo-citeproc_${GOLDMARK_CITEPROC_VERSION}_linux_amd64.tar.gz"
+          echo "${HUGO_CITEPROC_SHA256}  /tmp/hugo.tar.gz" | sha256sum -c -
+          tar -xzf /tmp/hugo.tar.gz -C /usr/local/bin hugo
           hugo version | grep -q "v${HUGO_VERSION}"
 
       - name: Install the Tailwind CSS standalone CLI
