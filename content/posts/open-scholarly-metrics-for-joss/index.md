@@ -13,6 +13,7 @@ tags:
 doi: 10.53731/rbqhe51-97aq74v-ag89n
 license: CC-BY-4.0
 image: barchart-1.png
+nocite: '@fennerWhatCanArticleLevel2013'
 ---
 
 The Journal of Open Source Software ([JOSS](https://joss.theoj.org/)) is a developer friendly, open access journal for research software packages published as open source software. JOSS started publishing in 2016, and has published more than 1,500 articles so far. After five years and that many articles, it is time to have a closer look at how JOSS content is reused. Given the context of publishing open access articles about open source software, it is only natural to look at reuse using open (scholarly) metrics, taking advantage of the fact that JOSS is registering all its articles as Crossref DOIs, and Crossref keeps track of citation counts and makes them openly available in the Crossref REST API (via the [is-referenced-by-count](https://stackoverflow.com/questions/48192924/crossref-api-tracing-doi-citations) property). It is straightforward to collect this information from Crossref using a [Jupyter notebook](https://github.com/front-matter/journal-notebooks) and visualize it:
@@ -50,8 +51,3 @@ Here **Crossref** is the combined number of citations collected via the REST API
 Using the [Jupyter notebook](https://github.com/front-matter/journal-notebooks/blob/main/index.ipynb) there are several paths one could follow to go into more detail. Or one can expand on the work done for JOSS by Charlotte Soneson ([JOSS Submission Analysis](http://www.theoj.org/joss-analytics/joss-submission-analytics.html)) addressing very similar questions and in much more detail (sans the social media usage), for example the software licenses used for the code repositories described in the JOSS papers:
 
 *Note: updated October 26, 2021 with a link to the JOSS analysis done by Charlotte Soneson.*
-
-## References
-
-1.  Wickham H, Averick M, Bryan J, et al. Welcome to the Tidyverse. *JOSS*. 2019;4(43):1686. doi:10.21105/joss.01686 [@wickhamWelcomeTidyverse2019a]
-2.  Fenner M. What Can Article-Level Metrics Do for You? *PLoS Biol*. 2013;11(10):e1001687. doi:10.1371/journal.pbio.1001687 [@fennerWhatCanArticleLevel2013]

@@ -13,6 +13,7 @@ tags:
 doi: 10.53731/rdv0jyq-vpb7a9j-zwqzg
 license: CC-BY-4.0
 image: cff_counts-1.png
+nocite: '@fennerBriard2021'
 ---
 
 In August GitHub added enhanced support for citation-file-format [@fennerStepForwardSoftware2021] (CFF) to all GitHub repositories. As you can see in the chart below (kindly provided by [Stephan Druskat](https://github.com/sdruskat) and based on GitHub queries for CFF files), this has led to a significant increase of repositories using CFF files and thus exposing software metadata that go beyond what GitHub provides via other means.
@@ -78,13 +79,3 @@ As a command-line tool, briard can be integrated with a number of workflows, inc
 Ultimately the goal is to increase the adoption of richer metadata for open source software, which in turn will enable important use cases from discovery to academic credit. As of today, [251,633 DataCite DOIs have been registered for software](https://commons.datacite.org/doi.org?query=*&resource-type=software), including [218,810 DOIs (87.0%) via the Zenodo repository](https://commons.datacite.org/doi.org?query=client.uid%3Acern.zenodo&resource-type=software). The briard library makes it straightforward to convert the metadata for these software libraries into CFF files that can then be stored with the source code repository. A good starting point would be the GitHub/Zenodo integration, where we could add CFF files to the GitHub repository (if not yet existing) in addition to writing DOI metadata.
 
 Obviously not all source code for software DOIs is stored in GitHub, and for this reason, Stephan Druskat and I started to look into how to add similar [software citation functionality to GitLab](https://gitlab.com/sdruskat/gitlab) in the Force2021 hackathon last week.
-
-## References
-
-Fenner M. A step forward for software citation: GitHub's enhanced software citation support. Published online August 24, 2021. doi:10.53731/r9531p1-97aq74v-ag78v [@fennerStepForwardSoftware2021]
-
-Fenner M. Join us for the Force2021 Hackathon. Published online November 16, 2021. doi:10.53731/rckvde5-tzg61kj-7zvc1 [@fennerJoinUsForce20212021a]
-
-Fenner M. Registering content with Crossref or DataCite. Published online October 22, 2021. doi:10.53731/rbjgna1-97aq74v-ag811 [@fennerRegisteringContentCrossref2021a]
-
-Fenner M. Briard. Published online December 16, 2021. doi:10.5281/ZENODO.5785519 [@fennerBriard2021]

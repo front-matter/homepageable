@@ -16,11 +16,11 @@ license: CC-BY-4.0
 image: bildschirmfoto-2018-12-19-um-15.36.18.webp
 ---
 
-All DataCite DOIs have associated metadata, described in the DataCite Metadata Schema Documentation (DataCite Metadata Working Group ([2017](https://blog.datacite.org/introducing-datacite-json/#ref-https://doi.org/10.5438/0014))), validated and stored as XML in the DataCite Metadata Store (MDS). These metadata are then made available via DataCite APIs and services. For these services XML is not always the best format, and we are thus providing the metadata in other formats, most notably JSON. The problem with our approach so far has been that this JSON was not properly defined, creating overhead and ambiguity both for our internal services and for our users. To change this situation, and to make it easier to work with metadata for DataCite DOIs, we today are announcing ****DataCite JSON****.
+All DataCite DOIs have associated metadata, described in the DataCite Metadata Schema Documentation [@datacitemetadataworkinggroupDataCiteMetadataSchema2017a], validated and stored as XML in the DataCite Metadata Store (MDS). These metadata are then made available via DataCite APIs and services. For these services XML is not always the best format, and we are thus providing the metadata in other formats, most notably JSON. The problem with our approach so far has been that this JSON was not properly defined, creating overhead and ambiguity both for our internal services and for our users. To change this situation, and to make it easier to work with metadata for DataCite DOIs, we today are announcing ****DataCite JSON****.
 
 ### What is DataCite JSON?
 
-DataCite JSON represents all metadata elements and attributes available in DataCite XML, and can be converted from and to DataCite XML via several DataCite services (MDS API, EZ API, DOI Fabrica, Content Negotiation) that internally all use the bolognese metadata conversion library (Fenner ([2017](https://blog.datacite.org/introducing-datacite-json/#ref-https://doi.org/10.5438/n138-z3mk))), which also provides a command-line utility. Both our new Elasticsearch Search index and the updated JSON REST API (more on those in another blog post) use DataCite JSON. The bolognese metadata conversion library uses DataCite JSON as the intermediary format, for example when converting BibTeX to schema.org JSON-LD or JATS XML.
+DataCite JSON represents all metadata elements and attributes available in DataCite XML, and can be converted from and to DataCite XML via several DataCite services (MDS API, EZ API, DOI Fabrica, Content Negotiation) that internally all use the bolognese metadata conversion library [@fennerBologneseRubyLibrary2017d], which also provides a command-line utility. Both our new Elasticsearch Search index and the updated JSON REST API (more on those in another blog post) use DataCite JSON. The bolognese metadata conversion library uses DataCite JSON as the intermediary format, for example when converting BibTeX to schema.org JSON-LD or JATS XML.
 
 ## Is DataCite JSON different from DataCite XML?
 
@@ -33,9 +33,3 @@ To see DataCite JSON in action, lookup the DOI metadata of your favorite DOI in 
 We hope that DataCite JSON makes it easier to work with DataCite metadata, helping to improve metadata quality and re-use. We encourage users to adapt their tools to take advantage of DataCite JSON, and to consider DataCite JSON also when working with metadata not associated with a DataCite DOI, but when a description of scholarly resources with standard metadata and using JSON is needed. Watch out for more information about DataCite JSON in 2019, or reach out to us with questions or feedback via [mailto:support@datacite.org](mailto:support@datacite.org).
 
 *This blog post was originally published [@fennerIntroducingDataCiteJSON2018a] on the DataCite Blog.*
-
-## References
-
-DataCite Metadata Working Group. DataCite Metadata Schema Documentation for the Publication and Citation of Research Data v4.1. Published online 2017:72 pages. doi:10.5438/0014 [@datacitemetadataworkinggroupDataCiteMetadataSchema2017a]
-
-Fenner M. Bolognese: a Ruby library for conversion of DOI Metadata. Published online February 25, 2017. doi:10.5438/N138-Z3MK [@fennerBologneseRubyLibrary2017d]

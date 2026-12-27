@@ -40,7 +40,3 @@ The full-text index was updated to support searching by DOI, either as identifie
 ![](Bildschirmfoto-2023-09-04-um-15.30.49.png)
 
 This functionality will be further enhanced in the future by integrating with the Crossref [Cited-By](https://www.crossref.org/services/cited-by/) service to find citations of Rogue Scholar blog posts elsewhere.
-
-## References
-
-1.  Smith, A. M., Katz, D. S., Niemeyer, K. E., & FORCE11 Software Citation Working Group. (2016). Software citation principles. *PeerJ Computer Science*, *2*, e86. <https://doi.org/10.7717/peerj-cs.86>

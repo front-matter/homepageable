@@ -16,7 +16,7 @@ license: CC-BY-4.0
 image: 230785.jpeg
 ---
 
-[Eating your own dog food](https://newrepublic.com/article/115349/dogfooding-tech-slang-working-out-glitches) is a slang term to describe that an organization should itself use the products and services it provides. For DataCite this means that we should use DOIs with appropriate metadata and strategies for long-term preservation for the scholarly outputs we produce. For the most part this is not research data, but rather technical documents such as the DataCite Schema and its documentation ([2016](https://blog.datacite.org/eating-your-own-dog-food/#ref-https://doi.org/10.5438/0012)).
+[Eating your own dog food](https://newrepublic.com/article/115349/dogfooding-tech-slang-working-out-glitches) is a slang term to describe that an organization should itself use the products and services it provides. For DataCite this means that we should use DOIs with appropriate metadata and strategies for long-term preservation for the scholarly outputs we produce. For the most part this is not research data, but rather technical documents such as the DataCite Schema and its documentation [-@datacitemetadataworkinggroupDataCiteMetadataSchema2016].
 
 These outputs also include the posts on this blog, where we discuss topics relevant for the DataCite community, but also of broader interest to anyone who cares about research data, persistent identifiers, and scholarly infrastructure. And starting today all blog posts on this blog will have a DOI, metadata and use a persistent storage mechanism.
 
@@ -28,7 +28,7 @@ The simplicity is particularly important here, as registering the DOIs and metad
 
 ### Generating DOIs
 
-The DOIs for this blog are generated automatically, using a modified base32 encoding algorithm that is provided by Cirneco, as discussed last week (Fenner, [2016](https://blog.datacite.org/eating-your-own-dog-food/#ref-https://doi.org/10.5438/55E5-T5C0)). The DOI is generated and minted when a new post is pushed to [https://blog.datacite.org](https://blog.datacite.org/). This avoids two problems: a) DOI-like strings in the wild before publication and b) the randomly generated DOI exists already (we can simply generate a new one). All DOIs are short, without semantic infomation that might change over time, and with a checksum to minimize transcription errors, for example **https://doi.org/10.5438/XCBJ-G7ZY**. Going forward we encourage users to link to the DataCite Blog using the DOI, as these links will continue to work even if we ever move the blog to a different location.
+The DOIs for this blog are generated automatically, using a modified base32 encoding algorithm that is provided by Cirneco, as discussed last week [@fennerCoolDOIs2016a]. The DOI is generated and minted when a new post is pushed to [https://blog.datacite.org](https://blog.datacite.org/). This avoids two problems: a) DOI-like strings in the wild before publication and b) the randomly generated DOI exists already (we can simply generate a new one). All DOIs are short, without semantic infomation that might change over time, and with a checksum to minimize transcription errors, for example **https://doi.org/10.5438/XCBJ-G7ZY**. Going forward we encourage users to link to the DataCite Blog using the DOI, as these links will continue to work even if we ever move the blog to a different location.
 
 ### Generating Metadata
 
@@ -57,7 +57,7 @@ The default metadata are metadata that always stay the same for the blog, such a
 
 Finally, there are metadata that we can automatically extract from the blog post, and we are currently doing this for the `description` and `relatedIdentifier`. This blog uses Pandoc and BibTex to generate the references section at the end, and we can fetch this information and convert it into the format needed for `relatedIdentifier`.
 
-Taken together we can provide all metadata that are *required* or *recommended* in the Metadata Schema documentation ([2016](https://blog.datacite.org/eating-your-own-dog-food/#ref-https://doi.org/10.5438/0012)), and we can do this without any extra effort for the author. The full XML is avalailable [here](https://data.crosscite.org/application/vnd.datacite.datacite+xml/10.5438/4K3M-NYVG).
+Taken together we can provide all metadata that are *required* or *recommended* in the Metadata Schema documentation [-@datacitemetadataworkinggroupDataCiteMetadataSchema2016], and we can do this without any extra effort for the author. The full XML is avalailable [here](https://data.crosscite.org/application/vnd.datacite.datacite+xml/10.5438/4K3M-NYVG).
 
 Not all blog posts need to be cited formally with metadata in a *references* list formatted according to a specific citation style. But these metadata greatly help with discovery, a search in DataCite Search for [eating dog food](http://search.datacite.org/works?query=eating+dog+food) will for example bring up this blog post as the first hit.
 
@@ -68,9 +68,3 @@ Using DOIs means that readers not only expect rich metadata that help with citat
 ## Acknowledgments
 
 This blog post was originally published [@fennerEatingYourOwn2016] on the DataCite Blog.
-
-## References
-
-DataCite Metadata Working Group. DataCite Metadata Schema Documentation for the Publication and Citation of Research Data v4.0. Published online 2016:45 pages. doi:10.5438/0012 [@datacitemetadataworkinggroupDataCiteMetadataSchema2016]
-
-Fenner M. Cool DOI's. Published online December 15, 2016. doi:10.5438/55E5-T5C0 [@fennerCoolDOIs2016a]

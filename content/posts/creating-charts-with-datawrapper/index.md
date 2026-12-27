@@ -13,7 +13,6 @@ tags:
 - Chart
 doi: 10.53731/r294649-6f79289-8cw15
 license: CC-BY-4.0
-nocite: '@darcyCanRelationshipDoctors2009, @moherPreferredReportingItems2009'
 ---
 
 Figures are an important part of any scientific document. While the kind of figure commonly used obviously varies between disciplines, charts are an important part of many publications. There are two problems in how charts are currently used:
@@ -74,16 +73,8 @@ Datawrapper uses the ****d3.js**** and ****Highcharts**** Javascript libraries f
 
 </div>
 
-Most journal articles see the highest usage immediately after publication, and the light purple line shows this pattern for Darcy et al. (2009). The dark purple line for Moher et al. (2009) – published on the same day – on the other hand shows a highly unusual usage pattern, as the usage actually increases over time, starting about 1 1/2 years after publication. The article is a guideline for reporting systematic reviews and meta-analyses, and is now viewed more often than directly after publication four years ago.
+Most journal articles see the highest usage immediately after publication, and the light purple line shows this pattern for @darcyCanRelationshipDoctors2009. The dark purple line for @moherPreferredReportingItems2009 – published on the same day – on the other hand shows a highly unusual usage pattern, as the usage actually increases over time, starting about 1 1/2 years after publication. The article is a guideline for reporting systematic reviews and meta-analyses, and is now viewed more often than directly after publication four years ago.
 
 Datawrapper does three things: it makes it easy to generate charts, it allows you to embed them directly into your webpage (using an `<iframe>` tag), and it is Open Source software (MIT license, Github repo [here](https://github.com/datawrapper/datawrapper)) so that you can help improve the code and host this service on your own. DataWrapper was written in Javascript and PHP by a group of German journalists, and the main focus is data journalism where the service has become really [popular](http://blog.datawrapper.de/2013/datawrapper-crosses-mark-of-10-million-visits/) with more than 3.5 million views of embedded charts in May 2013 alone.
 
 Datawrapper is a perfect tool for science blogs and websites with scientific content, but it can also enhance the charts in scientific articles. We need a few additional chart types, error bars and more flexible labeling. And we might want to add a license picker, making it easy to add a Creative Commons license so that it is clear how the chart can be reused. Datawrapper is intended for online use, but the service can also save the charts as PNG or PDF. We would want to add saving to SVG (already used for online rendering) for easier embedding into the XML and ePub versions of articles.
-
-## References
-
-D'Arcy, E., & Moynihan, R. (2009). Can the relationship between doctors and drug companies ever be a healthy one? *PLoS Medicine*, *6*(7), e1000075. Retrieved from <http://doi.org/10.1371/journal.pmed.1000075>
-
-Moher, D., Liberati, A., Tetzlaff, J., & Altman, D. G. (2009). Preferred reporting items for systematic reviews and meta-analyses: The pRISMA statement. *PLoS Medicine*, *6*(7), e1000097. Retrieved from <http://doi.org/10.1371/journal.pmed.1000097>
-
-------------------------------------------------------------------------

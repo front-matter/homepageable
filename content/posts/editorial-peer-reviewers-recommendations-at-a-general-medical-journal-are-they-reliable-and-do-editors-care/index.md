@@ -14,6 +14,7 @@ tags:
 doi: 10.53731/r294649-6f79289-8cw4y
 license: CC-BY-4.0
 image: 3157621454_902378aa2f-1.jpeg
+nocite: '@kravitzEditorialPeerReviewers2010'
 ---
 
 Peer review is central to how we evaluate science and therefore how journal papers, grants, and jobs are awarded. Peer review is done in many different ways, and has dramatically changed in the last 25 years. But the purpose of peer review is still to improve the quality of research by providing feedback and to evaluate the quality of research. The evaluation serves as a filter both for limited resources (e.g. grants or jobs; publication in a journal is no longer a limited resource), and for other researchers to focus on the most relevant work in their field.
@@ -52,9 +53,3 @@ Several studies have shown [@hallFateEpidemiologicManuscripts2007] that most rej
 \* [Peer review: What is it good for?](https://web.archive.org/web/20120611094155/http://cameronneylon.net/blog/peer-review-what-is-it-good-for/) (Cameron Neylon)\
 \* [Peer Review VI](https://web.archive.org/web/20120611094155/http://backreaction.blogspot.com/2010/04/peer-review-vi.html) (Sabine Hossenfelder)\
 \* [The value of peer review](https://web.archive.org/web/20120611094155/http://blogs.nature.com/mfenner/2009/07/13/the-value-of-peer-review) (me)
-
-## References
-
-Kravitz RL, Franks P, Feldman MD, Gerrity M, Byrne C, Tierney WM. Editorial Peer Reviewers' Recommendations at a General Medical Journal: Are They Reliable and Do Editors Care? Sampson M, ed. *PLoS ONE*. 2010;5(4):e10072. doi:10.1371/journal.pone.0010072 [@kravitzEditorialPeerReviewers2010]
-
-Hall SA, Wilcox AJ. The Fate of Epidemiologic Manuscripts: A Study of Papers Submitted to Epidemiology. *Epidemiology*. 2007;18(2):262-265. doi:10.1097/01.ede.0000254668.63378.32 [@hallFateEpidemiologicManuscripts2007]

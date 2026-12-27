@@ -24,7 +24,7 @@ Newly registered (and tagged findable) DOIs now appear in the DataCite Search in
 
 ## Advanced DOI Search in DOI Fabrica
 
-This faster indexing makes it possible for members and clients to use the Search index also in [DOI Fabrica](https://doi.datacite.org/), enabling the same advanced search functionality available in DataCite Search, but also including DOIs in ****draft**** or ****registered**** state. Our Solr search index could not be used in DOI Fabrica, as users would not see newly created or updated DOIs because of the indexing delay. This makes it much easier to manage DOIs and associated metadata, e.g. by filtering for DOIs in draft state or finding DOIs using the retired metadata schemata 2.1 and 2.2. And it is the first time that we provide DOI registration and search in a single user interface; this kind of simplification is one of our themes for 2019 \[Dasler ([2018](https://blog.datacite.org/improving-search/#ref-https://doi.org/10.5438/bckb-qy95))\].
+This faster indexing makes it possible for members and clients to use the Search index also in [DOI Fabrica](https://doi.datacite.org/), enabling the same advanced search functionality available in DataCite Search, but also including DOIs in ****draft**** or ****registered**** state. Our Solr search index could not be used in DOI Fabrica, as users would not see newly created or updated DOIs because of the indexing delay. This makes it much easier to manage DOIs and associated metadata, e.g. by filtering for DOIs in draft state or finding DOIs using the retired metadata schemata 2.1 and 2.2. And it is the first time that we provide DOI registration and search in a single user interface; this kind of simplification is one of our themes for 2019 [@daslerDataCite2018Wrapup2018a].
 
 ## Search for Everything
 
@@ -43,7 +43,7 @@ One important limitation of our previous search index, and a common issue with m
 
 ## Implementation
 
-The above changes were made possible by updating our search index service from an old version of Solr (4.0) to a recent version of Elasticsearch (6.3). We switched to Elasticsearch, as it works better with our new JSON-based workflow – see our December blog post about JSON \[Fenner ([2018](https://blog.datacite.org/improving-search/#ref-https://doi.org/10.5438/1pca-1y05))\] – and we can use a [hosted service](https://aws.amazon.com/elasticsearch-service/) tightly integrated with the rest of our infrastructure thereby reducing the support effort needed.
+The above changes were made possible by updating our search index service from an old version of Solr (4.0) to a recent version of Elasticsearch (6.3). We switched to Elasticsearch, as it works better with our new JSON-based workflow – see our December blog post about JSON [@fennerIntroducingDataCiteJSON2018a] – and we can use a [hosted service](https://aws.amazon.com/elasticsearch-service/) tightly integrated with the rest of our infrastructure thereby reducing the support effort needed.
 
 ## Next
 
@@ -52,9 +52,3 @@ Not all DataCite services have been switched to the new search index, the [Stats
 In the coming weeks and months, we will also provide better documentation, and improve performance and fix any bugs we encounter. We will also work with our members to better understand what kind of queries they are most interested in, and how we can better support these queries in the search interface.
 
 *This blog post was originally published [@fennerDataCitesNewSearch2019] on the DataCite Blog.*
-
-## References
-
-Dasler R. DataCite 2018 Wrap-up and 2019 Preview. Published online December 18, 2018. doi:10.5438/BCKB-QY95 [@daslerDataCite2018Wrapup2018a]
-
-Fenner M. Introducing DataCite JSON. Published online December 19, 2018. doi:10.53731/r79spkh-97aq74v-ag4xz [@fennerIntroducingDataCiteJSON2018]

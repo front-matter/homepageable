@@ -14,6 +14,7 @@ tags:
 doi: 10.53731/r294649-6f79289-8cw4f
 license: CC-BY-4.0
 image: 101350718_fa52fcef35.jpeg
+nocite: '@EvidencebasedMedicine2023'
 ---
 
 Following the *ScienceOnline2010* conference, librarian Dorothea Salo [wrote on her blog](https://web.archive.org/web/20120611111844/http://scienceblogs.com/bookoftrogool/2010/01/science_online_2010_scientists.php):
@@ -63,11 +64,3 @@ Libraries don't have to reinvent all the Web 2.0 tools for scientists that are a
 1.  I would like to be proven wrong by great examples of libraries gone Web 2.0.
 2.  My university picked RefWorks as its primary reference manager.
 3.  Scopus is already pretty good at this.
-
-## References
-
-Evidence-based medicine. (2023). In *Wikipedia*. <https://en.wikipedia.org/w/index.php?title=Evidence-based_medicine&oldid=1168875604>
-
-Fenner, M. (2010). *ORCID or how to build a unique identifier for scientists in 10 easy steps*. <https://doi.org/10.53731/r294649-6f79289-8cw3k>
-
-![Related Posts Plugin for WordPress, Blogger...](pixel.png)

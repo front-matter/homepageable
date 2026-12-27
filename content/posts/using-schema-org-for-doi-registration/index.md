@@ -14,10 +14,10 @@ tags:
 doi: 10.53731/r79zrr1-97aq74v-ag5k1
 license: CC-BY-4.0
 image: schema-org.png
-nocite: '@cruseDataCiteBlog2015, @fennerAnnouncingOrganizationIdentifier2016, @fennerCoolDOIs2016, @fennerEatingYourOwn2016'
+nocite: '@fennerCoolDOIs2016'
 ---
 
-Three weeks ago we started assigning DOIs to every post on this blog (Fenner, [2016c](https://blog.datacite.org/schema-org-register-dois/#ref-https://doi.org/10.5438/4K3M-NYVG)). The process we implemented uses a new [command line utility](https://github.com/datacite/cirneco) and integrates well with our the publishing workflow, with (almost) no extra effort compared to how we published blog posts before.
+Three weeks ago we started assigning DOIs to every post on this blog [@fennerEatingYourOwn2016]. The process we implemented uses a new [command line utility](https://github.com/datacite/cirneco) and integrates well with our the publishing workflow, with (almost) no extra effort compared to how we published blog posts before.
 
 Given that DataCite is a DOI registration agency, we obviously are careful about following best practices for assigning DOIs. DataCite focusses on DOIs for research data, but many of the general principles can also apply to blog posts. And we have learned a few things already.
 
@@ -143,11 +143,11 @@ Publishing a blog post with embedded schema.org metadata, which is then used to 
 
 A DOI for a DataCite blog post is minted in phase 2, i.e. as soon as it is clear that the post will be published. What we are not doing at this phase is making the metadata public – we set the `is_active` flag in the DataCite MDS to false. This prevents indexing in DataCite Search, and the post can only be found if you know the DOI. For sensitive content we could redirect the DOI to a generic landing page, but that would be overkill for the typical blog post. Once the post is published, we set the `is_active` flag to true, enabling indexing, and show the post on the DataCite blog homepage.
 
-With this workflow we have the DOI before publication, which is helpful as a link to collect limited feedback, or for joint blog posts with other organizations, such as our organization identifier blog post in November (Fenner, [2016a](https://blog.datacite.org/schema-org-register-dois/#ref-https://doi.org/10.5438/TNHX-54CG)).
+With this workflow we have the DOI before publication, which is helpful as a link to collect limited feedback, or for joint blog posts with other organizations, such as our organization identifier blog post in November [@fennerAnnouncingOrganizationIdentifier2016].
 
 On the other hand, we should not register the DOI too early, e.g. for draft posts that are never published. What we should also avoid is using something that looks like a DOI, but is not registered with the Handle system. Geoff Bilder has described the problems with such DOI-like strings as internal identifiers in a June 2016 [post](http://blog.crossref.org/2016/06/doi-like-strings-and-fake-dois.html) on the Crossref blog.
 
-The DataCite blog uses "cool" DOIs that are generated from random numbers using the base32 algorithm (Fenner, [2016b](https://blog.datacite.org/schema-org-register-dois/#ref-https://doi.org/10.5438/55E5-T5C0)). We have modified this process a little bit: we create an internal identifier (we call them accession number) that contains a random number unique to the DataCite blog for every draft post – this post has accession number `MS-12`. When we mint the DOI this accession number - ignoring letters and hyphens - is turned into a DOI, and the DOI can be predicted because of the base32 algorithm. This workflow avoids using DOI-like strings as internal identifiers, and eliminates the small risk of using the same random number twice when minting a DOI.
+The DataCite blog uses "cool" DOIs that are generated from random numbers using the base32 algorithm [@fennerCoolDOIs2016a]. We have modified this process a little bit: we create an internal identifier (we call them accession number) that contains a random number unique to the DataCite blog for every draft post – this post has accession number `MS-12`. When we mint the DOI this accession number - ignoring letters and hyphens - is turned into a DOI, and the DOI can be predicted because of the base32 algorithm. This workflow avoids using DOI-like strings as internal identifiers, and eliminates the small risk of using the same random number twice when minting a DOI.
 
 ### Blog posts in JATS XML
 
@@ -157,7 +157,7 @@ JATS is an appropriate format for the blog posts of this blog, and starting this
 
 ### The blog as container
 
-Also this week we assigned a DOI to the DataCite blog itself (Cruse, Rueda, Garza, & Fenner, [2015](https://blog.datacite.org/schema-org-register-dois/#ref-https://doi.org/10.5438/0000-00SS)). The blog is added as a `isPartOf` relation to the schema.org and DataCite metadata of each blog post. This should facilitate discovery of related content via metadata, and allows users to also refer to the blog itself instead of individual posts. The blog is registered as a `resourceTypeGeneral` of Collection.
+Also this week we assigned a DOI to the DataCite blog itself [@cruseDataCiteBlog2015]. The blog is added as a `isPartOf` relation to the schema.org and DataCite metadata of each blog post. This should facilitate discovery of related content via metadata, and allows users to also refer to the blog itself instead of individual posts. The blog is registered as a `resourceTypeGeneral` of Collection.
 
 The alternative would have been to describe the DataCite blog as the `publisher` of our blog posts. We are using **DataCite** as `publisher` instead, as we feel the publisher should be a person or organization.
 

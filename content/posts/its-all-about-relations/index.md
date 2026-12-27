@@ -16,11 +16,11 @@ license: CC-BY-4.0
 image: oak_ridge.png
 ---
 
-In a [guest post](https://blog.datacite.org/location-of-the-citation/) two weeks ago Elizabeth Hull explained that only 6% of Dryad datasets associated with a journal article are found in the reference list of that article, data she also presented at the IDCC conference in February (Mayo, Hull, & Vision, [2015](https://blog.datacite.org/its-all-about-relations/#ref-https://doi.org/10.5281/zenodo.32412)). This number has increased from 4% to 8% between 2011-2014, but is still low. One important reason is missing incentives: we don't yet have the same automated citation linking between articles and data that exists between articles thanks to [Crossref](http://www.crossref.org/).
+In a [guest post](https://blog.datacite.org/location-of-the-citation/) two weeks ago Elizabeth Hull explained that only 6% of Dryad datasets associated with a journal article are found in the reference list of that article, data she also presented at the IDCC conference in February [@mayoLocationCitationChanging2015a]. This number has increased from 4% to 8% between 2011-2014, but is still low. One important reason is missing incentives: we don't yet have the same automated citation linking between articles and data that exists between articles thanks to [Crossref](http://www.crossref.org/).
 
 Wouldn't it be nice if a data publisher such as the Oak Ridge National Laboratory is automatically informed about journal articles citing one of their datasets?
 
-The challenge: both DataCite and Crossref collect metadata as part of the respective DOI registration services they provide. These metadata describe the information required for a citation (title, authors, publication date, etc.) (DataCite Metadata Working Group, [2014](https://blog.datacite.org/its-all-about-relations/#ref-https://doi.org/10.5438/0010)). And the metadata can contain references to related resources. But what is missing is an automated exchange of the information collected by Crossref and DataCite.
+The challenge: both DataCite and Crossref collect metadata as part of the respective DOI registration services they provide. These metadata describe the information required for a citation (title, authors, publication date, etc.) [@datacitemetadataworkinggroupDataCiteMetadataSchema2014a]. And the metadata can contain references to related resources. But what is missing is an automated exchange of the information collected by Crossref and DataCite.
 
 We can't simply store information coming from Crossref in the DataCite Metadata Store ([MDS](https://mds.datacite.org/)) for two reasons:
 
@@ -31,7 +31,7 @@ DataCite thus needs a service to enhance its DataCite Metadata Store (MDS). Data
 
 The new service is called [DataCite Event Data](https://eventdata.test.datacite.org/), and the screenshot above shows six data citations coming from Crossref. The software powering the service is called [Lagotto](http://www.lagotto.io/), open source software originally developed in 2009 by the Open Access publisher [Public Library of Science](http://www.plos.org/). While Lagotto provides the basic functionality needed for the Event Data service, significant development effort was required to enable the full functionality described above. This work was done, and will continue, in close collaboration with Crossref, as Crossref wants to address similar use cases. Although the core Crossref infrastructure is built around citation linking of publications, Crossref is working on [registering other online events associated with Crossref DOIs](http://blog.crossref.org/2016/02/event-data-open-for-your-interpretation.html), e.g. a Wikipedia page referencing one or more journal articles.
 
-This Tuesday we released version 5 of the Lagotto software (Fenner et al., [2016](https://blog.datacite.org/its-all-about-relations/#ref-https://doi.org/10.5281/ZENODO.49516)) with support for what we need for the Event Data service. The release would not have been possible without developer [Joe Wass](https://github.com/afandian) from Crossref. The list of changes is long and can be read about in detail in the [release notes](https://github.com/lagotto/lagotto/releases/tag/v.5.0.1). The highlights include:
+This Tuesday we released version 5 of the Lagotto software [@fennerLagotto5012016a] with support for what we need for the Event Data service. The release would not have been possible without developer [Joe Wass](https://github.com/afandian) from Crossref. The list of changes is long and can be read about in detail in the [release notes](https://github.com/lagotto/lagotto/releases/tag/v.5.0.1). The highlights include:
 
 1.  A **deposits** API allowing anyone with a valid API key to push events into the system using a JSON object which can be (almost) as simple as
 
@@ -55,11 +55,3 @@ In the coming months DataCite and Crossref will continue developing the platform
 ## Acknowledgments
 
 This blog post was originally published [@fennerItsAllRelations2016] on the DataCite Blog.
-
-## References
-
-DataCite Metadata Working Group. DataCite Metadata Schema for the Publication and Citation of Research Data v3.1: Documentation. Published online 2014:38 pages. doi:10.5438/0010 [@datacitemetadataworkinggroupDataCiteMetadataSchema2014a]
-
-Fenner M, Wass J, Song J, et al. Lagotto 5.0.1. Published online April 12, 2016. doi:10.5281/ZENODO.49516 [@fennerLagotto5012016a]
-
-Mayo C, Hull EA, Vision TJ. The Location Of The Citation: Changing Practices In How Publications Cite Original Data In The Dryad Digital Repository. Published online October 19, 2015. doi:10.5281/ZENODO.32412 [@mayoLocationCitationChanging2015a]

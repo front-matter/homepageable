@@ -563,7 +563,3 @@ CSVY is compatible with [CSV on the Web](https://www.w3.org/2013/csvw/wiki/Main_
 CSVY is not meant to cover all use cases for CSV files, but should be useful to many people working with CSV. The critical factor is of course tool support in languages that commonly are used to work with CSV files, e.g. Python, R, and Javascript. I learned today that the [rio package for R](https://cran.r-project.org/web/packages/rio/index.html) is supporting CSVY, so that is a great start. For more information about CSVY go to [http://csvy.org](http://csvy.org/).
 
 *This blog post was originally published [@fennerThinkingCSV2016b] on the DataCite Blog.*
-
-## References
-
-Fenner M. Using YAML Frontmatter with CSV. Published online September 3, 2015. doi:10.53731/r79tfth-97aq74v-ag53f [@fennerUsingYAMLFrontmatter2015b]

@@ -13,6 +13,7 @@ tags:
 doi: 10.53731/rc3j5sn-tzg61kj-7ztra
 license: CC-BY-4.0
 image: Bildschirmfoto-2021-11-04-um-09.15.49.png
+nocite: '@shottonCoverageOpenCitation2021'
 ---
 
 Last Friday the OpenCitations blog [published a guest post](https://opencitations.wordpress.com/2021/10/27/coverage-of-open-citation-data-approaches-parity-with-web-of-science-and-scopus/) by [Alberto Martín-Martín](mailto:albertomartin@ugr.es) that describes the coverage by [COCI](https://opencitations.net/index/coci) and other open citation data compared to subscription citation indexes. This is an important blog post, as it changes how we think about citations and open metrics.
@@ -49,9 +50,3 @@ The analysis was done using 2,515 papers published in 2006, and there are small 
 But the main conclusion is very clear: open citation indexes are comparable in terms of coverage to subscription citation services, and the decision to use a subscription service should be based on convenience rather than coverage. I can't emphasize enough the importance of this critical milestone, and I congratulate Alberto Martín-Martín and his team on doing this work.
 
 I would not be surprised to see comments and publications in the coming weeks and months arguing with these findings. This reminds me of a discussion we had about 15 years ago comparing the reliability of Wikipedia compared to the Encyclopedia Britannica, started by a study published in *Nature* (Giles 2015, Internet encyclopaedias go head to head [@gilesInternetEncyclopaediasGo2005]). I fully expect the final outcome here to be similar.
-
-## References
-
-1.  Shotton D. Coverage of open citation data approaches parity with Web of Science and Scopus. OpenCitations blog. Published October 27, 2021. Accessed July 2, 2023. <https://opencitations.wordpress.com/2021/10/27/coverage-of-open-citation-data-approaches-parity-with-web-of-science-and-scopus/>
-2.  Martín-Martín A, Thelwall M, Orduna-Malea E, Delgado López-Cózar E. Google Scholar, Microsoft Academic, Scopus, Dimensions, Web of Science, and OpenCitations' COCI: a multidisciplinary comparison of coverage via citations. *Scientometrics*. 2021;126(1):871-906. doi:10.1007/s11192-020-03690-4 [@martin-martinGoogleScholarMicrosoft2021]
-3.  Giles J. Internet encyclopaedias go head to head. *Nature*. 2005;438(7070):900-901. doi:10.1038/438900a [@gilesInternetEncyclopaediasGo2005]

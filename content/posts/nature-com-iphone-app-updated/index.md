@@ -23,7 +23,3 @@ Earlier this year I wrote about [@fennerNaturecomIPhoneApp2010b] the Nature.com 
 The updated app doesn't work with the iPad, and the Android version that was announced in February has not been released yet. Users that don't update to the newest version of the app don't get access to additional journals, but can still read full-text articles from Nature.
 
 Reading papers on the iPad for me is a lot of fun. The reading experience on the iPhone/iPod touch is very different, and not something I would spend \$9.99 a month for. But it is obvious where this is heading: many users (including myself) would probably spend \$9.99/month for a nicely done iPad version of Nature. Especially if the content is free/cheaper with an institutional subscription. And we can already read PLoS content for free with the [PLoS Reader](https://web.archive.org/web/20101105204928/http://blogs.plos.org/everyone/2010/09/16/plos-reader-2-0/).
-
-## References
-
-Fenner M. Nature.com iPhone app in pictures. Published online February 8, 2010. doi:10.53731/r294649-6f79289-8cw4n [@fennerNaturecomIPhoneApp2010b]

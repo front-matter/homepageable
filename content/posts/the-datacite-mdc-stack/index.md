@@ -37,11 +37,11 @@ DataCite members and repositories upload monthly reports about data usage to Dat
 
 ## GraphQL API
 
-The DataCite GraphQL API \[Fenner ([2020](https://blog.datacite.org/datacite-mdc-stack/#ref-https://doi.org/10.5438/yfck-mv39))\] built in the EC-funded [FREYA](https://www.project-freya.eu/en) project brings together all of the above information in a single API that supports the complex queries typically needed for retrieving aggregated data citation information.
+The DataCite GraphQL API [@fennerPoweringPIDGraph2020b] built in the EC-funded [FREYA](https://www.project-freya.eu/en) project brings together all of the above information in a single API that supports the complex queries typically needed for retrieving aggregated data citation information.
 
 ## Jupyter Notebooks
 
-We use Jupyter notebooks to analyze and visualize the information made available in the GraphQL API \[Fenner ([2019](https://blog.datacite.org/datacite-mdc-stack/#ref-https://doi.org/10.5438/hwaw-xe52))\], and have developed documentation, demos, and training material with our partners in the FREYA project.
+We use Jupyter notebooks to analyze and visualize the information made available in the GraphQL API [@fennerUsingJupyterNotebooks2019], and have developed documentation, demos, and training material with our partners in the FREYA project.
 
 ## Common DOI Search
 
@@ -70,9 +70,3 @@ DataCite members and the repositories they work with contribute to the bibliomet
 ## Acknowledgments
 
 This blog post was originally published [@fennerDataCiteMDCStack2020] on the DataCite Blog.
-
-## References
-
-Fenner M. Using Jupyter Notebooks with GraphQL and the PID Graph. Published online 2019. doi:10.5438/HWAW-XE52 [@fennerUsingJupyterNotebooks2019]
-
-Fenner M. Powering the PID Graph: announcing the DataCite GraphQL API. Published online May 6, 2020. doi:10.5438/YFCK-MV39 [@fennerPoweringPIDGraph2020b]

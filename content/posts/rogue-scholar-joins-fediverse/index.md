@@ -46,7 +46,3 @@ The next steps in the next few weeks are:
 - Look into features currently missing but important for science blogs such as integration with full-text search and support for more metadata. The Rogue Scholar Mastodon instance is running the latest beta version of Mastodon ([v4.2.0-beta1](https://github.com/mastodon/mastodon/releases/tag/v4.2.0-beta1)), which displays more information in the preview card (blog name, publication date, and beginning of description):
 
 ![](Bildschirmfoto-2023-08-21-um-12.01.34.png)
-
-## References
-
-1.  Vidal Valero, M. (2023). Thousands of scientists are cutting back on Twitter, seeding angst and uncertainty. *Nature*, *620*(7974), 482–484. <https://doi.org/10.1038/d41586-023-02554-0>

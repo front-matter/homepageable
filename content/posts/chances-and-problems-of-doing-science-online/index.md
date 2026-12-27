@@ -49,7 +49,7 @@ Clinical research is one of only a few research areas where information about (a
 
 ### Do journals have policies regarding the publication of your primary research data?
 
-An article in the BMJ last month by Iain Hrynaszkiewicz and colleagues<sup>[1](https://web.archive.org/web/20120611095611/http://blogs.plos.org/mfenner/2010/03/15/chances_and_problems_of_doing_science_online/#fn1)</sup> tries to provide guidance on how to provide raw clinical data for publication. The main focus of the paper is patient privacy. Publication of raw clinical data either as dataset or as part of a research paper is still very uncommon. The meta-analysis of individual patient data<sup>[2](https://web.archive.org/web/20120611095611/http://blogs.plos.org/mfenner/2010/03/15/chances_and_problems_of_doing_science_online/#fn2)</sup> requires the raw clinical data of several clinical trials, and because of the required effort is probably underused.
+An article in the BMJ last month by Iain Hrynaszkiewicz and colleagues [@hrynaszkiewiczPreparingRawClinical2010] tries to provide guidance on how to provide raw clinical data for publication. The main focus of the paper is patient privacy. Publication of raw clinical data either as dataset or as part of a research paper is still very uncommon. The meta-analysis of individual patient data [@simmondsMetaanalysisIndividualPatient2005] requires the raw clinical data of several clinical trials, and because of the required effort is probably underused.
 
 ### Are there objections to make the research data freely available?
 
@@ -62,9 +62,3 @@ In clinical research there is often more at stake than the well-being of patient
 ### Summary
 
 Online tools can help with doing clinical research and there is probably a lot of untapped potential. From the perspective of an individual researcher or a small research group, it probably makes the most sense to develop and/or use tools that solve specific problems. I use the online project management tool [Basecamp](https://web.archive.org/web/20120611095611/http://basecamphq.com/) to coordinate one clinical research project. And I have created a web-based [clinical trials registry](https://web.archive.org/web/20120611095611/http://www.mh-hannover.de/studien/) for our university hospital. The internet version of this registry helps patients and referring physicians to find clinical trials at our institution. The intranet version helps us manage our clinical trials, e.g. by keeping all required documents in one place, keeping track of the patients registered in clinical trials, and serious adverse event reporting. And I don't see why clinical researchers can't adopt the [Panton Principles](https://web.archive.org/web/20120611095611/http://pantonprinciples.org/) – which endorse that data related to published science should be explicitly placed in the public domain – whenever possible.
-
-## References
-
-Hrynaszkiewicz I, Norton ML, Vickers AJ, Altman DG. Preparing raw clinical data for publication: guidance for journal editors, authors, and peer reviewers. *BMJ*. 2010;340(jan28 1):c181-c181. doi:10.1136/bmj.c181 [@hrynaszkiewiczPreparingRawClinical2010]
-
-Simmonds MC, Higginsa JPT, Stewartb LA, Tierneyb JF, Clarke MJ, Thompson SG. Meta-analysis of individual patient data from randomized trials: a review of methods used in practice. *Clinical Trials*. 2005;2(3):209-217. doi:10.1191/1740774505cn087oa [@simmondsMetaanalysisIndividualPatient2005]

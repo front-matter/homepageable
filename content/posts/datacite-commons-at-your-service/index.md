@@ -20,7 +20,7 @@ DataCite and the [FREYA project](https://www.project-freya.eu/en) partners are p
 
 ![](bildschirmfoto-2020-10-28-um-11.42.23.png "DataCite Commons data sources summarized on the DataCite Commons statistics page.")
 
-We launched a pre-release version of DataCite Commons in August \[Fenner ([2020a](https://blog.datacite.org/datacite-commons-at-your-service/#ref-https://doi.org/10.5438/f4df-4817))\] and have used the last two months not only for many small improvements and bug fixes, but also to add two important new features: a statistics page that describes the information available in the PID Graph, and personal accounts that allow for ORCID claiming and other functionality going forward.
+We launched a pre-release version of DataCite Commons in August [@fennerDataCiteCommonsExploiting2020] and have used the last two months not only for many small improvements and bug fixes, but also to add two important new features: a statistics page that describes the information available in the PID Graph, and personal accounts that allow for ORCID claiming and other functionality going forward.
 
 While DataCite Commons includes all PIDs and metadata from DataCite and Research Organization Registry (ROR), it currently includes only a subset of metadata from ORCID, and only a subset of DOIs and metadata from Crossref. Other persistent identifiers for scholarly resources will be added over time. The statistics page shows the current coverage of DataCite Commons and thus the FREYA PID Graph. The statistics page also shows the current numbers of the connections between works, between works and people, and between works and organizations, allowing us to track the growth of the PID Graph over time.
 
@@ -34,11 +34,11 @@ In 2018 the FREYA project partners started collecting user stories that address 
 
 ## Technical architecture and API development
 
-Based on these requirements we started to investigate if our existing technical architecture supported these user stories, or what changes would be needed. The initial exploration looked at incremental changes to our existing REST APIs, but it became clear that more fundamental changes would be needed, supporting queries of the PID Graph in a number of different ways. In the spring of 2019, we decided to use GraphQL as the underlying technology for the PID Graph, as it supports the kinds of queries common in the PID Graph, is widely adopted in terms of software libraries, documentation, and developer community, and can be easily integrated into existing backend systems such as relational databases and search indexes such as Solr or Elasticsearch. DataCite released a GraphQL API pre-release version in May 2019, and a production version in May 2020 (Fenner, [2020b](https://blog.datacite.org/datacite-commons-at-your-service/#ref-https://doi.org/10.5438/yfck-mv39)).
+Based on these requirements we started to investigate if our existing technical architecture supported these user stories, or what changes would be needed. The initial exploration looked at incremental changes to our existing REST APIs, but it became clear that more fundamental changes would be needed, supporting queries of the PID Graph in a number of different ways. In the spring of 2019, we decided to use GraphQL as the underlying technology for the PID Graph, as it supports the kinds of queries common in the PID Graph, is widely adopted in terms of software libraries, documentation, and developer community, and can be easily integrated into existing backend systems such as relational databases and search indexes such as Solr or Elasticsearch. DataCite released a GraphQL API pre-release version in May 2019, and a production version in May 2020 [@fennerPoweringPIDGraph2020b].
 
 ## Web frontend development
 
-The GraphQL API we had developed allowed us to address the user stories we identified, and we started to write Jupyter notebooks as a platform that makes it easier to work with the GraphQL API, and in August 2020 the FREYA project released ten Jupyter notebooks addressing some of the user stories we had identified (Fenner & Petryszak, [2020](https://blog.datacite.org/datacite-commons-at-your-service/#ref-https://doi.org/10.5281/zenodo.4004426)). But APIs and Juypter notebooks are still a significant hurdle for many users, and in the spring of 2020 we started work on a web frontend for the GraphQL API and thus the PID Graph. In August 2020 we launched a pre-release version of this web frontend and called it DataCite Commons (Fenner, [2020a](https://blog.datacite.org/datacite-commons-at-your-service/#ref-https://doi.org/10.5438/f4df-4817)). Today we are officially releasing DataCite Commons (Fenner, Hallett, Garza, & Wimalaratne, [2020](https://blog.datacite.org/datacite-commons-at-your-service/#ref-https://doi.org/10.14454/qgk4-zs88)) as the web frontend for the FREYA PID Graph and as a key FREYA contribution to the European Open Science Cloud (EOSC).
+The GraphQL API we had developed allowed us to address the user stories we identified, and we started to write Jupyter notebooks as a platform that makes it easier to work with the GraphQL API, and in August 2020 the FREYA project released ten Jupyter notebooks addressing some of the user stories we had identified [@fennerFREYAWebinarPID2020]. But APIs and Juypter notebooks are still a significant hurdle for many users, and in the spring of 2020 we started work on a web frontend for the GraphQL API and thus the PID Graph. In August 2020 we launched a pre-release version of this web frontend and called it DataCite Commons [@fennerDataCiteCommonsExploiting2020]. Today we are officially releasing DataCite Commons [@fennerFrontendDataCiteCommons2020] as the web frontend for the FREYA PID Graph and as a key FREYA contribution to the European Open Science Cloud (EOSC).
 
 ## Monitoring and feedback
 
@@ -47,13 +47,3 @@ The release of DataCite Commons is an important milestone, but more work is need
 ## Acknowledgments
 
 This blog post was [originally published](https://doi.org/10.5438/mkpq-4w71) on the DataCite Blog. This work was funded by the European Union's Horizon 2020 research and innovation programme under [grant agreement No. 777523](https://doi.org/10.3030/777523).
-
-## References
-
-Fenner M. DataCite Commons - Exploiting the Power of PIDs and the PID Graph. Published online August 27, 2020. doi:10.5438/F4DF-4817 [@fennerDataCiteCommonsExploiting2020]
-
-Fenner M. Powering the PID Graph: announcing the DataCite GraphQL API. Published online May 6, 2020. doi:10.5438/YFCK-MV39 [@fennerPoweringPIDGraph2020b]
-
-Fenner M, Petryszak R. FREYA webinar - The PID Graph in practice - Jupyter Notebook demonstration. Published online August 27, 2020. doi:10.5281/ZENODO.4004426 [@fennerFREYAWebinarPID2020]
-
-Fenner M, Hallett R, Garza K, Wimalaratne S. Frontend for the DataCite Commons service. Published online October 18, 2020. doi:10.14454/QGK4-ZS88 [@fennerFrontendDataCiteCommons2020]

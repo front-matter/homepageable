@@ -84,7 +84,3 @@ should be supported by scholarly markdown.
 ## Comments
 
 Comments are important for multi-author documents and if reviewer feedback should be included. Comments should be linked to a particular part of a document to provide context, or attached at the end of a document for general comments. It would also be helpful to "comment out" parts of a document, e.g. to indicate parts that are incomplete and need more work. Revisions of a markdown document are best handled using a version control system such as git.
-
-## References
-
-Kowalczyk, S., & Shankar, K. (2011). Data sharing in the sciences. *Annual Review of Information Science and Technology*, *45*(1), 247–294. Retrieved from <http://doi.org/10.1002/aris.2011.1440450113>

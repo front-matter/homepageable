@@ -69,17 +69,3 @@ There are several concerns about adding every citation to the references list. O
 Another concern is that citations of datasets are something else that citations to scholarly articles, because the former are typically citations of content created by the same group of people at the time the journal article was also created. I would argue that again we can highlight this by how we display the references, and that I hope that this changes once data citation becomes more widespread.
 
 What should or should not be cited in a scholarly document is of course a big discussion topic. What I am arguing is that everything that is cited should go into the references list, but that doesn't change at all what should be cited. Personal communications are an example of something that should probably not be cited and therefore should also not go into the references list.
-
-### References
-
-Fenner M. Please keep it simple. Published online September 16, 2014. doi:10.53731/r294649-6f79289-8cw05 [@fennerPleaseKeepIt2014c]
-
-Kafkas Ş, Kim JH, McEntyre JR. Database Citation in Full Text Biomedical Articles. Larivière V, ed. *PLoS ONE*. 2013;8(5):e63184. doi:10.1371/journal.pone.0063184 [@kafkasDatabaseCitationFull2013]
-
-Data Citation Synthesis Group. *Joint Declaration of Data Citation Principles*. Force11; 2014. doi:10.25490/A97F-EGYK [@groupJointDeclarationData2014]
-
-Fenner M. Citations in Markdown Part 3. Published online June 24, 2013. doi:10.53731/r294649-6f79289-8cw19 [@fennerCitationsMarkdownPart2013a]
-
-Fenner M. Citeproc YAML for bibliographies. Published online July 30, 2013. doi:10.53731/r294649-6f79289-8cw12 [@fennerCiteprocYAMLBibliographies2013]
-
-Yang S, Han R, Ding J, Song Y. The distribution of Web citations. *Information Processing & Management*. 2012;48(4):779-790. doi:10.1016/j.ipm.2011.10.002 [@yangDistributionWebCitations2012a]

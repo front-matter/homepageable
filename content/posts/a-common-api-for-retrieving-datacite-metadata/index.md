@@ -24,7 +24,3 @@ We first launched the DataCite API in June as what we hope will become the new s
 Other ways to obtain DataCite metadata include [OAI-PMH](http://oai.datacite.org/) for harvesting large volumes of metadata, and direct access to the Solr search index. This direct public access to the Solr search index will be discontinued in 2017 for performance and security reasons, so we encourage all users to migrate to the DataCite API as soon as possible. We will be adding missing API functionality in the coming months, most importantly provide all available DOI metadata in the API and thus search web frontend. Please [contact us](mailto:tech@datacite.org) if you have suggestions or bug reports regarding the DataCite API.
 
 *This blog post was* *originally published* [@fennerCommonAPIRetrieving2016] *on the DataCite Blog.*
-
-## References
-
-Fenner M. It's all about Relations. Published online April 14, 2016. doi:10.53731/r79xf41-97aq74v-ag5bc [@fennerItsAllRelations2016b]

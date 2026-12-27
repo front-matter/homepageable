@@ -14,6 +14,7 @@ tags:
 doi: 10.53731/c09py-3we11
 license: CC-BY-4.0
 image: photo-1579621970588-a35d0e7ab9b6.jpg
+nocite: '@redheadWhyCCBY2012, @HowReach$42M2022'
 ---
 
 The [Rogue Scholar science blog archive](https://rogue-scholar.org) adds important functionality to existing science blogs, namely archiving, full-text search, and DOI registration. While a lot of effort has gone into making Rogue Scholar as affordable as possible by using Open Source software, automation, and involving the community, it still costs money to build and run scholarly infrastructure, including scholarly infrastructure for science blogs.
@@ -60,14 +61,3 @@ The payments are handled by the [Ko-fi](https://ko-fi.com/) service (using Strip
 - Separating the payment for archiving blog posts from blog owners allows more flexible funding sources, e.g. crowdfunding campaigns to preserve the content of a blog important in a particular community, or funders willing to support scholar infrastructure for science blogs.
 
 Please reach out in the comments or [via email](mailto:info@front-matter.io) if you have questions or feedback, or if you want to discuss funding the Rogue Scholar in other ways.
-
-## References
-
-1.  Bilder G, Lin J, Neylon C. The Principles of Open Scholarly Infrastructure. Published online 2020. doi:10.24343/C34W2H [@bilderPrinciplesOpenScholarly2020b]
-2.  Fenner M. Front Matter officially launches today. Published online August 2, 2021. doi:10.53731/r87krmh-97aq74v-ag5x0 [@fennerFrontMatterOfficially2021]
-3.  Redhead C. Why CC-BY? *OASPA*. Published online October 23, 2012. Accessed August 7, 2023. <https://oaspa.org/why-cc-by/>
-4.  Fenner M. The Rogue Scholar weekly newsletter launches on Wednesday. Published online July 31, 2023. doi:10.53731/9cdnt-2k006 [@fennerRogueScholarWeekly2023a]
-5.  How to reach \$4.2M ARR while pursuing a mission \| Ghost👻. *Listen Up IH*. Published online February 4, 2022. Accessed August 7, 2023. <https://www.listenupih.com/ghost-post/>
-6.  Brembs B. Is Open Access headed for a cost explosion? Published online October 2, 2019. doi:10.59350/d1zfz-8cs77 [@brembsOpenAccessHeaded2019]
-7.  Katz DS, Barba LA, Niemeyer K, Smith AM. Cost models for running an online open journal. Published online June 4, 2019. doi:10.59349/g4fz2-1cr36 [@katzCostModelsRunning2019a]
-8.  Klein M, Sompel HV de, Sanderson R, et al. Scholarly Context Not Found: One in Five Articles Suffers from Reference Rot. *PLOS ONE*. 2014;9(12):e115253. doi:10.1371/journal.pone.0115253 [@klein2014]

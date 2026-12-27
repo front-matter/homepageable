@@ -13,7 +13,7 @@ tags:
 - Feature
 doi: 10.53731/r294649-6f79289-8cw0f
 license: CC-BY-4.0
-nocite: '@fennerWhatCanArticleLevel2013'
+nocite: '@fennerWhatCanArticleLevel2013, @knuthLiterateProgramming1983'
 ---
 
 > Literate programming is a methodology that combines a programming language with a documentation language, thereby making programs more robust, more portable, more easily maintained, and arguably more fun to write than programs that are written only in a high-level language. The main idea is to treat a program as a piece of literature, addressed to human beings rather than to a computer. The program is also viewed as a hypertext document, rather like the World Wide Web.
@@ -91,9 +91,3 @@ You can also embed code within text blocks (inline), so that `3.48 * 723` become
 </figure>
 
 All this functionality is provided by [knitr](http://yihui.name/knitr/), a package for the R statistical programming language. knitr has been around for a while, but integration into the [Jekyll](http://jekyllrb.com/) blogging platform is still fragile. Earlier this week at the [rOpenSci hackathon](https://github.com/ropensci/hackathon) (more on this later) a group of us worked hard to improve this integration. We are still not completely done, but the source code is available [here](https://github.com/ropensci/docs). Most importantly, all the conversion happens on the server, and we are only using freely available tools. I have now enabled this functionality for this blog, so expect more code embedded examples in the future.
-
-## References
-
-Fenner, M. (2013). What can article-level metrics do for you? *PLoS Biol*, *11*(10), e1001687. [doi:10.1371/journal.pbio.1001687](http://doi.org/10.1371/journal.pbio.1001687)
-
-Knuth, D. E., Stanford University, & Computer Science Department. (1983). *Literate programming*. Stanford, CA: Dept. of Computer Science, Stanford University.

@@ -14,6 +14,7 @@ tags:
 doi: 10.53731/r294649-6f79289-8cw3h
 license: CC-BY-4.0
 image: ioi90119f2.jpg
+nocite: '@smith-bindmanRadiationDoseAssociated2009, @berringtondegonzalezProjectedCancerRisks2009, @redbergCancerRisksRadiation2009'
 ---
 
 ![ResearchBlogging.org](rb2_large_gray.png)
@@ -33,11 +34,3 @@ CT scans have dramatically improved patient care and the conclusions of these tw
 More blog posts discussing these papers can be found on [Nature Blogs](https://web.archive.org/web/20150922174153/http://blogs.nature.com/stories/2049) and [Dr. Len's Cancer Blog](https://web.archive.org/web/20150922174153/http://www.cancer.org/aspx/Blog/Comments.aspx?id=336).
 
 <sup>1</sup> All three papers are available as full-text without a subscription. And none of the papers displays its DOI, which makes linking to them unnecessarily difficult.
-
-## References
-
-Smith-Bindman R. Radiation Dose Associated With Common Computed Tomography Examinations and the Associated Lifetime Attributable Risk of Cancer. *Arch Intern Med*. 2009;169(22):2078. doi:10.1001/archinternmed.2009.427 [@smith-bindmanRadiationDoseAssociated2009]
-
-Berrington De González A. Projected Cancer Risks From Computed Tomographic Scans Performed in the United States in 2007. *Arch Intern Med*. 2009;169(22):2071. doi:10.1001/archinternmed.2009.440 [@berringtondegonzalezProjectedCancerRisks2009]
-
-Redberg RF. Cancer Risks and Radiation Exposure From Computed Tomographic Scans: How Can We Be Sure That the Benefits Outweigh the Risks? *Arch Intern Med*. 2009;169(22):2049. doi:10.1001/archinternmed.2009.453 [@redbergCancerRisksRadiation2009]

@@ -14,10 +14,9 @@ tags:
 doi: 10.53731/r79rdp1-97aq74v-ag4nb
 license: CC-BY-4.0
 image: bildschirmfoto-2020-07-09-um-07.35.30.png
-nocite: '@10.1038/sdata.2016.18'
 ---
 
-Metadata are essential for finding, accessing, and reusing scholarly content, i.e. to increase the FAIRness \[Wilkinson et al. ([2016](https://blog.datacite.org/making-the-most/#ref-https://doi.org/10.1038/sdata.2016.18))\] of datasets and other scholarly resources. A rich and standardized metadata schema that is widely used is the first step, encouraging users to register these metadata (as many of these are optional and not required) is the second step, while infrastructure providers such as DataCite facilitating metadata registration and making the most of the available metadata is the third step. While we all have put considerable energy into the first two steps, I want to use this blog post to describe what DataCite is doing to improve metadata FAIRness via our services. I will focus on three important optional metadata properties and on two approaches: encouraging metadata registration in a standardized way using the new DOI form in our Fabrica service, and improving discovery via search filters in the next major release of DataCite Search, that we have started development work on.
+Metadata are essential for finding, accessing, and reusing scholarly content, i.e. to increase the FAIRness [@10.1038/sdata.2016.18] of datasets and other scholarly resources. A rich and standardized metadata schema that is widely used is the first step, encouraging users to register these metadata (as many of these are optional and not required) is the second step, while infrastructure providers such as DataCite facilitating metadata registration and making the most of the available metadata is the third step. While we all have put considerable energy into the first two steps, I want to use this blog post to describe what DataCite is doing to improve metadata FAIRness via our services. I will focus on three important optional metadata properties and on two approaches: encouraging metadata registration in a standardized way using the new DOI form in our Fabrica service, and improving discovery via search filters in the next major release of DataCite Search, that we have started development work on.
 
 ## Language
 
@@ -61,7 +60,3 @@ We hope that the DOI form makes it easier to register more of the optional but i
 Of course, we shouldn't forget the important work of the DataCite Metadata Working Group, which is busy working on the next DataCite schema version. That is a topic for another blog post, but I can already tell you that DataCite metadata will better support text documents.
 
 *This blog post was* *originally published* [@fennerMakingMostOut2020] *on the DataCite Blog.*
-
-## References
-
-Wilkinson, M. D., Dumontier, M., Aalbersberg, I. J., Appleton, G., Axton, M., Baak, A., … Mons, B. (2016). The FAIR guiding principles for scientific data management and stewardship. *Scientific Data*, *3*(1). <https://doi.org/10.1038/sdata.2016.18>

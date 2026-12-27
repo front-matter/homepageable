@@ -27,7 +27,3 @@ In a blog post two weeks ago [@fennerPleaseKeepIt2014b] I argued for the need fo
 [This workshop](https://www.force11.org/meetings/force2015/pre-conference-meeting-list), co-organized with Ian Mulvany, will extend the Zotero web translator work to other reference managers, including Papers and Mendeley. This will be a hackathon with the goal to get some things working in these reference managers, but it should also be interesting for others, as we will discuss what is missing to make data citation work in reference managers.
 
 My personal goal is to learn to write a Zotero web translator in the webinar, and then write a working web translator for the three biological databases ENA, PDB and Uniprot before the January workshop. And hopefully these activities generate enough interest that other people write web translators for their favorite research data database or software repository, and that the proprietary reference managers Papers and Mendeley (and hopefully others) also add support for these data sources.
-
-### References
-
-1.  Fenner M. Please keep it simple: citations, links and references. Published online October 1, 2014. doi:10.53731/r294649-6f79289-8cw04 [@fennerPleaseKeepIt2014b]

@@ -14,6 +14,7 @@ tags:
 doi: 10.53731/r294649-6f79289-8cw1x
 license: CC-BY-4.0
 image: A_Bicycle_in_Oxford-1.jpeg
+nocite: '@waySanFranciscoDeclaration2013, @schekmanReformingResearchAssessment2013'
 ---
 
 This Thursday I take part in a panel discussion at the [Joint ORCID – Dryad Symposium on Research Attribution](http://orcid.org/orcid-outreach-meeting-symposium-and-codefest-may-2013). Together with [Trish Groves](http://www.bmj.com/about-bmj/editorial-staff/trish-groves) (BMJ) and [Christine Borgman](http://polaris.gseis.ucla.edu/cborgman/Chriss_Site/Welcome.html) (UCLA) I will discuss several aspects of attribution. Trish will speak about ethics, Christine will highlight problems, and I will add my perspective on metrics. This blog post summarizes the main points I want to make.
@@ -77,13 +78,3 @@ One important aspect of attribution is contribution, i.e. what is the specific c
 Persistent identifiers for people, attribution, and metrics are closely interrelated and we have seen a lot of exciting developments in this area in the last two years. The widespread adoption of ORCID identifiers by the research community will have a huge impact on scholarly metrics. But with all the excitement we should never forget that a) there will never be a single metric that can be used for research assessment, and b) that scientific content will always be more important than any metric. I look forward to a great panel discussion on Thursday, and welcome any feedback via comments, Twitter, or email.
 
 *May 23, 2013: Post updated with minor corrections and additions.*
-
-### References
-
-1.  Misteli T. Eliminating the impact of the Impact Factor. *Journal of Cell Biology*. 2013;201(5):651-652. doi:10.1083/jcb.201304162 [@misteliEliminatingImpactImpact2013]
-2.  Bertuzzi S, Drubin DG. No shortcuts for research assessment. *MBoC*. 2013;24(10):1505-1506. doi:10.1091/mbc.e13-04-0193 [@bertuzziNoShortcutsResearch2013]
-3.  Pulverer B. Impact fact-or fiction? *EMBO J*. 2013;32(12):1651-1652. doi:10.1038/emboj.2013.126 [@pulvererImpactFactorFiction2013]
-4.  Alberts B. Impact Factor Distortions. *Science*. 2013;340(6134):787-787. doi:10.1126/science.1240319 [@albertsImpactFactorDistortions2013]
-5.  Way M, Ahmad SA. The San Francisco Declaration on Research Assessment. *Journal of Cell Science*. Published online January 1, 2013:jcs.134460. doi:10.1242/jcs.134460 [@waySanFranciscoDeclaration2013]
-6.  Schekman R, Patterson M. Reforming research assessment. *eLife*. 2013;2:e00855. doi:10.7554/eLife.00855 [@schekmanReformingResearchAssessment2013]
-7.  Kamel S, Yee J. Figure 7 raw data: Effect of variable exposure to PTHrP (1-36) on bone nodules and AP activity in high plating density cultures. Published online 2013:9991 Bytes. doi:10.6084/M9.FIGSHARE.154685 [@kamelFigure7Raw2013]

@@ -14,14 +14,13 @@ tags:
 doi: 10.53731/r79rpj1-97aq74v-ag4qd
 license: CC-BY-4.0
 image: photo-1527219525722-f9767a7f2884.jpg
-nocite: '@buysVision20202020a, @cousijnSettingDataCitesPriorities2020a, @hallettOAIPMHServiceUpdates2019a'
 ---
 
-In a blog post four weeks ago DataCite Executive Director Matt Buys talked about the DataCite strategic priorities for 2020 (Buys, [2020](https://blog.datacite.org/2020-strategic-priorities-for-services-and-infrastructure/#ref-https://doi.org/10.5438/9j86-bv91)). In this post we want to talk a bit more about the strategic priorities for this year we have regarding services and infrastructure work: a) consolidation of our services and infrastructure, and b) stronger emphasis on member-driven product development. They are based on the clear message we heard from our members, e.g. in the member survey that we shared yesterday (Cousijn, [2020](https://blog.datacite.org/2020-strategic-priorities-for-services-and-infrastructure/#ref-https://doi.org/10.5438/0x81-y943)).
+In a blog post four weeks ago DataCite Executive Director Matt Buys talked about the DataCite strategic priorities for 2020 [@buysVision20202020a]. In this post we want to talk a bit more about the strategic priorities for this year we have regarding services and infrastructure work: a) consolidation of our services and infrastructure, and b) stronger emphasis on member-driven product development. They are based on the clear message we heard from our members, e.g. in the member survey that we shared yesterday [@cousijnSettingDataCitesPriorities2020a].
 
 ### Consolidation of our services and infrastructure
 
-The focus of development work over the past few years has been on upgrading existing DataCite infrastructure and building new services. With the relaunch of the OAI-PMH service in December 2019 (Hallett, [2019](https://blog.datacite.org/2020-strategic-priorities-for-services-and-infrastructure/#ref-https://doi.org/10.5438/ppth-pz62)), we have now upgraded all major DataCite infrastructure that existed in 2015. For 2020, we want to spend more time consolidating our existing services and infrastructure, scaling back new service development, of course within the ramifications of what we promised to deliver in ongoing grants such as [FREYA](https://www.project-freya.eu/en). The work planned includes
+The focus of development work over the past few years has been on upgrading existing DataCite infrastructure and building new services. With the relaunch of the OAI-PMH service in December 2019 [@hallettOAIPMHServiceUpdates2019a], we have now upgraded all major DataCite infrastructure that existed in 2015. For 2020, we want to spend more time consolidating our existing services and infrastructure, scaling back new service development, of course within the ramifications of what we promised to deliver in ongoing grants such as [FREYA](https://www.project-freya.eu/en). The work planned includes
 
 - Better monitoring and analytics of our services, e.g. better tracking of API performance
 - Prioritize stability of our infrastructure, e.g. spending more time fixing bugs

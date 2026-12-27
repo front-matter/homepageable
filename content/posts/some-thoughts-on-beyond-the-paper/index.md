@@ -25,7 +25,3 @@ Jason's vision will probably be overwhelming for many researchers, and might not
 The vision of the decoupled journal is very threatening for some of the stakeholders of the current scholarly communication ecosystem, in particular publishers and libraries. Every journal publisher and library knows that it has to reinvent itself to survive the digital transformation, but a vision that is build around a new ecosystem of service providers needs to be clear how publishers and libraries can be part of the transformation process.
 
 Lastly, I disagree with the notion that *today's publication silos will be replaced by a set of decentralized, interoperable services that are built on a core infrastructure of open data and evolving standards — like the Web itself.* I would argue that both scholarly communication and the web in general have a tendency for centralization, and that scientific infrastructure needs to be interoperable first and decentralized second. Without a focus on interoperability the future of scholarly communication will not be open and in the hands of many, but will be a race to become one of the dominant players in this new ecosystem, and we might end up with not 1000s of libraries and publishers but just a handful of technology companies holding the keys to our scientific infrastructure.
-
-## References
-
-Priem, J. (2013). Scholarship: Beyond the paper *Nature, 495* (7442), 437-440 DOI: [10.1038/495437a](https://web.archive.org/web/20170731155331/http://dx.doi.org/10.1038/495437a)

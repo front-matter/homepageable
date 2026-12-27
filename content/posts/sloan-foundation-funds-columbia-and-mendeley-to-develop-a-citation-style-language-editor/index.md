@@ -21,7 +21,3 @@ The Sloan Foundation has awarded a \$125,000 grant to Columbia University and Me
 Building a dedicated CSL editor will be a tremendous boost to the format. The press release is [here](https://web.archive.org/web/20161026235632/http://www.prnewswire.com/news-releases/mendeley-teams-up-with-columbia-university-libraries-to-develop-a-citation-style-language-editor-through-125000-sloan-foundation-award-137669218.html).
 
 In related news, Mekentosj is [giving away](https://web.archive.org/web/20161026235632/http://news.mekentosj.com/2012/01/a-serial-for-a-style/) a Papers 2 serial number for every citation style submitted to CitationStyles.org.
-
-## References
-
-Fenner M. Citation Style Language: An Interview with Rintze Zelle and Ian Mulvany. Published online September 24, 2010. doi:10.53731/r294649-6f79289-8cw5y [@fennerCitationStyleLanguage2010a]

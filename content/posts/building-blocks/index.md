@@ -68,15 +68,3 @@ Science blog posts typically see a lightweight review workflow before publicatio
 ## Flashback?
 
 If reading this post feels like it is 2006 – the year [James Brown](https://en.wikipedia.org/wiki/James_Brown) (used for the feature image of this post) died – again with talk about blogs, RSS, Markdown, Creative Commons, and related technologies (I for example didn't mention Zotero, XML, or Wordpress), you are right. This is intentional, these technologies are not as sexy as using artificial intelligence or cryptocurrencies to drive this, but I want the Science Blog archive to become a scholarly resource that is useful, open, and inclusive.
-
-## References
-
-Fenner, M. (2022, September 28). Starting Work on the Front Matter Archive. *Front Matter*. <https://doi.org/10.53731/9z6rz5d-djbay0y>
-
-Fenner, M. (2022, December 12). Building an archive for scholarly blog posts. *Front Matter*. <https://doi.org/10.53731/br9f5xa-a556w2t>
-
-Fenner, M. (2022, December 19). Launching the Front Matter Roadmap. *Front Matter*. <https://doi.org/10.53731/cbdtfp1-1798beh>
-
-Fenner, M. (2010, October 6). Beyond the PDF – it is time for a workshop. *Front Matter*. <https://doi.org/10.53731/r294649-6f79289-8cw7z>
-
-Fenner, M. (2013, June 19). Citations in Scholarly Markdown. *Front Matter*. <https://doi.org/10.53731/r294649-6f79289-8cw1b>

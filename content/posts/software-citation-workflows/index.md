@@ -91,12 +91,8 @@ Language-specific repositories provide the detailed information that is needed t
 <figcaption aria-hidden="true">Depsy</figcaption>
 </figure>
 
-Of particular interest is how Depsy tracks reuse, as the service follows all the dependencies and dependencies of dependencies of a software package, described as transitive credit by Dan Katz ([2014](https://blog.datacite.org/software-citation-workflows/#ref-https://doi.org/10.5334/jors.be)). Depsy is currently tracking software packages in **pypi** and **CRAN**, and an open API is available. Once Depsy has launched, it would of course be of great interest to integrate data from the service into the DataCite Claim Store, and Depsy is providing an open API for this.
+Of particular interest is how Depsy tracks reuse, as the service follows all the dependencies and dependencies of dependencies of a software package, described as transitive credit by Dan Katz [-@TransitiveCreditMeans2014]. Depsy is currently tracking software packages in **pypi** and **CRAN**, and an open API is available. Once Depsy has launched, it would of course be of great interest to integrate data from the service into the DataCite Claim Store, and Depsy is providing an open API for this.
 
 ## Acknowledgments
 
 This blog post was originally published [@fennerSoftwareCitationWorkflows2015] on the DataCite Blog.
-
-## References
-
-Transitive Credit as a Means to Address Social and Technological Concerns Stemming from Citation and Attribution of Digital Products. *Journal of Open Research Software*. 2014;2(1):e20. doi:10.5334/jors.be [@TransitiveCreditMeans2014]

@@ -13,6 +13,7 @@ tags:
 - Metadata
 doi: 10.53731/r294649-6f79289-8cvzp
 license: CC-BY-4.0
+nocite: '@bollenPrincipalComponentAnalysis2009'
 ---
 
 Four years ago I wrote a blog post [@fennerDirectLinksFigures2011a] about component DOIs. It is time to revisit the topic, in particular since our approach to citing data associated with a publication has changed since 2011.
@@ -32,9 +33,3 @@ In essence, a component DOI is a **DOI light**. We can use them for persistent l
 All of this might not have been much of an issue when I wrote the 2011 post, but making the data underlying a publication publicly available and discoverable is increasingly becoming something that funders, publishers, and institutions expect. Most of these data are not deposited in dedicated data repositories, but in supplementary information files (for PLOS articles published since March 2014 this is true for more than 50% of papers). Using regular DOIs for supplementary information files with proper metadata and proper inclusion in indexing services will make it easier to find, access, and reuse these data.
 
 Unfortunately, that still leaves us with the problem that the supplementary information files then will have CrossRef DOIs, whereas data repositories typically use DataCite DOIs, so we need to search for these datasets in two different places. But that is material for another post.
-
-## References
-
-Fenner M. Direct links to figures and tables using component DOIs. Published online March 26, 2011. doi:10.53731/r294649-6f79289-8cw6x [@fennerDirectLinksFigures2011a]
-
-Bollen J, Van De Sompel H, Hagberg A, Chute R. A Principal Component Analysis of 39 Scientific Impact Measures. Mailund T, ed. *PLoS ONE*. 2009;4(6):e6022. doi:10.1371/journal.pone.0006022 [@bollenPrincipalComponentAnalysis2009]

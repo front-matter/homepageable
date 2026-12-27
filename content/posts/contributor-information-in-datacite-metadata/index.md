@@ -14,10 +14,10 @@ tags:
 doi: 10.53731/r79vp7h-97aq74v-ag583
 license: CC-BY-4.0
 image: Bildschirmfoto-2015-10-12-um-08-30-30.png
-nocite: '@groupJointDeclarationData2014, @fennerD21ArtefactContributor2015c, @chamberlainPhylogeneticTreeShape2014'
+nocite: '@chamberlainPhylogeneticTreeShape2014'
 ---
 
-The Force11 Joint Declaration of Data Citation Principles (Data Citation Synthesis Group, [2014](https://blog.datacite.org/contributor-information-in-datacite-metadata/#ref-https://doi.org/10.25490/a97f-egyk)) highlight the importance of giving scholarly credit to all contributors:
+The Force11 Joint Declaration of Data Citation Principles [@groupJointDeclarationData2014] highlight the importance of giving scholarly credit to all contributors:
 
 > Data citations should facilitate giving scholarly credit and normative and legal attribution to all contributors to the data, recognizing that a single style or mechanism of attribution may not be applicable to all data.
 
@@ -43,7 +43,7 @@ The EC-funded [THOR project](http://project-thor.eu/) that DataCite is involved 
       }]
     }
 
-To correctly identify contributors we have to use unique identifiers rather than personal names. The Force11 Joint Declaration of Data Citation Principles (Data Citation Synthesis Group, [2014](https://blog.datacite.org/contributor-information-in-datacite-metadata/#ref-https://doi.org/10.25490/a97f-egyk)) highlight the importance of unique identifiers for data, and I had suggested in an early draft of the principles to also mention the importance of unique identifiers for contributors.
+To correctly identify contributors we have to use unique identifiers rather than personal names. The Force11 Joint Declaration of Data Citation Principles [@groupJointDeclarationData2014] highlight the importance of unique identifiers for data, and I had suggested in an early draft of the principles to also mention the importance of unique identifiers for contributors.
 
 [ORCID](http://orcid.org/) identifiers are by far the most widely used identifiers in DataCite metadata – they can be found in the metadata of about [208,000 DOI names](https://search.test.datacite.org/?query=nameIdentifier%3AORCID%5C%3A*) (other identifiers such as ISNI are also supported). In addition there are self-claims of DataCite DOI names in the ORCID registry (e.g. generated via the DataCite Search & Link Service that is part of [Labs Search](https://search.test.datacite.org/)), the exact number of which we currently don't know. DataCite is working with ORCID on a frictionless exchange of these DataCite/ORCID links in both directions.
 
@@ -118,7 +118,7 @@ You see one difference: CrossRef also provides the affiliation, as a list of tex
 
 Funding information is similar to affiliation in that it is something not related to the dataset itself, but to one or more contributors. We could therefore encode funding information similar to affiliation, as a `funding` field for each author. The big advantage would be that DataCite and ORCID would have consisting funding information, rather than DataCite listing funding for works, and ORCID listing funding for people, and no direct connection between the two.
 
-Lastly, we can use Citeproc JSON to describe the contributor role of the author. DataCite distinguishes between `creator` – *the main researchers involved in producing the data, or the authors of the publication, in priority order* – and `contributor` for other contributions, with a controlled vocabulary for `contributorType`. The THOR report mentioned above (Fenner et al., [2015](https://blog.datacite.org/contributor-information-in-datacite-metadata/#ref-https://doi.org/10.5281/ZENODO.30799)) goes into detail in the different contributor role vocabularies used by DataCite and ORCID (there is little overlap), and also describes [Project CRediT](https://www.casrai.org/credit.html), a community initiative to harmonize contributor roles across stakeholders, standardizing on 14 common roles. CRediT is closely link to [contributorship badges](https://www.mozillascience.org/contributorship-badges-a-new-project), a project started by the Mozilla Science Lab, with an example journal article using the CRediT roles and badges [here](http://gigasciencejournal.com/blog/putting-credit-hands-researchers/):
+Lastly, we can use Citeproc JSON to describe the contributor role of the author. DataCite distinguishes between `creator` – *the main researchers involved in producing the data, or the authors of the publication, in priority order* – and `contributor` for other contributions, with a controlled vocabulary for `contributorType`. The THOR report mentioned above [@fennerD21ArtefactContributor2015c] goes into detail in the different contributor role vocabularies used by DataCite and ORCID (there is little overlap), and also describes [Project CRediT](https://www.casrai.org/credit.html), a community initiative to harmonize contributor roles across stakeholders, standardizing on 14 common roles. CRediT is closely link to [contributorship badges](https://www.mozillascience.org/contributorship-badges-a-new-project), a project started by the Mozilla Science Lab, with an example journal article using the CRediT roles and badges [here](http://gigasciencejournal.com/blog/putting-credit-hands-researchers/):
 
 <figure>
 <img src="Bildschirmfoto-2015-10-12-um-09-39-34.png" alt="Contributor badges" />
@@ -160,11 +160,3 @@ The above obviously contains a lot more information than the original Citeproc J
 ## Acknowledgments
 
 This blog post was originally published [@fennerContributorInformationDataCite2015a] on the DataCite Blog. This work was funded by the European Union's Horizon 2020 research and innovation programme under [grant agreement No. 654039](https://doi.org/10.3030/654039).
-
-## References
-
-Data Citation Synthesis Group. (2014). *Joint Declaration of Data Citation Principles*. Force11. <https://doi.org/10.25490/A97F-EGYK>
-
-Fenner, M., Demeranville, T., Kotarski, R., Vision, T., Rueda, L., Dasler, R., Haak, L., & Cruse, P. (2015). *D2.1: Artefact, Contributor, And Organisation Relationship Data Schema*. Zenodo. <https://doi.org/10.5281/ZENODO.30799>
-
-Chamberlain, S., Vázquez, D. P., Carvalheiro, L., Elle, E., & Vamosi, J. C. (2014). Phylogenetic tree shape and the structure of mutualistic networks. *Journal of Ecology*, *102*(5), 1234–1243. <https://doi.org/10.1111/1365-2745.12293>

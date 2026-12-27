@@ -34,7 +34,3 @@ There is more work planned for the coming months, with the next milestone being 
 But Front Matter is more than a blogging platform. It is also a consulting business, which will help with building and hosting scholarly infrastructure. To kick this off, I am involved with development work for the [InvenioRDM](https://inveniosoftware.org/products/rdm/) data management repository platform. More on that in the next blog post on Thursday.
 
 *Special thanks to [Christine Ferguson](https://orcid.org/0000-0002-9317-6819) for reviewing the blog post before publishing.*
-
-## References
-
-Fenner M. Farewell to DataCite. Published online July 9, 2021. doi:10.53731/r79qwf1-97aq74v-ag4j1 [@fennerFarewellDataCite2021a]

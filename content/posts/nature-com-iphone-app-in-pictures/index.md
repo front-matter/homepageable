@@ -13,6 +13,7 @@ tags:
 - News
 doi: 10.53731/r294649-6f79289-8cw4n
 license: CC-BY-4.0
+nocite: '@fennerHowYouRead2010a'
 ---
 
 Just four weeks ago I wrote a blog post titled [How do you read papers? 2010 will be different](r294649). Not only have we since seen the announcement of the Apple [iPad](https://web.archive.org/web/20120611032102/http://www.apple.com/ipad/), but last Monday the free Nature.com iPhone app was [launched](https://web.archive.org/web/20120611032102/http://www.nature.com/press_releases/iphone.html). The application gives access to the full text of all Nature and Nature News content (through until 30 April 2010, how access is handled afterwards hasn't been announced yet). A version for the Android platform was promised for April, and the app will work with the just-announced iPad. I included a few screenshots for those without an iPhone or iPod Touch. A free Nature.com personal account is needed to use the app.
@@ -68,7 +69,3 @@ PubMed searches will retrieve abstracts, with a link to the full-text article vi
 Support for [ePub](https://web.archive.org/web/20120611032102/http://www.web-books.com/Publishing/epub.htm) is the most exiting feature for me, as it opens the door for many interesting mobile applications. I hope that more scientific journals will start to use the format (Hindawi was one of the first publishers [to support ePub](https://web.archive.org/web/20120611032102/http://www.hindawi.com/epub.html)), and that we then start to see mobile apps for more than a single journal.
 
 Bug reports, suggestions and feature requests can be sent to [mobile@nature.com](https://web.archive.org/web/20120611032102/mailto:mobile%40nature.com). Or add your comments to Henry Gee's [Nature On Your iPhone](https://web.archive.org/web/20120611032102/http://network.nature.com/people/henrygee/blog/2010/02/01/nature-on-your-iphone) post.
-
-## References
-
-Fenner M. How do you read papers? 2010 will be different. Published online January 10, 2010. doi:10.53731/r294649-6f79289-8cw4h [@fennerHowYouRead2010a]

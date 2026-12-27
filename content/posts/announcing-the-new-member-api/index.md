@@ -16,7 +16,7 @@ license: CC-BY-4.0
 image: bildschirmfoto-2020-01-20-um-10.40.10.webp
 ---
 
-When we launched the new version of the OAI-PMH service in November (Hallett ([2019](https://blog.datacite.org/announcing-member-api/#ref-https://doi.org/10.5438/ppth-pz62))), and retired Solr (used by the old OAI-PMH service) in December, we completed the transition to Elasticsearch as our search index, and the [REST API](https://api.datacite.org/) as our main API. All our services now integrate via Elasticsearch and the REST API, including:
+When we launched the new version of the OAI-PMH service in November [@hallettOAIPMHServiceUpdates2019a], and retired Solr (used by the old OAI-PMH service) in December, we completed the transition to Elasticsearch as our search index, and the [REST API](https://api.datacite.org/) as our main API. All our services now integrate via Elasticsearch and the REST API, including:
 
 1.  [MDS API](https://mds.datacite.org/) - DOI registration API
 2.  [EZ API](https://ez.datacite.org/) - DOI registration API, compatible with CDL EZID service
@@ -37,7 +37,3 @@ The launch of separate **Public** and **Member** APIs allows us to monitor the u
 There are of course other approaches to separate out member API calls from public API calls, including separate API endpoints, e.g. pub.orcid.org vs. api.orcid.org at ORCID, or separate APIs for members and non-members, e.g. the separate DOI registration API at Crossref. But we feel that our approach for accessing the member vs. public API aligns best with our strategy of offering a consolidated REST API for all services.
 
 *This blog post was* *originally published* [@fennerAnnouncingNewMember2020] *on the DataCite Blog.*
-
-## References
-
-Hallett R. OAI-PMH Service Updates. Published online November 25, 2019. doi:10.5438/PPTH-PZ62 [@hallettOAIPMHServiceUpdates2019a]

@@ -40,7 +40,7 @@ After identifying and describing the most relevant use cases, summarized above, 
 
 ### Initial PID Graph Implementation
 
-The first working PID Graph implementation is provided by DataCite, extending the existing Event Data Service (Dasler & Cousijn, [2018](https://blog.datacite.org/introducing-the-pid-graph/#ref-https://doi.org/10.5438/s6d3-k860)), a collaboration between Crossref and DataCite. Event Data is a service that provides connections (here called events) between PIDs and other resources, with an initial focus on social media mentions and data citations. The initial PID Graph work done by DataCite since the August 2018 workshop has added these functionalities to [DataCite Event Data](https://datacite.org/eventdata.html):
+The first working PID Graph implementation is provided by DataCite, extending the existing Event Data Service [@daslerAreYourData2018a], a collaboration between Crossref and DataCite. Event Data is a service that provides connections (here called events) between PIDs and other resources, with an initial focus on social media mentions and data citations. The initial PID Graph work done by DataCite since the August 2018 workshop has added these functionalities to [DataCite Event Data](https://datacite.org/eventdata.html):
 
 #### Include metadata about resources
 
@@ -63,13 +63,13 @@ These connected PIDs can then act as a **proxy** in PID Graph queries, as demons
 
 <https://api.datacite.org/events?include=subj,obj&doi=10.5061/dryad.k5k9074>
 
-The query today returns one data citation of the dataset identified by the DOI, and eight data files that are part of this dataset. If someone decides to cite one of these data files instead of the dataset (following principle 8 Specificity and Verifiability of the Joint Declaration of Data Citation Principles (Data Citation Synthesis Group, [2014](https://blog.datacite.org/introducing-the-pid-graph/#ref-https://doi.org/10.25490/a97f-egyk))), that data citation would also be included in the DataCite Event Data response.
+The query today returns one data citation of the dataset identified by the DOI, and eight data files that are part of this dataset. If someone decides to cite one of these data files instead of the dataset (following principle 8 Specificity and Verifiability of the Joint Declaration of Data Citation Principles [@groupJointDeclarationData2014]), that data citation would also be included in the DataCite Event Data response.
 
 Similarly, the citation of a specific version of a dataset would be included if querying for the parent version of the dataset. Examples for funding and authorship are given in the next paragraph.
 
 #### Include more types of events
 
-The initial focus in Event Data was on social media mentions and data citations. DataCite has added author-resource links and funder-resource links, using ORCID and Crossref Funder ID as PIDs, respectively. DataCite also include dataset usage statistics, as part of the work in the Make Data Count (Lowenberg, Budden, & Cruse, [2018](https://blog.datacite.org/introducing-the-pid-graph/#ref-https://doi.org/10.5438/pre3-2f25)) project. This enables the following two use cases:
+The initial focus in Event Data was on social media mentions and data citations. DataCite has added author-resource links and funder-resource links, using ORCID and Crossref Funder ID as PIDs, respectively. DataCite also include dataset usage statistics, as part of the work in the Make Data Count [@lowenbergItsTimeMake2018a] project. This enables the following two use cases:
 
 1.  Show all datasets created by a particular researcher and their usage stats <https://api.datacite.org/events?include=subj,obj&orcid=0000-0002-1194-1055>. The query today returns four datasets created by a researcher identified via her ORCID ID, plus a combined 21 unique views of these datasets in February and March 2019.
 2.  Show all datasets funded by the European Commission that have been cited by a journal article <https://api.datacite.org/events?include=subj,obj&doi=10.13039/501100000780&citation-type=Dataset-ScholarlyArticle>. The query today returns 69 datasets cited by 37 journal articles.
@@ -80,8 +80,8 @@ The aim is for any interested parties within and beyond FREYA to implement PID G
 
 1.  The already mentioned Research Graph Foundation
 2.  [Scholix](http://www.scholix.org/): a framework for Scholarly Link Exchange coordinated by a Research Data Alliance (RDA) Working Group
-3.  The OpenAIRE Research Graph (Manghi & Bardi, [2019](https://blog.datacite.org/introducing-the-pid-graph/#ref-https://doi.org/10.5281/zenodo.2600275)), an open metadata research graph of interlinked scientific products, with access rights information, linked to funding information and research communities.
-4.  Asclepias (Ioannidis & Gonzalez Lopez, [2019](https://blog.datacite.org/introducing-the-pid-graph/#ref-https://doi.org/10.5281/zenodo.2548643)), a broker service initially developed to track software citations in astronomy.
+3.  The OpenAIRE Research Graph [@manghiOpenAIREResearchGraph2019a], an open metadata research graph of interlinked scientific products, with access rights information, linked to funding information and research communities.
+4.  Asclepias [@ioannidisAsclepiasFlowerPower2019b], a broker service initially developed to track software citations in astronomy.
 
 To coordinate these activities we have organized a Birds of a Feather session at the RDA Plenary in Philadelphia next week (Wednesday at 2:30 PM): [Research Data Graph](https://rd-alliance.org/bof-Research-Data-Graph-RDA-13th-Plenary-meeting).
 
@@ -92,15 +92,3 @@ And please reach out to us via the [PID Forum](https://www.pidforum.org/) if you
 ## Acknowledgments
 
 This post has been cross-posted from the [FREYA](https://www.project-freya.eu/en/blogs/blogs/the-pid-graph) and DataCite [@fennerIntroducingPIDGraph2019] blogs. This work was funded by the European Union's Horizon 2020 research and innovation programme under [grant agreement No. 777523](https://doi.org/10.3030/777523).
-
-## References
-
-Dasler R, Cousijn H. Are your data being used? Event Data has the answer! In: DataCite; 2018. doi:10.5438/S6D3-K860 [@daslerAreYourData2018a]
-
-Data Citation Synthesis Group. *Joint Declaration of Data Citation Principles*. Force11; 2014. doi:10.25490/A97F-EGYK [@groupJointDeclarationData2014]
-
-Ioannidis A, Gonzalez Lopez JB. Asclepias: Flower Power for Software Citation. Published online January 24, 2019. doi:10.5281/ZENODO.2548643 [@ioannidisAsclepiasFlowerPower2019b]
-
-Lowenberg D, Budden A, Cruse P. It's Time to Make Your Data Count! Published online June 5, 2018. doi:10.5438/PRE3-2F25 [@lowenbergItsTimeMake2018a]
-
-Manghi P, Bardi A. The OpenAIRE Research Graph - Opportunities and challenges for science. Published online March 20, 2019. doi:10.5281/ZENODO.2600275 [@manghiOpenAIREResearchGraph2019a]

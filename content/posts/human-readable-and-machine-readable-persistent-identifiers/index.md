@@ -39,7 +39,3 @@ Another problem I have with CURIEs: the idea doesn't seem to have caught on from
 My recommendation for life sciences data: express persistent identifiers as URIs. Now that can go into 10 simple rules for the average life sciences researcher.
 
 *P.S. This blog uses a tool [I wrote two years ago](https://blog.front-matter.de/posts/auto-generating-links-to-data-and-resources/) that automatically turns CURIEs in the text into links.*
-
-## References
-
-McMurry, J., Blomberg, N., Burdett, T., Conte, N., Dumontier, M., Fellows, D. K., Gonzalez-Beltran, A., Gormanns, P., Hastings, J., Haendel, M. A., Hermjakob, H., Hériché, J.-K., Ison, J. C., Jimenez, R. C., Jupp, S., Juty, N., Laibe, C., Le Novère, N., Malone, J., … Parkinson, H. (2015). *10 Simple Rules For Design, Provision, And Reuse Of Persistent Identifiers For Life Science Data*. <https://doi.org/10.5281/ZENODO.18003>

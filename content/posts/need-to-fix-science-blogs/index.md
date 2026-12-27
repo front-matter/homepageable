@@ -55,9 +55,3 @@ In summary, we don't need to *fix everything* with science blogs but rather focu
 Discoverability and persistence are an issue for all science blogs, and we are trying to fix them by launching the [Rogue Scholar](https://rogue-scholar.org/) in the second quarter of 2023. If you are managing a science blog and care about discoverability and persistence, sign up for the [Rogue Scholar waitlist](https://rogue-scholar.org/). Particularly if your blog is no longer actively maintained, for example, blogs hosted by grant-funded projects that have ended or are ending soon.
 
 Today I launched the [Rogue Scholar Documentation](https://docs.rogue-scholar.org) site, where I will document how to use the Rogue Scholar, e.g. what you can do to prepare your science blog for Rogue Scholar archiving. The site is written in markdown and hosted on GitHub, so feel free to ask questions or suggest additions via the links provided by the documentation site.
-
-## References
-
-Fenner, M. (2009). *Interview with Geoffrey Bilder*. <https://doi.org/10.53731/r294649-6f79289-8cw1h>
-
-Fenner, M. (2007). *Open access may become mandatory for NIH-funded research*. <https://doi.org/10.53731/r294649-6f79289-8cw1q>

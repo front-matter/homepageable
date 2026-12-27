@@ -47,13 +47,3 @@ The institutional bibliography showcases the scholarly work done by a particular
 ## Repositories that use unique author identifiers
 
 Regular readers of this blog know about my involvement [@fennerORCIDUniqueAuthor2010a] in the Open Researcher & Contributor ID (ORCID) initiative. All scholarly contributions, including repository content, should be unambiguously connected to their creators as this will greatly facilitate the discovery process. I look forward to ORCID support in repository software such as [DSpace](https://web.archive.org/web/20101124191039/http://www.dspace.org/) and [EPrints](https://web.archive.org/web/20101124191039/http://www.eprints.org/).
-
-## References
-
-Fenner, M. (2010). *New in PLoS ONE: Citation rates of self-selected vs. mandated Open Access*. <https://doi.org/10.53731/r294649-6f79289-8cw87>
-
-Fenner, M. (2010). *New on Arxiv: First report of SOAP open access publishing project*. <https://doi.org/10.53731/r294649-6f79289-8cw8d>
-
-Fenner, M. (2010). *In which I suggest a preprint archive for clinical trials*. <https://doi.org/10.53731/r294649-6f79289-8cw89>
-
-Fenner, M. (2010). *ORCID as unique author identifier: What is it good for and should we worry or be happy?* <https://doi.org/10.53731/r294649-6f79289-8cw5j>

@@ -24,7 +24,3 @@ Most journals provide the postal address of corresponding authors. Journals adde
 Journal publishers have to rethink their policies regarding contact information of their authors. And authors should demand from journals that their email addresses are treated with more respect for privacy. There are better ways to provide contact information for corresponding authors, and I don't mean a link to their Twitter account or LinkedIn profile. Journal publishers should create author profile pages that not only list all publications of a particular author, but also the relevant contact information. There should be contact forms instead of plain email addresses, and authors should be able to control what information is displayed in their author profile. Author profiles of course can be further extended in many ways, from links to publications with other publishers to author-level metrics.
 
 Disclaimer: I sit on the Board of Directors of the Open Researcher & Contributor ID (ORCID) initiative which aims to help solve this and related problems.
-
-## References
-
-Thomas B. E-mail Address Harvesting on PubMed—A Call for Responsible Handling of E-mail Addresses. *Mayo Clinic Proceedings*. 2011;86(4):362. doi:10.4065/mcp.2010.0817 [@thomasEmailAddressHarvesting2011]

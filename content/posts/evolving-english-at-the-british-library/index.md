@@ -21,12 +21,8 @@ The book Micrographia from 1665 by Robert Hooke is the first major scientific wo
 
 > A nettle is a plant so well known to every one, as to what the appearance of it is to the naked eye, that it needs no description; and there are very few that have not felt as well as seen it; and therefore it will be no news to tell that a gentle and slight touch of the skin by a nettle, does oftentime, not onely create very sensible and acute pain, much like that of a burn or scald, but often also very angry and hard swellings and inflammations of the parts, such as will presently rise and continue swoln divers hours.
 
-As an example of current scientific English, the exhibitors picked the paper describing the cloning of Dolly (Wilmut 1997). The text is described in the exhibition as:
+As an example of current scientific English, the exhibitors picked the paper describing the cloning of Dolly [@wilmutViableOffspringDerived1997]. The text is described in the exhibition as:
 
 > The language is punctual throughout and technical terms are mostly used without explanation. The main text is supported by illustrations (here called figures), tables of data and – over the page – bibliographic references to other scientific research. The purpose is to to maximize accuracy, remove any chance of ambiguity and provide writers with every opportunity to give detailed evidence.
 
 The exhibition makes it very clear that the English language is constantly evolving, and scientific English is no exception. Papers written in 10, 20, or 100 years might use a very different language. One important influence today is of course science writing in blogs and other social media. And with electronic publishing, open access, citizen science, and other trends, scientific papers have become available to a much larger audience.
-
-## References
-
-Wilmut I, Schnieke AE, McWhir J, Kind AJ, Campbell KHS. Viable offspring derived from fetal and adult mammalian cells. *Nature*. 1997;385(6619):810-813. doi:10.1038/385810a0 [@wilmutViableOffspringDerived1997]\

@@ -57,9 +57,3 @@ At the end of the day most scholarly publications in the life sciences are conve
 ## The future is HTML
 
 Although the future for consuming scholarly documents is clearly HTML (and ePub), and there are great HTML editors, I'm not so sure that HTML will become the default for authoring environments. This is the reason why markdown and related markup languages were invented, and even with modern WYSIWYG editors working directly with HTML is not always the best choice. HTML has two problems: a) it is not as human-readable as markdown and therefore requires an additional layer for authoring, and b) it is not as structured as XML, which makes it difficult to create some of the rigid document structure required for scholarly documents. O'Reilly is trying to get more structure into HTML for print and digital books with [HTMLBook](https://github.com/oreillymedia/htmlbook), but with too much structure you might run into similar problems for authoring as discussed above for JATS XML. And of course, you can include HTML in markdown documents.
-
-## References
-
-Fenner, M. (2013, June 17). What is Scholarly Markdown? *Front Matter*. <https://doi.org/10.53731/r294649-6f79289-8cw1c>
-
-Fenner, M. (2013, November 17). The Grammar of Scholarly Communication. *Front Matter*. <https://doi.org/10.53731/r294649-6f79289-8cw0q>

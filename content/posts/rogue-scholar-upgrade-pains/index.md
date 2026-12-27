@@ -36,7 +36,3 @@ After growing to more than 40,000 blog posts in recent months, the Rogue Scholar
 ### Improve Observability
 
 Rogue Scholar uses metrics and logging provided by [Prometheus/Grafana](https://grafana.com/) and error reporting provided by [Sentry](https://sentry.io). More work is needed to improve this observability to better handle incidents such as this week's upgrade issues.
-
-## References
-
-Fenner, M. (2025, May 27). Major update on Commonmeta Crossref DOI registration. *Front Matter*. <https://doi.org/10.53731/69k7z-w7030>

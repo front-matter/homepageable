@@ -29,7 +29,3 @@ Today I am announcing four new (and related) ways you can follow the work Front 
 And of course, you can also interact with Front Matter via [email](mailto:info@front-matter.io) or [Mastodon](https://hachyderm.io/@mfenner). You no longer find Front Matter or me personally on Twitter, as this has become a chaotic, unfriendly, and toxic place with an uncertain future.
 
 With that, I wish all of you a peaceful and relaxing holiday season and a good start into 2023.
-
-## References
-
-Fenner, M. (2022, December 12). Building an archive for scholarly blog posts. *Front Matter*. <https://doi.org/10.53731/br9f5xa-a556w2t>

@@ -32,9 +32,3 @@ In February Google [launched](https://web.archive.org/web/20120525235200/http://
     <a href="http://dx.doi.org/10.1126/science.1197258">this paper</a>
 
 There are more than 20 [@shottonCiTOCitationTyping2010a] CiTO tags for describing what we think about a particular paper or science blog post – many science bloggers would probably have used *cito:critiques* for the above paper. I suggest *cito:discusses* as the standard CiTO relationship for most papers and blog posts. You can add this tag manually, or use a tool such as the [Link to Link](https://web.archive.org/web/20120525235200/http://wordpress.org/extend/plugins/link-to-link/) WordPress plugin (I added *cito:discusses* to version 1.1.2).
-
-## References
-
-1.  Fenner M. Supplementary Information: should I stay or should I go? Published online August 27, 2010. doi:10.53731/r294649-6f79289-8cw59 [@fennerSupplementaryInformationShould2010a]
-2.  Fenner M. PLoS One: Interview with Peter Binfield. Published online August 15, 2009. doi:10.53731/r294649-6f79289-8cw36 [@fennerPLoSOneInterview2009]
-3.  Shotton D. CiTO, the Citation Typing Ontology. *J Biomed Sem*. 2010;1(Suppl 1):S6. doi:10.1186/2041-1480-1-S1-S6 [@shottonCiTOCitationTyping2010a]

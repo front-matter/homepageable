@@ -32,8 +32,3 @@ Optional [Feature images](https://wordpress.com/support/featured-images/) can hi
 ![](Bildschirmfoto-2023-08-02-um-18.02.21.png)
 
 Both new features are available now. Feedback via comments, Discourse, or email is always welcomed, as this is the first version of this functionality. Some images for example don't display properly because they were moved or because the browser complains about mixed (HTTPS and HTTP) content.
-
-## References
-
-1.  Fenner M. The Rogue Scholar is now open for business. Published online April 4, 2023. doi:10.53731/z9v2s-bh329 [@fennerRogueScholarNow2023a]
-2.  Fenner M. Rogue Scholar full-text search improvements. Published online July 10, 2023. doi:10.53731/6r1dx-wdp04 [@fennerRogueScholarFulltext2023]

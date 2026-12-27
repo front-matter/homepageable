@@ -13,6 +13,7 @@ tags:
 - Feature
 doi: 10.53731/r294649-6f79289-8cw33
 license: CC-BY-4.0
+nocite: '@NatureChemistryImproves'
 ---
 
 Last year Elsevier started the [Article 2.0 Contest](https://web.archive.org/web/20151002145328/http://article20.elsevier.com/contest/home.html) and asked for the best ideas on how research articles should be presented on the web. The winners were [announced March 31](https://web.archive.org/web/20151002145328/http://news.prnewswire.com/ViewContent.aspx?ACCT=109&STORY=%2Fwww%2Fstory%2F03-31-2009%2F0004997400&EDATE):
@@ -64,7 +65,3 @@ Comments should be possible not only at the end of the article, but also within 
 This is an area where I would expect the biggest changes to the current format – papers currently have little or no support for this and that is a shame. [Here](https://web.archive.org/web/20151002145328/http://imageweb.zoo.ox.ac.uk/pub/2008/plospaper/latest/) is an example of a semantically enhanced PLoS Neglected Tropical Diseases article. Another example is semantic markup used by Nature Chemistry, as discussed in [this blog post](https://chem-bla-ics.blogspot.com/2009/03/nature-chemistry-improves-publishing.html) by Egon Willighagen.
 
 Kent Anderson over at the scholarly kitchen blog ([The Article of the Future – Just Lipstick Again?](https://web.archive.org/web/20151002145328/http://scholarlykitchen.sspnet.org/2009/07/21/the-article-of-the-future-lipstick-on-a-pig/)) and Marshall Kirkpatrick at ReadWriteWeb ([Elsevier's Prototype: Is This The Scientific Article of the Future?](https://web.archive.org/web/20151002145328/http://www.readwriteweb.com/archives/elseviers_prototype_is_this_the_scientific_article.php)) also wrote about this. And this was discussed on [FriendFeed](https://web.archive.org/web/20151002145328/http://friendfeed.com/science-online/cbbe2531/news-releases-elsevier-announces-article-of) and in the [Good Paper Journal Club](https://web.archive.org/web/20151002145328/http://network.nature.com/groups/goodpaper/forum/topics/5099).
-
-## References
-
-Nature Chemistry improves publishing chemistry: a detailed analysis. Accessed July 27, 2023. <https://chem-bla-ics.blogspot.com/2009/03/nature-chemistry-improves-publishing.html>

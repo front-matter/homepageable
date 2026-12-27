@@ -16,7 +16,7 @@ license: CC-BY-4.0
 image: photo-1614608792503-d76e3bfd024a.jpg
 ---
 
-DataCite DOIs describe resources such as datasets, samples, software and publications with rich metadata. An important part of this metadata is the description of connections between resources that use persistent identifiers (PIDs) provided by DataCite and others (Crossref, ORCID, ROR, ISNI, IGSN, etc.). Together these resources and their connections form a graph, the PID Graph (Fenner & Aryani, [2019](https://blog.datacite.org/graphql-api-pre-release/#ref-https://doi.org/10.5438/jwvf-8a66)).
+DataCite DOIs describe resources such as datasets, samples, software and publications with rich metadata. An important part of this metadata is the description of connections between resources that use persistent identifiers (PIDs) provided by DataCite and others (Crossref, ORCID, ROR, ISNI, IGSN, etc.). Together these resources and their connections form a graph, the PID Graph [@fennerIntroducingPIDGraph2019].
 
 Accessing information available in this PID Graph, while preserving the rich connections between resources, is not trivial, and the JSON REST APIs that most PID service providers including DataCite are providing to users, while having a very good track record allowing users to access a single resource or a list of similar resources, might not be the best fit for more complex queries of the PID Graph.
 
@@ -131,7 +131,3 @@ After this short introduction it should have become clearer how GraphQL works di
 The DataCite GraphQL API is a pre-release version, which means it's not yet final. It may contain bugs or might be missing functionality you expect. In particular more complex queries of the PID Graph are not yet supported. Your feedback is valuable for improving the API, so we encourage you to try it out and let us know what you think. Please use the [PID Graph section in the PID Forum](https://www.pidforum.org/c/pid-graph) to ask questions or suggest features. We'll keep updating the API, and we aim to get a final release out sometime later this year.
 
 *This blog post was originally published [@fennerDataCiteGraphQLAPI2019] on the DataCite Blog.*
-
-## References
-
-1Fenner M, Aryani A. Introducing the PID Graph. Published online 2019. doi:10.5438/JWVF-8A66 [@fennerIntroducingPIDGraph2019]

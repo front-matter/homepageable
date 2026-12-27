@@ -14,7 +14,6 @@ tags:
 doi: 10.53731/r294649-6f79289-8cw4j
 license: CC-BY-4.0
 image: 2587796561_36fea74569-1.jpg
-nocite: '@hullDefrostingDigitalLibrary2008c'
 ---
 
 Last week [Lambert Heller](https://web.archive.org/web/20120611033209/http://wikify.org/) and myself did a two-day workshop *Reference Management in Times of Web 2.0* for a group of German librarians. We introduced and tested the following five programs:
@@ -35,7 +34,7 @@ The workshop did help me understand what could become one of the most important 
 
 A reference manager that stores all references and the associated full-text PDF files in an accessible (public or password-protected) place can fullfill exactly the same role. It is not necessary that an individual user stores every reference and fulltext paper on his own computer. And he doesn't have to find all references for himself. Librarians could help with this, e.g. by not only handling a users search request but also filing the associated PDF files in a group folder. Other group folders would have the table of contents of your favorite journals (e.g. [CiteULike Journals](https://web.archive.org/web/20120611033209/http://www.citeulike.org/journals)). We used to go to the library for exactly these things. And now we do this all on our own, often not asking for help from our local library.
 
-In the last session I talked about non-traditional ways to find scientific literature. Traditional would mean one of the following search strategies, summarized by Duncan Hull et al.[<sup>1</sup>](https://web.archive.org/web/20120611033209/http://blogs.plos.org/mfenner/2010/02/22/there_is_still_so_much_to_learn_in_reference_management/#fn1):
+In the last session I talked about non-traditional ways to find scientific literature. Traditional would mean one of the following search strategies, summarized by Duncan Hull et al. [-@hullDefrostingDigitalLibrary2008c]:
 
 - *Search* – Search bibliographic databases
 - *Browse* – Scan tables of contents
@@ -49,7 +48,3 @@ The non-traditional approach basically lets other people do the work for you. So
 - You follow what people with similar interests are reading – *CiteULike* and *Mendeley*
 - Recommendations based on what is in your library – [CiteULike recommendations](https://web.archive.org/web/20120611033209/http://blog.citeulike.org/?p=136)
 - Most popular articles in your research field of interest – *CiteULike* and *Mendeley*. The *PLoS* [article-level metrics](https://web.archive.org/web/20120611033209/http://www.plos.org/cms/node/485) have the potential to do the same.
-
-## References
-
-1.  Hull, D., Pettifer, S. R., & Kell, D. B. (2008). Defrosting the Digital Library: Bibliographic Tools for the Next Generation Web. *PLoS Computational Biology*, *4*(10), e1000204. <https://doi.org/10.1371/journal.pcbi.1000204>

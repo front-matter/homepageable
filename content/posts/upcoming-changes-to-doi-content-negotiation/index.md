@@ -20,9 +20,9 @@ DOI content negotiation is one of the oldest DataCite services, launched in 2012
 
     curl -LH "Accept: application/x-bibtex" https://doi.org/10.5438/0000-0C2G
 
-In 2017 we updated the service, both adding new content types (e.g. schema.org), and improving the support for existing content types (Fenner, [2017](https://blog.datacite.org/changes-to-doi-content-negotiation/#ref-https://doi.org/10.5438/0000-01qj)).
+In 2017 we updated the service, both adding new content types (e.g. schema.org), and improving the support for existing content types [@ContentNegotiationUpdate2017].
 
-In 2018 we launched a new version of the REST API (Dasler, [2018](https://blog.datacite.org/changes-to-doi-content-negotiation/#ref-https://doi.org/10.5438/s8rt-zv48)) that complements content negotiation: you can now submit metadata in most of the metadata formats supported by content negotiation to register a DOI.
+In 2018 we launched a new version of the REST API [@daslerCreateDOIsREST2018a] that complements content negotiation: you can now submit metadata in most of the metadata formats supported by content negotiation to register a DOI.
 
 With this blog post we want to announce an important upcoming change to DataCite DOI content negotiation that addresses a long-standing issue. Content negotiation is used to provide different representations of the same resource in different formats. What content negotiation is not is a protocol to return the content itself described by the DOI instead of the metadata describing the content, e.g. a PDF or CSV file. The initial implementation of DataCite DOI content negotiation didn't make that clear distinction and allows registration of custom content types, including those that typically are associated with content rather than metadata, e.g. `application/pdf`. Registration of custom content types is still possible with the current version of the service, but we are today announcing that we will retire this functionality on January 1st, 2020.
 
@@ -47,9 +47,3 @@ Going forward, the upcoming changes will lead to improvements in two areas:
 Please read our [support documentation for content negotiation](https://support.datacite.org/docs/datacite-content-resolver) for more details, or reach out to [DataCite support](mailto:support@datacite.org) if you need help transitioning from custom content types you have registered in the past.
 
 *This blog post was originally published [@fennerUpcomingChangesDOI2019] on the DataCite Blog.*
-
-## References
-
-Dasler R. Create DOIs with the REST API. Published online September 28, 2018. doi:10.5438/S8RT-ZV48 [@daslerCreateDOIsREST2018a]
-
-Fenner M. A Content Negotiation Update. Published online April 28, 2017. doi:10.53731/r7adm61-97aq74v-ag5kv [@ContentNegotiationUpdate2017]

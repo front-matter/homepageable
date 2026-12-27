@@ -42,15 +42,3 @@ The promise of Continuous Delivery for publishing is to develop tools and best p
 We can apply Continuous Integration to scholarly documents - instead of automated tests and software builds we can automate the transformation of documents into JATS XML [@fennerMarkdownJATSXML2013a] and other output formats, and we can automate the process of checking for required metadata, correct file formats for images, etc. And we can use the same software tools for this, many of which are freely available to Open Source projects.
 
 As an example of how this can be done [I have integrated](https://github.com/mfenner/jekyll-travis) the [Travis CI](https://travis-ci.org/) Continuous Integration server with the book project [Opening Science](http://book.openingscience.org/). The recently published book is a dynamic book that hopefully is updated frequently in the coming months. Every time an editor approves a correction to the text - [hosted in markdown format on Github](https://github.com/openingscience/book) - the Travis CI server is automatically triggered to build a new HTML version of the book and to push the new version to the book website. The Travis server is running the [Pandoc](http://johnmacfarlane.net/pandoc/) document converter to not only convert the changed document from markdown to HTML, but Pandoc will also insert and format references, and the [Jekyll](http://jekyllrb.com/) site generator will build a nice website around the markdown files. Over time this build process can be extended to do other things as well, from auto-generating links to data and resources [@fennerAutoGeneratingLinks2013a] to transforming the document into other file formats [@fennerMarkdownJATSXML2013a] besides HTML.
-
-## References
-
-Brembs, B. (2014). *What is the difference between text, data and code?* <https://doi.org/10.59350/1nnrk-reh85>
-
-Fenner, M. (2012). *A Call for Scholarly Markdown*. <https://doi.org/10.53731/r294649-6f79289-8cw1g>
-
-Mounce, R. (2012). *Yet another \#solo12 recap (part2)*. <https://doi.org/10.59350/hqrq0-6sc39>
-
-Fenner, M. (2013). *From Markdown to JATS XML in one Step*. <https://doi.org/10.53731/r294649-6f79289-8cw0k>
-
-Fenner, M. (2013). *Auto generating links to data and resources*. <https://doi.org/10.53731/r294649-6f79289-8cw16>

@@ -40,7 +40,3 @@ PubMed Commons is still a pilot project and in order to read or write comments y
 - For people signing in with their My NCBI account (I don't know the percentage of PubMed users that do that on a regular basis), commenting is really easy and the interface is straightforward. The comment editor uses markdown, which makes it easy to format comments and to include links.
 
 *10/26/13: added link to the recently launched [PeerJ Questions](http://blog.peerj.com/post/62886292466/peerj-questions-a-new-way-to-never-publish-forget) which uses a question and answer format (thanks to Jason Hoyt for reminding me).*
-
-## References
-
-Fenner, M. (2013). What Can Article-Level Metrics Do for You? *PLoS Biology*, *11*(10), e1001687. <https://doi.org/10.1371/journal.pbio.1001687>

@@ -17,7 +17,7 @@ license: CC-BY-4.0
 
 Dear Scientist,
 
-last week you published an interesting article by ****Christian Specht**** about [Mutations of citations](https://web.archive.org/web/20120525054056/http://www.the-scientist.com/news/display/57689/). Dr. Specht found more than 600 wrong citations for the paper by Laemmli (Laemmli 1970), which has been cited at least 88633 times according to Scopus.
+last week you published an interesting article by ****Christian Specht**** about [Mutations of citations](https://web.archive.org/web/20120525054056/http://www.the-scientist.com/news/display/57689/). Dr. Specht found more than 600 wrong citations for the paper by Laemmli [@laemmliCleavageStructuralProteins1970], which has been cited at least 88633 times according to Scopus.
 
 ****Laemmli UK****. Cleavage of Structural Proteins during the Assembly of the Head of Bacteriophage T4. Nature. 1970;227:680-685. https://doi.org/[10.1038/227680a0](https://web.archive.org/web/20120525054056/http://dx.doi.org/10.1038/227680a0)
 
@@ -29,8 +29,4 @@ However, the author failed to demonstrate whether the citation mutations had a p
 - were introduced by the publisher during manuscript production (many journals use tools such as [eXtyles](https://web.archive.org/web/20120525054056/http://blogs.nature.com/mfenner/2009/05/01/extyles-interview-with-elizabeth-blake-and-bruce-rosenblum) to check and fix citations in manuscripts), or
 - first appeared in the scientific databases that stored the citations (Specht used Web of Science).
 
-Of particular interest would be whether there is a decrease in mutation rate over time, as automated tools have increased the fidelity of the citation process, and whether any citation style was particularly prone to mutations (no citation style uses checksums). As a researcher I suggest that the burden of proofreading should rest not with paper authors, and that journal and database publishers invest in appropriate citation repair mechanisms. And please use the DOI, even the paper by Laemmli (Laemmli 1970) has one.
-
-## References
-
-Laemmli UK. Cleavage of Structural Proteins during the Assembly of the Head of Bacteriophage T4. *Nature*. 1970;227(5259):680-685. doi:10.1038/227680a0 [@laemmliCleavageStructuralProteins1970]
+Of particular interest would be whether there is a decrease in mutation rate over time, as automated tools have increased the fidelity of the citation process, and whether any citation style was particularly prone to mutations (no citation style uses checksums). As a researcher I suggest that the burden of proofreading should rest not with paper authors, and that journal and database publishers invest in appropriate citation repair mechanisms. And please use the DOI, even the paper by Laemmli [@laemmliCleavageStructuralProteins1970] has one.

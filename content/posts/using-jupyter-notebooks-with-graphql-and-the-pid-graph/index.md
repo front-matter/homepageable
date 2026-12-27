@@ -14,10 +14,10 @@ tags:
 doi: 10.53731/r79s7a1-97aq74v-ag4tq
 license: CC-BY-4.0
 image: download-3-.png
-nocite: '@fennerMysteriesReferenceLists2016, @fennerDataCiteGraphQLAPI2019a, @fennerIntroducingPIDGraph2019'
+nocite: '@fennerMysteriesReferenceLists2016, @fennerDataCiteGraphQLAPI2019a'
 ---
 
-Two weeks ago DataCite announced the pre-release version of a GraphQL API \[Fenner ([2019](https://blog.datacite.org/using-jupyter-notebooks-with-graphql-and-the-pid-graph/#ref-https://doi.org/10.5438/qab1-n315))\]. GraphQL simplifies complex queries that for example want to retrieve information about the authors, funding and data citations for a dataset with a DataCite DOI. These connections together form the PID Graph \[Fenner & Aryani ([2019](https://blog.datacite.org/using-jupyter-notebooks-with-graphql-and-the-pid-graph/#ref-https://doi.org/10.5438/jwvf-8a66))\], and DataCite is working with the other partners in the EC-funded [FREYA project](https://www.project-freya.eu/) on making it easier to contribute to the PID Graph, and consume information in the PID Graph.
+Two weeks ago DataCite announced the pre-release version of a GraphQL API [@fennerDataCiteGraphQLAPI2019]. GraphQL simplifies complex queries that for example want to retrieve information about the authors, funding and data citations for a dataset with a DataCite DOI. These connections together form the PID Graph [@fennerIntroducingPIDGraph2019], and DataCite is working with the other partners in the EC-funded [FREYA project](https://www.project-freya.eu/) on making it easier to contribute to the PID Graph, and consume information in the PID Graph.
 
 [Jupyter notebooks](https://jupyter.org/) are a very popular web-based interactive computational environment and are the perfect platform to explore the PID Graph via GraphQL APIs. Since interactions with GraphQL APIs are standardized and GraphQL libraries exist for many programming languages supported by Jupyter notebooks, all the user has to do is come up with interesting queries and process the information returned from the API as JSON, following exactly the format of the query.
 

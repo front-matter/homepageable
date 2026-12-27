@@ -28,12 +28,3 @@ I downloaded the iBooks version for iPad/iPhone. The columns read nicely on the 
 Suggestion for Genome Biology: if you want more people to read the column, create an RSS feed for it. Or even better, turn it into a blog.
 
 Suggestion for EMBO Reports: pick up the idea and create an eBook with the editorials by ****Frank Gannon****, who wrote a similarly thoughtful column for them [until April 2009](https://web.archive.org/web/20101124191225/http://blogs.nature.com/nautilus/2009/04/frank_gannon_says_farewell_to.html).
-
-## References
-
-****Petsko G****. Nation of twits. Genome Biology. 2009;10(8):110+. Available from: https://doi.org/[10.1186/gb-2009-10-8-110](https://web.archive.org/web/20101124191225/http://dx.doi.org/10.1186/gb-2009-10-8-110).
-
-****Petsko G****. What my genome told me – and what it didn't. Genome Biology. 2009;10(6):108+. https://doi.org/[10.1186/gb-2009-10-6-108](https://web.archive.org/web/20101124191225/http://dx.doi.org/10.1186/gb-2009-10-6-108).
-
-****Petsko G****. Having an impact (factor). Genome Biology. 2008;9(7):107+.\
-https://doi.org/[10.1186/gb-2008-9-7-107](https://web.archive.org/web/20101124191225/http://dx.doi.org/10.1186/gb-2008-9-7-107).

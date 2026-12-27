@@ -14,6 +14,7 @@ tags:
 doi: 10.53731/r294649-6f79289-8cw4r
 license: CC-BY-4.0
 image: 7942175_28dd6be677.jpg
+nocite: '@fishmanCancerMediaHow2010'
 ---
 
 Last Tuesday the *Archives of Internal Medicine* released a study that analyzed the news reporting about cancer in 8 large-readership newspapers and 5 national magazines in the United States. The authors identified 2228 cancer-focused articles published between 2005-2007 and did a more detailed analysis on a random sample of 436 (20%) articles.
@@ -32,7 +33,3 @@ The study raises a number of additional questions:
 - How are other areas of science covered in the media, e.g. other common diseases such as Alzheimer's disease or malaria, climate research or other reasearch areas with large public interest, or basic science research?
 
 *Thanks to **Ivan Oransky** and his **Embargo Watch** blog to* [*alert*](https://web.archive.org/web/20120611100654/http://embargowatch.wordpress.com/2010/03/19/are-these-embargo-breaks/) *me to this paper.*
-
-## References
-
-Fishman J. Cancer and the Media: How Does the News Report on Treatment and Outcomes? *Arch Intern Med*. 2010;170(6):515. doi:10.1001/archinternmed.2010.11 [@fishmanCancerMediaHow2010]

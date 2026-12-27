@@ -48,7 +48,3 @@ The Mastodon version 4.2.0 release planned for September enables searching of al
 - If you like to read content via the Rogue Scholar, search for posts [here](https://rogue-scholar.org/posts), follow one or more of the blogs via Mastodon [here](https://rogue-scholar.social/directory), or follow the RSS/Atom feeds of participating blogs [here](https://rogue-scholar.org/blogs)
 - If you want to support Rogue Scholar financially, donate [here](https://ko-fi.com/rogue_scholar).
 - If you want to learn more about the Rogue Scholar, reach out to me via [email](mailto:info@front-matter.io), [Mastodon](https://hachyderm.io/@mfenner), or [Discord](https://discord.gg/HvbD4dNPFh).
-
-## References
-
-1.  Fenner, M. (2023). *Rogue Scholar joins the Fediverse*. <https://doi.org/10.53731/f1mhr-wps22>

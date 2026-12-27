@@ -13,6 +13,7 @@ tags:
 doi: 10.53731/6r1dx-wdp04
 license: CC-BY-4.0
 image: photo-1472512946974-cc09a294e210.jpg
+nocite: '@hrynaszkiewiczPreparingRawClinical2010'
 ---
 
 Two weeks ago I added a first version of full-text search to the Rogue Scholar blog [@fennerFulltextSearchAdded2023a] archive. This was a good start, as blogs typically only have the timeline, tags, and metadata like titles and authors to help readers find relevant content. Today I launched an improved version of full-text search with these improvements:
@@ -28,8 +29,3 @@ These and further improvements in the future are of course only meaningful becau
 While the initial implementation of the [full-text search built into the Postgres](https://www.crunchydata.com/blog/postgres-full-text-search-a-search-engine-in-a-database) database that powers the Rogue Scholar backend, this new version uses [Typesense](https://typesense.org/), a dedicated open source search engine. Adding another layer of technology complicates the Rogue Scholar technology stack, but full-text search using the functionality built into Postgres also can be challenging for more complex use cases. Sorting search results by relevance for example is possible, but more difficult compared to a dedicated search engine such as Typesense.
 
 Faceted search will become more important as the Rogue Scholar archive continues to grow, for example to allow filtering by language or subject area. [Instantsearch](https://www.algolia.com/doc/guides/building-search-ui/what-is-instantsearch/js/) is a popular open source library that supports search interfaces built directly into blogs, and that can take advantage of the Rogue Scholar full-text search.
-
-## References
-
-1.  Fenner M. Full-text search added to the Rogue Scholar science blog archive. Published online June 27, 2023. doi:10.53731/80awr-zcc48 [@fennerFulltextSearchAdded2023a]
-2.  Hrynaszkiewicz I, Norton ML, Vickers AJ, Altman DG. Preparing raw clinical data for publication: guidance for journal editors, authors, and peer reviewers. *BMJ*. 2010;340(jan28 1):c181-c181. doi:10.1136/bmj.c181 [@hrynaszkiewiczPreparingRawClinical2010]

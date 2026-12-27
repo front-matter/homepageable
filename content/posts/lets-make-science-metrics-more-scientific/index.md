@@ -14,6 +14,7 @@ tags:
 doi: 10.53731/r294649-6f79289-8cw4q
 license: CC-BY-4.0
 image: 3592693331_ae8822f91d-1.jpeg
+nocite: '@laneLetsMakeScience2010'
 ---
 
 In the March 25 edition of Nature, [Julia Lane](https://web.archive.org/web/20120611101936/http://client.norc.org/jole/SOLEweb/JLHome.html), Program Director of the [Science of Science and Innovation Policy Program](https://web.archive.org/web/20120611101936/http://www.nsf.gov/funding/pgm_summ.jsp?pims_id=501084&org=NSF&from_org=NSF) at the National Science Foundation, wrote an interesting opinion piece about the assessment of scientific performance. She argues that the current systems of measurement are inadequate, as they have several inherent problems and do not capture the full spectrum of scientific activities. Good scientific metrics are difficult, but without them, we risk making the wrong decisions about funding and academic positions.
@@ -56,11 +57,3 @@ Julia Lane emphasizes that we need science metrics to make the right decisions a
 Another important motivation for improving science metrics, and not mentioned in the article, is to reduce the burden on researchers and administrators in evaluating research. The proportion of time spent doing research vs. time spent applying for funding, submitting manuscripts, filling out evaluation forms, doing peer review, etc. has become ridiculous for many active scientists. Initiatives such as the standardized ****Research Performance Progress Report**** format mentioned in the paper or automated tools to created a publication list or CV can reduce this burden. Funding organizations are also trying to reduce the burden of evaluating research , e.g. by increasing the time of funding from 3 to 5 years, reducing the number of papers that can be listed in grant applications ([German Research Foundation says that numbers aren't everything](https://web.archive.org/web/20120611101936/http://blogs.nature.com/mfenner/2010/03/01/german-research-foundation-says-that-numbers-arent-everything)), or funding [investigators and not projects](https://web.archive.org/web/20120611101936/http://www.wellcome.ac.uk/Funding/investigator-awards/Implementation/index.htm).
 
 Science metrics are not only important for evaluating scientific output, they are also great discovery tools, and this may indeed be their more important use. Traditional ways of discovering science (e.g. keyword searches in bibliographic databases) are increasingly superseded by [non-traditional approaches](https://web.archive.org/web/20120611101936/http://blogs.nature.com/mfenner/2010/02/22/there-is-still-so-much-to-learn-in-reference-management) that use social networking tools for awareness, evaluations and popularity measurements of research findings.
-
-## References
-
-Lane J. Let's make science metrics more scientific. *Nature*. 2010;464(7288):488-489. doi:10.1038/464488a [@laneLetsMakeScience2010]
-
-Rossner M, Van Epps H, Hill E. Show me the data. *Journal of Cell Biology*. 2007;179(6):1091-1092. doi:10.1083/jcb.200711140 [@rossnerShowMeData2007]
-
-Bollen J, Van De Sompel H, Hagberg A, Chute R. A Principal Component Analysis of 39 Scientific Impact Measures. Mailund T, ed. *PLoS ONE*. 2009;4(6):e6022. doi:10.1371/journal.pone.0006022 [@bollenPrincipalComponentAnalysis2009]

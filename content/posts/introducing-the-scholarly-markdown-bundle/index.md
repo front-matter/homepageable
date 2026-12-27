@@ -28,11 +28,3 @@ This low barrier of entry makes markdown perfect to be integrated into many work
 - a `citeproc.json` file in the root of the project that contains all metadata relevant to the container, including references
 
 The `citeproc.json` file is similar to the minimal metadata schema [codemeta](https://github.com/mbjones/codemeta) proposed by Matt Jones and others, but is in the format used by Pandoc today. This is important [@fennerCiteprocYAMLBibliographies2013] because it adds citation parsing support out of the box. The last two points rely on the [Pandoc](http://pandoc.org/) document conversion tool, so Scholarly Markdown bundles are really **markdown** + **Pandoc** + **Citeproc/CSL** + **git**. The format is flexible enough to not only describe scholarly articles, but also other kinds of scholarly works, including scientific software managed with git version control. And it integrates nicely with a number of existing workflows, e.g. an R project using RStudio for both code and text (in Rmarkdown). This format should also work for blogs like this one, but I would have to separate the blog posts from the Jekyll site generator code, a direction I suggested in the [last](https://blog.front-matter.de/posts/blogging-beyond-jekyll/) post.
-
-## References
-
-Fenner, M. (2013, June 17). What is Scholarly Markdown? *Front Matter*. <https://doi.org/10.53731/r294649-6f79289-8cw1c>
-
-Fenner, M. (2014, August 25). Using Microsoft Word with git. *Front Matter*. <https://doi.org/10.53731/r294649-6f79289-8cw07>
-
-Fenner, M. (2013, July 30). Citeproc YAML for bibliographies. *Front Matter*. <https://doi.org/10.53731/r294649-6f79289-8cw12>

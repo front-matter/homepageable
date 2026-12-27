@@ -24,7 +24,3 @@ The COVID Pandemic is currently taking up all our attention. But we should not l
 This joint editorial by more than 200 health journals worldwide is yet another clear sign of the urgency of the situation, and the need for action. And we should not forget that health is just one aspect of how the climate crisis is seriously affecting all our lives, in particular those most vulnerable.
 
 The editorial makes a strong point that the time for action is now, and that wealthy nations must do much more, and much faster. It is also an opportunity to think about what we as individuals can do, whether it is about re-evaluating our individual carbon footprint, thinking about what political parties we support (Germany where I live for example has a federal election in three weeks), and whether the organizations we work for can do more to slow down global warming.
-
-## References
-
-Atwoli, L., Baqui, A. H., Benfield, T., Bosurgi, R., Godlee, F., Hancocks, S., Horton, R., Laybourn-Langton, L., Monteiro, C. A., Norman, I., Patrick, K., Praities, N., Olde Rikkert, M. G. M., Rubin, E. J., Sahni, P., Smith, R., Talley, N. J., Turale, S., & Vázquez, D. (2021). Call for emergency action to limit global temperature increases, restore biodiversity, and protect health. *BMJ*, n1734. <https://doi.org/10.1136/bmj.n1734>

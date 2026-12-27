@@ -58,7 +58,3 @@ Because RSS is a universal computer-readable format, receiving the journal TOC c
 Although almost all journals now provide RSS feeds to their TOC, how they do it might differ. Not every journal RSS feed uses the [DOI](https://web.archive.org/web/20150922174136/http://www.doi.org/) – now the preferred way to link to a journal article. There are also small differences in what information is provided in the RSS feed.
 
 *This blog post was inspired by a recent discussion about the* [*digital divide among scientists*](https://web.archive.org/web/20150922174136/http://network.nature.com/people/mfenner/blog/2009/06/14/how-to-close-the-digital-divide-among-scientists)*.*
-
-## References
-
-1.  Hammond, T., Hannay, T., & Lund, B. (2004). The Role of RSS in Science Publishing. D-Lib Magazine, 10(12). <https://doi.org/10.1045/december2004-hammond>

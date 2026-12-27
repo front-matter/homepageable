@@ -14,6 +14,7 @@ tags:
 doi: 10.53731/r79tt01-97aq74v-ag55w
 license: CC-BY-4.0
 image: Fel_048248-RE-2.jpeg
+nocite: '@unbekanntHannoverBlickAuf1931'
 ---
 
 This week I start as the new DataCite Technical Director. While I get up to speed with existing DataCite services and infrastructure, and we start to launch new services (e.g. this blog), this is also a good time to communicate the overall approach I am taking. I like to call it ****Data-Driven Development****, or ****DDD**** as we all love acronyms.
@@ -81,7 +82,3 @@ Of course I am aware that this is an ambitious agenda, in particular since DataC
 - collaborate with other scholarly non-profits on infrastructure, including DataCite members and data centers, and other persistent identifier providers such as CrossRef and ORCID
 
 *This blog post was originally published [@fennerDataDrivenDevelopment2015] on the DataCite Blog.*
-
-## References
-
-Unknown. *Hannover, Blick auf Hannover*. ETH-Bibliothek Zürich, Bildarchiv; 1931. doi:10.3932/ETHZ-A-000159123 [@unbekanntHannoverBlickAuf1931]
