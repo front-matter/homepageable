@@ -1,6 +1,6 @@
 ---
 title: Experimental Travel
-description: Today is World Book Day, at least in the United Kingdom. So I wanted to join my fellow NN Bloggers in our newest <em> <em> SynchroBlogging </em> </em> effort and wrote this post about science and books. I decided to write about the last book I bought – which was yesterday.
+description: Today is World Book Day, at least in the United Kingdom. So I wanted to join my fellow NN Bloggers in our newest SynchroBlogging effort and wrote this post about science and books. I decided to write about the last book I bought – which was yesterday.
 date: '2008-03-06T00:00:00Z'
 lastmod: '2022-08-15T14:32:19Z'
 authors:
