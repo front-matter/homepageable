@@ -7,8 +7,8 @@ authors:
 - name: Martin Fenner
   orcid: 0000-0003-1419-2405
   affiliations:
-  - name: Hannover Medical School
-    ror: https://ror.org/00f2yqf98
+  - name: Public Library of Science
+    ror: https://ror.org/008zgvp64
 tags:
 - Metadata
 doi: 10.53731/r294649-6f79289-8cvzp
