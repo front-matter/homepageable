@@ -14,12 +14,11 @@ tags:
 doi: 10.53731/r294649-6f79289-8cw3h
 license: CC-BY-4.0
 image: ioi90119f2.jpg
-nocite: '@smith-bindmanRadiationDoseAssociated2009, @berringtondegonzalezProjectedCancerRisks2009, @redbergCancerRisksRadiation2009'
 ---
 
 ![ResearchBlogging.org](rb2_large_gray.png)
 
-Two papers ([this](https://web.archive.org/web/20150922174153/http://dx.doi.org/10.1001/archinternmed.2009.427) and [this](https://web.archive.org/web/20150922174153/http://http//dx.doi.org/10.1001/archinternmed.2009.440)) and an [editorial](https://web.archive.org/web/20150922174153/http://dx.doi.org/10.1001/archinternmed.2009.453) in the latest issue of *Archives of Internal Medicine* examine the cancer risks associated with the use of computed tomography (CT) examinations.[<sup>1</sup>](https://web.archive.org/web/20150922174153/http://blogs.plos.org/mfenner/2009/12/20/increased_cancer_risk_following_computed_tomography_scans/#fn1)
+Two papers (this [@smith-bindmanRadiationDoseAssociated2009] and this [@berringtondegonzalezProjectedCancerRisks2009]) and an editorial [@redbergCancerRisksRadiation2009] in the latest issue of *Archives of Internal Medicine* examine the cancer risks associated with the use of computed tomography (CT) examinations.[<sup>1</sup>](https://web.archive.org/web/20150922174153/http://blogs.plos.org/mfenner/2009/12/20/increased_cancer_risk_following_computed_tomography_scans/#fn1)
 
 Ionizing radiation increases the risk for developing cancer. There is direct evidence from atomic bomb survivors in Japan in 1945 and from nuclear accidents such as the one in Chernobyl in 1986. There are no studies directly demonstrating an increased cancer risk from the diagnostic use of X-rays (either conventional radiographs or computed tomography), as this would require long-term follow-up of a very large number of people. This risk can only be estimated, based on the assumption that there is no lower radiation threshold dose for cancer risk and that a linear correlation exists between dose and cancer risk. Similarly, we know very little about the actual radiation doses that patients receive during a diagnostic CT scan.
 

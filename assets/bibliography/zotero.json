@@ -118151,5 +118151,1997 @@
         "literal": "CIBER"
       }
     ]
+  },
+  {
+    "id": "stinsonParticipationWomenHuman2003",
+    "type": "article-journal",
+    "citation-key": "stinsonParticipationWomenHuman2003",
+    "container-title": "American Journal of Human Biology",
+    "DOI": "10.1002/ajhb.10160",
+    "ISSN": "1042-0533",
+    "issue": "3",
+    "language": "en",
+    "page": "440-445",
+    "publisher": "Wiley",
+    "title": "Participation of women in Human Biology, 1975–2001",
+    "URL": "https://doi.org/10.1002/ajhb.10160",
+    "volume": "15",
+    "author": [
+      {
+        "family": "Stinson",
+        "given": "Sara"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2003",
+          4,
+          14
+        ]
+      ]
+    }
+  },
+  {
+    "id": "liesegangPeerReviewShould2010",
+    "type": "article-journal",
+    "citation-key": "liesegangPeerReviewShould2010",
+    "container-title": "American Journal of Ophthalmology",
+    "DOI": "10.1016/j.ajo.2009.11.015",
+    "ISSN": "0002-9394",
+    "issue": "3",
+    "language": "en",
+    "page": "359-360",
+    "publisher": "Elsevier BV",
+    "title": "Peer Review Should Continue After Publication",
+    "URL": "https://doi.org/10.1016/j.ajo.2009.11.015",
+    "volume": "149",
+    "author": [
+      {
+        "family": "Liesegang",
+        "given": "Thomas J."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2010",
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "bonettaScientistsEnterBlogosphere2007",
+    "type": "article-journal",
+    "citation-key": "bonettaScientistsEnterBlogosphere2007",
+    "container-title": "Cell",
+    "DOI": "10.1016/j.cell.2007.04.032",
+    "ISSN": "0092-8674",
+    "issue": "3",
+    "language": "en",
+    "page": "443-445",
+    "publisher": "Elsevier BV",
+    "title": "Scientists Enter the Blogosphere",
+    "URL": "https://doi.org/10.1016/j.cell.2007.04.032",
+    "volume": "129",
+    "author": [
+      {
+        "family": "Bonetta",
+        "given": "Laura"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2007",
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "bollenTwitterMoodPredicts2011",
+    "type": "article-journal",
+    "citation-key": "bollenTwitterMoodPredicts2011",
+    "container-title": "Journal of Computational Science",
+    "DOI": "10.1016/j.jocs.2010.12.007",
+    "ISSN": "1877-7503",
+    "issue": "1",
+    "language": "en",
+    "page": "1-8",
+    "publisher": "Elsevier BV",
+    "title": "Twitter mood predicts the stock market",
+    "URL": "https://doi.org/10.1016/j.jocs.2010.12.007",
+    "volume": "2",
+    "author": [
+      {
+        "family": "Bollen",
+        "given": "Johan"
+      },
+      {
+        "family": "Mao",
+        "given": "Huina"
+      },
+      {
+        "family": "Zeng",
+        "given": "Xiaojun"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2011",
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "griekspoorPresentingAntigenPresentation2005",
+    "type": "article-journal",
+    "citation-key": "griekspoorPresentingAntigenPresentation2005",
+    "container-title": "Current Opinion in Microbiology",
+    "DOI": "10.1016/j.mib.2005.04.007",
+    "ISSN": "1369-5274",
+    "issue": "3",
+    "language": "en",
+    "page": "338-343",
+    "publisher": "Elsevier BV",
+    "title": "Presenting antigen presentation in living cells using biophysical techniques",
+    "URL": "https://doi.org/10.1016/j.mib.2005.04.007",
+    "volume": "8",
+    "author": [
+      {
+        "family": "Griekspoor",
+        "given": "Alexander"
+      },
+      {
+        "family": "Zwart",
+        "given": "Wilbert"
+      },
+      {
+        "family": "Neefjes",
+        "given": "Jacques"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2005",
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "id": "warlingEndNoteEnhancedReference1992",
+    "type": "article-journal",
+    "citation-key": "warlingEndNoteEnhancedReference1992",
+    "container-title": "Journal of Chemical Information and Computer Sciences",
+    "DOI": "10.1021/ci00010a601",
+    "ISSN": "0095-2338",
+    "issue": "6",
+    "language": "en",
+    "page": "755-756",
+    "publisher": "American Chemical Society (ACS)",
+    "title": "EndNote Plus: Enhanced Reference Database and Bibliography Maker",
+    "URL": "https://doi.org/10.1021/ci00010a601",
+    "volume": "32",
+    "author": [
+      {
+        "family": "Warling",
+        "given": "Brian"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "1992",
+          11,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "kempScienceCulture2006",
+    "type": "article-journal",
+    "citation-key": "kempScienceCulture2006",
+    "container-title": "Nature",
+    "DOI": "10.1038/442140a",
+    "ISSN": "0028-0836",
+    "issue": "7099",
+    "language": "en",
+    "page": "140-140",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Science in Culture",
+    "URL": "https://doi.org/10.1038/442140a",
+    "volume": "442",
+    "author": [
+      {
+        "family": "Kemp",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2006",
+          7,
+          12
+        ]
+      ]
+    }
+  },
+  {
+    "id": "qiuScientificPublishingIdentity2008",
+    "type": "article-journal",
+    "citation-key": "qiuScientificPublishingIdentity2008",
+    "container-title": "Nature",
+    "DOI": "10.1038/451766a",
+    "ISSN": "0028-0836",
+    "issue": "7180",
+    "language": "en",
+    "page": "766-767",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Scientific publishing: Identity crisis",
+    "URL": "https://doi.org/10.1038/451766a",
+    "volume": "451",
+    "author": [
+      {
+        "family": "Qiu",
+        "given": "Jane"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "klagsbrunJudahFolkman193320082008",
+    "type": "article-journal",
+    "citation-key": "klagsbrunJudahFolkman193320082008",
+    "container-title": "Nature",
+    "DOI": "10.1038/451781a",
+    "ISSN": "0028-0836",
+    "issue": "7180",
+    "language": "en",
+    "page": "781-781",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "M. Judah Folkman (1933–2008)",
+    "URL": "https://doi.org/10.1038/451781a",
+    "volume": "451",
+    "author": [
+      {
+        "family": "Klagsbrun",
+        "given": "Michael"
+      },
+      {
+        "family": "Moses",
+        "given": "Marsha A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          2,
+          13
+        ]
+      ]
+    }
+  },
+  {
+    "id": "CreditWhereCredit2009",
+    "type": "article-journal",
+    "citation-key": "CreditWhereCredit2009",
+    "container-title": "Nature",
+    "DOI": "10.1038/462825a",
+    "ISSN": "0028-0836",
+    "issue": "7275",
+    "language": "en",
+    "page": "825-825",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Credit where credit is due",
+    "URL": "https://doi.org/10.1038/462825a",
+    "volume": "462",
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          12
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ContentRules2010",
+    "type": "article-journal",
+    "citation-key": "ContentRules2010",
+    "container-title": "Nature",
+    "DOI": "10.1038/464466a",
+    "ISSN": "0028-0836",
+    "issue": "7288",
+    "language": "en",
+    "page": "466-466",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Content rules",
+    "URL": "https://doi.org/10.1038/464466a",
+    "volume": "464",
+    "issued": {
+      "date-parts": [
+        [
+          "2010",
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "wolinskyWhatsName2008",
+    "type": "article-journal",
+    "citation-key": "wolinskyWhatsName2008",
+    "container-title": "The EMBO Reports",
+    "DOI": "10.1038/embor.2008.217",
+    "ISSN": "1469-221X",
+    "issue": "12",
+    "language": "en",
+    "page": "1171-1174",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "What's in a name?",
+    "URL": "https://doi.org/10.1038/embor.2008.217",
+    "volume": "9",
+    "author": [
+      {
+        "family": "Wolinsky",
+        "given": "Howard"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          10,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "wuPhylogenydrivenGenomicEncyclopaedia2009",
+    "type": "article-journal",
+    "citation-key": "wuPhylogenydrivenGenomicEncyclopaedia2009",
+    "container-title": "Nature",
+    "DOI": "10.1038/nature08656",
+    "ISSN": "0028-0836",
+    "issue": "7276",
+    "language": "en",
+    "page": "1056-1060",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "A phylogeny-driven genomic encyclopaedia of Bacteria and Archaea",
+    "URL": "https://doi.org/10.1038/nature08656",
+    "volume": "462",
+    "author": [
+      {
+        "family": "Wu",
+        "given": "Dongying"
+      },
+      {
+        "family": "Hugenholtz",
+        "given": "Philip"
+      },
+      {
+        "family": "Mavromatis",
+        "given": "Konstantinos"
+      },
+      {
+        "family": "Pukall",
+        "given": "Rüdiger"
+      },
+      {
+        "family": "Dalin",
+        "given": "Eileen"
+      },
+      {
+        "family": "Ivanova",
+        "given": "Natalia N."
+      },
+      {
+        "family": "Kunin",
+        "given": "Victor"
+      },
+      {
+        "family": "Goodwin",
+        "given": "Lynne"
+      },
+      {
+        "family": "Wu",
+        "given": "Martin"
+      },
+      {
+        "family": "Tindall",
+        "given": "Brian J."
+      },
+      {
+        "family": "Hooper",
+        "given": "Sean D."
+      },
+      {
+        "family": "Pati",
+        "given": "Amrita"
+      },
+      {
+        "family": "Lykidis",
+        "given": "Athanasios"
+      },
+      {
+        "family": "Spring",
+        "given": "Stefan"
+      },
+      {
+        "family": "Anderson",
+        "given": "Iain J."
+      },
+      {
+        "family": "D’haeseleer",
+        "given": "Patrik"
+      },
+      {
+        "family": "Zemla",
+        "given": "Adam"
+      },
+      {
+        "family": "Singer",
+        "given": "Mitchell"
+      },
+      {
+        "family": "Lapidus",
+        "given": "Alla"
+      },
+      {
+        "family": "Nolan",
+        "given": "Matt"
+      },
+      {
+        "family": "Copeland",
+        "given": "Alex"
+      },
+      {
+        "family": "Han",
+        "given": "Cliff"
+      },
+      {
+        "family": "Chen",
+        "given": "Feng"
+      },
+      {
+        "family": "Cheng",
+        "given": "Jan-Fang"
+      },
+      {
+        "family": "Lucas",
+        "given": "Susan"
+      },
+      {
+        "family": "Kerfeld",
+        "given": "Cheryl"
+      },
+      {
+        "family": "Lang",
+        "given": "Elke"
+      },
+      {
+        "family": "Gronow",
+        "given": "Sabine"
+      },
+      {
+        "family": "Chain",
+        "given": "Patrick"
+      },
+      {
+        "family": "Bruce",
+        "given": "David"
+      },
+      {
+        "family": "Rubin",
+        "given": "Edward M."
+      },
+      {
+        "family": "Kyrpides",
+        "given": "Nikos C."
+      },
+      {
+        "family": "Klenk",
+        "given": "Hans-Peter"
+      },
+      {
+        "family": "Eisen",
+        "given": "Jonathan A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          12
+        ]
+      ]
+    }
+  },
+  {
+    "id": "giardineSystematicDocumentationAnalysis2011",
+    "type": "article-journal",
+    "citation-key": "giardineSystematicDocumentationAnalysis2011",
+    "container-title": "Nature Genetics",
+    "DOI": "10.1038/ng.785",
+    "ISSN": "1061-4036",
+    "issue": "4",
+    "language": "en",
+    "page": "295-301",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Systematic documentation and analysis of human genetic variation in hemoglobinopathies using the microattribution approach",
+    "URL": "https://doi.org/10.1038/ng.785",
+    "volume": "43",
+    "author": [
+      {
+        "family": "Giardine",
+        "given": "Belinda"
+      },
+      {
+        "family": "Borg",
+        "given": "Joseph"
+      },
+      {
+        "family": "Higgs",
+        "given": "Douglas R"
+      },
+      {
+        "family": "Peterson",
+        "given": "Kenneth R"
+      },
+      {
+        "family": "Philipsen",
+        "given": "Sjaak"
+      },
+      {
+        "family": "Maglott",
+        "given": "Donna"
+      },
+      {
+        "family": "Singleton",
+        "given": "Belinda K"
+      },
+      {
+        "family": "Anstee",
+        "given": "David J"
+      },
+      {
+        "family": "Basak",
+        "given": "A Nazli"
+      },
+      {
+        "family": "Clark",
+        "given": "Barnaby"
+      },
+      {
+        "family": "Costa",
+        "given": "Flavia C"
+      },
+      {
+        "family": "Faustino",
+        "given": "Paula"
+      },
+      {
+        "family": "Fedosyuk",
+        "given": "Halyna"
+      },
+      {
+        "family": "Felice",
+        "given": "Alex E"
+      },
+      {
+        "family": "Francina",
+        "given": "Alain"
+      },
+      {
+        "family": "Galanello",
+        "given": "Renzo"
+      },
+      {
+        "family": "Gallivan",
+        "given": "Monica V E"
+      },
+      {
+        "family": "Georgitsi",
+        "given": "Marianthi"
+      },
+      {
+        "family": "Gibbons",
+        "given": "Richard J"
+      },
+      {
+        "family": "Giordano",
+        "given": "Piero C"
+      },
+      {
+        "family": "Harteveld",
+        "given": "Cornelis L"
+      },
+      {
+        "family": "Hoyer",
+        "given": "James D"
+      },
+      {
+        "family": "Jarvis",
+        "given": "Martin"
+      },
+      {
+        "family": "Joly",
+        "given": "Philippe"
+      },
+      {
+        "family": "Kanavakis",
+        "given": "Emmanuel"
+      },
+      {
+        "family": "Kollia",
+        "given": "Panagoula"
+      },
+      {
+        "family": "Menzel",
+        "given": "Stephan"
+      },
+      {
+        "family": "Miller",
+        "given": "Webb"
+      },
+      {
+        "family": "Moradkhani",
+        "given": "Kamran"
+      },
+      {
+        "family": "Old",
+        "given": "John"
+      },
+      {
+        "family": "Papachatzopoulou",
+        "given": "Adamantia"
+      },
+      {
+        "family": "Papadakis",
+        "given": "Manoussos N"
+      },
+      {
+        "family": "Papadopoulos",
+        "given": "Petros"
+      },
+      {
+        "family": "Pavlovic",
+        "given": "Sonja"
+      },
+      {
+        "family": "Perseu",
+        "given": "Lucia"
+      },
+      {
+        "family": "Radmilovic",
+        "given": "Milena"
+      },
+      {
+        "family": "Riemer",
+        "given": "Cathy"
+      },
+      {
+        "family": "Satta",
+        "given": "Stefania"
+      },
+      {
+        "family": "Schrijver",
+        "given": "Iris"
+      },
+      {
+        "family": "Stojiljkovic",
+        "given": "Maja"
+      },
+      {
+        "family": "Thein",
+        "given": "Swee Lay"
+      },
+      {
+        "family": "Traeger-Synodinos",
+        "given": "Jan"
+      },
+      {
+        "family": "Tully",
+        "given": "Ray"
+      },
+      {
+        "family": "Wada",
+        "given": "Takahito"
+      },
+      {
+        "family": "Waye",
+        "given": "John S"
+      },
+      {
+        "family": "Wiemann",
+        "given": "Claudia"
+      },
+      {
+        "family": "Zukic",
+        "given": "Branka"
+      },
+      {
+        "family": "Chui",
+        "given": "David H K"
+      },
+      {
+        "family": "Wajcman",
+        "given": "Henri"
+      },
+      {
+        "family": "Hardison",
+        "given": "Ross C"
+      },
+      {
+        "family": "Patrinos",
+        "given": "George P"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2011",
+          3,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "MetadataMetaconsortium2009",
+    "type": "article-journal",
+    "citation-key": "MetadataMetaconsortium2009",
+    "container-title": "Nature Genetics",
+    "DOI": "10.1038/ng0409-383",
+    "ISSN": "1061-4036",
+    "issue": "4",
+    "language": "en",
+    "page": "383-383",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Metadata for the metaconsortium",
+    "URL": "https://doi.org/10.1038/ng0409-383",
+    "volume": "41",
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "CompeteCollaborateCompel2007",
+    "type": "article-journal",
+    "citation-key": "CompeteCollaborateCompel2007",
+    "container-title": "Nature Genetics",
+    "DOI": "10.1038/ng0807-931",
+    "ISSN": "1061-4036",
+    "issue": "8",
+    "language": "en",
+    "page": "931-931",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Compete, collaborate, compel",
+    "URL": "https://doi.org/10.1038/ng0807-931",
+    "volume": "39",
+    "issued": {
+      "date-parts": [
+        [
+          "2007",
+          8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "griekspoorTornTwoLadders2007",
+    "type": "article-journal",
+    "citation-key": "griekspoorTornTwoLadders2007",
+    "container-title": "Nature",
+    "DOI": "10.1038/nj7130-948b",
+    "ISSN": "0028-0836",
+    "issue": "7130",
+    "language": "en",
+    "page": "948-948",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Torn between two ladders",
+    "URL": "https://doi.org/10.1038/nj7130-948b",
+    "volume": "445",
+    "author": [
+      {
+        "family": "Griekspoor",
+        "given": "Alexander"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2007",
+          2,
+          21
+        ]
+      ]
+    }
+  },
+  {
+    "id": "TalkingPoints2008a",
+    "type": "article-journal",
+    "citation-key": "TalkingPoints2008a",
+    "container-title": "Nature Methods",
+    "DOI": "10.1038/nmeth0508-371",
+    "ISSN": "1548-7091",
+    "issue": "5",
+    "language": "en",
+    "page": "371-372",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Talking points",
+    "URL": "https://doi.org/10.1038/nmeth0508-371",
+    "volume": "5",
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "hlatkyExpandingOrbitPrimary2008",
+    "type": "article-journal",
+    "citation-key": "hlatkyExpandingOrbitPrimary2008",
+    "container-title": "New England Journal of Medicine",
+    "DOI": "10.1056/nejme0808320",
+    "ISSN": "0028-4793",
+    "issue": "21",
+    "language": "en",
+    "page": "2280-2282",
+    "publisher": "Massachusetts Medical Society",
+    "title": "Expanding the Orbit of Primary Prevention — Moving beyond JUPITER",
+    "URL": "https://doi.org/10.1056/nejme0808320",
+    "volume": "359",
+    "author": [
+      {
+        "family": "Hlatky",
+        "given": "Mark A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          11,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ridkerRosuvastatinPreventVascular2008",
+    "type": "article-journal",
+    "citation-key": "ridkerRosuvastatinPreventVascular2008",
+    "container-title": "New England Journal of Medicine",
+    "DOI": "10.1056/nejmoa0807646",
+    "ISSN": "0028-4793",
+    "issue": "21",
+    "language": "en",
+    "page": "2195-2207",
+    "publisher": "Massachusetts Medical Society",
+    "title": "Rosuvastatin to Prevent Vascular Events in Men and Women with Elevated C-Reactive Protein",
+    "URL": "https://doi.org/10.1056/nejmoa0807646",
+    "volume": "359",
+    "author": [
+      {
+        "family": "Ridker",
+        "given": "Paul M"
+      },
+      {
+        "family": "Danielson",
+        "given": "Eleanor"
+      },
+      {
+        "family": "Fonseca",
+        "given": "Francisco A.H."
+      },
+      {
+        "family": "Genest",
+        "given": "Jacques"
+      },
+      {
+        "family": "Gotto",
+        "given": "Antonio M."
+      },
+      {
+        "family": "Kastelein",
+        "given": "John J.P."
+      },
+      {
+        "family": "Koenig",
+        "given": "Wolfgang"
+      },
+      {
+        "family": "Libby",
+        "given": "Peter"
+      },
+      {
+        "family": "Lorenzatti",
+        "given": "Alberto J."
+      },
+      {
+        "family": "MacFadyen",
+        "given": "Jean G."
+      },
+      {
+        "family": "Nordestgaard",
+        "given": "Børge G."
+      },
+      {
+        "family": "Shepherd",
+        "given": "James"
+      },
+      {
+        "family": "Willerson",
+        "given": "James T."
+      },
+      {
+        "family": "Glynn",
+        "given": "Robert J."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          11,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "caoReviewJudahFolkmans2008",
+    "type": "article-journal",
+    "citation-key": "caoReviewJudahFolkmans2008",
+    "container-title": "Proceedings of the National Academy of Sciences",
+    "DOI": "10.1073/pnas.0806582105",
+    "ISSN": "0027-8424",
+    "issue": "36",
+    "language": "en",
+    "page": "13203-13205",
+    "publisher": "National Academy of Sciences",
+    "title": "A review of Judah Folkman's remarkable achievements in biomedicine",
+    "URL": "https://doi.org/10.1073/pnas.0806582105",
+    "volume": "105",
+    "author": [
+      {
+        "family": "Cao",
+        "given": "Yihai"
+      },
+      {
+        "family": "Langer",
+        "given": "Robert"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          9,
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "shottonSemanticPublishingComing2009",
+    "type": "article-journal",
+    "citation-key": "shottonSemanticPublishingComing2009",
+    "container-title": "Learned Publishing",
+    "DOI": "10.1087/2009202",
+    "ISSN": "0953-1513",
+    "issue": "2",
+    "language": "en",
+    "page": "85-94",
+    "publisher": "Wiley",
+    "title": "Semantic publishing: the coming revolution in scientific journal publishing",
+    "URL": "https://doi.org/10.1087/2009202",
+    "volume": "22",
+    "author": [
+      {
+        "family": "Shotton",
+        "given": "David"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fletcherGhostWritingInitiated2005",
+    "type": "article-journal",
+    "citation-key": "fletcherGhostWritingInitiated2005",
+    "container-title": "Journal of General Internal Medicine",
+    "DOI": "10.1111/j.1525-1497.2005.41015.x",
+    "ISSN": "0884-8734",
+    "issue": "6",
+    "language": "en",
+    "page": "549-549",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Ghost writing initiated by commercial companies",
+    "URL": "https://doi.org/10.1111/j.1525-1497.2005.41015.x",
+    "volume": "20",
+    "author": [
+      {
+        "family": "Fletcher",
+        "given": "Robert"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2005",
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "id": "evansElectronicPublicationNarrowing2008",
+    "type": "article-journal",
+    "citation-key": "evansElectronicPublicationNarrowing2008",
+    "container-title": "Science",
+    "DOI": "10.1126/science.1150473",
+    "ISSN": "0036-8075",
+    "issue": "5887",
+    "language": "en",
+    "page": "395-399",
+    "publisher": "American Association for the Advancement of Science (AAAS)",
+    "title": "Electronic Publication and the Narrowing of Science and Scholarship",
+    "URL": "https://doi.org/10.1126/science.1150473",
+    "volume": "321",
+    "author": [
+      {
+        "family": "Evans",
+        "given": "James A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          7,
+          18
+        ]
+      ]
+    }
+  },
+  {
+    "id": "contopoulos-ioannidisLifeCycleTranslational2008",
+    "type": "article-journal",
+    "citation-key": "contopoulos-ioannidisLifeCycleTranslational2008",
+    "container-title": "Science",
+    "DOI": "10.1126/science.1160622",
+    "ISSN": "0036-8075",
+    "issue": "5894",
+    "language": "en",
+    "page": "1298-1299",
+    "publisher": "American Association for the Advancement of Science (AAAS)",
+    "title": "Life Cycle of Translational Research for Medical Interventions",
+    "URL": "https://doi.org/10.1126/science.1160622",
+    "volume": "321",
+    "author": [
+      {
+        "family": "Contopoulos-Ioannidis",
+        "given": "Despina G."
+      },
+      {
+        "family": "Alexiou",
+        "given": "George A."
+      },
+      {
+        "family": "Gouvias",
+        "given": "Theodore C."
+      },
+      {
+        "family": "Ioannidis",
+        "given": "John P. A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          9,
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "liuC3POEndoribonucleaseThat2009",
+    "type": "article-journal",
+    "citation-key": "liuC3POEndoribonucleaseThat2009",
+    "container-title": "Science",
+    "DOI": "10.1126/science.1176325",
+    "ISSN": "0036-8075",
+    "issue": "5941",
+    "language": "en",
+    "page": "750-753",
+    "publisher": "American Association for the Advancement of Science (AAAS)",
+    "title": "C3PO, an Endoribonuclease That Promotes RNAi by Facilitating RISC Activation",
+    "URL": "https://doi.org/10.1126/science.1176325",
+    "volume": "325",
+    "author": [
+      {
+        "family": "Liu",
+        "given": "Ying"
+      },
+      {
+        "family": "Ye",
+        "given": "Xuecheng"
+      },
+      {
+        "family": "Jiang",
+        "given": "Feng"
+      },
+      {
+        "family": "Liang",
+        "given": "Chunyang"
+      },
+      {
+        "family": "Chen",
+        "given": "Dongmei"
+      },
+      {
+        "family": "Peng",
+        "given": "Junmin"
+      },
+      {
+        "family": "Kinch",
+        "given": "Lisa N."
+      },
+      {
+        "family": "Grishin",
+        "given": "Nick V."
+      },
+      {
+        "family": "Liu",
+        "given": "Qinghua"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          8,
+          7
+        ]
+      ]
+    }
+  },
+  {
+    "id": "leshnerScienceSustainability2002",
+    "type": "article-journal",
+    "citation-key": "leshnerScienceSustainability2002",
+    "container-title": "Science",
+    "DOI": "10.1126/science.297.5583.897",
+    "ISSN": "0036-8075",
+    "issue": "5583",
+    "language": "en",
+    "page": "897-897",
+    "publisher": "American Association for the Advancement of Science (AAAS)",
+    "title": "Science and Sustainability",
+    "URL": "https://doi.org/10.1126/science.297.5583.897",
+    "volume": "297",
+    "author": [
+      {
+        "family": "Leshner",
+        "given": "Alan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2002",
+          8,
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "couzinSurveyFindsCitations2008",
+    "type": "article-journal",
+    "citation-key": "couzinSurveyFindsCitations2008",
+    "container-title": "Science",
+    "DOI": "10.1126/science.321.5887.329a",
+    "ISSN": "0036-8075",
+    "issue": "5887",
+    "language": "en",
+    "page": "329-329",
+    "publisher": "American Association for the Advancement of Science (AAAS)",
+    "title": "Survey Finds Citations Growing Narrower as Journals Move Online",
+    "URL": "https://doi.org/10.1126/science.321.5887.329a",
+    "volume": "321",
+    "author": [
+      {
+        "family": "Couzin",
+        "given": "Jennifer"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          7,
+          18
+        ]
+      ]
+    }
+  },
+  {
+    "id": "enserinkAreYouReady2009",
+    "type": "article-journal",
+    "citation-key": "enserinkAreYouReady2009",
+    "container-title": "Science",
+    "DOI": "10.1126/science.323.5922.1662",
+    "ISSN": "0036-8075",
+    "issue": "5922",
+    "language": "en",
+    "page": "1662-1664",
+    "publisher": "American Association for the Advancement of Science (AAAS)",
+    "title": "Are You Ready to Become a Number?",
+    "URL": "https://doi.org/10.1126/science.323.5922.1662",
+    "volume": "323",
+    "author": [
+      {
+        "family": "Enserink",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          3,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "smithBecomingBen2008",
+    "type": "article-journal",
+    "citation-key": "smithBecomingBen2008",
+    "container-title": "BMJ",
+    "DOI": "10.1136/bmj.a1856",
+    "ISSN": "0959-8138",
+    "issue": "oct01 3",
+    "language": "en",
+    "page": "a1856-a1856",
+    "publisher": "BMJ",
+    "title": "Becoming Ben",
+    "URL": "https://doi.org/10.1136/bmj.a1856",
+    "volume": "337",
+    "author": [
+      {
+        "family": "Smith",
+        "given": "R."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          10,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "donner-banzhoffStatinsPrimaryPrevention2008",
+    "type": "article-journal",
+    "citation-key": "donner-banzhoffStatinsPrimaryPrevention2008",
+    "container-title": "BMJ",
+    "DOI": "10.1136/bmj.a2576",
+    "ISSN": "0959-8138",
+    "issue": "nov14 2",
+    "language": "en",
+    "page": "a2576-a2576",
+    "publisher": "BMJ",
+    "title": "Statins and primary prevention of cardiovascular events",
+    "URL": "https://doi.org/10.1136/bmj.a2576",
+    "volume": "337",
+    "author": [
+      {
+        "family": "Donner-Banzhoff",
+        "given": "N."
+      },
+      {
+        "family": "Sonnichsen",
+        "given": "A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          11,
+          14
+        ]
+      ]
+    }
+  },
+  {
+    "id": "schrigerInadequatePostpublicationReview2010",
+    "type": "article-journal",
+    "citation-key": "schrigerInadequatePostpublicationReview2010",
+    "container-title": "BMJ",
+    "DOI": "10.1136/bmj.c3803",
+    "ISSN": "0959-8138",
+    "issue": "aug11 3",
+    "language": "en",
+    "page": "c3803-c3803",
+    "publisher": "BMJ",
+    "title": "Inadequate post-publication review of medical research",
+    "URL": "https://doi.org/10.1136/bmj.c3803",
+    "volume": "341",
+    "author": [
+      {
+        "family": "Schriger",
+        "given": "D. L."
+      },
+      {
+        "family": "Altman",
+        "given": "D. G."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2010",
+          8,
+          11
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gotzscheAdequacyAuthorsReplies2010",
+    "type": "article-journal",
+    "citation-key": "gotzscheAdequacyAuthorsReplies2010",
+    "container-title": "BMJ",
+    "DOI": "10.1136/bmj.c3926",
+    "ISSN": "0959-8138",
+    "issue": "aug10 2",
+    "language": "en",
+    "page": "c3926-c3926",
+    "publisher": "BMJ",
+    "title": "Adequacy of authors' replies to criticism raised in electronic letters to the editor: cohort study",
+    "URL": "https://doi.org/10.1136/bmj.c3926",
+    "volume": "341",
+    "author": [
+      {
+        "family": "Gotzsche",
+        "given": "P. C."
+      },
+      {
+        "family": "Delamothe",
+        "given": "T."
+      },
+      {
+        "family": "Godlee",
+        "given": "F."
+      },
+      {
+        "family": "Lundh",
+        "given": "A."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2010",
+          8,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "id": "grovesAccessibleMedicalResearch2011",
+    "type": "article-journal",
+    "citation-key": "grovesAccessibleMedicalResearch2011",
+    "container-title": "BMJ",
+    "DOI": "10.1136/bmj.d1190",
+    "ISSN": "0959-8138",
+    "issue": "feb23 1",
+    "language": "en",
+    "page": "d1190-d1190",
+    "publisher": "BMJ",
+    "title": "Accessible medical research",
+    "URL": "https://doi.org/10.1136/bmj.d1190",
+    "volume": "342",
+    "author": [
+      {
+        "family": "Groves",
+        "given": "T."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2011",
+          2,
+          23
+        ]
+      ]
+    }
+  },
+  {
+    "id": "daughertyWhatAreTerminally2008",
+    "type": "article-journal",
+    "citation-key": "daughertyWhatAreTerminally2008",
+    "container-title": "Journal of Clinical Oncology",
+    "DOI": "10.1200/jco.2008.17.2221",
+    "ISSN": "0732-183X",
+    "issue": "36",
+    "language": "en",
+    "page": "5988-5993",
+    "publisher": "American Society of Clinical Oncology (ASCO)",
+    "title": "What Are Terminally Ill Cancer Patients Told About Their Expected Deaths? A Study of Cancer Physicians’ Self-Reports of Prognosis Disclosure",
+    "URL": "https://doi.org/10.1200/jco.2008.17.2221",
+    "volume": "26",
+    "author": [
+      {
+        "family": "Daugherty",
+        "given": "Christopher K."
+      },
+      {
+        "family": "Hlubocky",
+        "given": "Fay J."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          12,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "neylonArticleLevelMetricsEvolution2009",
+    "type": "article-journal",
+    "citation-key": "neylonArticleLevelMetricsEvolution2009",
+    "container-title": "PLoS Biology",
+    "DOI": "10.1371/journal.pbio.1000242",
+    "ISSN": "1545-7885",
+    "issue": "11",
+    "language": "en",
+    "page": "e1000242",
+    "publisher": "Public Library of Science (PLoS)",
+    "title": "Article-Level Metrics and the Evolution of Scientific Impact",
+    "URL": "https://doi.org/10.1371/journal.pbio.1000242",
+    "volume": "7",
+    "author": [
+      {
+        "family": "Neylon",
+        "given": "Cameron"
+      },
+      {
+        "family": "Wu",
+        "given": "Shirley"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          11,
+          17
+        ]
+      ]
+    }
+  },
+  {
+    "id": "robertsCollectionOverviewTen2013",
+    "type": "article-journal",
+    "citation-key": "robertsCollectionOverviewTen2013",
+    "container-title": "PLoS Biology",
+    "DOI": "10.1371/journal.pbio.1001688",
+    "ISSN": "1545-7885",
+    "issue": "10",
+    "language": "en",
+    "page": "e1001688",
+    "publisher": "Public Library of Science (PLoS)",
+    "title": "Collection Overview: Ten Years of Wonderful Open Access Science",
+    "URL": "https://doi.org/10.1371/journal.pbio.1001688",
+    "volume": "11",
+    "author": [
+      {
+        "family": "Roberts",
+        "given": "Roland G."
+      },
+      {
+        "family": "Alfred",
+        "given": "Jane"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2013",
+          10,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "errenTenSimpleRules2007",
+    "type": "article-journal",
+    "citation-key": "errenTenSimpleRules2007",
+    "container-title": "PLoS Computational Biology",
+    "DOI": "10.1371/journal.pcbi.0030102",
+    "ISSN": "1553-734X",
+    "issue": "5",
+    "language": "en",
+    "page": "e102",
+    "publisher": "Public Library of Science (PLoS)",
+    "title": "Ten Simple Rules for a Good Poster Presentation",
+    "URL": "https://doi.org/10.1371/journal.pcbi.0030102",
+    "volume": "3",
+    "author": [
+      {
+        "family": "Erren",
+        "given": "Thomas C."
+      },
+      {
+        "family": "Bourne",
+        "given": "Philip E."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2007"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "bourneAmNotScientist2008",
+    "type": "article-journal",
+    "citation-key": "bourneAmNotScientist2008",
+    "container-title": "PLoS Computational Biology",
+    "DOI": "10.1371/journal.pcbi.1000247",
+    "ISSN": "1553-7358",
+    "issue": "12",
+    "language": "en",
+    "page": "e1000247",
+    "publisher": "Public Library of Science (PLoS)",
+    "title": "I Am Not a Scientist, I Am a Number",
+    "URL": "https://doi.org/10.1371/journal.pcbi.1000247",
+    "volume": "4",
+    "author": [
+      {
+        "family": "Bourne",
+        "given": "Philip E."
+      },
+      {
+        "family": "Fink",
+        "given": "J. Lynn"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          12,
+          26
+        ]
+      ]
+    }
+  },
+  {
+    "id": "bourneWhatWantPublisher2010",
+    "type": "article-journal",
+    "citation-key": "bourneWhatWantPublisher2010",
+    "container-title": "PLoS Computational Biology",
+    "DOI": "10.1371/journal.pcbi.1000787",
+    "ISSN": "1553-7358",
+    "issue": "5",
+    "language": "en",
+    "page": "e1000787",
+    "publisher": "Public Library of Science (PLoS)",
+    "title": "What Do I Want from the Publisher of the Future?",
+    "URL": "https://doi.org/10.1371/journal.pcbi.1000787",
+    "volume": "6",
+    "author": [
+      {
+        "family": "Bourne",
+        "given": "Philip E."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2010",
+          5,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "kinningsMycobacteriumTuberculosisDrugome2010",
+    "type": "article-journal",
+    "citation-key": "kinningsMycobacteriumTuberculosisDrugome2010",
+    "container-title": "PLoS Computational Biology",
+    "DOI": "10.1371/journal.pcbi.1000976",
+    "ISSN": "1553-7358",
+    "issue": "11",
+    "language": "en",
+    "page": "e1000976",
+    "publisher": "Public Library of Science (PLoS)",
+    "title": "The Mycobacterium tuberculosis Drugome and Its Polypharmacological Implications",
+    "URL": "https://doi.org/10.1371/journal.pcbi.1000976",
+    "volume": "6",
+    "author": [
+      {
+        "family": "Kinnings",
+        "given": "Sarah L."
+      },
+      {
+        "family": "Xie",
+        "given": "Li"
+      },
+      {
+        "family": "Fung",
+        "given": "Kingston H."
+      },
+      {
+        "family": "Jackson",
+        "given": "Richard M."
+      },
+      {
+        "family": "Xie",
+        "given": "Lei"
+      },
+      {
+        "family": "Bourne",
+        "given": "Philip E."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2010",
+          11,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "leePublicationClinicalTrials2008",
+    "type": "article-journal",
+    "citation-key": "leePublicationClinicalTrials2008",
+    "container-title": "PLoS Medicine",
+    "DOI": "10.1371/journal.pmed.0050191",
+    "ISSN": "1549-1676",
+    "issue": "9",
+    "language": "en",
+    "page": "e191",
+    "publisher": "Public Library of Science (PLoS)",
+    "title": "Publication of Clinical Trials Supporting Successful New Drug Applications: A Literature Analysis",
+    "URL": "https://doi.org/10.1371/journal.pmed.0050191",
+    "volume": "5",
+    "author": [
+      {
+        "family": "Lee",
+        "given": "Kirby"
+      },
+      {
+        "family": "Bacchetti",
+        "given": "Peter"
+      },
+      {
+        "family": "Sim",
+        "given": "Ida"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          9,
+          23
+        ]
+      ]
+    }
+  },
+  {
+    "id": "devereDNABarcodingNative2012",
+    "type": "article-journal",
+    "citation-key": "devereDNABarcodingNative2012",
+    "container-title": "PLoS ONE",
+    "DOI": "10.1371/journal.pone.0037945",
+    "ISSN": "1932-6203",
+    "issue": "6",
+    "language": "en",
+    "page": "e37945",
+    "publisher": "Public Library of Science (PLoS)",
+    "title": "DNA Barcoding the Native Flowering Plants and Conifers of Wales",
+    "URL": "https://doi.org/10.1371/journal.pone.0037945",
+    "volume": "7",
+    "author": [
+      {
+        "family": "Vere",
+        "given": "Natasha",
+        "non-dropping-particle": "de"
+      },
+      {
+        "family": "Rich",
+        "given": "Tim C. G."
+      },
+      {
+        "family": "Ford",
+        "given": "Col R."
+      },
+      {
+        "family": "Trinder",
+        "given": "Sarah A."
+      },
+      {
+        "family": "Long",
+        "given": "Charlotte"
+      },
+      {
+        "family": "Moore",
+        "given": "Chris W."
+      },
+      {
+        "family": "Satterthwaite",
+        "given": "Danielle"
+      },
+      {
+        "family": "Davies",
+        "given": "Helena"
+      },
+      {
+        "family": "Allainguillaume",
+        "given": "Joel"
+      },
+      {
+        "family": "Ronca",
+        "given": "Sandra"
+      },
+      {
+        "family": "Tatarinova",
+        "given": "Tatiana"
+      },
+      {
+        "family": "Garbett",
+        "given": "Hannah"
+      },
+      {
+        "family": "Walker",
+        "given": "Kevin"
+      },
+      {
+        "family": "Wilkinson",
+        "given": "Mike J."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2012",
+          6,
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "id": "stoddenReproducibleComputationalResearch2013",
+    "type": "article-journal",
+    "citation-key": "stoddenReproducibleComputationalResearch2013",
+    "container-title": "PLoS ONE",
+    "DOI": "10.1371/journal.pone.0067111",
+    "ISSN": "1932-6203",
+    "issue": "6",
+    "language": "en",
+    "page": "e67111",
+    "publisher": "Public Library of Science (PLoS)",
+    "title": "Toward Reproducible Computational Research: An Empirical Analysis of Data and Code Policy Adoption by Journals",
+    "URL": "https://doi.org/10.1371/journal.pone.0067111",
+    "volume": "8",
+    "author": [
+      {
+        "family": "Stodden",
+        "given": "Victoria"
+      },
+      {
+        "family": "Guo",
+        "given": "Peixuan"
+      },
+      {
+        "family": "Ma",
+        "given": "Zhaokun"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2013",
+          6,
+          21
+        ]
+      ]
+    }
+  },
+  {
+    "id": "felsch-klotzBibliothekMedizinischenHochschule2009",
+    "type": "article-journal",
+    "citation-key": "felsch-klotzBibliothekMedizinischenHochschule2009",
+    "container-title": "GMS Medizin - Bibliothek - Information; 9(2-3):Doc33; ISSN 1865-066X",
+    "DOI": "10.3205/mbi000161",
+    "language": "de",
+    "publisher": "German Medical Science GMS Publishing House",
+    "title": "Die Bibliothek der Medizinischen Hochschule Hannover",
+    "URL": "https://doi.org/10.3205/mbi000161",
+    "author": [
+      {
+        "family": "Felsch-Klotz",
+        "given": "Annamarie"
+      },
+      {
+        "family": "Möhlhenrich",
+        "given": "Angelika"
+      },
+      {
+        "family": "Schmidt-Rohland",
+        "given": "Sigrid"
+      },
+      {
+        "family": "Weiss",
+        "given": "Christiane"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "erramiTaleTwoCitations2008",
+    "type": "article-journal",
+    "citation-key": "erramiTaleTwoCitations2008",
+    "container-title": "Nature",
+    "DOI": "10.1038/451397a",
+    "ISSN": "0028-0836",
+    "issue": "7177",
+    "language": "en",
+    "page": "397-399",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "A tale of two citations",
+    "URL": "https://doi.org/10.1038/451397a",
+    "volume": "451",
+    "author": [
+      {
+        "family": "Errami",
+        "given": "Mounir"
+      },
+      {
+        "family": "Garner",
+        "given": "Harold"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "carmelietAngiogenesisLifeDisease2005",
+    "type": "article-journal",
+    "citation-key": "carmelietAngiogenesisLifeDisease2005",
+    "container-title": "Nature",
+    "DOI": "10.1038/nature04478",
+    "ISSN": "0028-0836",
+    "issue": "7070",
+    "language": "en",
+    "page": "932-936",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Angiogenesis in life, disease and medicine",
+    "URL": "https://doi.org/10.1038/nature04478",
+    "volume": "438",
+    "author": [
+      {
+        "family": "Carmeliet",
+        "given": "Peter"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2005",
+          12
+        ]
+      ]
+    }
+  },
+  {
+    "id": "brownWhyPLoSBecame2003",
+    "type": "article-journal",
+    "citation-key": "brownWhyPLoSBecame2003",
+    "container-title": "PLoS Biology",
+    "DOI": "10.1371/journal.pbio.0000036",
+    "ISSN": "1545-7885",
+    "issue": "1",
+    "language": "en",
+    "page": "e36",
+    "publisher": "Public Library of Science (PLoS)",
+    "title": "Why PLoS Became a Publisher",
+    "URL": "https://doi.org/10.1371/journal.pbio.0000036",
+    "volume": "1",
+    "author": [
+      {
+        "family": "Brown",
+        "given": "Patrick O"
+      },
+      {
+        "family": "Eisen",
+        "given": "Michael B"
+      },
+      {
+        "family": "Varmus",
+        "given": "Harold E"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2003",
+          10,
+          13
+        ]
+      ]
+    }
   }
 ]

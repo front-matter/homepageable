@@ -47,7 +47,7 @@ Fortunately not too often. When I sounded patronizing.
 
 ## 8. When did you first learn about science blogging?
 
-From an article in Cell by Laura Bonetta: [Scientists enter the blogosphere](https://web.archive.org/web/20150924053046/http://dx.doi.org/10.1016/j.cell.2007.04.032).
+From an article in Cell by Laura Bonetta: Scientists enter the blogosphere [@bonettaScientistsEnterBlogosphere2007].
 
 ## 9. What do your colleagues at work say about your blogging?
 

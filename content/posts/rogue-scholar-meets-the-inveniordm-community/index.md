@@ -17,7 +17,7 @@ license: CC-BY-4.0
 image: photo-1586426552479-09c1d8da507a.jpg
 ---
 
-Next week the [InvenioRDM community](https://inveniordm.docs.cern.ch/) will meet in Hamburg for five days to discuss the open source repository platform. Front Matter has been part of the InvenioRDM community since August 2021 [@fennerFirstInvenioRDMLongTerm2021], and Rogue Scholar relaunched on the InvenioRDM platform in [October 2024](https://doi.org/10.53731/a7v8h-8px31).
+Next week the [InvenioRDM community](https://inveniordm.docs.cern.ch/) will meet in Hamburg for five days to discuss the open source repository platform. Front Matter has been part of the InvenioRDM community since August 2021 [@fennerFirstInvenioRDMLongTerm2021], and Rogue Scholar relaunched on the InvenioRDM platform in October 2024 [@fennerRogueScholarMigration2024a].
 
 The last workshop of the InvenioRDM partners [took place](https://inveniosoftware.org/blog/2024-04-23-april-project-meeting-update/) in March 2024 in Münster, so this is the first meetup where I am running a production instance of InvenioRDM. I hope to share some of the things I learned running Rogue Scholar, talk about the customizations that may be of interest to other InvenioRDM instances, and ask many questions. On the first day of the workshop we will have a session where InvenioRDM instances can present the highlights of what they are doing in 5 minutes, and today I have uploaded my slides [@RogueScholarInvenioRDM2025] to Zenodo, which is of course the repository where it all started. Here are some of the special Rogue Scholar features I want to highlight:
 

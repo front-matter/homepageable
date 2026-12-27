@@ -41,4 +41,4 @@ fn5. [Open Access Scholarly Publishers Association](https://web.archive.org/web/
 
 fn6. [Why I am an OA Advocate](https://web.archive.org/web/20151003084018/http://mcblawg.blogspot.com/2008/10/why-i-am-oa-advocate.html)
 
-fn7. PLoS Medicine 2008 [doi:10.1371/journal.pmed.0050191](https://web.archive.org/web/20151003084018/http://dx.doi.org/10.1371/journal.pmed.0050191)
+fn7. PLoS Medicine 2008 [@leePublicationClinicalTrials2008]

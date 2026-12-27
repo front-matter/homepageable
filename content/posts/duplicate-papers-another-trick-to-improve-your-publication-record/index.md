@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cw9p
 license: CC-BY-4.0
 ---
 
-Nature today [published](https://web.archive.org/web/20120611092517/http://www.nature.com/doifinder/10.1038/451397a) a report on the prevalence of duplicate papers in Medline. In this report Mounir Errami and Harold Garner estimate that there as many as 200.000 duplicate papers in Medline or 1% of all published papers.
+Nature today published [@erramiTaleTwoCitations2008] a report on the prevalence of duplicate papers in Medline. In this report Mounir Errami and Harold Garner estimate that there as many as 200.000 duplicate papers in Medline or 1% of all published papers.
 
 The article has already been widely cited, including of course [Nature News](https://web.archive.org/web/20120611092517/http://www.nature.com/news/2008/080123/full/news.2008.520.html) and [Nature Network](https://web.archive.org/web/20120611092517/http://network.nature.com/forums/harvardpublishingforum/954), but also [Noble Intent](https://web.archive.org/web/20120611092517/http://feeds.arstechnica.com/~r/arstechnica/science/~3/221820549/something-rotten-in-the-state-of-scientific-publishing) and [DigitalKoans](https://web.archive.org/web/20120611092517/http://feeds.feedburner.com/~r/DigitalKoans/~3/222411428/).
 

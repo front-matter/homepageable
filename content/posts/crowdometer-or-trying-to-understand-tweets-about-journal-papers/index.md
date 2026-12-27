@@ -14,10 +14,9 @@ tags:
 doi: 10.53731/mqwrg-sz979
 license: CC-BY-4.0
 image: 29dc32e59e29dc5b04adb4082bf08fd9-1.png
-nocite: '@eysenbachCanTweetsPredict2011'
 ---
 
-Last Friday Gunther Eysenbach published a very interesting [paper](https://web.archive.org/web/20161211120529/http://dx.doi.org/doi:10.2196/jmir.2012) in the *Journal of Medical Internet Research (JMIR)*:
+Last Friday Gunther Eysenbach published a very interesting paper [@eysenbachCanTweetsPredict2011] in the *Journal of Medical Internet Research (JMIR)*:
 
 > Can Tweets Predict Citations? Metrics of Social Impact Based on Twitter and Correlation with Traditional Metrics of Scientific Impact
 

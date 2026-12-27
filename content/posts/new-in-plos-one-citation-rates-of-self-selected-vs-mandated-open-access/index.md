@@ -13,12 +13,11 @@ tags:
 - Feature
 doi: 10.53731/r294649-6f79289-8cw87
 license: CC-BY-4.0
-nocite: '@gargouriSelfSelectedMandatedOpen2010'
 ---
 
 *PLoS ONE* today published a paper very relevant to [Open Access Week](https://www.openaccessweek.org/) (which started today):
 
-**Gargouri Y, Hajjem C, Larivière V, Gingras Y, Carr L, Brody T, Harnad S**. Self-Selected or Mandated, Open Access Increases Citation Impact for Higher Quality Research. *PLoS ONE*. 2010;5(10):e13636+. doi:[10.1371/journal.pone.0013636](https://web.archive.org/web/20101114042817/http://dx.doi.org/10.1371/journal.pone.0013636).
+**Gargouri Y, Hajjem C, Larivière V, Gingras Y, Carr L, Brody T, Harnad S**. Self-Selected or Mandated, Open Access Increases Citation Impact for Higher Quality Research. *PLoS ONE*. 2010;5(10):e13636+ [@gargouriSelfSelectedMandatedOpen2010].
 
 The paper studied the citation rates of papers from four institutions with the longest-standing self-archiving mandate: [Southampton University](https://web.archive.org/web/20101114042817/http://www.soton.ac.uk/), [CERN](https://web.archive.org/web/20101114042817/http://public.web.cern.ch/public/), [Queensland University of Technology](https://web.archive.org/web/20101114042817/http://www.qut.edu.au/) and [Minho University](https://web.archive.org/web/20101114042817/http://www.uminho.pt/Default.aspx?lang=en-US). The mandates (instituted between 2002 and 2004) increased the rate of self-archiving in the respective institutional repositories from around 15% to 60%:
 

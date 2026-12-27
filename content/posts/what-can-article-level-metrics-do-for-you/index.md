@@ -261,4 +261,4 @@ As article-level metrics become increasingly used by publishers, funders, univer
 
 ## Acknowledgments
 
-This is a preprint authored by me and published in *PLOS Biology* in a [peer-reviewed version](http://doi.org/10.1371/journal.pbio.1001687).
+This is a preprint authored by me and published in *PLOS Biology* in a peer-reviewed version [@fennerWhatCanArticleLevel2013].

@@ -26,7 +26,7 @@ More reviews of the book can be found in these fine publications:
 
 - [Daily Telegraph](https://web.archive.org/web/20150922174108/http://www.telegraph.co.uk/arts/main.jhtml?xml=%2Farts%2F2008%2F09%2F27%2Fbogol127.xml)
 - [TimeOut London](https://web.archive.org/web/20150922174108/http://www.newscientist.com/channel/opinion/mg20026772.600-review-ibad-sciencei-by-ben-goldacre.html)
-- [British Medical Journal](https://web.archive.org/web/20150922174108/http://dx.doi.org/10.1136/bmj.a1856)
+- British Medical Journal [@smithBecomingBen2008]
 - [New Scientist](https://web.archive.org/web/20150922174108/http://www.newscientist.com/channel/opinion/mg20026772.600-review-ibad-sciencei-by-ben-goldacre.html)
 
 fn1. [Bad Science](https://web.archive.org/web/20150922174108/http://www.badscience.net/)

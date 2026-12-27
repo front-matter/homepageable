@@ -50,9 +50,9 @@ fn4. [2008 Nobel Predictions](https://web.archive.org/web/20150922174101/http://
 
 fn5. [Collective Blogging – Nobel Prize announcements](https://web.archive.org/web/20150922174101/http://network.nature.com/groups/nnbloggername/forum/topics/3062)
 
-fn6. Nature 2008 [doi:10.1038/451781a](https://web.archive.org/web/20150922174101/http://dx.doi.org/10.1038/451781a)
+fn6. Nature 2008 [@klagsbrunJudahFolkman193320082008]
 
-fn7. PNAS 2008 [doi:10.1073/pnas.0806582105](https://web.archive.org/web/20150922174101/http://dx.doi.org/10.1073/pnas.0806582105)
+fn7. PNAS 2008 [@caoReviewJudahFolkmans2008]
 
 fn8. N Engl J Med 1971 [Tumor angiogenesis: therapeutic implications](https://web.archive.org/web/20150922174101/http://www.ncbi.nlm.nih.gov/pubmed/4938153?dopt=abstract)
 
@@ -62,10 +62,10 @@ fn10. [The End of Theory: The Data Deluge Makes the Scientific Method Obsolete](
 
 fn11. [Nobel Prize in Physiology or Medicine 2006](https://web.archive.org/web/20150922174101/http://nobelprize.org/nobel_prizes/medicine/laureates/2006/index.html)
 
-fn12. Science 2008 [doi:10.1126/science.1160622](https://web.archive.org/web/20150922174101/http://dx.doi.org/10.1126/science.1160622)
+fn12. Science 2008 [@contopoulos-ioannidisLifeCycleTranslational2008]
 
-fn13. Nature 2005 [doi:10.1038/nature04478](https://web.archive.org/web/20150922174101/http://blogs.plos.org/dx.doi/org/10.1038/nature04478)
+fn13. Nature 2005 [@carmelietAngiogenesisLifeDisease2005]
 
 fn14. [Nobel Prize in Physiology or Medicine 2005](https://web.archive.org/web/20150922174101/http://nobelprize.org/nobel_prizes/medicine/laureates/2005/index.html)
 
-fn15. Nature 2008 [doi:10.1038/453839a](https://web.archive.org/web/20150922174101/http://dx.doi/org/10.1038/453839a)
+fn15. Nature 2008 [@TranslationalResearchGetting2008]

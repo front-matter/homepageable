@@ -17,7 +17,7 @@ image: photo-1491309055486-24ae511c15c7.jpeg
 
 > **Readability** is the ease with which a reader can understand a written text. – [Wikipedia](https://en.wikipedia.org/wiki/Readability)
 
-Readability is obviously important for any kind of scholarly communication, from writing papers to blog posts. I have written about scientific writing before (e.g. Scientific writers can help publish good papers [@fennerScientificWritersCan2008], Books about Science Writing [@fennerBooksScientificWriting2007], [Do you know the Flesch score of your papers?](https://doi.org/10.53731/https://doi.org/10.53731/r294649-6f79289-8cw92)), and writing scholarly content that is understandable is something that can be taught and learned.
+Readability is obviously important for any kind of scholarly communication, from writing papers to blog posts. I have written about scientific writing before (e.g. Scientific writers can help publish good papers [@fennerScientificWritersCan2008], Books about Science Writing [@fennerBooksScientificWriting2007], Do you know the Flesch score of your papers? [@fennerYouKnowFlesch2007]), and writing scholarly content that is understandable is something that can be taught and learned.
 
 Something simple that can help is providing feedback in the form of readability scores, generated automatically with formulas that for example use the average sentence length (*ASL*) and average number of syllables per word (*ASW*), as in the Flesch Reading Ease score first published in 1948:
 
@@ -44,12 +44,12 @@ Many writing tools have the Flesch Reading Ease score built in, including [Micro
 I will do a more systematic analysis at some point (the numbers are in our database index), for now I will highlight the Front Matter posts with the highest and lowest readability scores:
 
 - Having an impact (factor) and other stories from Gregory Petsko [@fennerHavingImpactFactor2010] 72.3
-- [More Gobbledygook at PLoS Blogs](https://doi.org/10.53731/r294649-6f79289-8cw80) 71.3
+- More Gobbledygook at PLoS Blogs [@fennerMoreGobbledygookPLoS2010] 71.3
 - Researchers' reasons for publishing their work [@fennerResearchersReasonsPublishing2010] 70.5
 - ...
 - We need your feedback: Aligning the CodeMeta vocabulary for scientific software with schema.org [@fennerWeNeedYour2021a] 17.0
 - German Genetics Society Meeting 2009: Session VI [@fennerGermanGeneticsSociety2009a] 14.6
-- [Neelie Kroes talks Open Science](https://doi.org/10.53731/294649-6f79289-8cw2c) 12.3
+- Neelie Kroes talks Open Science [@fennerNeelieKroesTalks2012] 12.3
 
 Most posts have a score between 30 and 50, lower than most newspapers and novels, but higher than highly specialized scientific papers. Blog posts that have a score much higher or lower are particularly interesting, as we might learn something that can improve our writing. But take the readability score with a grain of salt, as other factors not really in our control might influence the score.
 

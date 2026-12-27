@@ -14,7 +14,7 @@ tags:
 doi: 10.53731/r294649-6f79289-8cw22
 license: CC-BY-4.0
 image: gentil-beccot-1.png
-nocite: '@desjardins-proulxCaseOpenPreprints2013c, @debonoPrednisoneCabazitaxelMitoxantrone2010c'
+nocite: '@desjardins-proulxCaseOpenPreprints2013c'
 ---
 
 Last week Philippe Desjardins-Prouly et al. published the article The case for open preprints in biology [@desjardins-proulxCaseOpenPreprints2013b] – naturally as a preprint on figshare (later also published as full paper). The article sees preprint servers as a great opportunity for open science, and discusses the status of preprints in the biological sciences. In this blog post I want to add some comments to the text.
@@ -50,7 +50,7 @@ The Sponsoring Consortium for Open Access Publications in High Energy Physics ([
 
 ## Preprint Culture in Clinical Medicine
 
-It is a little known fact that there is a strong preprint culture in clinical medicine. I have written about this topic in [October 2010](https://doi.org/10.53731/r294649-6f79289-8cw89). Clinical trials have to be registered before starting the trial, and information about the trial is publicly available in [clinicaltrials.gov](https://web.archive.org/web/20170731034700/http://clinicaltrials.gov/) and other registries. Results are presented in conferences (as poster or oral presentation), at which stage it becomes public information. The peer-reviewed paper – with a few exceptions – follows much later, sometimes even after drug approval by the FDA (in the blog post I used the [TROPIC](https://doi.org/10.1016/S0140-6736(10)61389-X) trial as example). The problem is of course that information in oral presentations and posters is incomplete and difficult to find. But publication of a clinical trial in a peer-reviewed journal is more about giving credit to the researchers involved (similar to SCOAP3 in high energy physics) than about spreading the knowledge. Peer review is not an appropriate filter for whether or not a new drug or drug combination should be used to treat patients – the approval process by regulatory authorities is much more extensive than any peer review can ever be.
+It is a little known fact that there is a strong preprint culture in clinical medicine. I have written about this topic in October 2010 [@fennerWhichSuggestPreprint2010]. Clinical trials have to be registered before starting the trial, and information about the trial is publicly available in [clinicaltrials.gov](https://web.archive.org/web/20170731034700/http://clinicaltrials.gov/) and other registries. Results are presented in conferences (as poster or oral presentation), at which stage it becomes public information. The peer-reviewed paper – with a few exceptions – follows much later, sometimes even after drug approval by the FDA (in the blog post I used the TROPIC [@debonoPrednisoneCabazitaxelMitoxantrone2010c] trial as example). The problem is of course that information in oral presentations and posters is incomplete and difficult to find. But publication of a clinical trial in a peer-reviewed journal is more about giving credit to the researchers involved (similar to SCOAP3 in high energy physics) than about spreading the knowledge. Peer review is not an appropriate filter for whether or not a new drug or drug combination should be used to treat patients – the approval process by regulatory authorities is much more extensive than any peer review can ever be.
 
 ## Preprint culture in Biology
 

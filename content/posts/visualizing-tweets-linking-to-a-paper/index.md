@@ -16,7 +16,7 @@ license: CC-BY-4.0
 image: calendarPlot.png
 ---
 
-[DNA Barcoding the Native Flowering Plants and Conifers of Wales](https://web.archive.org/web/20170216233248/http://dx.doi.org/10.1371/journal.pone.0037945) has been one of the most popular new *PLoS ONE* papers in June. In the paper Natasha de Vere *et al.* describe a DNA barcode resource that covers the 1143 native Welsh flowering plants and conifers.
+DNA Barcoding the Native Flowering Plants and Conifers of Wales [@devereDNABarcodingNative2012] has been one of the most popular new *PLoS ONE* papers in June. In the paper Natasha de Vere *et al.* describe a DNA barcode resource that covers the 1143 native Welsh flowering plants and conifers.
 
 My new job as technical lead for the [PLoS Article Level Metrics (ALM) project](https://web.archive.org/web/20170216233248/http://article-level-metrics.plos.org/) involves thinking about how we can best display the ALM collected for this and other papers. We want these ALM to tell us something important and/or interesting, and it doesn't hurt if the information is displayed in a visually appealing way. There are many different ways this can be done, but here I want to focus on **Twitter** and **CiteULike**, the only two data sources where PLoS is currently storing every single event (tweet or CiteULike bookmark) with a date. Usage data (HTML and XML views, PDF downloads) are aggregated on a monthly basis, and PLoS doesn't store the publication dates of citations.
 

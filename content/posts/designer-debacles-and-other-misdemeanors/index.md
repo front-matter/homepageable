@@ -19,7 +19,7 @@ In the last issue of Nature, a [news feature](https://web.archive.org/web/201206
 
 The research highlight looks at the troubles of the second reseach group led by John Richard. He wasted a lot of time and money trying to reproduce Hellinga's findings and in the end did not gain anything.
 
-Non-reproducible work is a common problem in research, and papers containing this questionable work are rarely retracted. I would guess that most of the time this is unintentional. John P. A. Ioannidis explains this in an PLoS Medicine essay: [Why most published research findings are false](https://web.archive.org/web/20120611103129/http://dx.doi.org/10.1371/journal.pmed.0020124).
+Non-reproducible work is a common problem in research, and papers containing this questionable work are rarely retracted. I would guess that most of the time this is unintentional. John P. A. Ioannidis explains this in an PLoS Medicine essay: Why most published research findings are false [@ioannidisWhyMostPublished2005].
 
 Sometimes the reasons behind non-reproducible results can be calculated, and this includes drug trials in clinical medicine. [Statistical Power of Negative Randomized Controlled Trials Presented at American Society for Clinical Oncology Annual Meetings](https://web.archive.org/web/20120611103129/http://jco.ascopubs.org/cgi/content/abstract/25/23/3482) found that more than half of these randomized controlled trials that showed no benefit for a new treatment did not have enough patients to detect even a medium-sized treatment effect.
 

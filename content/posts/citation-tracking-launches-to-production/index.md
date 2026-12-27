@@ -16,7 +16,7 @@ license: CC-BY-4.0
 image: 9614485450_179b4dc2f9.jpg
 ---
 
-The [Rogue Scholar science blog archive](https://rogue-scholar.org) uses DOIs to uniquely identify blog posts with meaningful metadata. This enables tracking citations of scholar blog posts in the scholarly literature using traditional citation tracking methods rather than altmetrics [@priemAltmetricsManifesto2010a]. Initially launched as a Rogue Scholar service [six months ago](https://doi.org/10.53731/4bvt3-hmd07), citation tracking has launched to production this week.
+The [Rogue Scholar science blog archive](https://rogue-scholar.org) uses DOIs to uniquely identify blog posts with meaningful metadata. This enables tracking citations of scholar blog posts in the scholarly literature using traditional citation tracking methods rather than altmetrics [@priemAltmetricsManifesto2010a]. Initially launched as a Rogue Scholar service six months ago [@fennerRogueScholarNow2025d], citation tracking has launched to production this week.
 
 The following features are now available:
 

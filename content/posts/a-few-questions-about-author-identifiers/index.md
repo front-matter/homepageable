@@ -17,11 +17,11 @@ license: CC-BY-4.0
 
 The scientific articles we write are uniquely identified by [Digital Object Identifiers](https://web.archive.org/web/20151001190903/http://www.doi.org/) (DOI). Many people believe that we also need unique identifiers for the authors of those articles. Some of the arguments why author identifiers could be very helpful are found in this interview with Geoffrey Bilder [@fennerAuthorIdentifiersInterview2009a], this [Researcher Identification Primer](https://web.archive.org/web/20151001190903/http://www.gen2phen.org/researcher-identification/researcher-identification-primer), and this [FriendFeed discussion](https://web.archive.org/web/20151001190903/http://friendfeed.com/e/c1fd00ec-15f9-d894-4ea9-4ffeaac5ae28/A-specialist-OpenID-service-to-provide-unique/). There is also an increasing number of scientific papers on the topic, including:
 
-- [Scientific publishing: Identity crisis](https://web.archive.org/web/20151001190903/http://dx.doi.org/10.1038/451766a) (Nature)
-- [What's in a name?](https://web.archive.org/web/20151001190903/http://dx.doi.org/10.1038/embor.2008.217) (EMBO Reports)
-- [I Am Not a Scientist, I Am a Number](https://web.archive.org/web/20151001190903/http://dx.doi.org/10.1371/journal.pcbi.1000247) (PLoS Computational Biology)
-- [Are you ready to become a number?](https://web.archive.org/web/20151001190903/http://dx.doi.org/10.1126/science.323.5922.1662) (Science)
-- [Metadata for the metaconsortium](https://web.archive.org/web/20151001190903/http://dx.doi.org/10.1038/ng0409-383) (Nature Genetics)
+- Scientific publishing: Identity crisis [@qiuScientificPublishingIdentity2008] (Nature)
+- What's in a name? [@wolinskyWhatsName2008] (EMBO Reports)
+- I Am Not a Scientist, I Am a Number [@bourneAmNotScientist2008] (PLoS Computational Biology)
+- Are you ready to become a number? [@enserinkAreYouReady2009] (Science)
+- Metadata for the metaconsortium [@MetadataMetaconsortium2009] (Nature Genetics)
 
 Although most people agree that we need author identifiers for scientists, many details of how this should be implemented are not clear. I've listed some of the issues below. If possible, please take a few minutes and answer the questions for yourself in [this poll](https://web.archive.org/web/20151001190903/http://www.polldaddy.com/s/FF71A13C726B335C/).
 

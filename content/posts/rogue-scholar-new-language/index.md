@@ -13,16 +13,15 @@ tags:
 doi: 10.53731/azg9q-3vn50
 license: CC-BY-4.0
 image: photo-1494178270175-e96de2971df9.jpg
-nocite: '@ContentNegotiationUpdate2017'
 ---
 
 The [Rogue Scholar](https://rogue-scholar.org) science blog archive is built with Open Source software, starting with Javascript [@fennerStartingRegisterDOIs2023] in June 2023 and adding an API written in Python [@fennerRogueScholarHas2023a] in October 2023. This week I am releasing the first version of [commonmeta](https://github.com/front-matter/commonmeta) written in Go to simplify the Rogue Scholar backend.
 
-Commonmeta [@fennerAnnouncingCommonmeta2023] is the scholarly metadata format that I started in March 2023 based on work going back to 2017, most notably a metadata conversion library I had [written in Ruby that is heavily used internally at DataCite](10.53731/r7adm61-97aq74v-ag5kv). One important use case for commonmeta is Rogue Scholar DOI registration with Crossref, and in 2023 I switched from Ruby to the commonmeta-py [@Commonmetapy2025] Python library, continuing a GitHub Actions workflow.
+Commonmeta [@fennerAnnouncingCommonmeta2023] is the scholarly metadata format that I started in March 2023 based on work going back to 2017, most notably a metadata conversion library I had written in Ruby that is heavily used internally at DataCite [@ContentNegotiationUpdate2017]. One important use case for commonmeta is Rogue Scholar DOI registration with Crossref, and in 2023 I switched from Ruby to the commonmeta-py [@Commonmetapy2025] Python library, continuing a GitHub Actions workflow.
 
 The second important commonmeta use case for Rogue Scholar is providing blog post metadata in a variety of of formats [@fennerImprovingRogueScholar2024b], including bibtex and formatted citations, to help with reusing science blog posts in reference managers and then cite them in other scholarly works. This functionality is currently also provided by the Python library and is available via both the Rogue Scholar website and API.
 
-The third important commonmeta use case for Rogue Scholar is automated [reference extraction of blog posts](Fenner,%20M.%20(2024,%20March%2027).%20Tracking%20references%20of%20Rogue%20Scholar%20blog%20posts.%20Front%20Matter.%20https://doi.org/10.53731/j77gv-54g66) and storing them with the Crossref DOI metadata. As of today, [1,124 Rogue Scholar blog posts](https://api.crossref.org/members/31795/works?filter=has-references:true) include references registered with Crossref. The references are stored in a dedicated Rogue Scholar database in commonmeta format and shown for each post via both the Rogue Scholar website and API since earlier this month [@fennerRogueScholarReferences2024a]. This is again done by the commonmeta Python library, in combination with the Rogue Scholar Python API.
+The third important commonmeta use case for Rogue Scholar is automated reference extraction of blog posts [@fennerTrackingReferencesRogue2024] and storing them with the Crossref DOI metadata. As of today, [1,124 Rogue Scholar blog posts](https://api.crossref.org/members/31795/works?filter=has-references:true) include references registered with Crossref. The references are stored in a dedicated Rogue Scholar database in commonmeta format and shown for each post via both the Rogue Scholar website and API since earlier this month [@fennerRogueScholarReferences2024a]. This is again done by the commonmeta Python library, in combination with the Rogue Scholar Python API.
 
 Just as the Rogue Scholar Javascript frontend reached its limitations in late 2023 and led to the launch of a dedicated Rogue Scholar API written in Python in October 2023 [@fennerRogueScholarHas2023a], the work on references stretches the capabilities of the current Rogue Scholar service.
 

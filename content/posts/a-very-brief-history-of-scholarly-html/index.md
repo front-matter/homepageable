@@ -22,7 +22,7 @@ HTML was originally invented for scholarly communication, but of course by the m
 
 In April 2003 Inera, Mulberry Technologies and the NCBI published the [NLM Journal Archiving and Interchange DTD Suite](https://web.archive.org/web/20120610122136/http://www.inera.com/nlmresources.shtml) (NLM-DTD, read [here](https://web.archive.org/web/20120610122136/http://old.diglib.org/preserve/hadtdfs.pdf) about the history of this DTD Suite). The NLM-DTD has become the de facto XML standard for scholarly publishing and archiving. Although some tools for authors can write articles in this format (including Microsoft Word with the Article Authoring Add-In [@fennerNLMDTDInterview2008]), the NLM-DTD has never caught on as an authoring format for scholars and I'm not aware of any publisher accepting manuscripts written in this format.
 
-In April 2009 Learned Publishing published a paper by ****David Shotton**** titled [Semantic publishing: the coming revolution in scientific journal publishing](https://web.archive.org/web/20120610122136/http://dx.doi.org/10.1087/2009202). David listed six rules for semantic publishers:
+In April 2009 Learned Publishing published a paper by ****David Shotton**** titled Semantic publishing: the coming revolution in scientific journal publishing [@shottonSemanticPublishingComing2009]. David listed six rules for semantic publishers:
 
 1.  Start simply and improve functionality incrementally.
 2.  Expect greater things of your authors.

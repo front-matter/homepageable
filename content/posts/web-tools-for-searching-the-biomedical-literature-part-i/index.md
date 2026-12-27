@@ -28,4 +28,4 @@ Zhiyong Lu works for the National Center for Biotechnology Information (NCBI). N
 
 Instead of reviewing the article, I decided to do this in two parts. I will write about my thoughts on the various tools next week to give everybody time to look at this themselves. This is my delayed contribution to the [medlib's round](https://web.archive.org/web/20120610131235/http://blogcarnival.com/bc/cprof_6092.html) blog carnival. Feel free to write a comment, or submit directly to the blog carnival using [this link](https://web.archive.org/web/20120610131235/http://blogcarnival.com/bc/cprof_6092.html). The post with my own thoughts and the feedback I have received will go up Saturday next week.
 
-****Lu Z.**** PubMed and beyond: a survey of web tools for searching biomedical literature. Database. 2011 Jan;2011. <https://doi.org/10.1093/database/baq036>.
+****Lu Z.**** PubMed and beyond: a survey of web tools for searching biomedical literature. Database. 2011 Jan;2011 [@luPubMedSurveyWeb2011].

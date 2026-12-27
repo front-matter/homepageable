@@ -13,7 +13,6 @@ tags:
 doi: 10.53731/m65a8-6sm21
 license: CC-BY-4.0
 image: photo-1578104053615-4d7664bd6364.jpg
-nocite: '@bilderCrossrefsBoardVotes2020, @rorleadershipteamAligningRORPrinciples2020, @katzJOSSsCommitmentPrinciples2021b, @digiambattistaOpenCitationsCompliancePrinciples2021, @buysDataCitesCommitmentPrinciples2021, @liberatesciencePrinciplesOpenScholarly2022, @stranackPKPSignsPOSI2024, @europepmcteamEuropePMCAdopts2022'
 ---
 
 With this blog post, the science blog archive [Rogue Scholar](https://rogue-scholar.org) starts the formal process to adhere to the Principles of Open Scholarly Infrastructure (POSI [@posiadoptersPrinciplesOpenScholarly2025]). To do so, an organization has to perform a self-audit of its compliance with the principles, with a focus [@eveRulesVsPrinciples2023] on *principles* and not hard *rules*. POSI was updated to version 2.0 this October, with the changes marked up in a [separate document](https://openscholarlyinfrastructure.org/posi-2.0-revisions.pdf).
@@ -76,14 +75,14 @@ In the coming weeks, I hope to finish this document with feedback from blogs par
 
 These organizations following POSI have written blog posts about it that have been archived in Rogue Scholar. These blog posts provide good context to what Rogue Scholar tries to achieve with adopting POSI:
 
-- Crossref (December 2, 2020) <https://doi.org/10.64000/hzemx-j7n79>
-- ROR (December 16, 2020) <https://doi.org/10.71938/n0kg-4k60>
-- JOSS (February 14, 2021) <https://doi.org/10.59349/m5h23-pjs71>
-- OpenCitations (August 9, 2021) <https://doi.org/10.59350/p5czb-8ff81>
-- DataCite (August 29, 2021) <https://doi.org/10.5438/vy7h-g464>
-- EuropePMC (February 21, 2022) <https://doi.org/10.59350/qpyx2-xj167>
-- Liberate Science (August 2, 2022) <https://doi.org/10.59350/n09bh-vbj58>
-- PKP (May 29, 2024) <https://doi.org/10.59350/pkp.11288>
+- Crossref (December 2, 2020) [@bilderCrossrefsBoardVotes2020]
+- ROR (December 16, 2020) [@rorleadershipteamAligningRORPrinciples2020]
+- JOSS (February 14, 2021) [@katzJOSSsCommitmentPrinciples2021b]
+- OpenCitations (August 9, 2021) [@digiambattistaOpenCitationsCompliancePrinciples2021]
+- DataCite (August 29, 2021) [@buysDataCitesCommitmentPrinciples2021]
+- EuropePMC (February 21, 2022) [@europepmcteamEuropePMCAdopts2022]
+- Liberate Science (August 2, 2022) [@liberatesciencePrinciplesOpenScholarly2022]
+- PKP (May 29, 2024) [@stranackPKPSignsPOSI2024]
 
 There are more blog posts about POSI (e.g. from Crossref), you can find them in the [Open Infrastructure community](https://rogue-scholar.org/communities/openinfrastructure). If your organization has committed to POSI and you have written a blog post about it, reach out if you want your blog archived by Rogue Scholar.
 

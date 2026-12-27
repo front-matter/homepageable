@@ -14,7 +14,6 @@ tags:
 doi: 10.53731/f0g5b-68326
 license: CC-BY-4.0
 image: photo-1561990975-6cfff5661206.jpg
-nocite: '@fennerFrontmatterCommonmetaV01942025'
 ---
 
 The [commonmeta](https://github.com/front-matter/commonmeta) Go library has seen a major update this week that dramatically simplifies working with the Research Organization Registry ([ROR](https://ror.org)) data dump, including conversion to other serialization formats (e.g. JSON Lines) and metadata formats (InvenioRDM), and integrated affiliation matching.
@@ -27,7 +26,7 @@ There are two challenges with the ROR data dump file download: while there is a 
 
 The other challenge is that the compressed zip archive contains four archived files that can't be downloaded individually. The complete archive is 58.6 MB, whereas the zipped v2 JSON would be 17.7 MB (the uncompressed file is 256.9 MB).
 
-In the [commonmeta library](https://doi.org/10.5281/ZENODO.15256488), the download URL of the most recent ROR data dump and the file names in that zip archive are hard-coded. commonmeta can automatically fetch the full zip archive and selectively extract the v2 JSON.
+In the commonmeta library [@fennerFrontmatterCommonmetaV01942025], the download URL of the most recent ROR data dump and the file names in that zip archive are hard-coded. commonmeta can automatically fetch the full zip archive and selectively extract the v2 JSON.
 
 When using commands that require ROR metadata, commonmeta looks for a data dump in zipped Avro format (more on Avro below) in the folder where the command is run. If that file isn't found, commonmeta looks for a v2 JSON file from the data dump, and if that file isn't found either, fetches the data dump from Zenodo, extracts the v2 JSON file, and generates the compressed Avro file. For example a local lookup of an organization via its ROR identifier:
 

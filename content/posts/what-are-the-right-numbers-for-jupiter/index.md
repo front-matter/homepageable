@@ -65,13 +65,13 @@ fn5. Late-breaking abstracts. [News Conference November 9, 2008](https://web.arc
 
 fn6. American Heart Association Comment on JUPITER trial. [AHA Press Release November 9, 2008](https://web.archive.org/web/20150924053051/http://americanheart.mediaroom.com/index.php?s=43&item=582)
 
-fn7. P. M Ridker, E. Danielson, F. A.H. Fonseca, J. Genest, A. M. Gotto, J. J.P. Kastelein, W. Koenig, P. Libby, A. J. Lorenzatti, J. G. MacFadyen, B. G. Nordestgaard, J. Shepherd, J. T. Willerson, R. J. Glynn (2008). Rosuvastatin to Prevent Vascular Events in Men and Women with Elevated C-Reactive Protein *New England Journal of Medicine, 359* (21), 2195-2207 DOI: [10.1056/NEJMoa0807646](https://web.archive.org/web/20150924053051/http://dx.doi.org/10.1056/NEJMoa0807646)
+fn7. P. M Ridker, E. Danielson, F. A.H. Fonseca, J. Genest, A. M. Gotto, J. J.P. Kastelein, W. Koenig, P. Libby, A. J. Lorenzatti, J. G. MacFadyen, B. G. Nordestgaard, J. Shepherd, J. T. Willerson, R. J. Glynn (2008). Rosuvastatin to Prevent Vascular Events in Men and Women with Elevated C-Reactive Protein *New England Journal of Medicine, 359* (21), 2195-2207 [@ridkerRosuvastatinPreventVascular2008]
 
 fn8. The JUPITER Trial: Will You Change Your Practice? [Clinical Directions](https://web.archive.org/web/20150924053051/http://www.nejm.org/clinical-directions/jupiter-statins-trial/?query=TOC)
 
-fn9. M. A. Hlatky (2008). Expanding the Orbit of Primary Prevention — Moving beyond JUPITER *New England Journal of Medicine, 359* (21), 2280-2282 DOI: [10.1056/NEJMe0808320](https://web.archive.org/web/20150924053051/http://dx.doi.org/10.1056/NEJMe0808320)
+fn9. M. A. Hlatky (2008). Expanding the Orbit of Primary Prevention — Moving beyond JUPITER *New England Journal of Medicine, 359* (21), 2280-2282 [@hlatkyExpandingOrbitPrimary2008]
 
-fn10. N. Donner-Banzhoff, A. Sonnichsen (2008). Statins and primary prevention of cardiovascular events *BMJ, 337* (nov14 2) DOI: [10.1136/bmj.a2576](https://web.archive.org/web/20150924053051/http://dx.doi.org/10.1136/bmj.a2576)
+fn10. N. Donner-Banzhoff, A. Sonnichsen (2008). Statins and primary prevention of cardiovascular events *BMJ, 337* (nov14 2) [@donner-banzhoffStatinsPrimaryPrevention2008]
 
 fn11. Cholesterol-Fighting Drugs Show Wider Benefit. Pam Belluck. [New York Times November 10, 2008](https://web.archive.org/web/20150924053051/http://www.nytimes.com/2008/11/10/health/10heart.html)
 

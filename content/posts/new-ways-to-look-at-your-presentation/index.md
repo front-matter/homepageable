@@ -31,13 +31,13 @@ If you want to give a presentation remotely (i.e. to one or more people in a dif
 
 <sup>1</sup> [**Powerpoint to the People**](https://web.archive.org/web/20080929085351/http://network.nature.com/people/henrygee/blog/2008/04/18/power-point-to-the-people)
 
-<sup>2</sup> **Kemp M.** PowerPoint presentations and the culture of pitch. *Nature*2006; [**doi:10.1038/442140a**](https://web.archive.org/web/20080929085351/http://dx.doi.org/10.1038/442140a)
+<sup>2</sup> **Kemp M.** PowerPoint presentations and the culture of pitch. *Nature*2006 [@kempScienceCulture2006]
 
 <sup>3</sup> [**Don't hate Powerpoint; Hate the Powerpointers**](https://web.archive.org/web/20080929085351/http://freakonomics.blogs.nytimes.com/2007/06/20/dont-hate-powerpoint-hate-the-powerpointers/)
 
 <sup>4</sup> [**And Now, a Powerpoint Presentation**](https://web.archive.org/web/20080929085351/http://scicurious.wordpress.com/2008/08/12/and-now-a-powerpoint-presentation/)
 
-<sup>5</sup> Talking points. *Nature Methods* 2008; [**doi:10.1038/nmeth0508-371**](https://web.archive.org/web/20080929085351/http://dx.doi.org/10.1038/nmeth0508-371)
+<sup>5</sup> Talking points. *Nature Methods* 2008 [@TalkingPoints2008a]
 
 <sup>6</sup> [**How to give a good presentation**](https://web.archive.org/web/20080929085351/http://blogs.nature.com/nautilus/2008/05/how_to_give_a_good_presentatio.html)
 

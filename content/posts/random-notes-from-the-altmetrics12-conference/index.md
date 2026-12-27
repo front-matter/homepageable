@@ -37,14 +37,14 @@ We were off to a very strong start with two excellent keynote presentations by J
 <figcaption>Map of science from <a href="https://web.archive.org/web/20160528073512/http://dx.doi.org/10.1371/journal.pone.0004803">2009 PLoS ONE paper</a>.</figcaption>
 </figure>
 
-Johann then briefly explained the results of another [2009 PLoS ONE paper](https://web.archive.org/web/20160528073512/http://dx.doi.org/10.1371/journal.pone.0006022) where he analyzed 39 metrics with principal component analysis. He found two major components in the metrics analysis: counting vs. social influence and fast vs. slow.
+Johann then briefly explained the results of another 2009 PLoS ONE paper [@bollenPrincipalComponentAnalysis2009] where he analyzed 39 metrics with principal component analysis. He found two major components in the metrics analysis: counting vs. social influence and fast vs. slow.
 
 <figure>
 <img src="journal.pone_.0006022.g002.jpg" title="PCA" />
 <figcaption>Correlation of 37 metrics mapped onto first two principal components in another <a href="https://web.archive.org/web/20160528073512/http://dx.doi.org/10.1371/journal.pone.0006022">2009 PLoS ONE paper</a>.</figcaption>
 </figure>
 
-Johann then told the interesting story behind a [2010 paper](https://web.archive.org/web/20160528073512/http://arxiv.org/abs/1010.3003) where he showed that **Twitter mood can predict the stock market**. The paper was rejected by all publishers and was finally published on ArXiV in October 2010. It immediately became very popular in terms of downloads and media attention (and was eventually [published](https://web.archive.org/web/20160528073512/http://dx.doi.org/10.1016/j.jocs.2010.12.007) in the *Journal of Computational Science* in March 2011).
+Johann then told the interesting story behind a [2010 paper](https://web.archive.org/web/20160528073512/http://arxiv.org/abs/1010.3003) where he showed that **Twitter mood can predict the stock market**. The paper was rejected by all publishers and was finally published on ArXiV in October 2010. It immediately became very popular in terms of downloads and media attention (and was eventually published [@bollenTwitterMoodPredicts2011] in the *Journal of Computational Science* in March 2011).
 
 Gregg Gordon has summarized his keynote in a May [blogpost](https://web.archive.org/web/20160528073512/http://ssrnblog.com/2012/05/18/alternative-is-the-new-grey/), so I will focus on a few highlights. Gregg Gordon runs the Social Science Research Network ([SSRN](https://web.archive.org/web/20160528073512/http://ssrn.com/)), a leading resource for sharing social sciences research. Gregg thinks that altmetrics can provide the compass to navigate the map of science described earlier. He told us some very interesting anecdotes of users trying to game SSRN by inflating their download counts (e.g. "downloads for donuts"), and mentioned a [research paper](https://web.archive.org/web/20160528073512/http://papers.ssrn.com/sol3/papers.cfm?abstract_id=1346397)analyzing gaming at SSRN. Download counts are apparently taken very seriously by SSRN authors and are also used for hiring decisions. SSRN not only has written software to protect against gaming, but also has a person constantly looking over these numbers (Gregg feels that computer algorithms alone are not enough).
 

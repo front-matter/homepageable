@@ -14,7 +14,6 @@ tags:
 doi: 10.53731/r294649-6f79289-8cw0g
 license: CC-BY-4.0
 image: Agile-vs-iterative-flow.jpg
-nocite: '@fennerCallScholarlyMarkdown2012a'
 ---
 
 Earlier this week Björn Brembs wrote in a blog post (What Is The Difference Between Text, Data And Code [@brembsWhatDifferenceText2014]?):
@@ -23,7 +22,7 @@ Earlier this week Björn Brembs wrote in a blog post (What Is The Difference Bet
 
 The post is about the importance of publication of data and software where currently *the rewards are stacked disproportionately in favor of text publications*. The intended audience is probably mainly other scientists (Björn is a neurobiologist) who are reluctant to publish data and/or code, but there is another interesting aspect to this.
 
-Just as scientific publication increasingly means more than just text and includes data and software, we are also increasingly seeing tools and methodologies common in software development applied to scientific publishing. This in particular includes the ideas behind Open Source software (which shares many commonalities with Open Access and Open Science), but also tools like the git version control system ([We Need a Github of Science](http://marciovm.com/i-want-a-github-of-science/)) or the markdown markdown language ([A Call for Scholarly Markdown](Fenner,%20M.%20(2012).%20A%20Call%20for%20Scholarly%20Markdown.%20https://doi.org/10.53731/r294649-6f79289-8cw1g)judgment).
+Just as scientific publication increasingly means more than just text and includes data and software, we are also increasingly seeing tools and methodologies common in software development applied to scientific publishing. This in particular includes the ideas behind Open Source software (which shares many commonalities with Open Access and Open Science), but also tools like the git version control system ([We Need a Github of Science](http://marciovm.com/i-want-a-github-of-science/)) or the markdown markdown language (A Call for Scholarly Markdown [@fennerCallScholarlyMarkdown2012a]judgment).
 
 Continuous Delivery is another concept increasingly popular in software development that has many implications on how research can be performed and reported. Martin Fowler describes it as:
 

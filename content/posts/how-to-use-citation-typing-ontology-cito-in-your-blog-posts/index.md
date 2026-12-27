@@ -16,7 +16,7 @@ license: CC-BY-4.0
 image: cito-500x433-1.jpeg
 ---
 
-One of the annoyances with bibliographies as we use them for scholarly papers is that is usually unclear why a particular paper was cited. It is often possible for readers to gather this information by looking at the citation in the context of the surrounding text, but this is very difficult to automate. A highly cited paper might contain a method that everybody uses, might be a review, or it might contain information that everybody disagrees with. David Shotton has thought a lot about this problem and has come up with [CiTO](https://web.archive.org/web/20120611093455/http://dx.doi.org/10.1186/2041-1480-1-S1-S6), the Citation Typing Ontology:
+One of the annoyances with bibliographies as we use them for scholarly papers is that is usually unclear why a particular paper was cited. It is often possible for readers to gather this information by looking at the citation in the context of the surrounding text, but this is very difficult to automate. A highly cited paper might contain a method that everybody uses, might be a review, or it might contain information that everybody disagrees with. David Shotton has thought a lot about this problem and has come up with CiTO [@shottonCiTOCitationTyping2010a], the Citation Typing Ontology:
 
 > CiTO, the Citation Typing Ontology, is an ontology for describing the nature of reference citations in scientific research articles and other scholarly works, both to other such publications and also to Web information resources, and for publishing these descriptions on the Semantic Web.
 

@@ -42,7 +42,7 @@ These platforms don't know about DOIs without extra work, but they all know abou
 The problem canonical URLs are addressing is duplicate content at different locations that can confuse search engines such as Google or Bing. This is related to the problem persistent identifiers such as DOIs are addressing for the scholarly community: accessing content over long periods of time that may change its location on the web (its URL), with two inter-related strategies:
 
 - **URL redirection**. DOIs redirect to a target URL [@wimalaratneD21PidResolution2018a] that can be changed by the publisher,
-- **Persistence**. The publisher of scholarly content makes an extra effort to make sure content doesn't disappear (link rot [@klein2014]), or significantly change ([content drift](https://rogue-scholar.org/records/Deane-Pratt,%20A.%20(2017).%20THhttps://doi.org/10.59350/p000s-pth40)).
+- **Persistence**. The publisher of scholarly content makes an extra effort to make sure content doesn't disappear (link rot [@klein2014]), or significantly change (content drift [@deane-prattTHORsLastHurrah2017]).
 
 Obviously, canonical URLs are not DOIs, but they provide a standard way for a science blog to add a DOI to a post.
 
@@ -115,7 +115,7 @@ For blogs with a more frequent publication frequency (e.g. weekly or daily) this
 
 While these considerations are reasonable and not new for DOIs in general, for the science blog use case the workflow should be simple and I want to follow these principles:
 
-- Rogue Scholar DOIs will be generated as a short random 10-character string upon DOI registration. Rogue Scholar users or staff can't modify the DOI names that will be generated. Rogue Scholar DOIs are [cool DOIs](https://rogue-scholar.org/records/10.53731/r79x921-97aq74v-ag5a2).
+- Rogue Scholar DOIs will be generated as a short random 10-character string upon DOI registration. Rogue Scholar users or staff can't modify the DOI names that will be generated. Rogue Scholar DOIs are cool DOIs [@fennerCoolDOIs2016].
 - If you see a Rogue Scholar DOI, it can be used (immediately as a link, accessing the metadata after a few hours). Rogue Scholar is not offering DOIs that are not or not fully registered, i.e. DOIs for [pending publications](https://www.crossref.org/documentation/research-nexus/pending-publication) (Crossref) or [draft DOIs](https://support.datacite.org/docs/doi-states) (DataCite).
 - DOI registration happens with the Rogue Scholar service talking to the Crossref API, participating blogs don't need to install or develop functionality to generate Crossref metadata and/or interact with the Crossref API.
 

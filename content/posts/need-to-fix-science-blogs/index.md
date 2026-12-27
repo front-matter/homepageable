@@ -14,7 +14,6 @@ tags:
 doi: 10.53731/avg2ykg-gdxppcd
 license: CC-BY-4.0
 image: photo-1585838017777-5003198884b5.jpg
-nocite: '@fennerOpenAccessMay2007'
 ---
 
 Science blogs have been around for at least 20 years and have become an important part of science communication. So are there any fundamental issues that need fixing?
@@ -46,7 +45,7 @@ This leaves persistence as the other main problem with science blogs besides dis
 - **Archiving** using generic services such as the [Internet Archive](https://archive.org/) and specialized services such as [Software Heritage](https://www.softwareheritage.org/) for software source code or [Portico](https://www.portico.org/) for scholarly content.
 - **Persistent Identifiers** by maintaining links independent of URL host and path, both of which may change over time. This blog post of mine [@fennerAuthorIdentifiersInterview2009a] is almost 14 years old, and the URL has changed at least four times as I changed blogging platforms. Since 2021 the post has had a persistent identifier in form of a DOI, and that DOI will not change going forward, eventually pointing to an archive when I retire.
 
-Some science blog content is ephemeral and may not be worth archiving, but a lot of content is still worth reading years later (the [first post of this blog](ttps://doi.org/10.53731/r294649-6f79289-8cw1q) is more than 15 years old), even if only to provide historical context.
+Some science blog content is ephemeral and may not be worth archiving, but a lot of content is still worth reading years later (the first post of this blog [@fennerOpenAccessMay2007] is more than 15 years old), even if only to provide historical context.
 
 ## Conclusions
 

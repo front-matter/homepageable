@@ -21,7 +21,7 @@ Next month I will participate in the [Innovations in Reference Management](https
 - Social networks as discovery tools (using CiteULike, Twitter, FriendFeed, ResearchBlogging.org, etc. for finding relevant references instead of keyword searches in databases)
 - Integration of unique author identifiers (specifically ORCID [@fennerORCIDHowBuild2010a]) into reference management tools. This will allow many interesting uses of reference lists (e.g. for automated researcher profiles or evaluation)
 
-Reference management has obviously come a long way from the desktop applications [created 25 years ago](https://web.archive.org/web/20120611032215/http://dx.doi.org/10.1021/ci00010a601). In 2010 it is difficult to give a good description of the typical functions of reference managers. My 8 answers are below.
+Reference management has obviously come a long way from the desktop applications created 25 years ago [@warlingEndNoteEnhancedReference1992]. In 2010 it is difficult to give a good description of the typical functions of reference managers. My 8 answers are below.
 
 ![](refman1.jpg)
 

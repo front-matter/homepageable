@@ -21,7 +21,7 @@ Yesterday the [Rogue Scholar](https://rogue-scholar.org) science blog archive st
 
 The most relevant change in the new schema for Rogue Scholar is the introduction of a dedicated content type **blog post** (as type **posted_content**, subtype **blog**). This makes it easier to cite blog posts with Crossref DOIs as many citation styles (e.g. *APA*) format blog posts differently than preprints [@fennerItTimeBlog2025]. And it also makes it easier to recognize the content type of a reference, as previously Rogue Scholar used the generic preprint/posted_content content type.
 
-The other important change in schema 5.5 is the support for [CRediT](https://credit.niso.org/) contributor roles. Rogue Scholar already supports a [wider range of contributor roles](https://doi.org/10.53731/9t6xx-kht30), and this is now reflected in the metadata sent to Crossref.
+The other important change in schema 5.5 is the support for [CRediT](https://credit.niso.org/) contributor roles. Rogue Scholar already supports a wider range of contributor roles [@fennerSupportingBlogContributions2025b], and this is now reflected in the metadata sent to Crossref.
 
 Rogue Scholar will over time update all more than 50K blog posts to use schema 5.5. Crossref schema 5.5 support is via the [commonmeta-py](https://github.com/front-matter/commonmeta-py) library, which will also provide Crossref DOI registration functionality to other repositories using the InvenioRDM platform in the upcoming v14.0 release.
 

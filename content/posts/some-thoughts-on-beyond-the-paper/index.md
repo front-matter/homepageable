@@ -13,10 +13,9 @@ tags:
 - Feature
 doi: 10.53731/r294649-6f79289-8cw23
 license: CC-BY-4.0
-nocite: '@priemPaper2013'
 ---
 
-Today the journal *Nature* has released a special on the [Future of Publishing](https://web.archive.org/web/20170731155331/http://www.nature.com/news/specials/scipublishing/index.html). It includes a lot of interesting reading, but I want to focus on the comment [Beyond the Paper](https://web.archive.org/web/20170731155331/http://dx.doi.org/10.1038/495437a) by Jason Priem. In the comment Jason describes his vision of the future of scholarly communication, a future where many of today's roles for articles and journals will be replaced by the *decoupled journal* and online tools taking the lead in dissemination and filtering of scholarly content.
+Today the journal *Nature* has released a special on the [Future of Publishing](https://web.archive.org/web/20170731155331/http://www.nature.com/news/specials/scipublishing/index.html). It includes a lot of interesting reading, but I want to focus on the comment Beyond the Paper [@priemPaper2013] by Jason Priem. In the comment Jason describes his vision of the future of scholarly communication, a future where many of today's roles for articles and journals will be replaced by the *decoupled journal* and online tools taking the lead in dissemination and filtering of scholarly content.
 
 Jason makes a strong case for this vision, and takes his time to also discuss the concerns and challenges. He doesn't have the space to discuss in more detail how we get to that future, and in particular what the role of researchers, publishers, libraries and funders be in that transition.
 

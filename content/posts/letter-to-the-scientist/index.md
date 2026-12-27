@@ -19,7 +19,7 @@ Dear Scientist,
 
 last week you published an interesting article by ****Christian Specht**** about [Mutations of citations](https://web.archive.org/web/20120525054056/http://www.the-scientist.com/news/display/57689/). Dr. Specht found more than 600 wrong citations for the paper by Laemmli [@laemmliCleavageStructuralProteins1970], which has been cited at least 88633 times according to Scopus.
 
-****Laemmli UK****. Cleavage of Structural Proteins during the Assembly of the Head of Bacteriophage T4. Nature. 1970;227:680-685. https://doi.org/[10.1038/227680a0](https://web.archive.org/web/20120525054056/http://dx.doi.org/10.1038/227680a0)
+****Laemmli UK****. Cleavage of Structural Proteins during the Assembly of the Head of Bacteriophage T4. Nature. 1970;227:680-685 [@laemmliCleavageStructuralProteins1970]
 
 I was intrigued by the "sequence alignment" in Fig. 1a which clearly demonstrated that point mutations at 2****2****7 and 68****0**** are particularly common, and that some mutations are inherited between overlapping groups of scientists. Of particular interest is the "complete nonsense mutation" that attributes the citation to the journal Science.
 
