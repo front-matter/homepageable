@@ -1,4 +1,4 @@
-module codeberg.org/front-matter/homepageable
+module github.com/front-matter/homepageable
 
 go 1.24
 

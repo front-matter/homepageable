@@ -11,7 +11,7 @@ make serve   # http://localhost:1313, with drafts; reloads on changes
 make build   # production build in public/
 ```
 
-Use these instead of running `hugo` directly. Blog posts and profile pages have bibliographies formatted by [goldmark-citeproc](https://github.com/front-matter/goldmark-citeproc), which stock Hugo doesn't include; it stops with an error at posts that have a bibliography. The first run builds Hugo 0.170 with goldmark-citeproc into `.bin/`, which takes about 30 seconds. To move to a newer release, change `GOLDMARK_CITEPROC_VERSION` in `.forgejo/workflows/pages.yaml`, which the `Makefile` also reads.
+Use these instead of running `hugo` directly. Blog posts and profile pages have bibliographies formatted by [goldmark-citeproc](https://github.com/front-matter/goldmark-citeproc), which stock Hugo doesn't include; it stops with an error at posts that have a bibliography. The first run builds Hugo 0.170 with goldmark-citeproc into `.bin/`, which takes about 30 seconds. To move to a newer release, change `GOLDMARK_CITEPROC_VERSION` in `.github/workflows/pages.yaml`, which the `Makefile` also reads.
 
 Hugo publishes the CSS that the Tailwind CLI compiles to `assets/css/tailwind.css` (Hugo 0.161 and later only run Tailwind installed with npm). Both commands run the Tailwind CLI for you.
 
@@ -72,46 +72,24 @@ Set `HUGO_PARAMS_DEFTER_URL` to use another defter server.
 
 ### Deployment
 
-The site is published to [Codeberg Pages](https://docs.codeberg.org/codeberg-pages/) at <https://front-matter.de/> by the Forgejo Actions workflow in `.forgejo/workflows/pages.yaml`. It downloads Hugo with goldmark-citeproc from the [releases of goldmark-citeproc](https://github.com/front-matter/goldmark-citeproc/releases), builds the site on Codeberg's hosted runner and uploads `public/` with the [git-pages action](https://codeberg.org/git-pages/action), on every push to `main`, daily (to pick up changes in defter), and when started by hand from the Actions tab. It also publishes the small site in `www/` to <https://www.front-matter.de/>, which only redirects to <https://front-matter.de/>, and the one in `blog/` to `https://blog.front-matter.de/` (see [below](#redirecting-blogfront-matterde)).
+The site is published to [GitHub Pages](https://docs.github.com/en/pages) at <https://front-matter.de/> by the GitHub Actions workflow in `.github/workflows/pages.yaml`. It downloads Hugo with goldmark-citeproc from the [releases of goldmark-citeproc](https://github.com/front-matter/goldmark-citeproc/releases), builds the site and publishes `public/`, on every push to `main`, daily (to pick up changes in defter), and when started by hand from the Actions tab. GitHub stops the daily runs after 60 days without activity in the repository.
 
-To publish from your computer instead, for example when Codeberg's runners are busy:
+The images in `content/` and the PDFs in `assets/archive/` are stored with Git LFS. The workflow caches the images, because LFS downloads count towards a monthly quota.
 
-```bash
-make deploy DEPLOY_ARGS=--dry-run   # only checks the authorization
-make deploy
-```
-
-This builds the last commit and uploads it with [git-pages-cli](https://codeberg.org/git-pages/git-pages-cli), which the first run installs into `.bin/` (set by `GIT_PAGES_VERSION` in the `Makefile`). It stops if there are uncommitted changes, or commits on Codeberg that are missing locally. It doesn't push, so push as well: the next run of the workflow publishes what is on Codeberg.
-
-It needs a Codeberg access token in `GIT_PAGES_TOKEN`, from an account that can push to this repository. Create it under Settings → Applications, with the permissions `user: read` and `repository: read and write`. Such a token can change all your repositories, so keep it in the macOS keychain rather than in a file. The first command asks for the token:
-
-```bash
-security add-generic-password -a "$USER" -s git-pages-token -w
-export GIT_PAGES_TOKEN=$(security find-generic-password -s git-pages-token -w)
-```
-
-To update goldmark-citeproc, set `GOLDMARK_CITEPROC_VERSION` in the workflow, and `HUGO_CITEPROC_SHA256` to the checksum in the release's `checksums.txt`.
+To update goldmark-citeproc, set `GOLDMARK_CITEPROC_VERSION` in the workflow, and `HUGO_CITEPROC_SHA256` to the checksum in the release's `checksums.txt`. Do the same in the workflow for Codeberg.
 
 One-time setup:
 
-1. Enable Actions for the repository: Settings → Units → Overview → Actions.
-2. Allow the repository to publish to both domains, with DNS TXT records:
+1. Turn on Pages for the repository: Settings → Pages → Source: GitHub Actions.
+2. Point the domains at GitHub Pages: `front-matter.de` with [GitHub's A and AAAA records](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site) (it has MX records, so it cannot use a CNAME), and `www.front-matter.de` with a `CNAME` to `front-matter.github.io.`, which GitHub redirects to `front-matter.de`.
+3. Set the custom domain to `front-matter.de` in Settings → Pages, and turn on Enforce HTTPS once the certificate is issued. If GitHub doesn't request one, remove the domain and add it again.
 
-   | Name | Type | Value |
-   |---|---|---|
-   | `_git-pages-forge-allowlist.front-matter.de` | TXT | `https://codeberg.org/front-matter/homepageable.git` |
-   | `_git-pages-forge-allowlist.www.front-matter.de` | TXT | `https://codeberg.org/front-matter/homepageable.git` |
+The DNS records for front-matter.de are managed with OpenTofu in the `configurable` repository (`hetzner/front-matter.tf`).
 
-3. Point the domains at Codeberg Pages: `front-matter.de` with `A 217.197.84.141` and `AAAA 2a0a:4580:103f:c0de::2` (it has MX records, so it cannot use a CNAME), and `www.front-matter.de` with a `CNAME` to `codeberg.page.`
+#### Codeberg
 
-The DNS records for front-matter.de are managed with Terraform in the `configurable` repository (`hetzner/front-matter.tf`).
-
-The workflow can publish before step 3; the site is then served from Codeberg Pages once DNS points there. See [Using custom domains](https://docs.codeberg.org/codeberg-pages/using-custom-domain/) for details, such as CAA records.
+The repository is also on [Codeberg](https://codeberg.org/front-matter/homepageable). On every push there, and daily, the Forgejo Actions workflow in `.forgejo/workflows/pages.yaml` builds the same site and publishes it to [Codeberg Pages](https://docs.codeberg.org/codeberg-pages/), with the redirects in `www/` and `blog/`. Visitors only see that copy if DNS points to Codeberg: `front-matter.de` with `A 217.197.84.141` and `AAAA 2a0a:4580:103f:c0de::2`, and `www.front-matter.de` with a `CNAME` to `codeberg.page.` To allow the repository to publish, `_git-pages-forge-allowlist.front-matter.de`, and the same for `www` and `blog`, are TXT records with the value `https://codeberg.org/front-matter/homepageable.git`.
 
 ### Redirecting blog.front-matter.de
 
-The blog is at <https://front-matter.de/posts/>. The workflow also publishes the small site in `blog/` to `https://blog.front-matter.de/`, the blog's address on Ghost, which only redirects here. Posts and tags have the same paths as on Ghost; the other pages have rules of their own in `blog/_redirects`. The order matters when setting it up:
-
-1. Add the TXT record `_git-pages-forge-allowlist.blog.front-matter.de`, with the same value as the ones above. Without it, the last step of the workflow fails.
-2. Push to `main` and wait for the workflow to publish the redirects.
-3. Change the DNS record `blog` from Ghost to `CNAME codeberg.page.`
+The blog is at <https://front-matter.de/posts/>; `blog.front-matter.de`, its old address, still points to Ghost. GitHub Pages can't redirect it, so this needs another server, or Codeberg Pages, where the workflow publishes the rules. They are in `blog/_redirects`: posts and tags have the same paths as on Ghost, and the other pages have rules of their own.
