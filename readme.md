@@ -92,4 +92,4 @@ The repository is also on [Codeberg](https://codeberg.org/front-matter/homepagea
 
 ### Redirecting blog.front-matter.de
 
-The blog is at <https://front-matter.de/posts/>; `blog.front-matter.de`, its old address, still points to Ghost. GitHub Pages can't redirect it, so this needs another server, or Codeberg Pages, where the workflow publishes the rules. They are in `blog/_redirects`: posts and tags have the same paths as on Ghost, and the other pages have rules of their own.
+The blog is at <https://front-matter.de/posts/>. `blog.front-matter.de`, its address on Ghost, redirects here from a small Caddy service on the server Irma, because GitHub Pages has no redirects. Posts and tags have the same paths as on Ghost; the other pages have rules of their own. The service and its rules are in the `configurable` repository (`coolify/blog-redirect.tf` and `coolify/blog-redirect/Caddyfile`). `blog/` has the same rules for Codeberg Pages.
