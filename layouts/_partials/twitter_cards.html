@@ -1,0 +1,38 @@
+{{- /*
+  Link preview tags for Slack, Mastodon, etc. Replaces Hugo's embedded partial,
+  which, like Hextra's opengraph.html, only knows the `images` list. Posts set a
+  single `image`, so its preview is added here, for Open Graph as well.
+
+  Large landscape images are cropped to the usual 1200x630. Others, e.g. tall
+  figures and small images, are kept whole and never enlarged. SVG is left out,
+  as link previews don't support it.
+*/ -}}
+{{- $image := "" -}}
+{{- with .Params.image }}
+  {{- with $.Resources.Get . }}
+    {{- if reflect.IsImageResourceProcessable . }}
+      {{- if and (ge .Width 1200) (ge .Height 630) (ge (div (float .Width) .Height) 1.2) }}
+        {{- $image = .Fill "1200x630 Center jpg q85" }}
+      {{- else }}
+        {{- $image = .Fit "1200x1200 jpg q85" }}
+      {{- end }}
+    {{- end }}
+  {{- end }}
+{{- end -}}
+{{- $card := "summary" -}}
+{{- with $image }}
+  {{- if ge .Width 600 }}{{ $card = "summary_large_image" }}{{ end }}
+  <meta property="og:image" content="{{ .Permalink }}">
+  <meta property="og:image:type" content="{{ .MediaType.Type }}">
+  <meta property="og:image:width" content="{{ .Width }}">
+  <meta property="og:image:height" content="{{ .Height }}">
+  {{- with $.Params.imageAlt }}
+    <meta property="og:image:alt" content="{{ . }}">
+  {{- end }}
+  <meta name="twitter:image" content="{{ .Permalink }}">
+{{- end }}
+<meta name="twitter:card" content="{{ $card }}">
+<meta name="twitter:title" content="{{ .Title }}">
+{{- with or .Description (and .IsPage (.Summary | plainify)) site.Params.description }}
+  <meta name="twitter:description" content="{{ . }}">
+{{- end }}
