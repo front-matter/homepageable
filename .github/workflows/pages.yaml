@@ -1,0 +1,94 @@
+# Builds the site with Hugo and publishes it to GitHub Pages, the same way as
+# .forgejo/workflows/pages.yaml does on Codeberg. (Forgejo ignores this file,
+# because .forgejo/workflows exists.)
+name: Pages
+
+on:
+  push:
+    branches:
+      - main
+  # Daily, to pick up changes to the profile and featured works in defter.
+  schedule:
+    - cron: '17 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      # Hugo v0.170.0 with Pandoc-style citations, from this release of
+      # goldmark-citeproc (see readme.md). The checksum is of its archive
+      # for linux_amd64.
+      GOLDMARK_CITEPROC_VERSION: v0.1.1
+      HUGO_CITEPROC_SHA256: a29d72ca650dfade01f25b6fc8c74f32fd81750f46dd350ee3fd9e7921fa22ed
+      HUGO_VERSION: 0.170.0
+      # The checksum is of tailwindcss-linux-x64 (glibc).
+      TAILWIND_VERSION: 4.3.5
+      TAILWIND_SHA256: e47695cee3f0d90623a91f3939b08bdee610eb5ad99340adff9d4145b284d6cc
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          # The repository is public, so fetching LFS files needs no token.
+          persist-credentials: false
+
+      # The images in content/ are stored with Git LFS, whose downloads count
+      # towards a monthly quota: cache them and only fetch new ones. The
+      # archived PDFs are in LFS, too, but the build doesn't read them.
+      - name: Cache the images
+        uses: actions/cache@v6
+        with:
+          path: .git/lfs
+          key: lfs-images-${{ hashFiles('content/**/*.png', 'content/**/*.jpg', 'content/**/*.jpeg', 'content/**/*.webp', 'content/**/*.gif', 'content/**/*.ico') }}
+          restore-keys: lfs-images-
+
+      - name: Fetch the images
+        run: git lfs pull --exclude "assets/archive/**"
+
+      # Stock Hugo can't load goldmark extensions, so use Hugo built with
+      # goldmark-citeproc. It fetches the Hextra module with the runner's Go.
+      - name: Install Hugo with citations
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/hugo.tar.gz" \
+            "https://github.com/front-matter/goldmark-citeproc/releases/download/${GOLDMARK_CITEPROC_VERSION}/hugo-citeproc_${GOLDMARK_CITEPROC_VERSION}_linux_amd64.tar.gz"
+          echo "${HUGO_CITEPROC_SHA256}  $RUNNER_TEMP/hugo.tar.gz" | sha256sum -c -
+          sudo tar -xzf "$RUNNER_TEMP/hugo.tar.gz" -C /usr/local/bin hugo
+          hugo version | grep -q "v${HUGO_VERSION}"
+
+      - name: Install the Tailwind CSS standalone CLI
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/tailwindcss" \
+            "https://github.com/tailwindlabs/tailwindcss/releases/download/v${TAILWIND_VERSION}/tailwindcss-linux-x64"
+          echo "${TAILWIND_SHA256}  $RUNNER_TEMP/tailwindcss" | sha256sum -c -
+          sudo install -m 755 "$RUNNER_TEMP/tailwindcss" /usr/local/bin/tailwindcss
+
+      - name: Compile the CSS
+        run: tailwindcss -i assets/css/site.css -o assets/css/tailwind.css
+
+      # Fetches the profile from defter.
+      - name: Build
+        run: hugo --minify
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public/
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
