@@ -2,7 +2,7 @@
 title: Privacy Policy
 ---
 
-_Last updated: November 13, 2026_
+_Last updated: December 28, 2026_
 
 This privacy policy explains what personal data is processed when you visit
 front-matter.de, why, and what rights you have. We keep the data we process to
@@ -23,14 +23,19 @@ Email: [info@front-matter.de](mailto:info@front-matter.de)
 ## Hosting
 
 This website is a static website hosted on
-[Codeberg Pages](https://codeberg.page) by Codeberg e.V., Arminiusstraße 2-4,
-10551 Berlin, Germany. When you visit the website, your browser sends technical
-data to Codeberg's servers, which they need to deliver the pages: your IP
-address, the date and time of the request, the page requested, the referring
-page, and your browser and operating system. Codeberg truncates IP addresses
-when storing them in logs and keeps technical metadata for no more than 7 days.
-See [Codeberg's privacy policy](https://codeberg.org/codeberg/org/src/branch/main/PrivacyPolicy.md)
-for details.
+[GitHub Pages](https://pages.github.com) by GitHub B.V., Prins Bernhardplein
+200, Amsterdam, Netherlands, and GitHub, Inc., San Francisco, USA. When you
+visit the website, your browser sends technical data to GitHub's servers, which
+they need to deliver the pages: your IP address, the date and time of the
+request, the page requested, the referring page, and your browser and operating
+system. GitHub logs and stores the IP addresses of visitors for security
+purposes. We have no access to these logs.
+
+GitHub may process this data in the USA. It is certified under the EU-U.S. Data
+Privacy Framework, and also relies on the standard contractual clauses of the
+European Commission for transfers outside the EU. See
+[GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+for details, including how long data is kept.
 
 Legal basis: our legitimate interest in delivering the website securely and
 reliably (Art. 6(1)(f) GDPR).
