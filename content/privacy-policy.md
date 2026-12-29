@@ -2,13 +2,14 @@
 title: Privacy Policy
 ---
 
-_Last updated: December 28, 2026_
+_Last updated: December 29, 2026_
 
 This privacy policy explains what personal data is processed when you visit
 front-matter.de, why, and what rights you have. We keep the data we process to
 a minimum: the website sets no cookies, shows no ads, doesn't track you across
 other websites, and loads fonts, images and scripts only from this website and
-our own analytics server, not from third-party services.
+our own analytics server. Third-party services are only contacted if you choose
+to load the comments on a blog post.
 
 ## Who is responsible
 
@@ -63,6 +64,32 @@ then moved to an archive file on the same server.
 
 Legal basis: our legitimate interest in understanding and improving the use of
 our website (Art. 6(1)(f) GDPR).
+
+## Comments from Mastodon
+
+Below some blog posts, you can load comments. These are public replies to a post
+on the social network Mastodon. No data is sent to Mastodon until you press
+"Load comments". Your browser then requests the replies from the Mastodon server
+named above the button, usually [hachyderm.io](https://hachyderm.io/about), and
+profile pictures from the image servers it uses.
+
+These servers receive your IP address, the time of the request, your browser and
+operating system, and the address of our website. As the request names the
+Mastodon post, they can also tell which blog post you are reading. We don't
+receive or store this data. hachyderm.io is run by the Nivenly Foundation, a
+non-profit organization in the USA, and states that it keeps server logs with
+IP addresses for no more than 90 days. See the
+[privacy policy of hachyderm.io](https://hachyderm.io/privacy-policy). Your data
+may be processed outside the EU, including in the USA.
+
+The comments show the name, profile picture, and public reply of the people who
+wrote them. They are loaded from Mastodon each time, and we don't keep a copy.
+If you wrote a comment, you can remove it by deleting your reply on Mastodon.
+
+Legal basis: your consent, which you give by pressing the button (Art. 6(1)(a)
+GDPR). It applies only to that page view: comments are not loaded again unless
+you press the button again. For showing the comments, our legitimate interest in
+public discussion of our blog posts (Art. 6(1)(f) GDPR).
 
 ## Contacting us
 
