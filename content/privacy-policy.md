@@ -125,7 +125,9 @@ Under the General Data Protection Regulation (GDPR), you have the right to:
 - restrict the processing of your data (Art. 18 GDPR),
 - receive your data in a portable format (Art. 20 GDPR),
 - object to processing based on our legitimate interest, on grounds relating to
-  your particular situation (Art. 21 GDPR).
+  your particular situation (Art. 21 GDPR),
+- withdraw your consent at any time, with effect for the future (Art. 7(3)
+  GDPR).
 
 To exercise these rights, contact us at
 [info@front-matter.de](mailto:info@front-matter.de).
