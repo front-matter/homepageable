@@ -1,0 +1,56 @@
+# Shares new blog posts on Mastodon and turns on comments for them, see
+# "Sharing on Mastodon" in readme.md. Runs in test mode, which only logs what it
+# would share, unless the repository variable MASTODON_SHARE is "true".
+name: Mastodon
+
+on:
+  schedule:
+    - cron: '41 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  # To start the Pages workflow: pushes with GITHUB_TOKEN don't trigger it.
+  actions: write
+
+concurrency:
+  group: mastodon
+  cancel-in-progress: false
+
+jobs:
+  share:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      # The images in Git LFS aren't needed.
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      # Pinned to a commit, as this job has access to the Mastodon account.
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: false
+
+      - name: Share new posts
+        env:
+          MASTODON_SHARE: ${{ vars.MASTODON_SHARE }}
+          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+        run: uv run --locked --script scripts/share_on_mastodon.py --feed /posts/feed.json
+
+      - name: Commit the comments id and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GIT_LFS_SKIP_SMUDGE: 1
+        run: |
+          if git diff --quiet -- content/posts; then
+            echo "Nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: link new posts to Mastodon for comments" -- content/posts
+          gh auth setup-git
+          git pull --rebase origin main
+          git push origin HEAD:main
+          gh workflow run pages.yaml --ref main

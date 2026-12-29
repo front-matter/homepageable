@@ -4,7 +4,7 @@ VERSION := $(shell sed -n 's/^ *GOLDMARK_CITEPROC_VERSION: *//p' .github/workflo
 HUGO := .bin/hugo-citeproc-$(VERSION)
 CSS := tailwindcss -i assets/css/site.css -o assets/css/tailwind.css
 
-.PHONY: serve build post bibliography
+.PHONY: serve build post bibliography mastodon test
 
 # DOI prefix of the blog; commonmeta (Go) encode generates a new DOI with it.
 DOI_PREFIX := 10.53731
@@ -55,3 +55,10 @@ $(HUGO):
 	git -c advice.detachedHead=false clone -q --depth 1 --branch $(VERSION) \
 		https://github.com/front-matter/goldmark-citeproc.git "$$tmp/src" && \
 	"$$tmp/src/hugo/build.sh" "$(CURDIR)/$@"
+
+# Show which new post would be shared on Mastodon, without sharing it.
+mastodon:
+	MASTODON_SHARE= uv run --locked --script scripts/share_on_mastodon.py --feed /posts/feed.json
+
+test:
+	uv run --no-project --with pytest --with pyyaml --with structlog pytest tests
