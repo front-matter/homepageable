@@ -15,5 +15,7 @@ tags: []
 {{ end -}}
 # image: cover.png # in this directory
 # bibliography: bibliography/{{ .Name }}.json # CSL-JSON, in assets/
+# comments:
+#   id: "" # of the Mastodon post that shares this one, in quotes
 draft: true
 ---

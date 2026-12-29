@@ -91,6 +91,12 @@ params:
   defter:
     url: https://defter.front-matter.de
 
+  # The Mastodon account that shares new posts. Replies are shown as comments on
+  # posts with a comments.id, see readme.md.
+  comments:
+    host: hachyderm.io
+    username: mfenner
+
   navbar:
     displayTitle: true
     displayLogo: true

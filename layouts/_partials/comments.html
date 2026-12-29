@@ -1,0 +1,46 @@
+{{- /*
+  Comments from the fediverse: the public replies to a Mastodon post, loaded by
+  the visitor's browser (assets/js/comments.js) when they press the button.
+  Nothing is requested from the Mastodon server before that. A post turns them on
+  with the id of its Mastodon post:
+
+    comments:
+      id: "115009169485329450"
+
+  `host` and `username` default to params.comments in hugo.yaml. The format is
+  that of https://doi.org/10.59350/pr6zx-10397 and https://doi.org/10.59350/r4mbg-yyb06.
+*/ -}}
+{{- with .Params.comments }}
+  {{- if not (reflect.IsMap .) }}{{ errorf "%s: comments needs the id of a Mastodon post, see readme.md" $.File.Path }}{{ end }}
+  {{- $c := merge (site.Params.comments | default dict) . }}
+  {{- $id := printf "%v" ($c.id | default "") }}
+  {{- if not (findRE `^[0-9]+$` $id) }}{{ errorf "%s: comments.id %q is not the id of a Mastodon post" $.File.Path $id }}{{ end }}
+  {{- if not (and $c.host $c.username) }}{{ errorf "%s: comments needs a host and username" $.File.Path }}{{ end }}
+  {{- $url := printf "https://%s/@%s/%s" $c.host $c.username $id }}
+  {{- $link := "text-green-600 hover:text-green-500 dark:text-green-500 dark:hover:text-green-400" }}
+  {{- $js := resources.Get "js/comments.js" | minify | fingerprint }}
+  <section id="mastodon-comments" class="mt-12 scroll-mt-20 text-gray-900 dark:text-gray-100" data-host="{{ $c.host }}" data-id="{{ $id }}">
+    <h2 class="text-2xl font-semibold">Comments</h2>
+    <p class="mt-2 text-base">Comment by <a class="{{ $link }}" href="{{ $url }}">replying to this post on Mastodon</a>, with an account on any fediverse server. Loading the comments connects your browser to {{ $c.host }} and the servers of images shown there.</p>
+    <button type="button" hidden class="mt-4 cursor-pointer rounded-md bg-green-600 px-4 py-2 text-sm font-medium text-white hover:bg-green-500 disabled:cursor-default disabled:opacity-60">Load comments</button>
+    <p data-status role="status" class="mt-4 text-sm text-gray-500 dark:text-gray-400"></p>
+    <ol data-list class="list-none"></ol>
+    <template>
+      <li class="mt-6">
+        <article>
+          <header class="flex items-center gap-3">
+            <img data-avatar class="size-10 rounded-md" width="40" height="40" alt="" loading="lazy" referrerpolicy="no-referrer">
+            <div class="min-w-0 text-sm">
+              <a data-author class="font-bold [overflow-wrap:anywhere] {{ $link }}" rel="nofollow noopener ugc"></a>
+              <div class="text-gray-500 [overflow-wrap:anywhere] dark:text-gray-400"><span data-acct></span> · <a data-date class="hover:underline" rel="nofollow noopener ugc"><time></time></a></div>
+            </div>
+          </header>
+          <div data-content class="mt-2 text-base [overflow-wrap:anywhere] [&_a]:text-green-600 dark:[&_a]:text-green-500 [&_p+p]:mt-3 [&_summary]:cursor-pointer [&_ul]:list-disc [&_ul]:pl-6 [&_ol]:list-decimal [&_ol]:pl-6 [&_pre]:overflow-x-auto"></div>
+          <a data-media class="mt-2 inline-block text-sm {{ $link }}" rel="nofollow noopener ugc" hidden></a>
+        </article>
+        <ol data-replies class="ml-2 list-none border-l border-gray-200 pl-4 sm:ml-5 dark:border-neutral-700"></ol>
+      </li>
+    </template>
+  </section>
+  <script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+{{- end }}

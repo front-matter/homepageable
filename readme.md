@@ -42,6 +42,17 @@ make bibliography
 
 This uses `citeproc zotero export` from [citeproc](https://github.com/front-matter/citeproc), which the first run installs into `.bin/` (set by `CITEPROC_VERSION` in the `Makefile`). It reads from the Zotero app, which must be running with "Allow other applications on this computer to communicate with Zotero" turned on (Zotero → Settings → Advanced). Then use [Pandoc's citation syntax](https://pandoc.org/MANUAL.html#citations), such as `[@fennerIntroducingPIDGraph2019b, p. 2]` or `@fennerIntroducingPIDGraph2019b`. The reference list is added at the end of the post, with only the works it cites. The bibliography, the style (APA) and its heading are set for all posts in `content/posts/_index.md`, and a post can override them with `bibliography`, `csl` and `reference-section-title`.
 
+### Comments
+
+Replies on Mastodon are shown as comments below a post. Publish the post, share it from [@mfenner@hachyderm.io](https://hachyderm.io/@mfenner), then add the number at the end of the Mastodon post's address to the front matter:
+
+```yaml
+comments:
+  id: "115009169485329450"
+```
+
+`host` and `username` can be added for a post shared from another account; the defaults are in `hugo.yaml`. The visitor's browser loads the replies from the Mastodon server when they press the button (`assets/js/comments.js`), at most 60 of them. They are moderated on Mastodon, and are not part of the feeds.
+
 ### Importing archived blog posts
 
 `scripts/import_pdf.py` turns posts archived as PDF/A-3a, with the post as HTML attachment, into Hugo posts:

@@ -45,6 +45,7 @@
         <div class="csl-entry border border-gray-200 p-[1em] text-[0.9em] dark:border-neutral-700 [&_a]:[overflow-wrap:anywhere] [&_a]:text-green-600 dark:[&_a]:text-green-500">{{ partial "post-citation.html" . }}</div>
       </section>
     </article>
+    {{- partial "comments.html" . }}
     {{- if or .PrevInSection .NextInSection }}
       <nav aria-label="More posts" class="mt-16 grid grid-cols-2 gap-8 border-t border-gray-200 pt-8 dark:border-neutral-800">
         <div>
