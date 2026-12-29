@@ -12,6 +12,8 @@ tags:
 doi: 10.53731/5h5mn-gv214
 license: CC-BY-4.0
 image: IMG_8594.jpg
+comments:
+  id: "117870983130056243"
 ---
 
 On December 16 at the Einstein Center Digital Future ([ECDF](https://www.digital-future.berlin/)) and virtually via Zoom, the inaugural General Assembly [@fennerDocumentsDecember162026] of the Rogue Scholar non-profit organization took place. Nine founding members discussed and approved the [bylaws](https://codeberg.org/rogue-scholar/org/src/branch/main/en/bylaws.md) and other required documents ([rules of procedure of the general assembly](https://codeberg.org/rogue-scholar/org/src/branch/main/en/general-assembly-rules-of-procedure.md), [fee regulations](https://codeberg.org/rogue-scholar/org/src/branch/main/en/fee-regulations.md) and [financial regulations](https://codeberg.org/rogue-scholar/org/src/branch/main/en/financial-regulations.md)) written in German (official documents) and English, and elected the initial Rogue Scholar [Board](https://members.rogue-scholar.org/board) with [Martin Fenner](https://rogue-scholar.org/people/0000-0003-1419-2405) (chair), [Bastian Greshake Tzovaras](https://rogue-scholar.org/people/0000-0002-9925-9623) (deputy chair), and [Heinz Pampel](https://rogue-scholar.org/people/0000-0003-3334-2771) (treasurer).
