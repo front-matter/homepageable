@@ -1,5 +1,5 @@
 ---
-title: iTunes for your Scientific Papers
+title: 'Papers: iTunes for your Scientific Papers'
 description:
 date: 2007-05-01T08:35:00+01:00
 authors:
@@ -8,8 +8,9 @@ authors:
     url: https://front-matter.de/mfenner/
     orcid: 0000-0003-1419-2405
     affiliations:
-      - name: Front Matter
-tags: []
+     - name: Medizinische Hochschule Hannover
+       ror: https://ror.org/00f2yqf98
+tags: [News]
 doi: 10.53731/yhebc-avy02
 mastodon: false
 ---
