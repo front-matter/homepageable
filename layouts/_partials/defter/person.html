@@ -8,11 +8,11 @@ defter is asked once per build. The featured works are the page's CSL-JSON
 bibliography, rendered by goldmark-citeproc (see content/mfenner.md).
 */ -}}
 {{- $key := . -}}
-{{- $person := index site.Data.people $key -}}
+{{- $person := index hugo.Data.people $key -}}
 {{- $profile := dict -}}
 {{- with $person.orcid -}}
   {{- $url := printf "%s/%s" site.Params.defter.url . -}}
-  {{- $copy := index site.Data.defter $key -}}
+  {{- $copy := index hugo.Data.defter $key -}}
   {{- $profile = partial "defter/fetch.html" (dict "url" $url "accept" "application/vnd.commonmeta+json" "fallback" $copy.person) -}}
 {{- end -}}
 {{- return (dict "profile" $profile) -}}
