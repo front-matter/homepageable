@@ -12,6 +12,15 @@ authors:
 tags:
 - Metadata
 doi: 10.53731/r79v4e1-97aq74v-ag578
+funding:
+- award:
+    title: THOR – Technical and Human Infrastructure for Open Research
+    acronym: THOR
+    number: '654039'
+    uri: https://doi.org/10.3030/654039
+  funder:
+    name: European Commission
+    id: https://ror.org/00k4n6c32
 license: CC-BY-4.0
 image: cat_and_dog-1.png
 ---

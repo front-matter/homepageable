@@ -12,6 +12,15 @@ authors:
 tags:
 - Metadata
 doi: 10.53731/r79vp7h-97aq74v-ag583
+funding:
+- award:
+    title: THOR – Technical and Human Infrastructure for Open Research
+    acronym: THOR
+    number: '654039'
+    uri: https://doi.org/10.3030/654039
+  funder:
+    name: European Commission
+    id: https://ror.org/00k4n6c32
 license: CC-BY-4.0
 image: Bildschirmfoto-2015-10-12-um-08-30-30.png
 nocite: '@chamberlainPhylogeneticTreeShape2014'

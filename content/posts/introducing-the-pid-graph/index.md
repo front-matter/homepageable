@@ -12,6 +12,15 @@ authors:
 tags:
 - Metadata
 doi: 10.53731/ewrv712-2k7rx6d
+funding:
+- award:
+    title: Connected Open Identifiers for Discovery, Access and Use of Research Resources
+    acronym: FREYA
+    number: '777523'
+    uri: https://doi.org/10.3030/777523
+  funder:
+    name: European Commission
+    id: https://ror.org/00k4n6c32
 license: CC-BY-4.0
 image: pid_graph_image-1.webp
 ---

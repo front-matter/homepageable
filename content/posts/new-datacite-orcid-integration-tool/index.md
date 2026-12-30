@@ -12,6 +12,15 @@ authors:
 tags:
 - News
 doi: 10.53731/r294649-6f79289-8cw1y
+funding:
+- award:
+    title: ORCID and DATACITE Interoperability Network
+    acronym: ODIN
+    number: '312788'
+    uri: cordis.project:312788
+  funder:
+    name: European Commission
+    id: https://ror.org/00k4n6c32
 license: CC-BY-4.0
 ---
 
