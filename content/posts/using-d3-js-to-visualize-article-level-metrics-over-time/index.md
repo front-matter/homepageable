@@ -22,7 +22,7 @@ I like simple visualizations without too many labels or axes, and wanted to do a
 
 <figure>
 <img src="sparklines4-e1364338936408-1.png" alt="sparklines4" />
-<figcaption>CiteULike bookmarks, usage stats from PLOS website and blog posts for article <strong>Article-Level Metrics and the Evolution of Scientific Impact</strong> by month, available at <a href="https://web.archive.org/web/20170731170128/http://dx.doi.org/10.1371/journal.pbio.1000242">http://dx.doi.org/10.1371/journal.pbio.1000242</a>.</figcaption>
+<figcaption>CiteULike bookmarks, usage stats from PLOS website and blog posts for article <strong>Article-Level Metrics and the Evolution of Scientific Impact</strong> by month, available at <a href="https://doi.org/10.1371/journal.pbio.1000242">https://doi.org/10.1371/journal.pbio.1000242</a>.</figcaption>
 </figure>
 
 You can see a pattern that is probably typical for many articles independent of the absolute numbers: most pageviews and downloads happen in the weeks after publication, as does academic bookmarking and science blogging.
@@ -31,14 +31,14 @@ The second example shows a very different pattern. This is not only the [most-do
 
 <figure>
 <img src="sparklines5-500x262.png" alt="sparklines5" />
-<figcaption>CiteULike bookmarks, usage stats from PLOS website and blog posts for article <strong>Why Most Published Research Findings Are False</strong> by month, available at <a href="https://web.archive.org/web/20170731170128/http://dx.doi.org/10.1371/journal.pmed.0020124">http://dx.doi.org/10.1371/journal.pmed.0020124</a>.</figcaption>
+<figcaption>CiteULike bookmarks, usage stats from PLOS website and blog posts for article <strong>Why Most Published Research Findings Are False</strong> by month, available at <a href="https://doi.org/10.1371/journal.pmed.0020124">https://doi.org/10.1371/journal.pmed.0020124</a>.</figcaption>
 </figure>
 
 Citation data are unfortunately more difficult to get with exact publication dates (why is that so difficult?), but we can at least look at CrossRef numbers by year for the same article.
 
 <figure>
 <img src="sparklines31-e1364340861413.png" alt="sparklines3" />
-<figcaption>CiteULike bookmarks, usage stats from PLOS website and blog posts for article <strong>Why Most Published Research Findings Are False</strong> by year, available at <a href="https://web.archive.org/web/20170731170128/http://dx.doi.org/10.1371/journal.pmed.0020124">http://dx.doi.org/10.1371/journal.pmed.0020124</a>.</figcaption>
+<figcaption>CiteULike bookmarks, usage stats from PLOS website and blog posts for article <strong>Why Most Published Research Findings Are False</strong> by year, available at <a href="https://doi.org/10.1371/journal.pmed.0020124">https://doi.org/10.1371/journal.pmed.0020124</a>.</figcaption>
 </figure>
 
 The citation numbers by year are still increasing (the last bar is for 2013), indicating that this article is still of general interest 8 years after publication. This would probably be unusual for a life sciences research article, but the article is an essay looking at common pitfalls in the statistical analysis of research data.

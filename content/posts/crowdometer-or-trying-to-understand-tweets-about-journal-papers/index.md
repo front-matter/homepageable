@@ -24,7 +24,7 @@ Gunther Eysenbach analyzed a total of 4208 tweets citing 286 distinct JMIR artic
 
 <figure>
 <img src="29dc32e59e29dc5b04adb4082bf08fd9.png" />
-<figcaption><strong>Figure 3.</strong> Tweetation dynamics. <em>From</em> <a href="https://web.archive.org/web/20161211120529/http://dx.doi.org/doi:10.2196/jmir.2012"><em>Eysenbach 2011</em></a><em>, distributed under the terms of the Creative Commons Attribution 2.0 License.</em></figcaption>
+<figcaption><strong>Figure 3.</strong> Tweetation dynamics. <em>From</em> <a href="https://doi.org/10.2196/jmir.2012"><em>Eysenbach 2011</em></a><em>, distributed under the terms of the Creative Commons Attribution 2.0 License.</em></figcaption>
 </figure>
 
 There was a correlation between the number of tweets about a JMIR paper, and the number of citations in Google Scholar or Scopus (analyzed 17-29 months later). Highly tweeted papers were more likely to become highly cited, but the numbers were to small for any firm conclusions (12 out of 286 papers were highly tweeted).

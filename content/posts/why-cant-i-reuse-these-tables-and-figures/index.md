@@ -20,7 +20,7 @@ Tables and figures contain the data of a scientific paper in condensed (and ofte
 
 <figure>
 <img src="ppat.v06.i08.jpg" title="PLoS Pathogens" />
-<figcaption><em><em>From</em> https://doi.org/<em><a href="https://web.archive.org/web/20120525130956/http://dx.doi.org/10.1371/journal.ppat.1001042">10.1371/journal.ppat.1001042</a>. Image credit: Thomas J. Hannan, Washington University.</em></em></figcaption>
+<figcaption><em><em>From</em> https://doi.org/<em><a href="https://doi.org/10.1371/journal.ppat.1001042">10.1371/journal.ppat.1001042</a>. Image credit: Thomas J. Hannan, Washington University.</em></em></figcaption>
 </figure>
 
 Electronic publication has dramatically simplified the reuse of tables and figures, and therefore reuse has become very common – you probably find reused material in most presentations given in academic institutions or at conferences.
@@ -37,7 +37,7 @@ But there is also a second problem with reusing tables and figures. They were de
 
 <figure>
 <img src="plosone-e1285879245843.png" title="plosone" />
-<figcaption><em><em>From</em> https://doi.org/</em><a href="https://web.archive.org/web/20120525130956/http://dx.doi.org/10.1371/journal.pone.0006022"><em><em>10.1371/journal.pone.0006022</em></em></a>.</figcaption>
+<figcaption><em><em>From</em> https://doi.org/</em><a href="https://doi.org/10.1371/journal.pone.0006022"><em><em>10.1371/journal.pone.0006022</em></em></a>.</figcaption>
 </figure>
 
 The solution to this problem is to provide the data behind the table or figure, so that the information can be displayed in a way that makes sense in a presentation. Here we usually have to reduce the amount of information, but it could also mean that we remix the content with other sources. The Creative Commons licenses discussed above are [not appropriate](http://pantonprinciples.org/) for data. Whenever possible, scientific data should be placed in the public domain.

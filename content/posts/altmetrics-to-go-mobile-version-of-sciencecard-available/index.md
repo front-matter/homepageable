@@ -22,7 +22,7 @@ Other ScienceCard users have much more impressive metrics, both in traditional c
 
 ![](sciencecard3.png "sciencecard3")
 
-Metrics of an individual paper ([http://doi.org/dm9](https://web.archive.org/web/20161027000751/http://doi.org/dm9)), with links to the journal and metrics (e.g. CiteULike bookmarks) look like this:
+Metrics of an individual paper ([https://doi.org/dm9](https://doi.org/dm9)), with links to the journal and metrics (e.g. CiteULike bookmarks) look like this:
 
 ![](sciencecard.png "sciencecard")
 

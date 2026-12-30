@@ -24,7 +24,7 @@ One of the four broad topics we have picked are *digital object identifiers (DOI
 
 ## What a DOI looks like
 
-DOIs - or better DOI names - start with a prefix in the format `10.x` where x is 4-5 digits. The suffix is determined by the organization registering the DOI, and there is no consistent pattern across organizations. The DOI name is typically expressed as a URL (see below). An example DOI would look like: <http://dx.doi.org/10.5555/12345678>. Something in the format ****10/hvx**** or <http://doi.org/hvx> is a [shortDOI](http://shortdoi.org/), and ****1721.1/26698**** or <http://hdl.handle.net/1721.1/26698> is a handle. BTW, all DOIs names are also handles, so <http://hdl.handle.net/10/hvx> for the shortDOI example above will resolve correctly.
+DOIs - or better DOI names - start with a prefix in the format `10.x` where x is 4-5 digits. The suffix is determined by the organization registering the DOI, and there is no consistent pattern across organizations. The DOI name is typically expressed as a URL (see below). An example DOI would look like: <https://doi.org/10.5555/12345678>. Something in the format ****10/hvx**** or <https://doi.org/hvx> is a [shortDOI](http://shortdoi.org/), and ****1721.1/26698**** or <http://hdl.handle.net/1721.1/26698> is a handle. BTW, all DOIs names are also handles, so <http://hdl.handle.net/10/hvx> for the shortDOI example above will resolve correctly.
 
 ## DOIs are persistent identifiers
 
@@ -63,7 +63,7 @@ But many DOIs are assigned by one of the other 8 [registration agencies](http://
 
 ## DOIs are URLs
 
-[DOI names may be expressed as URLs (URIs) through a HTTP proxy server](http://www.doi.org/faq.html) - e.g. <http://dx.doi.org/10.5555/12345679>, and this is how DOIs are typically resolved. For this reason the [CrossRef DOI Display Guidelines](http://www.crossref.org/02publishers/doi_display_guidelines.htm) recommend that *CrossRef DOIs should always be displayed as permanent URLs in the online environment*. Because DOIs can be expressed as URLs, they also have their features:
+[DOI names may be expressed as URLs (URIs) through a HTTP proxy server](http://www.doi.org/faq.html) - e.g. <https://doi.org/10.5555/12345679>, and this is how DOIs are typically resolved. For this reason the [CrossRef DOI Display Guidelines](http://www.crossref.org/02publishers/doi_display_guidelines.htm) recommend that *CrossRef DOIs should always be displayed as permanent URLs in the online environment*. Because DOIs can be expressed as URLs, they also have their features:
 
 ### Special characters
 
@@ -81,11 +81,11 @@ This will save the PDF of the 500th PeerJ paper published last week.
 
 ### Fragment identifiers
 
-As discussed in [my last blog post](https://blog.front-matter.de/posts/fragment-identifiers-and-dois/), we can use fragment identifiers to subsections of a document with DOIs, e.g. <http://dx.doi.org/10.1371/journal.pone.0103437#s2> or <http://doi.org/10.5446/12780#t=00:20,00:27>, just as we can with every other URL. This is a nice way to directly link to a specific document section, e.g. when discussing a paper on Twitter. Fragment identifiers are implemented by the client (typically web browser) and depend on the document type, but for DOIs that resolve to full-text HTML documents they can add granularity to the DOI without much effort.
+As discussed in [my last blog post](https://blog.front-matter.de/posts/fragment-identifiers-and-dois/), we can use fragment identifiers to subsections of a document with DOIs, e.g. <https://doi.org/10.1371/journal.pone.0103437#s2> or <https://doi.org/10.5446/12780#t=00:20,00:27>, just as we can with every other URL. This is a nice way to directly link to a specific document section, e.g. when discussing a paper on Twitter. Fragment identifiers are implemented by the client (typically web browser) and depend on the document type, but for DOIs that resolve to full-text HTML documents they can add granularity to the DOI without much effort.
 
 ### Queries
 
-URLs obviously support queries, but that is a feature I haven't yet seen with DOIs. Queries would allow interesting features, partly overlapping with what is possible with fragment identifiers and content negotiation, e.g. [`http://dx.doi.org/10.7717/peerj.500?format=pdf`](http://dx.doi.org/10.7717/peerj.500?format=pdf). II hope to find out more until Sunday.
+URLs obviously support queries, but that is a feature I haven't yet seen with DOIs. Queries would allow interesting features, partly overlapping with what is possible with fragment identifiers and content negotiation, e.g. [`https://doi.org/10.7717/peerj.500?format=pdf`](https://doi.org/10.7717/peerj.500?format=pdf). II hope to find out more until Sunday.
 
 ## Outlook
 

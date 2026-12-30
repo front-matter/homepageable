@@ -55,7 +55,7 @@ It is too bad that we will have no hackathon at year's SpotOn London for logisti
 - Hackdays are very much targeted at intermediate to advanced software developers, and it is sometimes not easy for beginners to participate
 - Too much time spent setting up stuff
 - Some of the work done at hackdays can be better done in virtual collaborations over weeks or months
-- Not many projects make it beyond the hackday and actually turn into a useable product. One example where this is not true are the visualizations started at the ALM 2012 hackathon that were implemented by OJS in 2013 ([see article for more](http://dx.doi.org/10.3402/gha.v6i0.19283)), and of course [ImpactStory](http://impactstory.org/) that started at a hackathon at the [Beyond Impact](http://beyond-impact.org/) conference in May 2011.
+- Not many projects make it beyond the hackday and actually turn into a useable product. One example where this is not true are the visualizations started at the ALM 2012 hackathon that were implemented by OJS in 2013 ([see article for more](https://doi.org/10.3402/gha.v6i0.19283)), and of course [ImpactStory](http://impactstory.org/) that started at a hackathon at the [Beyond Impact](http://beyond-impact.org/) conference in May 2011.
 
 <figure>
 <img src="alm_d3.png" alt="ALM 2012 hackathon. Sparkline visualization implemented by OJS based on work at the workshop." />

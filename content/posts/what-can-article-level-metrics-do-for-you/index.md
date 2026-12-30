@@ -257,7 +257,7 @@ As article-level metrics become increasingly used by publishers, funders, univer
 
 ### Supporting Information
 
-[**Data S1**](http://dx.doi.org/10.1371/journal.pbio.1001687.s001)**. Dataset of ALM for PLOS Biology articles used in the text, and R scripts that were used to produce figures.** The data were collected on May 20, 2013 and include all *PLOS Biology* articles published up to that day. Data for F1000Prime were collected on August 15, 2013. All charts were produced with R version 3.0.0.
+[**Data S1**](https://doi.org/10.1371/journal.pbio.1001687.s001)**. Dataset of ALM for PLOS Biology articles used in the text, and R scripts that were used to produce figures.** The data were collected on May 20, 2013 and include all *PLOS Biology* articles published up to that day. Data for F1000Prime were collected on August 15, 2013. All charts were produced with R version 3.0.0.
 
 ## Acknowledgments
 

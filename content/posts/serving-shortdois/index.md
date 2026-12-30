@@ -1,6 +1,6 @@
 ---
 title: Serving shortDOIs
-description: The shortDOI service was launched by the International DOI Foundation (IDF) in May 2010. The service creates short versions of the often long DOIs, e.g. 10/dvq instead of 10.1093/hmg/ddp202 – written as URL this would be http://doi.org/dvq instead of http://doi.org/10.1093/hmg/ddp202.
+description: The shortDOI service was launched by the International DOI Foundation (IDF) in May 2010. The service creates short versions of the often long DOIs, e.g. 10/dvq instead of 10.1093/hmg/ddp202 – written as URL this would be https://doi.org/dvq instead of https://doi.org/10.1093/hmg/ddp202.
 date: '2011-10-17T00:00:00Z'
 lastmod: '2022-08-17T10:34:30Z'
 authors:
@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cw67
 license: CC-BY-4.0
 ---
 
-The shortDOI service was launched by the International DOI Foundation (IDF) in May 2010. The service creates short versions of the often long DOIs, e.g. ****10/dvq**** instead of ****10.1093/hmg/ddp202**** – written as URL this would be [http://doi.org/dvq](https://web.archive.org/web/20120531234808/http://doi.org/dvq) instead of http://doi.org/10.1093/hmg/ddp202 [@johnsonGenomewideAssociationMetaanalysis2009]. shortDOIs started as a [CrossRef Labs project](https://web.archive.org/web/20120531234808/http://labs.crossref.org/site/toi_dois.html) in 2009 and were originally named TOI DOI – TOI stands for tiny object identifier. For a good introduction I recommend [Eric Hellman's blog post](https://web.archive.org/web/20120531234808/http://go-to-hellman.blogspot.com/2010/05/long-handle-on-shortened-digital-object.html) written in May 2010 when the shortDOI service was launched.
+The shortDOI service was launched by the International DOI Foundation (IDF) in May 2010. The service creates short versions of the often long DOIs, e.g. ****10/dvq**** instead of ****10.1093/hmg/ddp202**** – written as URL this would be [https://doi.org/dvq](https://doi.org/dvq) instead of https://doi.org/10.1093/hmg/ddp202 [@johnsonGenomewideAssociationMetaanalysis2009]. shortDOIs started as a [CrossRef Labs project](https://web.archive.org/web/20120531234808/http://labs.crossref.org/site/toi_dois.html) in 2009 and were originally named TOI DOI – TOI stands for tiny object identifier. For a good introduction I recommend [Eric Hellman's blog post](https://web.archive.org/web/20120531234808/http://go-to-hellman.blogspot.com/2010/05/long-handle-on-shortened-digital-object.html) written in May 2010 when the shortDOI service was launched.
 
 ![The long and the short of it](2093290327_0803f40005.jpeg)
 
