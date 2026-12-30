@@ -2,7 +2,17 @@
   first, with the full text. Relative addresses in the text, such as images in
   the post's directory, are made absolute for feed readers. The id is the DOI as
   URL, which Rogue Scholar registers the post with. date_modified is always set, to
-  lastmod or else the date, for Rogue Scholar to find updated posts. */ -}}
+  lastmod or else the date, for Rogue Scholar to find updated posts.
+
+  _references is an extension with the works in the post's list of references:
+  the id is their DOI as URL, or else their URL, from the Zotero library, and
+  reference is the formatted reference as plain text. A work with neither
+  DOI nor URL has no id. */ -}}
+{{- $works := newScratch -}}
+{{- range resources.Get "bibliography/zotero.json" | transform.Unmarshal -}}
+  {{- $works.SetInMap "ids" .id (cond (isset . "DOI") (printf "https://doi.org/%s" .DOI) (.URL | default "")) -}}
+{{- end -}}
+{{- $ids := $works.Get "ids" -}}
 {{- $items := slice -}}
 {{- range .RegularPages.ByDate.Reverse -}}
   {{- $permalink := .Permalink -}}
@@ -38,6 +48,13 @@
   {{- end -}}
   {{- with $people }}{{ $item = merge $item (dict "authors" .) }}{{ end -}}
   {{- with .Params.tags }}{{ $item = merge $item (dict "tags" .) }}{{ end -}}
+  {{- $references := slice -}}
+  {{- range findRESubmatch `(?s)<div id="ref-([^"]+)" class="csl-entry"[^>]*>(.*?)</div>` $html -}}
+    {{- $reference := dict "reference" (index . 2 | plainify | htmlUnescape | strings.TrimSpace) -}}
+    {{- with index $ids (index . 1 | htmlUnescape) }}{{ $reference = merge $reference (dict "id" .) }}{{ end -}}
+    {{- $references = $references | append $reference -}}
+  {{- end -}}
+  {{- with $references }}{{ $item = merge $item (dict "_references" .) }}{{ end -}}
   {{- $items = $items | append $item -}}
 {{- end -}}
 {{- $feed := dict
