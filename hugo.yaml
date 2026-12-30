@@ -27,7 +27,7 @@ pagination:
   pagerSize: 12
 
 # JSON Feeds (https://jsonfeed.org/version/1.1) of the blog: /posts/feed.json
-# and /posts/archive.json with all posts, and feed.json of each post.
+# with the latest posts, /posts/archive.json with all, and feed.json of each post.
 mediaTypes:
   application/feed+json:
     suffixes: [json]

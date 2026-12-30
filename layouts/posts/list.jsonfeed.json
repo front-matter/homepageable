@@ -1,5 +1,10 @@
-{{- /* The JSON Feed of the blog, newest posts first: /posts/feed.json. */ -}}
+{{- /* The JSON Feed of the blog, newest posts first: /posts/feed.json has the latest
+  50, and next_url leads to the older ones, /posts/page/2/feed.json and so on. */ -}}
+{{- $pager := .Paginate .RegularPages.ByDate.Reverse 50 -}}
+{{- $next := "" -}}
+{{- if $pager.HasNext }}{{ $next = $pager.Next.URL | absURL }}{{ end -}}
 {{- partial "jsonfeed/feed.html" (dict
-  "posts" .RegularPages.ByDate.Reverse
+  "posts" $pager.Pages
   "feed_url" (.OutputFormats.Get "jsonfeed").Permalink
+  "next_url" $next
 ) -}}

@@ -34,7 +34,7 @@ creates the draft `content/posts/my-post/index.md`, published at `/posts/my-post
 
 The blog has an RSS feed at `/posts/index.xml` with the latest 50 posts, and these [JSON Feeds](https://jsonfeed.org/version/1.1) with the full text (`layouts/_partials/jsonfeed/`):
 
-- `/posts/feed.json`: all posts
+- `/posts/feed.json`: the latest 50 posts, with `next_url` leading to the older ones
 - `/posts/archive.json`: all posts, which Rogue Scholar harvests
 - `/posts/<slug>/feed.json`: a single post, also linked in the head of its page
 
