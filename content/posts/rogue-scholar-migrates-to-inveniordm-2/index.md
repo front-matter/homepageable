@@ -17,7 +17,7 @@ license: CC-BY-4.0
 image: Bildschirmfoto-2024-09-01-um-08.25.06.png
 ---
 
-In August v.12.0 of the InvenioRDM turn-key research data management repository [was released](https://inveniosoftware.org/blog/2024-08-20-invenio-rdm-12/), the first long-term support (LTS) release of the open source software since January 2023. This release enabled the migration of the Rogue Scholar infrastructure to the [InvenioRDM](https://inveniosoftware.org/products/rdm/) platform, a process that will take the next four months.
+In August v.12.0 of the InvenioRDM turn-key research data management repository was released [@fennerInvenioRDMV120Released2024a], the first long-term support (LTS) release of the open source software since January 2023. This release enabled the migration of the Rogue Scholar infrastructure to the [InvenioRDM](https://inveniosoftware.org/products/rdm/) platform, a process that will take the next four months.
 
 ## Deployment
 

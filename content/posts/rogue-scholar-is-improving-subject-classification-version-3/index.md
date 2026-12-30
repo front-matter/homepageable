@@ -64,7 +64,7 @@ The ideal subject area classification is more granular than OECD, covers all sch
 
 The CWTS/OpenAlex classification announced in January 2024 [@vaneckOpenApproachClassifying2024] with about 4500 topics categorized into subfields and fields that map to the All Science Journal Classification ([ASJC](https://service.elsevier.com/app/answers/detail/a_id/12007/supporthub/scopus/)) is a very attractive alternative, especially since OpenAlex uses it, makes an open API available, and more importantly [makes the pre-trained model available for download](https://huggingface.co/OpenAlex/bert-base-multilingual-cased-finetuned-openalex-topic-classification-title-abstract) with an Apache 2.0 open source license. This makes it straightforward to run the classifier on Rogue Scholar infrastructure and not depend on external APIs with associated costs and rate-limits.
 
-In January 2025, OpenAlex [published a blog post](https://blog.openalex.org/openalex-and-nora-collaborate-to-connect-publications-to-the-oecd-ford-taxonomy/) describing the mapping of OpenAlex subfields to the OECD Fields of Science, providing a bridge to the widely used OECD classification.
+In January 2026, OpenAlex published a blog post [@demesOpenAlexNORACollaborate2026] describing the mapping of OpenAlex subfields to the OECD Fields of Science, providing a bridge to the widely used OECD classification.
 
 <figure>
 <img src="3849275338_dec5fa17a1_k.jpg" />
@@ -96,7 +96,7 @@ The OpenAlex classifier is now running in the Rogue Scholar infrastructure and h
 
 What I found so far is that non-English language posts classify well ([14% are in other languages](https://docs.rogue-scholar.org/dashboard.html)), and that posts that can't be classified are often not *sciency* enough, e.g. they talk about an upcoming webinar or general tools or techniques.
 
-The OpenAlex subfield(s) are then mapped to OECD Fields of Science using the [mapping from OpenAlex](https://blog.openalex.org/openalex-and-nora-collaborate-to-connect-publications-to-the-oecd-ford-taxonomy/) to link Rogue Scholar blog posts to systems using that subject classification.
+The OpenAlex subfield(s) are then mapped to OECD Fields of Science using the mapping from OpenAlex [@demesOpenAlexNORACollaborate2026] to link Rogue Scholar blog posts to systems using that subject classification.
 
 The subfield of the blog and the topic of the post, together with the corresponding topic subfield(s) and OECD Fields of Science (FOS) are shown in the sidebar of the Rogue Scholar post – again it will take a few weeks to generate this information for all posts.
 

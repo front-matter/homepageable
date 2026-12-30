@@ -38,7 +38,7 @@ While formal references in science blog posts are not as common as in some other
 <figcaption><strong>Drinking from the Firehose? Write More and Publish Less.</strong> <a href="https://doi.org/10.54900/r8zwg-62003">https://doi.org/10.54900/r8zwg-62003</a></figcaption>
 </figure>
 
-The APA style is not only one of the most widely used and documented citation styles, but it also correctly shows DOIs, following the [Crossref DOI Display Guidelines](https://www.crossref.org/display-guidelines/):
+The APA style is not only one of the most widely used and documented citation styles, but it also correctly shows DOIs, following the Crossref DOI Display Guidelines [@CrossrefDisplayGuidelines2019]:
 
 > When displaying DOIs, it's important to follow these display guidelines. Crossref DOIs should:\
 > \- always be displayed as a full URL link in the form [https://doi.org/10.xx](https://doi.org/10.xxxx/xxxxx)\

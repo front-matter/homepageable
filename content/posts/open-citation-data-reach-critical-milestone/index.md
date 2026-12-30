@@ -13,10 +13,9 @@ tags:
 doi: 10.53731/rc3j5sn-tzg61kj-7ztra
 license: CC-BY-4.0
 image: Bildschirmfoto-2021-11-04-um-09.15.49.png
-nocite: '@shottonCoverageOpenCitation2021'
 ---
 
-Last Friday the OpenCitations blog [published a guest post](https://opencitations.wordpress.com/2021/10/27/coverage-of-open-citation-data-approaches-parity-with-web-of-science-and-scopus/) by [Alberto Martín-Martín](mailto:albertomartin@ugr.es) that describes the coverage by [COCI](https://opencitations.net/index/coci) and other open citation data compared to subscription citation indexes. This is an important blog post, as it changes how we think about citations and open metrics.
+Last Friday the OpenCitations blog published a guest post [@shottonCoverageOpenCitation2021] by [Alberto Martín-Martín](mailto:albertomartin@ugr.es) that describes the coverage by [COCI](https://opencitations.net/index/coci) and other open citation data compared to subscription citation indexes. This is an important blog post, as it changes how we think about citations and open metrics.
 
 [**COCI**](https://opencitations.net/index/coci) is the OpenCitations Index of Crossref open DOI-to-DOI citations, based on the open references made available by Crossref in the context of the Initiative for Open Citations ([I4OC](https://i4oc.org/)). As of October 2021, 88% of the 56.9 million articles with references deposited with Crossref have open references.
 

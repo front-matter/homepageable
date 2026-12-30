@@ -37,7 +37,7 @@ The new DataCite Labs Search includes all functionality of the DataCite/ORCID cl
 - merged the code repository back with the original CrossRef repo, and
 - started work on making the service the default DataCite search.
 
-[Last week](http://blog.datacite.org/overcoming-development-pain/) I spoke a bit about the differences between how to deploy a pilot project and a production service.
+Last week [@fennerOvercomingDevelopmentPain2015] I spoke a bit about the differences between how to deploy a pilot project and a production service.
 
 ## Crosscite
 

@@ -44,7 +44,7 @@ The [Alliance for Permanent Access](https://web.archive.org/web/20100405101403/h
 
 - self-contained, no external images or fonts
 - no sound or movies
-- metadata in the [XMP](https://web.archive.org/web/20100405101403/http://blogs.nature.com/wp/nascent/2008/12/xmp_labelling_for_nature.html) format
+- metadata in the XMP [@hammondXMPLabellingNature2008] format
 - no password protection
 
 Most scientific papers are now produced in XML, usually using the [NLM DTD](https://web.archive.org/web/20100405101403/http://dtd.nlm.nih.gov/). The [Archiving and Interchange Tag Set](https://web.archive.org/web/20100405101403/http://dtd.nlm.nih.gov/archiving/) is a flavor of the NLM DTD that is intented for archiving.

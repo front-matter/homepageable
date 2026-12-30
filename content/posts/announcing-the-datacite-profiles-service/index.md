@@ -18,7 +18,7 @@ image: Bildschirmfoto-2015-11-09-um-20-02-45-1.webp
 
 DataCite Labs today is launching the [DataCite Profiles](https://profiles.datacite.org/) service, a central place for users to sign in with DataCite, using their ORCID credentials.
 
-The first version of DataCite Profiles focusses on integration with ORCID via the ****Search & Link**** and ****Auto-Update**** services, described in a [previous blog post](https://blog.datacite.org/explaining-the-datacite-orcid-auto-update/). When users first sign-in, or when they go to their Settings page (accessible via the navigation menu in the upper right corner), they are presented with these two choices for adding their works to their ORCID record:
+The first version of DataCite Profiles focusses on integration with ORCID via the ****Search & Link**** and ****Auto-Update**** services, described in a previous blog post [@fennerExplainingDataCiteORCID2015a]. When users first sign-in, or when they go to their Settings page (accessible via the navigation menu in the upper right corner), they are presented with these two choices for adding their works to their ORCID record:
 
 <figure>
 <img src="Bildschirmfoto-2015-11-09-um-20-02-45-1-1.webp" alt="ORCID Auto-Updated" />

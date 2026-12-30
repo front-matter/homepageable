@@ -14,7 +14,6 @@ tags:
 doi: 10.53731/c09py-3we11
 license: CC-BY-4.0
 image: photo-1579621970588-a35d0e7ab9b6.jpg
-nocite: '@redheadWhyCCBY2012, @HowReach$42M2022'
 ---
 
 The [Rogue Scholar science blog archive](https://rogue-scholar.org) adds important functionality to existing science blogs, namely archiving, full-text search, and DOI registration. While a lot of effort has gone into making Rogue Scholar as affordable as possible by using Open Source software, automation, and involving the community, it still costs money to build and run scholarly infrastructure, including scholarly infrastructure for science blogs.
@@ -31,9 +30,9 @@ These principles of course come from the Principles of Open Scholarly Infrastruc
 
 ## Mission-consistent revenue generation
 
-Rogue Scholar helps blogs that publish their content under an open license. Creative Commons Attribution ([CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)) is the appropriate license for scholarly publications, [as explained by the Open Access Publishers Association](https://oaspa.org/why-cc-by/) (OASPA). Therefore content is always free to read, share and adapt for users of Rogue Scholar, and I hope to see interesting services and other implementations evolve over time.
+Rogue Scholar helps blogs that publish their content under an open license. Creative Commons Attribution ([CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode)) is the appropriate license for scholarly publications, as explained by the Open Access Publishers Association (OASPA) [@redheadWhyCCBY2012]. Therefore content is always free to read, share and adapt for users of Rogue Scholar, and I hope to see interesting services and other implementations evolve over time.
 
-Consistent with the POSI principle *revenue based on services, not data*, I could see newsletters as a possible revenue source in the future, as long as content always remains accessible free of charge via webpage or RSS feed. Newsletters are a service that [has become popular with blogs in the past few years](https://www.listenupih.com/ghost-post/), either to complement existent access models (good), unfortunately sometimes to restrict access (bad). Last week I started [@fennerRogueScholarWeekly2023a] the *Rogue Scholar Digest* newsletter which sends weekly summaries of the Rogue Scholar posts the last seven days on Wednesdays. The newsletter is generated automatically without any manual curation of either the most interesting posts or posts about a particular topic, so it would not be appropriate to charge for it.
+Consistent with the POSI principle *revenue based on services, not data*, I could see newsletters as a possible revenue source in the future, as long as content always remains accessible free of charge via webpage or RSS feed. Newsletters are a service that has become popular with blogs in the past few years [@HowReach$42M2022], either to complement existent access models (good), unfortunately sometimes to restrict access (bad). Last week I started [@fennerRogueScholarWeekly2023a] the *Rogue Scholar Digest* newsletter which sends weekly summaries of the Rogue Scholar posts the last seven days on Wednesdays. The newsletter is generated automatically without any manual curation of either the most interesting posts or posts about a particular topic, so it would not be appropriate to charge for it.
 
 Advertising on science blogs is a revenue model that has been tried for many years but overall has failed to deliver. Maybe science content isn't popular enough unless published by a few very popular bloggers. In addition, it is a very annoying business model that goes with tracking users and clicks, hopefully something that you will never see with the Rogue Scholar.
 

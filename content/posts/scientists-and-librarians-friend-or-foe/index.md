@@ -14,7 +14,6 @@ tags:
 doi: 10.53731/r294649-6f79289-8cw4f
 license: CC-BY-4.0
 image: 101350718_fa52fcef35.jpeg
-nocite: '@EvidencebasedMedicine2023'
 ---
 
 Following the *ScienceOnline2010* conference, librarian Dorothea Salo [wrote on her blog](https://web.archive.org/web/20120611111844/http://scienceblogs.com/bookoftrogool/2010/01/science_online_2010_scientists.php):
@@ -37,7 +36,7 @@ As we can't expect everybody to use the same reference manager, libraries have t
 
 ## Online user training and support
 
-User support is obviously one of the central functions of science libraries. This has two aspects: helping with a specific problem (e.g. finding scientific literature), but also training users to do this on their own. The required skills include the use of *PubMed* and other databases and reference managers such as *Endnote* or *Zotero*. Skills in [evidence-based medicine](https://en.wikipedia.org/w/index.php?title=Evidence-based_medicine&oldid=1168875604) are critical to find and appreciate the appropriate medical literature, but in my experience, many physicians and medical students would benefit from additional training in this area.
+User support is obviously one of the central functions of science libraries. This has two aspects: helping with a specific problem (e.g. finding scientific literature), but also training users to do this on their own. The required skills include the use of *PubMed* and other databases and reference managers such as *Endnote* or *Zotero*. Skills in evidence-based medicine [@EvidencebasedMedicine2023] are critical to find and appreciate the appropriate medical literature, but in my experience, many physicians and medical students would benefit from additional training in this area.
 
 Introductory classes, help in person, or a phone call are sometimes the best way to do this, but often users require quick help for a specific situation that can best be done with online tools. Appropriate tools include email, online forums, *Twitter*, [Yammer](https://web.archive.org/web/20120611111844/http://www.yammer.com/) (a microblogging tool similar to Twitter but for institutions), *SlideShare*, *FaceBook* (and *StudiVZ* in Germany), *FriendFeed*, and Wikis. Every institution should make a decision about the services they plan to support, with emphasis on tools that are easy to use.
 

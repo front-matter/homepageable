@@ -37,7 +37,7 @@ All reference managers can import references directly from bibliographic databas
 
 ![](refman4.jpg)
 
-Some reference managers (most notably [Papers](https://web.archive.org/web/20120611032215/http://mekentosj.com/papers/)) not only manage references, but also organize the full-text PDF files associated with them. There are many good reasons to keep the assets (such as scientific papers) and their metadata (the references) connected, e.g. to allow full-text searches in your reference manager. Scientific journals have started to embed reference metadata in full-text PDF files ([XMP Labelling for Nature](https://web.archive.org/web/20120611032215/http://blogs.nature.com/wp/nascent/2008/12/xmp_labelling_for_nature.html)), making it easier to connect reference and PDF file.
+Some reference managers (most notably [Papers](https://web.archive.org/web/20120611032215/http://mekentosj.com/papers/)) not only manage references, but also organize the full-text PDF files associated with them. There are many good reasons to keep the assets (such as scientific papers) and their metadata (the references) connected, e.g. to allow full-text searches in your reference manager. Scientific journals have started to embed reference metadata in full-text PDF files (XMP Labelling for Nature [@hammondXMPLabellingNature2008]), making it easier to connect reference and PDF file.
 
 ![](refman5.jpg)
 

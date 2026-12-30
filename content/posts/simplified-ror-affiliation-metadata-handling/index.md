@@ -14,14 +14,14 @@ tags:
 doi: 10.53731/ymbv8-7jm78
 license: CC-BY-4.0
 image: photo-1610962381137-50ef93055125.jpg
-nocite: '@gouldHearUsROR2019a, @researchorganizationregistryRORData2026'
+nocite: '@researchorganizationregistryRORData2026'
 ---
 
 The [InvenioRDM](https://inveniordm.docs.cern.ch/) project partners met in Hamburg two weeks ago, and we discussed a wide range of topics over five days. InvenioRDM is the open source repository platform that also powers the [Rogue Scholar science blog archive](https://rogue-scholar.org), and one priority for me is to keep the repository platform's maintenance simple while adding the features I need.
 
 The workshop motivated me to work on author affiliations, inspired by a session on using programming languages other than Python or JavaScript for tasks that require a lot of data processing and network traffic.
 
-One core functionality of InvenioRDM and Rogue Scholar is information about author affiliations, using the Research Organization Registry ([ROR](https://ror.org)) persistent identifier. About 100K organizations relevant for the scholarly community are included in ROR with a persistent identifier and relevant metadata such as names in multiple languages, organization type, geolocation, and other organizational identifiers (disclaimer: I was heavily involved in [launching the ROR registry in early 2019](https://ror.org/blog/2019-02-10-announcing-first-ror-prototype/)).
+One core functionality of InvenioRDM and Rogue Scholar is information about author affiliations, using the Research Organization Registry ([ROR](https://ror.org)) persistent identifier. About 100K organizations relevant for the scholarly community are included in ROR with a persistent identifier and relevant metadata such as names in multiple languages, organization type, geolocation, and other organizational identifiers (disclaimer: I was heavily involved in launching the ROR registry in early 2019 [@gouldHearUsROR2019a]).
 
 To make this functionality work, InvenioRDM stores information about affiliations from a YAML file into the InvenioRDM database, allowing users to pick an affiliation via the InvenioRDM user interface.
 

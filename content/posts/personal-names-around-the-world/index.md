@@ -16,7 +16,7 @@ license: CC-BY-4.0
 image: noname.jpeg
 ---
 
-Yesterday I discovered (via a tweet by [Owen Stephens](https://web.archive.org/web/20120610133741/https://twitter.com/#!/ostephens)) a very interesting document [Personal names around the world](https://web.archive.org/web/20120610133741/http://www.w3.org/International/questions/qa-personal-names) that discusses the following question:
+Yesterday I discovered (via a tweet by [Owen Stephens](https://web.archive.org/web/20120610133741/https://twitter.com/#!/ostephens)) a very interesting document Personal names around the world [@PersonalNamesWorld] that discusses the following question:
 
 > How do people's names differ around the world, and what are the implications of those differences on the design of forms, databases, ontologies, etc. for the Web?
 

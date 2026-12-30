@@ -49,7 +49,7 @@ The Github/Zenodo integration assigns a DOI to a particular [Github release](htt
 
 ## Claim Store
 
-We can expand the DataCite Data-Level Metrics service or Claim Store [described in an earlier post](https://blog.datacite.org/announcing-data-level-metrics-in-datacite-labs/) to properly handle Github repositories, and the first implementation is [available now](https://eventdata.test.datacite.org/) in DataCite Labs. Continuing with the earlier example of the Python **librosa** library, the DataCite Claim store tracks links between release, repository and repository owner:
+We can expand the DataCite Data-Level Metrics service or Claim Store described in an earlier post [@fennerAnnouncingDataLevelMetrics2015] to properly handle Github repositories, and the first implementation is [available now](https://eventdata.test.datacite.org/) in DataCite Labs. Continuing with the earlier example of the Python **librosa** library, the DataCite Claim store tracks links between release, repository and repository owner:
 
 <figure>
 <img src="Bildschirmfoto-2015-10-18-um-17-40-51.webp" alt="Claim store" />

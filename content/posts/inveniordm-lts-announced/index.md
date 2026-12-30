@@ -18,7 +18,7 @@ image: docs-site.png
 
 The open source research data management platform InvenioRDM [today announced](https://inveniordm.docs.cern.ch/releases/versions/version-v6.0.0/%20%20%20) the first Long-Term Support (LTS) release, usable on production services. And I am joining the effort as a participating partner via [Front Matter](https://front-matter.io), the organization I started this week.
 
-InvenioRDM was [first announced in April 2019](https://inveniosoftware.org/blog/2019-04-29-rdm/):
+InvenioRDM was first announced in April 2019 [@nielsenInvenioRDMTurnkeyOpen2019]:
 
 > Our vision in the next five-years, is to make InvenioRDM a world-leading extensible research data management platform used by research institutions all around the world and with businesses providing services, support and customizations on top of InvenioRDM.
 
