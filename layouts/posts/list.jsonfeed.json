@@ -11,7 +11,11 @@
 
   _affiliations is an extension of an author with their affiliations when the
   post was published, main one first: the name, and the ROR ID as id if there
-  is one. */ -}}
+  is one.
+
+  _funding is the extension by Egon Willighagen for the grants of a post, taken
+  from funding in the front matter: https://github.com/egonw/JSONFeed-extensions
+  */ -}}
 {{- $works := newScratch -}}
 {{- range resources.Get "bibliography/zotero.json" | transform.Unmarshal -}}
   {{- $works.SetInMap "ids" .id (cond (isset . "DOI") (printf "https://doi.org/%s" .DOI) (.URL | default "")) -}}
@@ -59,6 +63,19 @@
   {{- end -}}
   {{- with $people }}{{ $item = merge $item (dict "authors" .) }}{{ end -}}
   {{- with .Params.tags }}{{ $item = merge $item (dict "tags" .) }}{{ end -}}
+  {{- $funding := slice -}}
+  {{- range .Params.funding -}}
+    {{- if not (and .funder.name (or .award.title .award.uri)) -}}
+      {{- errorf "%s: funding needs the name of the funder, and the title or uri of the award" $page.File.Path -}}
+    {{- end -}}
+    {{- with .funder.id -}}
+      {{- if not (findRE `^https://ror\.org/0[a-z0-9]{6}[0-9]{2}$` .) }}{{ errorf "%s: funder id %q is not a ROR ID as URL" $page.File.Path . }}{{ end -}}
+    {{- end -}}
+    {{- $award := dict -}}
+    {{- range $key, $value := .award }}{{ $award = merge $award (dict $key (string $value)) }}{{ end -}}
+    {{- $funding = $funding | append (dict "award" $award "funder" .funder) -}}
+  {{- end -}}
+  {{- with $funding }}{{ $item = merge $item (dict "_funding" .) }}{{ end -}}
   {{- $references := slice -}}
   {{- range findRESubmatch `(?s)<div id="ref-([^"]+)" class="csl-entry"[^>]*>(.*?)</div>` $html -}}
     {{- $reference := dict "reference" (index . 2 | plainify | htmlUnescape | strings.TrimSpace) -}}

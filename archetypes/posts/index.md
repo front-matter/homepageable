@@ -15,6 +15,14 @@ tags: []
 {{ end -}}
 # image: cover.png # in this directory
 # bibliography: bibliography/{{ .Name }}.json # CSL-JSON, in assets/
+# funding: # grants, see readme.md
+#   - award:
+#       title: Title of the grant
+#       number: "12345"
+#       uri: https://doi.org/10.1234/grant
+#     funder:
+#       name: Name of the funder
+#       id: https://ror.org/04jsz6e67
 # mastodon: false # not shared on Mastodon; or the text to share
 draft: true
 ---

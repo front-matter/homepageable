@@ -34,6 +34,22 @@ creates the draft `content/posts/my-post/index.md`, published at `/posts/my-post
 
 The blog has an RSS feed at `/posts/index.xml` and a [JSON Feed](https://jsonfeed.org/version/1.1) at `/posts/feed.json` (`layouts/posts/list.jsonfeed.json`), both with all posts and their full text. In the JSON Feed, `_references` lists the works a post cites, each with `id` (the DOI as URL, or else the URL) and `reference` (the formatted reference as plain text), and `_affiliations` lists the affiliations of an author, each with `name` and, if known, `id` (the ROR ID as URL).
 
+Grants go in the front matter as `funding`, and are listed as `_funding` in the JSON Feed, in the structure of [Egon Willighagen's extension](https://github.com/egonw/JSONFeed-extensions):
+
+```yaml
+funding:
+  - award:
+      title: The Virtual Human Platform for Safety Assessment
+      acronym: VHP4Safety
+      number: nwa129219272
+      uri: drc.filenumber:nwa129219272
+    funder:
+      name: Dutch Research Council
+      id: https://ror.org/04jsz6e67
+```
+
+The name of the funder is required, and the `title` or `uri` of the award. `uri` is best the DOI of the grant as URL, and `id` is the funder's ROR ID as URL.
+
 All posts cite from one bibliography, the Zotero library, using the citation keys that Better BibTeX sets in Zotero, such as `fennerIntroducingPIDGraph2019b`. To cite a work, add it to Zotero, and export the library to `assets/bibliography/zotero.json`:
 
 ```bash
