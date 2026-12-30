@@ -29,7 +29,7 @@ There are several of my posts I particularly like – and some I like a little l
 - Kevin Emamy about CiteULike [@fennerCiteULikeInterviewKevin2009]
 - Geoff Bilder about CrossRef and author identifiers [@fennerAuthorIdentifiersInterview2009a]
 - MJ Suhonos about Lemon8-XML [@fennerLemon8XMLInterviewMJ2009]
-- Trevor Owens about Zotero [@fennerZoteroInterviewTrevor2009a]
+- Trevor Owens about Zotero [@fennerZoteroInterviewTrevor]
 - Richard Wynne about Editorial Manager [@fennerEditorialManagerInterview2009a]
 - Richard Grant about Faculty of 1000 [@fennerFaculty1000Interview2009]
 - Elizabeth Blake and Bruce Rosenblum about eXtyles [@fennerEXtylesInterviewElizabeth2009]
