@@ -115365,31 +115365,6 @@
     }
   },
   {
-    "id": "fennerNewVersionCommonmetapy",
-    "type": "post-weblog",
-    "abstract": "Yesterday I released version 0.13 of the commonmeta-py library on PyPi. The major new feature is a command-line interface for all metadata conversions, and the metadata validation with the Commonmeta JSON Schema has finally been fixed. The command-line interface takes any supported persistent identifier or file as input, and returns the metadata in the desired format as output.",
-    "citation-key": "fennerNewVersionCommonmetapy",
-    "DOI": "10.53731/aapzk-01136",
-    "language": "en",
-    "title": "New version of commonmeta-py library for scholarly metadata",
-    "URL": "https://blog.front-matter.de/posts/new-version-commonmeta-py/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2026",
-          11,
-          10
-        ]
-      ]
-    }
-  },
-  {
     "id": "fennerDOIRegistrationWorkflow",
     "type": "post-weblog",
     "abstract": "This post is an updated version of the DOI registration workflow for a science blog post I published in September 2023. It reflects the best practices used by the Rogue Scholar science blog archive and contains one important announcement. In previous blog posts such as the one published earlier, I discussed the various elements involved in registering a DOI for a science blog post.",
@@ -121109,6 +121084,42 @@
           "2013",
           12,
           11
+        ]
+      ]
+    }
+  },
+  {
+    "id": "zelleCitationStyleLanguage2010",
+    "type": "post-weblog",
+    "abstract": "The Citation Style Language (CSL) team is proud to announce CSL 1.0, a free and open XML language for the formatting of citations and bibliographies.",
+    "citation-key": "zelleCitationStyleLanguage2010",
+    "container-title": "Front Matter",
+    "DOI": "10.59350/1hb3c-d9406",
+    "language": "en",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Citation Style Language 1.0",
+    "URL": "https://citationstyles.org/2010/03/22/citation-style-language-1-0/",
+    "author": [
+      {
+        "family": "Zelle",
+        "given": "Rintze M."
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          30
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2010",
+          3,
+          22
         ]
       ]
     }
