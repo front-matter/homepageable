@@ -92,7 +92,8 @@ body {
   padding-bottom: 0;
 }
 
-.post-body h2 + * {
+.post-body h2 + *,
+.post-body h3 + * {
   margin-top: 0.5rem;
 }
 
