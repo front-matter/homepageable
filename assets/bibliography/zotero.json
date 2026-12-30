@@ -111590,7 +111590,7 @@
     "abstract": "The Yale University science libraries have decided to cancel their Biomed Central membership. Dramatically increasing page charges are the reason behind this decision. Other former members of Biomed Central include the Centers for Disease Control and Prevention (CDC), Brown University, The Jackson Laboratory, the drug company Eli Lilly, University of Oxford, Cancer Research UK, EMBL and DKFZ in Heidelberg, and many others.",
     "citation-key": "fennerYaleUniversityDrops2007a",
     "container-title": "Front Matter",
-    "DOI": "10.53731/t0w65-0f428",
+    "DOI": "10.53731/r294649-6f79289-8cw8r",
     "ISSN": "2749-9952",
     "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
     "title": "Yale University drops Biomed Central membership",
@@ -114459,10 +114459,10 @@
     "abstract": "Yesterday I released version 0.13 of the commonmeta-py library on PyPi. The major new feature is a command-line interface for all metadata conversions, and the metadata validation with the Commonmeta JSON Schema has finally been fixed. The command-line interface takes any supported persistent identifier or file as input, and returns the metadata in the desired format as output.",
     "citation-key": "fennerNewVersionCommonmetapy2024d",
     "container-title": "Front Matter",
-    "DOI": "10.53731/xxnmm-krz54",
+    "DOI": "10.53731/aapzk-01136",
     "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
     "title": "New version of commonmeta-py library for scholarly metadata",
-    "URL": "https://blog.front-matter.io/posts/new-version-commonmeta-py/",
+    "URL": "https://blog.front-matter.de/posts/new-version-commonmeta-py/",
     "author": [
       {
         "family": "Fenner",
