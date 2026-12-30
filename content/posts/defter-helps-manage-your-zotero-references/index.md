@@ -13,6 +13,8 @@ tags:
 doi: 10.53731/zhd58-b0j59
 license: CC-BY-4.0
 image: Bildschirmfoto-2026-11-15-um-23.09.00-1.png
+comments:
+  id: "117875989460791960"
 ---
 
 Today I am announcing [defter](https://crates.io/crates/defter), a new Zotero sync and file storage server that complements [Zotero Storage](https://www.zotero.org/storage) with a hosted Zotero library using SQLite and S3-compatible object storage.
