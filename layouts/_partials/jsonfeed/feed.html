@@ -1,0 +1,22 @@
+{{- /* A JSON Feed 1.1 (https://jsonfeed.org/version/1.1) of blog posts, from a dict:
+  posts     the posts, in order
+  feed_url  the address of the feed
+  next_url  the address of the feed with the next older posts, if any */ -}}
+{{- $blog := site.GetPage "/posts" -}}
+{{- $items := slice -}}
+{{- range .posts -}}
+  {{- $items = $items | append (partialCached "jsonfeed/item.html" . .RelPermalink) -}}
+{{- end -}}
+{{- $feed := dict
+  "version" "https://jsonfeed.org/version/1.1"
+  "title" (printf "%s Blog" site.Title)
+  "home_page_url" $blog.Permalink
+  "feed_url" .feed_url
+  "description" $blog.Description
+  "icon" ("apple-touch-icon.png" | absURL)
+  "favicon" ("favicon.ico" | absURL)
+  "language" site.Language.Lang
+  "items" $items
+-}}
+{{- with .next_url }}{{ $feed = merge $feed (dict "next_url" .) }}{{ end -}}
+{{- $feed | jsonify (dict "indent" "  ") | safeHTML -}}

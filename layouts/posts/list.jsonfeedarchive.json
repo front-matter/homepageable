@@ -1,0 +1,6 @@
+{{- /* The JSON Feed with all blog posts, newest first: /posts/archive.json. Rogue
+  Scholar harvests it, as it doesn't follow next_url. */ -}}
+{{- partial "jsonfeed/feed.html" (dict
+  "posts" .RegularPages.ByDate.Reverse
+  "feed_url" (.OutputFormats.Get "jsonfeedarchive").Permalink
+) -}}

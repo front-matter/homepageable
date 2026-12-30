@@ -32,7 +32,13 @@ make post NAME=my-post
 
 creates the draft `content/posts/my-post/index.md`, published at `/posts/my-post/` once `draft` is `false`. The post gets a new DOI with the prefix 10.53731, generated with `commonmeta encode 10.53731`, using the Go version of [commonmeta](https://github.com/front-matter/commonmeta) that the first run installs into `.bin/` (set by `COMMONMETA_VERSION` in the `Makefile`). The DOI is only generated, not registered. Images go in the same directory; `image` in the front matter names the cover shown on the blog page.
 
-The blog has an RSS feed at `/posts/index.xml` and a [JSON Feed](https://jsonfeed.org/version/1.1) at `/posts/feed.json` (`layouts/posts/list.jsonfeed.json`), both with all posts and their full text. In the JSON Feed, `_references` lists the works a post cites, each with `id` (the DOI as URL, or else the URL) and `reference` (the formatted reference as plain text), and `_affiliations` lists the affiliations of an author, each with `name` and, if known, `id` (the ROR ID as URL).
+The blog has an RSS feed at `/posts/index.xml` with the latest 50 posts, and these [JSON Feeds](https://jsonfeed.org/version/1.1) with the full text (`layouts/_partials/jsonfeed/`):
+
+- `/posts/feed.json`: all posts
+- `/posts/archive.json`: all posts, which Rogue Scholar harvests
+- `/posts/<slug>/feed.json`: a single post, also linked in the head of its page
+
+In the JSON Feeds, `_references` lists the works a post cites, each with `id` (the DOI as URL, or else the URL) and `reference` (the formatted reference as plain text), and `_affiliations` lists the affiliations of an author, each with `name` and, if known, `id` (the ROR ID as URL).
 
 Grants go in the front matter as `funding`, and are listed as `_funding` in the JSON Feed, in the structure of [Egon Willighagen's extension](https://github.com/egonw/JSONFeed-extensions):
 

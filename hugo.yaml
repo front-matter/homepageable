@@ -26,7 +26,8 @@ taxonomies:
 pagination:
   pagerSize: 12
 
-# JSON Feed (https://jsonfeed.org/version/1.1) for the blog, /posts/feed.json.
+# JSON Feeds (https://jsonfeed.org/version/1.1) of the blog: /posts/feed.json
+# and /posts/archive.json with all posts, and feed.json of each post.
 mediaTypes:
   application/feed+json:
     suffixes: [json]
@@ -35,6 +36,11 @@ outputFormats:
   jsonfeed:
     mediaType: application/feed+json
     baseName: feed
+    isPlainText: true
+    rel: alternate
+  jsonfeedarchive:
+    mediaType: application/feed+json
+    baseName: archive
     isPlainText: true
     rel: alternate
 

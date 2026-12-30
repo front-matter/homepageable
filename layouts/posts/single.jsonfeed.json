@@ -1,0 +1,5 @@
+{{- /* The JSON Feed of a single blog post, /posts/<slug>/feed.json. */ -}}
+{{- partial "jsonfeed/feed.html" (dict
+  "posts" (slice .)
+  "feed_url" (.OutputFormats.Get "jsonfeed").Permalink
+) -}}

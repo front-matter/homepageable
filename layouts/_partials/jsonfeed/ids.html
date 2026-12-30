@@ -1,0 +1,7 @@
+{{- /* The id of every work in the Zotero library for _references, by citation key:
+  the DOI as URL, or else the URL. Use with partialCached. */ -}}
+{{- $works := newScratch -}}
+{{- range resources.Get "bibliography/zotero.json" | transform.Unmarshal -}}
+  {{- $works.SetInMap "ids" .id (cond (isset . "DOI") (printf "https://doi.org/%s" .DOI) (.URL | default "")) -}}
+{{- end -}}
+{{- return $works.Get "ids" -}}
