@@ -121131,5 +121131,112 @@
         ]
       ]
     }
+  },
+  {
+    "id": "fennerWelcomeRogueScholar2026",
+    "type": "post-weblog",
+    "abstract": "This is the new home for news about the Rogue Scholar science blog archive.",
+    "citation-key": "fennerWelcomeRogueScholar2026",
+    "container-title": "Front Matter",
+    "DOI": "10.59350/m2z5q-apz13",
+    "language": "en",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Welcome to the Rogue Scholar Blog",
+    "URL": "https://blog.rogue-scholar.org/posts/welcome/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          30
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          28
+        ]
+      ]
+    }
+  },
+  {
+    "id": "willighagenRogueScholarKeeps2026",
+    "type": "post-weblog",
+    "abstract": "Rogue Scholar continues to offer awesome features. It seems the recent move to InvenioRDM (14.0 was just released) was a good one. It does require rewrites, but make things more scalable. One thing that did exist in the InvenioRDM-based Rogue Scholar last year was citations to blog posts. But even that was redeveloped and relaunched a few days ago.",
+    "citation-key": "willighagenRogueScholarKeeps2026",
+    "container-title": "Front Matter",
+    "DOI": "10.59350/ezrsn-psn52",
+    "language": "en",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Rogue Scholar keeps challenging the functionality of my blog",
+    "URL": "https://chem-bla-ics.linkedchemistry.info/2026/08/23/rogue-scholar-keeps-challenging-the-functionality-of-my-blog.html",
+    "author": [
+      {
+        "family": "Willighagen",
+        "given": "Egon"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          30
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2026",
+          8,
+          23
+        ]
+      ]
+    }
+  },
+  {
+    "id": "collectifZotero102026",
+    "type": "post-weblog",
+    "abstract": "Ce billet est la traduction du billet du blog officiel de Zotero annonçant la publication de la version 10 de Zotero (en anglais). Le texte est donc écrit par l'équipe de développement de Zotero et ne traduit pas le point de vue de la rédaction du blog Zotero Francophone.",
+    "citation-key": "collectifZotero102026",
+    "container-title": "Front Matter",
+    "DOI": "10.59350/95kwh-mbf64",
+    "language": "fr",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Zotero 10",
+    "URL": "https://zotero.hypotheses.org/6396",
+    "author": [
+      {
+        "literal": "Collectif"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          30
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2026",
+          8,
+          23
+        ]
+      ]
+    }
   }
 ]
