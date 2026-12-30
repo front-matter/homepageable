@@ -31,7 +31,7 @@
         <div class="mt-2">{{ partial "post-title-meta.html" . }}</div>
       </header>
       {{- /* Hextra styles Markdown in .content. */}}
-      <div class="content post-body text-lg">{{ .Content }}</div>
+      <div class="content post-body text-lg">{{ partial "post-content.html" . }}</div>
       {{- with .Params.license }}
         {{- /* An SPDX id, e.g. CC-BY-4.0. */}}
         {{- $license := index hugo.Data.licenses . }}

@@ -28,8 +28,8 @@ jobs:
       # Hugo v0.170.0 with Pandoc-style citations, from this release of
       # goldmark-citeproc (see readme.md). The checksum is of its archive
       # for linux_amd64.
-      GOLDMARK_CITEPROC_VERSION: v0.1.1
-      HUGO_CITEPROC_SHA256: a29d72ca650dfade01f25b6fc8c74f32fd81750f46dd350ee3fd9e7921fa22ed
+      GOLDMARK_CITEPROC_VERSION: v0.2.1
+      HUGO_CITEPROC_SHA256: 6155f27e73fd44406ecec1ae2629545e39ed0008f764f55a51495c2251f35cfd
       HUGO_VERSION: 0.170.0
       TAILWIND_VERSION: 4.3.5
       TAILWIND_SHA256: bb050edd13f15006d872a9bb1772b908618a8df6806d30bf095cba26a09e640b

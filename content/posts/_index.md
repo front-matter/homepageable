@@ -11,6 +11,7 @@ cascade:
     params:
       bibliography: bibliography/zotero.json
       csl: apa
+      link-citations: true
       reference-section-title: References
       # Keep single posts out of the mobile menu.
       sidebar:

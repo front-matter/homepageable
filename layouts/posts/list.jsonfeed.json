@@ -6,7 +6,7 @@
 {{- $items := slice -}}
 {{- range .RegularPages.ByDate.Reverse -}}
   {{- $permalink := .Permalink -}}
-  {{- $html := .Content -}}
+  {{- $html := partial "post-content.html" . -}}
   {{- $html = $html | replaceRE `(src|href)="#` (printf `$1="%s#` $permalink) -}}
   {{- $html = $html | replaceRE `(src|href)="/([^/"][^"]*)?"` (printf `$1="%s$2"` site.BaseURL) -}}
   {{- $html = $html | replaceRE `(src|href)="([^"#/:]+(/[^"]*)?)"` (printf `$1="%s$2"` $permalink) -}}

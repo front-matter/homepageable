@@ -1,0 +1,8 @@
+{{- /*
+  The rendered Markdown of a post. As Pandoc does, goldmark-citeproc writes the
+  heading above the references as an h1 (id bibliography). The title is the h1 of
+  a post, so make it an h2 with the anchor Hextra gives other headings. Not done
+  in a heading hook: Hextra's search index needs the original level in .Content.
+*/ -}}
+{{- $heading := `<h2>$1<span class="hx:absolute hx:-mt-20" id="bibliography"></span><a href="#bibliography" class="subheading-anchor" aria-label="Permalink for this section"></a></h2>` -}}
+{{- .Content | replaceRE `<h1 data-hextra-search-id="bibliography" class="unnumbered">(.*?)</h1>` $heading | safeHTML -}}
