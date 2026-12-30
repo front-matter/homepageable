@@ -16,7 +16,7 @@ license: CC-BY-4.0
 image: 4AxDk-component-dois-per-year.png
 ---
 
-In a [post last week](https://blog.front-matter.de/posts/build-roads-not-stagecoaches/) I talked about roads and stagecoaches, and how work on scholarly infrastructure can often be more important than building customer-facing apps. One important aspect of that infrastructure work is to not duplicate efforts.
+In a post last week [@fennerBuildRoadsNot2014] I talked about roads and stagecoaches, and how work on scholarly infrastructure can often be more important than building customer-facing apps. One important aspect of that infrastructure work is to not duplicate efforts.
 
 <figure>
 <img src="5673321593_e6a7faa36d_z.jpg" />
@@ -37,7 +37,7 @@ At this point I have a confession to make: I regularly use other CrossRef APIs, 
 - percentage of DOIs of publisher Y that include at least one ORCID identifier
 - list all books with a Creative Commons CC-BY license that were published this year
 
-Funder (via FundRef) information is also included, but is still incomplete. Another interesting result is the number of [component DOIs](https://blog.front-matter.de/posts/direct-links-to-figures-and-tables-using-component-dois/) (DOIs for figures, tables or other parts of a document) per year.
+Funder (via FundRef) information is also included, but is still incomplete. Another interesting result is the number of component DOIs [@fennerDirectLinksFigures2011a] (DOIs for figures, tables or other parts of a document) per year.
 
 For my specific use case I wanted an API call that returns all articles published by PLOS (or any other publisher) in the last day which I can then run regularly. To get all DOIs from a specific publisher, use their CrossRef member ID - DOI prefixes don't work, as publishers can own more than one DOI prefix. To make this task a little easier I built a CrossRef member search interface into the ALM application:
 

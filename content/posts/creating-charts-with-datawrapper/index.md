@@ -22,7 +22,7 @@ Figures are an important part of any scientific document. While the kind of figu
 
 Ross Mounce and others did a ****Figures → Data**** project at the recent [hack4ac](http://hacka4ac.com/) to extract data from figures, described in a [blog post](http://rossmounce.co.uk/2013/07/09/hack4ac-recap/). The experience was painful, even though they started with a *really* simple chart.
 
-While we should of course [publish all data associated with a paper](http://datadryad.org/), the smarter strategy to overcome the two limitations above would be to embed the data used for a chart directly into the document. We have many tools that can accomplish this, and I have given an example using R in an [earlier blog post](https://blog.front-matter.de/posts/what-is-scholarly-markdown/). The problem is the sometimes steep learning curve.
+While we should of course [publish all data associated with a paper](http://datadryad.org/), the smarter strategy to overcome the two limitations above would be to embed the data used for a chart directly into the document. We have many tools that can accomplish this, and I have given an example using R in an earlier blog post [@fennerWhatScholarlyMarkdown2013a]. The problem is the sometimes steep learning curve.
 
 One approach is to build an easy-to use online tool, and [Datawrapper](http://datawrapper.de/) is exactly that:
 

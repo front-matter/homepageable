@@ -17,7 +17,7 @@ image: set-operations-illustrated-with-venn-diagrams.png
 nocite: '@kowalczykDataSharingSciences2011'
 ---
 
-Following up from [my post last week](https://blog.front-matter.de/posts/a-call-for-scholarly-markdown/), below is a suggested list of features that should be supported in documents written in scholarly markdown. Please provide feedback via the comments, or by editing the Wiki version I have set up [here](https://github.com/mfenner/scholarly-markdown/wiki). Listed are features that go beyond the [standard markdown syntax](http://daringfireball.net/projects/markdown/syntax).
+Following up from my post last week [@fennerCallScholarlyMarkdown2012a], below is a suggested list of features that should be supported in documents written in scholarly markdown. Please provide feedback via the comments, or by editing the Wiki version I have set up [here](https://github.com/mfenner/scholarly-markdown/wiki). Listed are features that go beyond the [standard markdown syntax](http://daringfireball.net/projects/markdown/syntax).
 
 The goals of scholarly markdown are
 

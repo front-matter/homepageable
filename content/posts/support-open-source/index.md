@@ -17,7 +17,7 @@ image: images.png
 
 Two years ago GitHub introduced the ability to sponsor an open source contributor – person or organization. They handle (and pay for) the payment logistics for a one-time or regular contribution. A [blog post from June 2019](https://github.blog/2019-06-12-faq-with-the-github-sponsors-team/) describes the thinking of the GiHub Sponsors team that went into this service, and the practicalities of using the service are documented [here](https://docs.github.com/en/sponsors/sponsoring-open-source-contributors/sponsoring-an-open-source-contributor).
 
-In my [last blog post](https://blog.front-matter.de/mfenner/how-readers-can-support) I talked about a similar concept, supporting this blog via a one-time donation or small monthly contribution. Similar to GitHub sponsors this is also a small voluntary contribution rather than a required payment, and it depends on a backend service that can handle small contributions of just a few dollars/euros.
+In my last blog post [@fennerHowReadersCan2021] I talked about a similar concept, supporting this blog via a one-time donation or small monthly contribution. Similar to GitHub sponsors this is also a small voluntary contribution rather than a required payment, and it depends on a backend service that can handle small contributions of just a few dollars/euros.
 
 <figure>
 <img src="Bildschirmfoto-2021-08-12-um-16.06.31.png" />

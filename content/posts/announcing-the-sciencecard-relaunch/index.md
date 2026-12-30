@@ -16,7 +16,7 @@ license: CC-BY-4.0
 image: sciencecard_new-500x312.png
 ---
 
-Almost exactly a year ago (in the hackathon of the Science Online London 2011 conference) I [started the ScienceCard project](https://blog.front-matter.de/posts/announcing-sciencecard/). ScienceCard is a fork of the Open Source PLOS Article-Level Metrics (ALM) code, personalizing the Article-Level Metrics.
+Almost exactly a year ago (in the hackathon of the Science Online London 2011 conference) I started the ScienceCard project [@fennerAnnouncingScienceCard2011a]. ScienceCard is a fork of the Open Source PLOS Article-Level Metrics (ALM) code, personalizing the Article-Level Metrics.
 
 A lot has happened in the last 12 months, most importantly that I started to work for PLOS as technical lead for the Article-Level Metrics project in May. In July, version 2.0 of the PLOS ALM application was released, and the code made [available on Github](https://web.archive.org/web/20160402053034/https://github.com/articlemetrics/alm). This not only means that everyone can install his own ALM application (assuming some familiarity with the Ruby and Rails web framework), but that we can fork the code and modify it.
 

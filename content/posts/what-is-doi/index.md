@@ -81,7 +81,7 @@ This will save the PDF of the 500th PeerJ paper published last week.
 
 ### Fragment identifiers
 
-As discussed in [my last blog post](https://blog.front-matter.de/posts/fragment-identifiers-and-dois/), we can use fragment identifiers to subsections of a document with DOIs, e.g. <https://doi.org/10.1371/journal.pone.0103437#s2> or <https://doi.org/10.5446/12780#t=00:20,00:27>, just as we can with every other URL. This is a nice way to directly link to a specific document section, e.g. when discussing a paper on Twitter. Fragment identifiers are implemented by the client (typically web browser) and depend on the document type, but for DOIs that resolve to full-text HTML documents they can add granularity to the DOI without much effort.
+As discussed in my last blog post [@fennerFragmentIdentifiersDOIs2014], we can use fragment identifiers to subsections of a document with DOIs, e.g. <https://doi.org/10.1371/journal.pone.0103437#s2> or <https://doi.org/10.5446/12780#t=00:20,00:27>, just as we can with every other URL. This is a nice way to directly link to a specific document section, e.g. when discussing a paper on Twitter. Fragment identifiers are implemented by the client (typically web browser) and depend on the document type, but for DOIs that resolve to full-text HTML documents they can add granularity to the DOI without much effort.
 
 ### Queries
 
@@ -89,4 +89,4 @@ URLs obviously support queries, but that is a feature I haven't yet seen with DO
 
 ## Outlook
 
-My biggest wish? Make DOIs more machine-readable. They are primarily intended for human users, enabling them to find the content associated with a DOI. But they sometimes don't work as well as they could with automated tools, one example are the [challenges automatically resolving a DOI](https://blog.front-matter.de/posts/broken-dois/) that I described in a blog post last year. Thinking about DOIs as URLs - and using them this way - is the right direction.
+My biggest wish? Make DOIs more machine-readable. They are primarily intended for human users, enabling them to find the content associated with a DOI. But they sometimes don't work as well as they could with automated tools, one example are the challenges automatically resolving a DOI [@fennerChallengesAutomatedDOI2013] that I described in a blog post last year. Thinking about DOIs as URLs - and using them this way - is the right direction.

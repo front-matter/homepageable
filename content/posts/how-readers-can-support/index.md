@@ -15,7 +15,7 @@ license: CC-BY-4.0
 image: photo-1454165804606-c3d57bc86b40.jpeg
 ---
 
-The Front Matter blog [launched last week](https://blog.front-matter.de/posts/front-matter-officially-launches-today) and while the content is currently only written by me, I hope this will change in the coming months to include one-time guest posts and regular writers. One challenge is to figure out how to finance the blog in the long run. Running blog infrastructure is not overtly expensive, and in the case of the Front Matter blog amounts to about 120€/\$140 a month:
+The Front Matter blog launched last week [@fennerFrontMatterOfficially2021] and while the content is currently only written by me, I hope this will change in the coming months to include one-time guest posts and regular writers. One challenge is to figure out how to finance the blog in the long run. Running blog infrastructure is not overtly expensive, and in the case of the Front Matter blog amounts to about 120€/\$140 a month:
 
 - hosting Ghost blog editor 15€/month ([Digital Ocean](https://www.digitalocean.com/))
 - hosting Next.js frontend 20€/month ([Vercel](https://vercel.com/))

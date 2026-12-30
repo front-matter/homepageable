@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cw19
 license: CC-BY-4.0
 ---
 
-After the [post last week](https://blog.front-matter.de/posts/citations-in-scholarly-markdown/) and the crazy discussion that followed I would understand that you feel you have heard enough about citations in markdown. But I had the feeling last week that something was still missing, and I have done some more thinking. What we have so far:
+After the post last week [@fennerCitationsScholarlyMarkdown2013a] and the crazy discussion that followed I would understand that you feel you have heard enough about citations in markdown. But I had the feeling last week that something was still missing, and I have done some more thinking. What we have so far:
 
 - Pandoc has nice support for citations, including Citation Style Language support (i.e. it is using the same 5000+ citation styles as Zotero, Mendeley and Papers).
 - Pandoc requires a separate file to store the citations, typically in bibtex format. This is fine for some people, but can make the workflow complicated for short documents or when several people work on the bibliography at the same time.

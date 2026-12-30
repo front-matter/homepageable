@@ -16,4 +16,4 @@ license: CC-BY-4.0
 image: zotero.png
 ---
 
-Zotero 3.0 was [officially released](https://www.zotero.org/blog/zotero-3-0-is-here/) today. The big change in version 3.0 of the reference manager is a standalone version that runs outside the Firefox browser. The [first beta](https://blog.front-matter.de/posts/zotero-3-0-beta-released-works-with-chrome-and-safari/) was released in August 2011.
+Zotero 3.0 was [officially released](https://www.zotero.org/blog/zotero-3-0-is-here/) today. The big change in version 3.0 of the reference manager is a standalone version that runs outside the Firefox browser. The first beta [@fennerZotero30Beta2011] was released in August 2011.

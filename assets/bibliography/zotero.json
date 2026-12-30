@@ -121221,5 +121221,68 @@
         ]
       ]
     }
+  },
+  {
+    "id": "fennerRogueScholarHas2026b",
+    "type": "post-weblog",
+    "abstract": "On December 16 at the Einstein Center Digital Future (ECDF) and virtually via Zoom, the inaugural General Assembly of the Rogue Scholar non-profit organization took place.",
+    "citation-key": "fennerRogueScholarHas2026b",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/5h5mn-gv214",
+    "language": "en",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Rogue Scholar has become a membership organization",
+    "URL": "https://front-matter.de/posts/rogue-scholar-has-become-a-membership-organization/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          28
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          21
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerWhatCanArticleLevel2013a",
+    "type": "post-weblog",
+    "abstract": "Article-level metrics (ALMs) provide a wide range of metrics about the uptake of an individual journal article by the scientific community after publication. They include citations, usage statistics, discussions in online comments and social media, social bookmarking, and recommendations.",
+    "citation-key": "fennerWhatCanArticleLevel2013a",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/r294649-6f79289-8cw0m",
+    "ISSN": "2749-9952",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "What Can Article-Level Metrics Do for You?",
+    "URL": "https://front-matter.de/posts/what-can-article-level-metrics-do-for-you/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2013",
+          12,
+          11
+        ]
+      ]
+    }
   }
 ]

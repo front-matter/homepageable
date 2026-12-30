@@ -15,7 +15,7 @@ license: CC-BY-4.0
 image: Bildschirmfoto-2025-02-25-um-17.14.01.png
 ---
 
-The [statistics page](https://docs.rogue-scholar.org/statistics) for the [Rogue Scholar science blog archive](https://blog.front-matter.de/posts/rogue-scholar-topic-communities/) was relaunched today, as Rogue Scholar reaches the major milestone of 25,000 archived science blog posts later this week, and the work on updating all blog posts [@fennerItTimeBlog2025] to content type **blog post** and including each of them in a subject area community [@fennerRogueScholarStarts2025d] has been concluded.
+The [statistics page](https://docs.rogue-scholar.org/statistics) for the Rogue Scholar science blog archive [@fennerAddingRogueScholar2025a] was relaunched today, as Rogue Scholar reaches the major milestone of 25,000 archived science blog posts later this week, and the work on updating all blog posts [@fennerItTimeBlog2025] to content type **blog post** and including each of them in a subject area community [@fennerRogueScholarStarts2025d] has been concluded.
 
 ## Blog Posts by Year
 

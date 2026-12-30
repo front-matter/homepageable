@@ -16,13 +16,13 @@ license: CC-BY-4.0
 image: software.lagotto.io_2.png
 ---
 
-Last week [I wrote about](https://blog.front-matter.io/posts/metrics-for-scientific-software/) software.lagotto.io, an instance of the [lagotto](https://github.com/articlemetrics/lagotto) open source software collecting metrics for the about 1,400 software repositories included in Sciencetoolbox. In this post I want to report the first results analyzing the data.
+Last week I wrote about [@fennerMetricsScientificSoftware2015] software.lagotto.io, an instance of the [lagotto](https://github.com/articlemetrics/lagotto) open source software collecting metrics for the about 1,400 software repositories included in Sciencetoolbox. In this post I want to report the first results analyzing the data.
 
 If you want to follow along, please go to <https://github.com/mfenner/software-analysis>, this repository holds all the data, as well as the R code used for analysis. A special thanks goes to [Scott Chamberlain](http://scottchamberlain.info/) who greatly helped me by tweaking the [alm](https://github.com/ropensci/alm) R package to support URLs instead of DOIs as identifiers.
 
 The first step in the analysis is to get an overview of the external sources citing or discussing the software package:
 
-This is basically the same figure as in the [previous post](https://blog.front-matter.io/posts/metrics-for-scientific-software/), but with two differences: I have added a [Nature.com OpenSearch](http://www.nature.com/opensearch/) data source, and I have found an additional 64 repositories cited in scholarly articles via an Europe PMC full-text Search that also includes the reference lists (thanks to [Jo McEntyre](http://www.ebi.ac.uk/about/people/johanna-mcentyre)).
+This is basically the same figure as in the previous post [@fennerMetricsScientificSoftware2015], but with two differences: I have added a [Nature.com OpenSearch](http://www.nature.com/opensearch/) data source, and I have found an additional 64 repositories cited in scholarly articles via an Europe PMC full-text Search that also includes the reference lists (thanks to [Jo McEntyre](http://www.ebi.ac.uk/about/people/johanna-mcentyre)).
 
 I am not sure why we are not picking up any Wikipedia citations, and have to take a closer look. The ORCID source also needs tweaking, and there are some issues with the [Wordpress.com](http://wordpress.com/) data that I have to look into as well. Citations in the scholarly literature are obviously the most interesting data, and we have three Github repos with more than 25 citations, including <https://github.com/najoshi/sickle> with 54 citations. As most repositories in our sample are cited only once if at all, a correlation with Github stars and forks is not useful. Sickle is popular on Github (52 stars and 32 forks), but it is not clear that this activity is correlated to citations (e.g. because there are more citations than stars).
 

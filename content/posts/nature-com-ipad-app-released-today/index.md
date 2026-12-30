@@ -18,7 +18,7 @@ image: IMG_0039-500x375.jpeg
 
 Today nature.com [released](https://web.archive.org/web/20120628132319/http://www.nature.com/press_releases/ipad.html) their iPad reader application. The app gives users access to Nature News and abstracts from Nature, Nature Genetics, Nature Medicine, Nature Biotechnology, Nature Physics, Nature Reviews Microbiology, Nature Reviews Genetics and Nature Communications. Full text access to these journals can be purchased for \$69.99 per year (Nature costs \$79.99 per year with free access to full-text articles until February 28).
 
-The iPad app is in many ways similar to the nature.com iPhone app [released last February](https://blog.front-matter.de/posts/nature_com_iphone_app_in_pictures/), but takes advantage of the larger screen. A Nature News article looks like this on the website:
+The iPad app is in many ways similar to the nature.com iPhone app released last February [@fennerNaturecomIPhoneApp2010b], but takes advantage of the larger screen. A Nature News article looks like this on the website:
 
 ![](IMG_0038-500x375.jpg "IMG_0038")
 

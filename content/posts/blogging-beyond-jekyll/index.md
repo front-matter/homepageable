@@ -22,7 +22,7 @@ The main reason to switch from Wordpress to Jekyll was the concept of a static s
 
 While this workflow still makes sense for this blog, there are a number of shortcomings:
 
-- Jekyll needs to rebuild the entire site every time I publish a new post. While this isn't much of a problem for the size of this blog, it doesn't scale well for larger sites. And the process is more complex if you use custom jekyll plugins like this blog, as you can't use the automatic Jekyll pipeline provided by Github (hint: use a Travis continuous integration server [to build the site](https://blog.front-matter.de/posts/continuous-publishing/))
+- Jekyll needs to rebuild the entire site every time I publish a new post. While this isn't much of a problem for the size of this blog, it doesn't scale well for larger sites. And the process is more complex if you use custom jekyll plugins like this blog, as you can't use the automatic Jekyll pipeline provided by Github (hint: use a Travis continuous integration server to build the site [@fennerContinuousPublishing2014a])
 - the web is moving to increasingly sophisticated javascript frontends, using frameworks such as [Angular.js](https://angularjs.org/), [Ember.js](http://emberjs.com/), or frontend libraries for scholarly documents such as [Lens](http://elifesciences.org/elife-news/lens). While they can be used together with Jekyll, that is not a typical use case.
 - the tight integration between the code to generate the website and the content (Wordpress and other blogging engines have the same approach) is not always the best solution, e.g. when you want to want to generate the pages for something that is not a blog (e.g. a [book](http://book.openingscience.org/)).
 

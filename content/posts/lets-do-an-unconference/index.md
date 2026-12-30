@@ -29,7 +29,7 @@ This is obviously a very broad topic, but nicely encompasses many important issu
 <figcaption><a href="https://www.flickr.com/photos/dullhunk/2817131778/">Flickr photo by Duncan Hull</a></figcaption>
 </figure>
 
-The second day of the conference will be in unconference (or barcamp) format and the program drafted by the delegates in the morning. This format is popular in the science communications community (I first heard about the project that became my current job at [SciBarCamp in 2009](https://blog.front-matter.de/lets-do-an-unconference/i-was-at-scibarcamp-palo-alto)), and SpotOn London has used this format in the first conference in 2008 (and again in 2009):
+The second day of the conference will be in unconference (or barcamp) format and the program drafted by the delegates in the morning. This format is popular in the science communications community (I first heard about the project that became my current job at SciBarCamp in 2009 [@fennerWasSciBarCampPalo2009]), and SpotOn London has used this format in the first conference in 2008 (and again in 2009):
 
 For people not familiar with this format the idea of a conference (day) without predetermined topics or speakers sounds scary. As it turns out, the problem is usually not the lack of ideas or people wanting to talk, but rather how to coordinate this in a way that everyone who wants to get involved can do so, and it doesn't become a discussion among those with the loudest voices (and biggest egos). My experience with SpotOn London and other conferences I enjoyed is that the best sessions are usually those that allow for a good discussion, and not those with the most polished PowerPoint slides. Some suggestions for when you attend an unconference for the first time:
 
@@ -44,4 +44,4 @@ For people not familiar with this format the idea of a conference (day) without 
 - [Wikipedia: SciFoo](http://en.wikipedia.org/wiki/Science_Foo_Camp)
 - [Ian Mulvany: BarCamp Cambridge 2007](http://blogs.nature.com/nascent/2007/08/barcamb_cambridge.html)
 - [Eva Amsen: SciBarCamp Toronto 2008](http://science.easternblot.net/?p=613)
-- [Me: BibCamp Hannover 2010](https://blog.front-matter.de/posts/action_points)
+- Me: BibCamp Hannover 2010 [@fennerActionPoints2010]

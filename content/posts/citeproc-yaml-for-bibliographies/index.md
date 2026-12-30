@@ -61,7 +61,7 @@ One obvious solution would be to store bibliographic data in XML or JSON. These 
       </bibtex:article>
     </bibtex:entry>
 
-My problem with these formats is that they are made for computers talking to each other and not humans. I personally think that a file with bibliographic data should be human-readable, similar to why [I like markdown](https://blog.front-matter.de/posts/a-call-for-scholarly-markdown/) for writing scientific documents.
+My problem with these formats is that they are made for computers talking to each other and not humans. I personally think that a file with bibliographic data should be human-readable, similar to why I like markdown [@fennerCallScholarlyMarkdown2012a] for writing scientific documents.
 
 When you have too many standards and are not happy with any of them, you of course create a new standard.
 

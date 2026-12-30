@@ -16,7 +16,7 @@ doi: 10.53731/r294649-6f79289-8cw1e
 license: CC-BY-4.0
 ---
 
-On Saturday, June 8th – exactly a month from today – the PLOS San Francisco offices will host a workshop/hackathon about using markdown for science. A lot of people are experimenting with markdown for authoring scientific articles – see blog posts [here](http://blog.yoavram.com/markx/), [here](http://inundata.org/2012/06/01/markdown-and-the-future-of-collaborative-manuscript-writing/) or my post [here](https://blog.front-matter.de/posts/a-call-for-scholarly-markdown/), and the scientific manuscript [here](https://github.com/weecology/data-sharing-paper/).
+On Saturday, June 8th – exactly a month from today – the PLOS San Francisco offices will host a workshop/hackathon about using markdown for science. A lot of people are experimenting with markdown for authoring scientific articles – see blog posts [here](http://blog.yoavram.com/markx/), [here](http://inundata.org/2012/06/01/markdown-and-the-future-of-collaborative-manuscript-writing/) or my post here [@fennerCallScholarlyMarkdown2012a], and the scientific manuscript [here](https://github.com/weecology/data-sharing-paper/).
 
 Markdown is a simple markup language for text, and is primarily used for HTML content on the web, but can also be converted to PDF, LaTeX and others. One challenge with markdown is that there are a number of slightly different "flavors" out there, from the original markdown to multimarkdown, github-flavored markdown and pandoc. Some of the advanced formatting of scientific documents – tables, citations, math – is still a challenge for markdown.
 

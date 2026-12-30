@@ -26,7 +26,7 @@ This blog since earlier this month is no longer using a JAMStack [@fennerNowNati
 
 We expose all metadata via schema.org upon publication, which is parsed and converted to Crossref or DataCite XML using a GitHub Action. All the metadata we need (e.g. author, title, and publication date) are already exposed as schema.org. The only required element missing is the DOI.
 
-You can come up with your own unique DOI scheme, but it is easier (and [cooler](https://blog.front-matter.de/posts/cool-dois/)) using the [briard Ruby gem](https://rubygems.org/gems/briard) (version 2.4.2 and up) to generate a random DOI using your DOI prefix:
+You can come up with your own unique DOI scheme, but it is easier (and cooler [@fennerCoolDOIs2016]) using the [briard Ruby gem](https://rubygems.org/gems/briard) (version 2.4.2 and up) to generate a random DOI using your DOI prefix:
 
 `briard encode 10.53731 => https://doi.org/10.53731/cgdnpqv-vxss4fm `
 

@@ -19,7 +19,7 @@ One important outcome of the recent [Markdown for Science](https://github.com/sc
 
 > A reference implementation with documentation and tests
 
-As described by Karthik Ram ([31 flavors is great for ice cream but not markdown](https://github.com/scholmd/scholmd/wiki/workshop)), [me](https://blog.front-matter.de/posts/what-flavor-is-scholarly-markdown/@flavor) and [others](http://www.codinghorror.com/blog/2012/10/the-future-of-markdown.html), there is really a large number of markdown implementations to choose from, including
+As described by Karthik Ram ([31 flavors is great for ice cream but not markdown](https://github.com/scholmd/scholmd/wiki/workshop)), me and [others](http://www.codinghorror.com/blog/2012/10/the-future-of-markdown.html), there is really a large number of markdown implementations to choose from, including
 
 - John Gruber's [original Markdown](http://daringfireball.net/projects/markdown/)
 - [Github-flavored Markdown](https://help.github.com/articles/github-flavored-markdown)

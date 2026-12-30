@@ -25,7 +25,7 @@ The BarCamp format worked very well for us – we used traditional pen and paper
 <figcaption>Me, helping with session planning last Friday. Picture by <a href="http://edlf.wordpress.com/2010/05/07/bibcamp-2010-tag-1/">Martin Kramer</a> .</figcaption>
 </figure>
 
-I had suggested a session about [Institutional Bibliographies](https://blog.front-matter.de/posts/bibapp-mashups-for-universities). We combined this with two related suggestions and had a very interesting session about the communication of scientists with librarians. One interesting theme in the discussion was the notion that the scientific workflow seems to be broken at some specific steps, for example:
+I had suggested a session about Institutional Bibliographies [@fennerBibAppMashupsUniversities2010]. We combined this with two related suggestions and had a very interesting session about the communication of scientists with librarians. One interesting theme in the discussion was the notion that the scientific workflow seems to be broken at some specific steps, for example:
 
 ## Deposition of post-prints in institutional repositories
 
@@ -37,11 +37,11 @@ Rejected manuscripts are usually resubmitted to a different journal (most manusc
 
 ## Connecting scientists to publications
 
-This is a topic that I have written about before ([ORCID or how to build a unique identifier for scientists in 10 easy steps](https://blog.front-matter.de/posts/orcid-or-how-to-build-a-unique-identifier-for-scientists-in-10-easy-steps)). Until we have unique author identifiers, it is difficult or impossible to reliably find the papers published by a particular person (a good number of papers by Fenner M in PubMed are not written by me).
+This is a topic that I have written about before (ORCID or how to build a unique identifier for scientists in 10 easy steps [@fennerORCIDHowBuild2010a]). Until we have unique author identifiers, it is difficult or impossible to reliably find the papers published by a particular person (a good number of papers by Fenner M in PubMed are not written by me).
 
 ## Distributing papers for a journal club
 
-Another topic I have written about before ([Recipe: Distributing papers for a journal club](https://blog.front-matter.de/posts/recipe-distributing-papers-for-a-journal-club)). The problem is not only that email is really bad for sending PDF files to a group of people, but that most journals don't allow redistribution of their content, even within an institution with an institutional subscription.
+Another topic I have written about before (Recipe: Distributing papers for a journal club [@fennerRecipeDistributingPapers2009]). The problem is not only that email is really bad for sending PDF files to a group of people, but that most journals don't allow redistribution of their content, even within an institution with an institutional subscription.
 
 ## Citation counts
 
