@@ -24,7 +24,7 @@ While I think the ideas expressed in the blog post are still true, I also learne
 
 The biggest cost is obviously staff, so it is very important to automate the technical infrastructure as much as possible. Luckily many powerful services and best practices have been developed in the last few years, under the umbrella term [DevOps](http://theagileadmin.com/what-is-devops/). The first step is to go with a cloud infrastructure provider rather than hosting your own servers. While the cost seems higher on paper, it is much easier to automate infrastructure using a cloud provider if you have a small technical team. DataCite infrastructure has been hosted by **Amazon Web Services** (AWS) since the beginning, and we currently see have no plans to change that.
 
-A large number of tools integrate with AWS, three services that have become essential for DataCite in the past few months are [Terraform](https://terraform.io/), [Packer](https://www.packer.io/) and [Chef](https://blog.datacite.org/tips-for-the-non-profit-startup/):
+A large number of tools integrate with AWS, three services that have become essential for DataCite in the past few months are [Terraform](https://terraform.io/), [Packer](https://www.packer.io/) and [Chef](https://www.chef.io/):
 
 - **Terraform** treats infrastructure as code and allows us to have our AWS configuration (EC2 instances, Virtual Private Network, Security Groups, etc.) managed with a set of configuration files stored in a private git repo, e.g.
 
