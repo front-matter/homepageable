@@ -12,6 +12,8 @@ tags:
 doi: 10.53731/srw6n-p3r85
 license: CC-BY-4.0
 image: Caspar_David_Friedrich_-_Wanderer_above_the_Sea_of_Fog.jpeg
+comments:
+  id: "117874709628406151"
 ---
 
 Next week Rogue Scholar will have the inaugural General Assembly [@fennerDocumentsDecember162026] to become a German non-profit organization. Since its launch in April 2023 [@fennerRogueScholarNow2023a], Rogue Scholar has grown into a solid technical platform with more than 200 participating blogs publishing more than 50,000 blog posts, and a growing community of individual scholars and organizations that regularly read and write scholarly blogs. Despite these achievements there are still remaining challenges to address by Rogue Scholar, and I want to focus on four important ones below.
