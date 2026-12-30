@@ -12,6 +12,8 @@ tags:
 doi: 10.53731/xsm86-jq449
 license: CC-BY-4.0
 image: Bildschirmfoto-2026-11-26-um-15.46.02.png
+comments:
+  id: "117874792003539896"
 ---
 
 [InvenioRDM](https://inveniordm.docs.cern.ch/) is an open source repository management platform developed by more than 25 organizations coordinated by [CERN](https://home.cern/) and originally developed for [Zenodo](https://zenodo.org). InvenioRDM Starter, first announced [@fennerAnnouncingInvenioRDMStarter2024a] in June 2024, provides a simple option to get started with InvenioRDM: a prebuilt Docker image and a Docker compose file with reasonable defaults. First released with InvenioRDM v12, it has again been updated to work with InvenioRDM v14 [@vigerInvenioRDMV140Released2026e].
