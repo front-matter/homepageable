@@ -38,6 +38,8 @@ jobs:
         with:
           # The repository is public, so fetching LFS files needs no token.
           persist-credentials: false
+          # All commits, for the modification dates.
+          fetch-depth: 0
 
       # The images in content/ are stored with Git LFS. The archived PDFs are
       # too, but the build doesn't read them.

@@ -8,6 +8,13 @@ outputs:
   home: [html]
   taxonomy: [html]
 
+# The modification date of a page is that of its last commit, which needs the
+# full Git history (fetch-depth: 0 in the workflows). Without a commit, it is
+# lastmod or else date in the front matter.
+enableGitInfo: true
+frontmatter:
+  lastmod: [':git', lastmod, date]
+
 # Same paths as the blog on Ghost: /posts/<slug>/ and /tag/<slug>/.
 permalinks:
   term:
