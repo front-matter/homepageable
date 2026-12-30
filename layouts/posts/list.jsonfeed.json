@@ -7,7 +7,11 @@
   _references is an extension with the works in the post's list of references:
   the id is their DOI as URL, or else their URL, from the Zotero library, and
   reference is the formatted reference as plain text. A work with neither
-  DOI nor URL has no id. */ -}}
+  DOI nor URL has no id.
+
+  _affiliations is an extension of an author with their affiliations when the
+  post was published, main one first: the name, and the ROR ID as id if there
+  is one. */ -}}
 {{- $works := newScratch -}}
 {{- range resources.Get "bibliography/zotero.json" | transform.Unmarshal -}}
   {{- $works.SetInMap "ids" .id (cond (isset . "DOI") (printf "https://doi.org/%s" .DOI) (.URL | default "")) -}}
@@ -41,6 +45,13 @@
       {{- $person := dict "name" .name -}}
       {{- /* Quarto's keys: the author's url, or else their ORCID. */ -}}
       {{- with .url | default (cond (isset . "orcid") (printf "https://orcid.org/%s" .orcid) "") }}{{ $person = merge $person (dict "url" .) }}{{ end -}}
+      {{- $affiliations := slice -}}
+      {{- range .affiliations -}}
+        {{- $affiliation := dict "name" .name -}}
+        {{- with .ror }}{{ $affiliation = merge $affiliation (dict "id" .) }}{{ end -}}
+        {{- $affiliations = $affiliations | append $affiliation -}}
+      {{- end -}}
+      {{- with $affiliations }}{{ $person = merge $person (dict "_affiliations" .) }}{{ end -}}
       {{- $people = $people | append $person -}}
     {{- else -}}
       {{- $people = $people | append (dict "name" .) -}}
