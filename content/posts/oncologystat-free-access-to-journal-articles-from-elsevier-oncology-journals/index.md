@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cw8z
 license: CC-BY-4.0
 ---
 
-[OncologySTAT](https://web.archive.org/web/20120611101437/http://www.oncologystat.com/) is a new (it launched September 7) web portal by [Reed Elsevier](https://web.archive.org/web/20120611101437/http://http//us.elsevierhealth.com/) that offers, among many other things, full access to journal articles in Elsevier oncology journals.
+[OncologySTAT](https://web.archive.org/web/20120611101437/http://www.oncologystat.com/) is a new (it launched September 7) web portal by [Reed Elsevier](https://web.archive.org/web/20080724032536/http://www.us.elsevierhealth.com/) that offers, among many other things, full access to journal articles in Elsevier oncology journals.
 
 Elsevier hopes to generate enough revenue from selling advertising on the web site to compensate for (potentially) lost journal sales. This approach has long become a business model for many newspapers and magazines, but I haven't seen this before in scientific and medical publishing.
 

@@ -76,4 +76,4 @@ We are holding a Showcase event on January 12th at the British Library in London
 
 ## 11. Could you provide contact information for people that have further questions about PubMed Central?
 
-By all means, people can email us at [ukpmc@bl.uk](https://web.archive.org/web/20120611110953/mailto:ukpmc%40bl.uk) and my email is [Philip.Vaughan@bl.uk](https://web.archive.org/web/20120611110953/http://bl.uk/).
+By all means, people can email us at ukpmc\@bl.uk and my email is Philip.Vaughan\@bl.uk.

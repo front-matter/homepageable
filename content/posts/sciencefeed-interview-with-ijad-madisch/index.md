@@ -77,4 +77,4 @@ I am a co-founder and CEO of ResearchGATE and I am also working at Massachusetts
 
 ### 11. Could you provide contact information for people that have further questions about ScienceFeed?
 
-I can be contacted anytime at: [ijad.madisch@sciencefeed.com](https://web.archive.org/web/20120611032951/mailto:ijad.madisch@sciencefeed.com).
+I can be contacted anytime at: ijad.madisch\@sciencefeed.com.

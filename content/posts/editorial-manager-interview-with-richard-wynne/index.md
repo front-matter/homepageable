@@ -92,7 +92,7 @@ Back in 2002 Aries proposed an XML-based standard and anticipated that the "Subm
 
 ## 9. How can authors give feedback, e.g. to report problems or request features?
 
-Most user feedback comes indirectly via publishers so that they can filter editorial and policy questions. However, we are also happy to hear suggestions directly from users. They can reach us at [marketing@edmgr.com](https://web.archive.org/web/20150908031524/mailto:marketing%40edmgr.com). Users are also invited to talk to their journals/publishers about participating in User Group meetings (London and Boston) or the [Listserv](https://web.archive.org/web/20150908031524/http://www.editorialmanager.com/homepage/emdiscussion.html) discussions.
+Most user feedback comes indirectly via publishers so that they can filter editorial and policy questions. However, we are also happy to hear suggestions directly from users. They can reach us at marketing\@edmgr.com. Users are also invited to talk to their journals/publishers about participating in User Group meetings (London and Boston) or the [Listserv](https://web.archive.org/web/20150908031524/http://www.editorialmanager.com/homepage/emdiscussion.html) discussions.
 
 ## 10. What are your responsibilities within the Editorial Manager team?
 
