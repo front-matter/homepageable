@@ -1,6 +1,6 @@
 ---
 title: 'Papers: iTunes for your Scientific Papers'
-description:
+description: Papers is the new application from the folks that brought us 4Peaks and EnzymeX and other fine Macintosh programs for molecular biologists.
 date: 2007-05-01T08:35:00+01:00
 authors:
   # As in Quarto: url is the author's page, orcid the bare ORCID.
