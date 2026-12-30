@@ -14,6 +14,8 @@ doi: 10.53731/g6esn-r2018
 image: duck-head-drawing.jpg
 imageAlt: Color drawing of the head of a fulvous whistling duck, labeled by hand Dendrocygna fulva.
 imageCaption: "[Bird head drawing 575](https://www.flickr.com/photos/smithsonian/17189185436/). Robert Ridgway Papers, Smithsonian Institution Archives, [no known copyright restrictions](https://www.flickr.com/commons/usage/)."
+comments:
+  id: "117876632434614685"
 ---
 
 This week the Front Matter Blog migrated to a new blogging platform (Ghost -> Hugo). Hugo is a better fit for a single-author blog where I want to have full control over content and metadata and don't mind working in a text editor (Zed) and the command line (Ghostty). A nice side effect is that hosting a blog with a static site generator is much cheaper (basically free vs. about 30 EUR/month for hosted Ghost Pro) and safer (hosting public static files and no database or server infrastructure).
