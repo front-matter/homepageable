@@ -10,7 +10,7 @@ CSS := tailwindcss -i assets/css/site.css -o assets/css/tailwind.css
 DOI_PREFIX := 10.53731
 COMMONMETA_VERSION := v0.35.2
 COMMONMETA := .bin/commonmeta-$(COMMONMETA_VERSION)
-CITEPROC_VERSION := v0.2.1
+CITEPROC_VERSION := v0.2.2
 CITEPROC := .bin/citeproc-$(CITEPROC_VERSION)
 # The posts' bibliography: the Zotero library, with Zotero's citation keys.
 BIBLIOGRAPHY := assets/bibliography/zotero.json
