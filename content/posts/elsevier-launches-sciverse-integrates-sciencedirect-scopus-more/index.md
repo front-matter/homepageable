@@ -7,7 +7,7 @@ authors:
 - name: Martin Fenner
   orcid: 0000-0003-1419-2405
   affiliations:
-  - name: Hannover Medical School
+  - name: Medizinische Hochschule Hannover
     ror: https://ror.org/00f2yqf98
 doi: 10.53731/c6913yb-bwqqcty
 license: CC-BY-4.0
