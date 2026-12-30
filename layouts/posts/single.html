@@ -16,7 +16,13 @@
           {{- with $.Resources.Get . }}
             {{- $src := . }}
             {{- if and (reflect.IsImageResourceProcessable .) (gt .Width 1440) }}{{ $src = .Resize "1440x" }}{{ end }}
-            <img class="mb-8 w-full rounded-lg" src="{{ $src.RelPermalink }}"{{ if reflect.IsImageResourceWithMeta $src }} width="{{ $src.Width }}" height="{{ $src.Height }}"{{ end }} alt="{{ $.Params.imageAlt }}" />
+            <figure class="mb-8">
+              <img class="w-full rounded-lg" src="{{ $src.RelPermalink }}"{{ if reflect.IsImageResourceWithMeta $src }} width="{{ $src.Width }}" height="{{ $src.Height }}"{{ end }} alt="{{ $.Params.imageAlt }}" />
+              {{- /* Markdown: the title with a link to the source, creator and license. */}}
+              {{- with $.Params.imageCaption }}
+                <figcaption class="mt-2 text-sm text-gray-500 dark:text-gray-400 [&_a]:text-green-600 dark:[&_a]:text-green-500">{{ . | $.RenderString }}</figcaption>
+              {{- end }}
+            </figure>
           {{- end }}
         {{- end }}
         <h1 class="text-3xl font-extrabold tracking-tight text-gray-900 dark:text-gray-100 sm:text-4xl">{{ .Title }}</h1>

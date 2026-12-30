@@ -30,7 +30,7 @@ Hugo publishes the CSS that the Tailwind CLI compiles to `assets/css/tailwind.cs
 make post NAME=my-post
 ```
 
-creates the draft `content/posts/my-post/index.md`, published at `/posts/my-post/` once `draft` is `false`. The post gets a new DOI with the prefix 10.53731, generated with `commonmeta encode 10.53731`, using the Go version of [commonmeta](https://github.com/front-matter/commonmeta) that the first run installs into `.bin/` (set by `COMMONMETA_VERSION` in the `Makefile`). The DOI is only generated, not registered. Images go in the same directory; `image` in the front matter names the cover shown on the blog page.
+creates the draft `content/posts/my-post/index.md`, published at `/posts/my-post/` once `draft` is `false`. The post gets a new DOI with the prefix 10.53731, generated with `commonmeta encode 10.53731`, using the Go version of [commonmeta](https://github.com/front-matter/commonmeta) that the first run installs into `.bin/` (set by `COMMONMETA_VERSION` in the `Makefile`). The DOI is only generated, not registered. Images go in the same directory; `image` in the front matter names the cover shown on the blog page. `imageAlt` describes it, and `imageCaption` (Markdown) is shown below it, with its title, source and license.
 
 The blog has an RSS feed at `/posts/index.xml` with the latest 50 posts, and these [JSON Feeds](https://jsonfeed.org/version/1.1) with the full text (`layouts/_partials/jsonfeed/`):
 

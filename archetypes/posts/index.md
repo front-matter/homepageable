@@ -14,6 +14,8 @@ tags: []
 {{ with os.Getenv "HUGO_DOI" }}doi: {{ . }}
 {{ end -}}
 # image: cover.png # in this directory
+# imageAlt: What the image shows.
+# imageCaption: "[Title](https://example.org/source). Creator, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)."
 # bibliography: bibliography/{{ .Name }}.json # CSL-JSON, in assets/
 # funding: # grants, see readme.md
 #   - award:

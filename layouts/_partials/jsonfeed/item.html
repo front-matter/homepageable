@@ -23,6 +23,14 @@
 {{- $html = $html | replaceRE `(src|href)="#` (printf `$1="%s#` $permalink) -}}
 {{- $html = $html | replaceRE `(src|href)="/([^/"][^"]*)?"` (printf `$1="%s$2"` site.BaseURL) -}}
 {{- $html = $html | replaceRE `(src|href)="([^"#/:]+(/[^"]*)?)"` (printf `$1="%s$2"` $permalink) -}}
+{{- /* The image key is only an address, so a cover image with a caption is also put
+  in the text, for its title, source and license to travel with it. */ -}}
+{{- $page := . -}}
+{{- with and .Params.imageCaption .Params.image -}}
+  {{- with $page.Resources.Get . -}}
+    {{- $html = printf `<figure><img src="%s" alt="%s"><figcaption>%s</figcaption></figure>%s%s` .Permalink ($page.Params.imageAlt | default "" | htmlEscape) ($page.Params.imageCaption | $page.RenderString) "\n" $html -}}
+  {{- end -}}
+{{- end -}}
 {{- $item := dict
   "id" (cond (isset .Params "doi") (printf "https://doi.org/%s" .Params.doi) $permalink)
   "url" $permalink
@@ -32,7 +40,6 @@
   "date_modified" ((cond (.Lastmod.Before .Date) .Date .Lastmod).Format "2006-01-02T15:04:05Z07:00")
 -}}
 {{- with .Description }}{{ $item = merge $item (dict "summary" .) }}{{ end -}}
-{{- $page := . -}}
 {{- with .Params.image -}}
   {{- with $page.Resources.Get . -}}
     {{- $item = merge $item (dict "image" .Permalink) -}}
