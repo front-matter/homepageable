@@ -25,7 +25,7 @@ In the next few days, there will be sessions about lots of different topics in g
 
 I'm really looking forward to the flood of information that will hit me the next few days, and also to this blogging experience!
 
-Since the [blog is linked from the meeting website](https://web.archive.org/web/20130719070905/http://conventus.de/1292/), I'm hoping that some of the participants will comment on their impressions as well. Note for the Twitter people: I'll also try and hit out a few tweets as [@Argent23](https://web.archive.org/web/20130719070905/http://www.twitter.com/Argent23) with the hashtag \#gfg09.
+Since the [blog is linked from the meeting website](https://web.archive.org/web/20130719070905/http://conventus.de/1292/), I'm hoping that some of the participants will comment on their impressions as well. Note for the Twitter people: I'll also try and hit out a few tweets as [\@Argent23](https://web.archive.org/web/20130719070905/http://www.twitter.com/Argent23) with the hashtag \#gfg09.
 
 The following posts have appeared so far:
 

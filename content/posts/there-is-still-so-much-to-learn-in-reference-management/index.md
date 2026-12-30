@@ -40,7 +40,7 @@ In the last session I talked about non-traditional ways to find scientific liter
 - *Browse* – Scan tables of contents
 - Recommend – Recommendations by colleagues
 
-*Twitter* is just a modern tool for strategies *\#2* (check the Twitter list [@mfenner/science-journals](https://web.archive.org/web/20120611033209/http://twitter.com/mfenner/science-journals) for some science journals using Twitter to announce interesting articles) and *\#3* (papers recommended by friends you talk to via Twitter).
+*Twitter* is just a modern tool for strategies *\#2* (check the Twitter list [\@mfenner/science-journals](https://web.archive.org/web/20120611033209/http://twitter.com/mfenner/science-journals) for some science journals using Twitter to announce interesting articles) and *\#3* (papers recommended by friends you talk to via Twitter).
 
 The non-traditional approach basically lets other people do the work for you. Some examples include:
 

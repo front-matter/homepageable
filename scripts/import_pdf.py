@@ -51,11 +51,13 @@ ATTRIBUTES = re.compile(r'\s(rel|class|loading|srcset|sizes|width|height)="[^"]*
 # A citation key as Pandoc reads it after @: letters, digits and _, with
 # punctuation inside, or any characters in braces.
 CITATION_KEY = r"(?:\{[^}]*\}|\w(?:\w|[:.#$%&\-+?<>~/](?=\w))*)"
-# An @ that Pandoc would read as the start of a citation: at the start of a
-# line, after a space or an opening parenthesis.
-AT_SIGN = re.compile(r"(?:^|(?<=[\s(]))@(" + CITATION_KEY + ")", re.M)
-# Code, in which @ stays as it is: fenced blocks and inline code.
-CODE = re.compile(r"^```.*?^```|`[^`\n]*`", re.M | re.S)
+# An @ that Pandoc would read as the start of a citation: any that doesn't
+# follow a letter, a digit, a period or the backslash that escapes it.
+AT_SIGN = re.compile(r"(?<![^\W_])(?<![.\\])@(" + CITATION_KEY + ")")
+# Text in which @ stays as it is: fenced blocks, inline code, URLs and HTML tags.
+CODE = re.compile(
+    r"^```.*?^```|`[^`\n]*`|https?://[^\s<>)]+|</?[a-zA-Z][^>]*>", re.M | re.S
+)
 # Image formats by content type, for addresses whose extension doesn't match.
 IMAGE_TYPES = {
     "image/gif": ".gif",
@@ -242,8 +244,8 @@ def escape_at_signs(markdown: str, keys: set[str]) -> str:
     """Escape each @ that Pandoc would read as a citation, unless it cites a key.
 
     Every post has a bibliography, so a Fediverse address such as @index@... or
-    a BibTeX type such as @misc in the text would be a citation otherwise. Code
-    is left as it is.
+    a BibTeX type such as @misc in the text would be a citation otherwise. Code,
+    URLs and HTML tags are left as they are.
     """
 
     def escape(match: re.Match[str]) -> str:

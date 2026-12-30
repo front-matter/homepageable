@@ -24,9 +24,9 @@ You can also create a section with all the Twitter accounts you follow. Flipboar
 
 But Flipboard does something else. Rather than just displaying tweets, it follows the links provided in your Twitter stream and displays that information (photos, YouTube videos, blog posts, etc.). It can't handle all the links and for example has problems with links to FriendFeed (very common in my Twitter feed).
 
-To filter the information, you can also create sections from Twitter lists (or individual users). I had created lists with Science Journals ([@mfenner/science-journals](https://web.archive.org/web/20120628140034/https://twitter.com/mfenner/science-journals)) and Nature Network ([@mfenner/nature-network](https://web.archive.org/web/20120628140034/https://twitter.com/mfenner/nature-network)) bloggers in the past.
+To filter the information, you can also create sections from Twitter lists (or individual users). I had created lists with Science Journals ([\@mfenner/science-journals](https://web.archive.org/web/20120628140034/https://twitter.com/mfenner/science-journals)) and Nature Network ([\@mfenner/nature-network](https://web.archive.org/web/20120628140034/https://twitter.com/mfenner/nature-network)) bloggers in the past.
 
-Twitter lists are great for following meetings (e.g. [@BoraZ/scienceonline2010](https://web.archive.org/web/20120628140034/https://twitter.com/BoraZ/scienceonline2010)), but unfortunately Flipboard doesn't yet allow to create sections from Twitter hashtags (e.g. [\#scifoo](https://web.archive.org/web/20120628140034/https://twitter.com/#search?q=%23scifoo)).
+Twitter lists are great for following meetings (e.g. [\@BoraZ/scienceonline2010](https://web.archive.org/web/20120628140034/https://twitter.com/BoraZ/scienceonline2010)), but unfortunately Flipboard doesn't yet allow to create sections from Twitter hashtags (e.g. [\#scifoo](https://web.archive.org/web/20120628140034/https://twitter.com/#search?q=%23scifoo)).
 
 When you click on an individual entry, you will see a longer text, and also Tweets referring to that time as well as a link to the full-text article.
 
