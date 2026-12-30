@@ -1,7 +1,7 @@
 ---
 title: iTunes for your Scientific Papers
 description:
-date: 2007-05-01T08:35+01:00
+date: 2007-05-01T08:35:00+01:00
 authors:
   # As in Quarto: url is the author's page, orcid the bare ORCID.
   - name: Martin Fenner
