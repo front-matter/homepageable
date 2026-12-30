@@ -1,0 +1,38 @@
+{{- /* Metadata of a blog post in the head of its page, besides the description,
+  Open Graph and Twitter tags of Hextra and twitter_cards.html:
+
+  - citation_* (Highwire Press) for Google Scholar and reference managers. There is
+    no citation_journal_title: a post would be taken for a journal article.
+  - Open Graph tags that Hextra leaves out.
+  - Schema.org as JSON-LD, see schema-org.html. */ -}}
+{{- $item := partialCached "jsonfeed/item.html" . .RelPermalink }}
+<meta name="citation_title" content="{{ .Title }}" />
+{{- range $item.authors }}
+  <meta name="author" content="{{ .name }}" />
+  <meta name="citation_author" content="{{ .name }}" />
+  {{- range ._affiliations }}
+    <meta name="citation_author_institution" content="{{ .name }}" />
+  {{- end }}
+  {{- with .url }}{{ if in . "orcid.org/" }}
+    <meta name="citation_author_orcid" content="{{ . }}" />
+  {{- end }}{{ end }}
+{{- end }}
+<meta name="citation_publication_date" content="{{ .Date.Format "2006/01/02" }}" />
+{{- with .Params.doi }}
+  <meta name="citation_doi" content="{{ . }}" />
+{{- end }}
+<meta name="citation_publisher" content="{{ site.Title }}" />
+<meta name="citation_language" content="{{ .Params.language | default "en" }}" />
+<meta name="citation_fulltext_html_url" content="{{ .Permalink }}" />
+{{- with .Params.tags }}
+  <meta name="citation_keywords" content="{{ delimit . "; " }}" />
+{{- end }}
+<meta property="og:site_name" content="{{ site.Title }}" />
+<meta property="og:locale" content="en_US" />
+{{- range $item.authors }}{{ with .url }}
+  <meta property="article:author" content="{{ . }}" />
+{{- end }}{{ end }}
+{{- range .Params.tags }}
+  <meta property="article:tag" content="{{ . }}" />
+{{- end }}
+<script type="application/ld+json">{{ partial "schema-org.html" . | jsonify | safeJS }}</script>

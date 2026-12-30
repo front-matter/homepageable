@@ -1,0 +1,71 @@
+{{- /* A blog post as Schema.org BlogPosting (https://schema.org/BlogPosting), for
+  JSON-LD in the head of its page. The metadata is that of the JSON Feed. The @id
+  is the DOI as URL, by which commonmeta and others find the registered metadata.
+  Works cited have their DOI or URL as @id, and the formatted reference as name. */ -}}
+{{- $item := partialCached "jsonfeed/item.html" . .RelPermalink -}}
+{{- $blog := .CurrentSection -}}
+{{- $publisher := dict "@type" "Organization" "name" site.Title "url" site.BaseURL "logo" (absURL "apple-touch-icon.png") -}}
+{{- $post := dict
+  "@context" "https://schema.org"
+  "@type" "BlogPosting"
+  "@id" $item.id
+  "url" .Permalink
+  "mainEntityOfPage" (dict "@type" "WebPage" "@id" .Permalink)
+  "headline" .Title
+  "name" .Title
+  "datePublished" $item.date_published
+  "dateModified" $item.date_modified
+  "inLanguage" (.Params.language | default "en")
+  "wordCount" .WordCount
+  "isAccessibleForFree" true
+  "publisher" $publisher
+-}}
+{{- with .Params.doi -}}
+  {{- $post = merge $post (dict "identifier" (dict "@type" "PropertyValue" "propertyID" "DOI" "value" . "url" $item.id)) -}}
+{{- end -}}
+{{- with $item.summary }}{{ $post = merge $post (dict "description" .) }}{{ end -}}
+{{- with $item.image }}{{ $post = merge $post (dict "image" .) }}{{ end -}}
+{{- with $item.tags }}{{ $post = merge $post (dict "keywords" .) }}{{ end -}}
+{{- with .Params.license }}{{ $post = merge $post (dict "license" (index hugo.Data.licenses .).url) }}{{ end -}}
+{{- $part := dict "@type" "Blog" "name" site.Title "url" $blog.Permalink -}}
+{{- with $blog.Params.doi }}{{ $part = merge $part (dict "@id" (printf "https://doi.org/%s" .)) }}{{ end -}}
+{{- with $blog.Params.issn }}{{ $part = merge $part (dict "issn" .) }}{{ end -}}
+{{- $post = merge $post (dict "isPartOf" $part) -}}
+{{- $authors := slice -}}
+{{- range $item.authors -}}
+  {{- $author := dict "@type" "Person" "name" .name -}}
+  {{- with .url }}{{ $author = merge $author (dict "@id" . "url" .) }}{{ end -}}
+  {{- $affiliations := slice -}}
+  {{- range ._affiliations -}}
+    {{- $affiliation := dict "@type" "Organization" "name" .name -}}
+    {{- with .id }}{{ $affiliation = merge $affiliation (dict "@id" .) }}{{ end -}}
+    {{- $affiliations = $affiliations | append $affiliation -}}
+  {{- end -}}
+  {{- with $affiliations }}{{ $author = merge $author (dict "affiliation" .) }}{{ end -}}
+  {{- $authors = $authors | append $author -}}
+{{- end -}}
+{{- with $authors }}{{ $post = merge $post (dict "author" .) }}{{ end -}}
+{{- $grants := slice -}}
+{{- $funders := slice -}}
+{{- range $item._funding -}}
+  {{- $funder := dict "@type" "Organization" "name" .funder.name -}}
+  {{- with .funder.id }}{{ $funder = merge $funder (dict "@id" .) }}{{ end -}}
+  {{- $grant := dict "@type" "Grant" "funder" $funder -}}
+  {{- with .award.title }}{{ $grant = merge $grant (dict "name" .) }}{{ end -}}
+  {{- with .award.acronym }}{{ $grant = merge $grant (dict "alternateName" .) }}{{ end -}}
+  {{- with .award.number }}{{ $grant = merge $grant (dict "identifier" .) }}{{ end -}}
+  {{- with .award.uri }}{{ if hasPrefix . "http" }}{{ $grant = merge $grant (dict "@id" . "url" .) }}{{ end }}{{ end -}}
+  {{- $grants = $grants | append $grant -}}
+  {{- $funders = $funders | append (slice $funder) -}}
+{{- end -}}
+{{- with $grants }}{{ $post = merge $post (dict "funding" .) }}{{ end -}}
+{{- /* Also without the grant, for those who only know funder, such as commonmeta. */ -}}
+{{- with $funders | uniq }}{{ $post = merge $post (dict "funder" .) }}{{ end -}}
+{{- $citations := slice -}}
+{{- range $item._references -}}
+  {{- $work := dict "@type" "CreativeWork" "name" .reference -}}
+  {{- with .id }}{{ $work = merge $work (dict "@id" . "url" .) }}{{ end -}}
+  {{- $citations = $citations | append $work -}}
+{{- end -}}
+{{- with $citations }}{{ $post = merge $post (dict "citation" .) }}{{ end -}}
+{{- return $post -}}

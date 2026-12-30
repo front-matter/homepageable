@@ -10,6 +10,7 @@
   {{- end }}
 {{- end }}
 {{- if and .IsPage (eq .Section "posts") }}
+  {{- partial "post-metadata.html" . }}
   {{- with .OutputFormats.Get "jsonfeed" }}
     <link rel="alternate" type="{{ .MediaType.Type }}" href="{{ .Permalink }}" title="{{ $.Title }}" />
   {{- end }}
