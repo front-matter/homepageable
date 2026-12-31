@@ -16,8 +16,14 @@
           {{- with $.Resources.Get . }}
             {{- $src := . }}
             {{- if and (reflect.IsImageResourceProcessable .) (gt .Width 1440) }}{{ $src = .Resize "1440x" }}{{ end }}
+            {{- /* As wide as the text, but upright images narrower than that, such
+                   as book covers, aren't enlarged and have a maximum height. */}}
+            {{- $size := "w-full" }}
+            {{- if reflect.IsImageResourceWithMeta . }}
+              {{- if and (gt .Height .Width) (lt .Width 720) }}{{ $size = "h-auto max-h-128 w-auto max-w-full" }}{{ end }}
+            {{- end }}
             <figure class="mb-8">
-              <img class="w-full rounded-lg" src="{{ $src.RelPermalink }}"{{ if reflect.IsImageResourceWithMeta $src }} width="{{ $src.Width }}" height="{{ $src.Height }}"{{ end }} alt="{{ $.Params.imageAlt }}" />
+              <img class="{{ $size }} rounded-lg" src="{{ $src.RelPermalink }}"{{ if reflect.IsImageResourceWithMeta $src }} width="{{ $src.Width }}" height="{{ $src.Height }}"{{ end }} alt="{{ $.Params.imageAlt }}" />
               {{- /* Markdown: the title with a link to the source, creator and license. */}}
               {{- with $.Params.imageCaption }}
                 <figcaption class="mt-2 text-sm text-gray-500 dark:text-gray-400 [&_a]:text-green-600 dark:[&_a]:text-green-500">{{ . | $.RenderString }}</figcaption>
