@@ -21,7 +21,7 @@ Endnote is an essential bibliographic tool for scientific publishing. New versio
 
 ## Papers
 
-[Papers](https://web.archive.org/web/20120417213523/http://mekentosj.com/papers/) searches Pubmed and retrieves and stores PDF files. I'm a happy user and have reviewed it [elsewhere](https://web.archive.org/web/20120417213523/http://blog.xartrials.com/2007/5/1/papers-itunes-for-your-scientific-papers). Papers can't help with formatting your bibligraphy, but you can export your bibliography (e.g. to Endnote).
+[Papers](https://web.archive.org/web/20120417213523/http://mekentosj.com/papers/) searches Pubmed and retrieves and stores PDF files. I'm a happy user and have reviewed it elsewhere [@fennerPapersITunesYour2007]. Papers can't help with formatting your bibligraphy, but you can export your bibliography (e.g. to Endnote).
 
 ## Sente
 

@@ -121238,5 +121238,89 @@
         ]
       ]
     }
+  },
+  {
+    "id": "fennerScientificPublishingMicrosoft2007",
+    "type": "post-weblog",
+    "abstract": "Two important scientific journals recently stated that they cannot accept manuscripts written with Microsoft Word 2007, the .docx format: Nature and Science.",
+    "citation-key": "fennerScientificPublishingMicrosoft2007",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/s1cvy-6b584",
+    "ISSN": "2749-9952",
+    "language": "en",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Scientific Publishing and Microsoft Word 2007",
+    "URL": "https://front-matter.de/posts/scientific-publishing-and-microsoft-word-2007/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2007",
+          7,
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerPapersITunesYour2007",
+    "type": "post-weblog",
+    "abstract": "Papers is the new application from the folks that brought us 4Peaks and EnzymeX and other fine Macintosh programs for molecular biologists.",
+    "citation-key": "fennerPapersITunesYour2007",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/yhebc-avy02",
+    "ISSN": "2749-9952",
+    "language": "en",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Papers: iTunes for your Scientific Papers",
+    "URL": "https://front-matter.de/posts/papers-itunes-for-your-scientific-papers/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2007",
+          5,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerAmericanSocietyClinical2007",
+    "type": "post-weblog",
+    "abstract": "The blogosphere has been slow to discover large scientific meetings, and this year’s American Society of Clinical Oncology meeting, held in Chicago June 1-5, is no exception.",
+    "citation-key": "fennerAmericanSocietyClinical2007",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/dztwr-00q83",
+    "ISSN": "2749-9952",
+    "language": "en",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "American Society of Clinical Oncology (ASCO) 2007 Meeting",
+    "URL": "https://front-matter.de/posts/asco_2007_meeting/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2007",
+          6,
+          6
+        ]
+      ]
+    }
   }
 ]

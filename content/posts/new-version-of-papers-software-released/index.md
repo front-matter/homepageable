@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cw98
 license: CC-BY-4.0
 ---
 
-[Papers](https://web.archive.org/web/20120611104710/http://mekentosj.com/papers/) is Macintosh-only software to manage the PDF files of all the scientific papers you stored on your computer. I previously [wrote](https://web.archive.org/web/20120611104710/http://blog.xartrials.com/2007/5/1/papers-itunes-for-your-scientific-papers) about version 1.0 that appeared earlier this year.The new Version 1.5 is compatible with [Leopard](https://web.archive.org/web/20120611104710/http://www.apple.com/macosx/), the latest release of the Macintosh operating system. The biggest improvement is support for search engine plugins. With previous versions, only PubMed searches were possible, but now you can also search Google Scholar, Web of Science and others.
+[Papers](https://web.archive.org/web/20120611104710/http://mekentosj.com/papers/) is Macintosh-only software to manage the PDF files of all the scientific papers you stored on your computer. I previously wrote [@fennerPapersITunesYour2007] about version 1.0 that appeared earlier this year.The new Version 1.5 is compatible with [Leopard](https://web.archive.org/web/20120611104710/http://www.apple.com/macosx/), the latest release of the Macintosh operating system. The biggest improvement is support for search engine plugins. With previous versions, only PubMed searches were possible, but now you can also search Google Scholar, Web of Science and others.
 
 Papers is a wonderful piece of software that helps to organize the clutter of PDF files on your hard drive. My wish for version 2.0: integration of RSS feeds from journal table of contents or custom PubMed searches.
 

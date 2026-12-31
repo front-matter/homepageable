@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cwaj
 license: CC-BY-4.0
 ---
 
-In one of my first blog posts (before I joined Nature Network) about a year ago I wrote about the [American Society of Clinical Oncology (ASCO) 2007 Meeting](https://web.archive.org/web/20120611102648/http://blog.xartrials.com/2007/6/6/asco_2007_meeting). I was surprised that only a handful of blogs reported about the event, one of the largest and most important meetings for clinical cancer research.
+In one of my first blog posts (before I joined Nature Network) about a year ago I wrote about the American Society of Clinical Oncology (ASCO) 2007 Meeting [@fennerAmericanSocietyClinical2007]. I was surprised that only a handful of blogs reported about the event, one of the largest and most important meetings for clinical cancer research.
 
 One would think that blogging and scientific meetings would be a natural combination. Those that can't go to a meeting need a filtered summary, and a blogging scientist would be a perfect person for the job. The experience with blog posts about technology meetings also says that this should work. [In the Field](https://web.archive.org/web/20120611102648/http://blogs.nature.com/news/blog/) is Nature's blog about conferences and events and there is the occasional blog post about a meeting.
 

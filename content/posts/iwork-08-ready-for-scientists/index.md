@@ -15,7 +15,7 @@ doi: 10.53731/r294649-6f79289-8cw8p
 license: CC-BY-4.0
 ---
 
-Earlier this month, Apple announced the productivity suite [iWork 08](https://web.archive.org/web/20120610122831/http://www.apple.com/iwork/) for Macintosh users. iWork 08 includes Numbers, a new spreadsheet application and updated versions of the presentation and word processing applications Keynote and Pages. iWork runs natively (i.e. faster) on Intel Macs and can export to the Microsoft Office 2007 format (read [my blog post](https://web.archive.org/web/20120610122831/http://blog.xartrials.com/2007/7/9/scientific-publishing-and-microsoft-word-2007) about problems with this format for scientific publishing).
+Earlier this month, Apple announced the productivity suite [iWork 08](https://web.archive.org/web/20120610122831/http://www.apple.com/iwork/) for Macintosh users. iWork 08 includes Numbers, a new spreadsheet application and updated versions of the presentation and word processing applications Keynote and Pages. iWork runs natively (i.e. faster) on Intel Macs and can export to the Microsoft Office 2007 format (read my blog post about problems with this format for scientific publishing [@fennerScientificPublishingMicrosoft2007]).
 
 ## Numbers
 
