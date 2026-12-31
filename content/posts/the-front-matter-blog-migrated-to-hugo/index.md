@@ -11,6 +11,7 @@ authors:
       - name: Front Matter
 tags: [Hugo]
 doi: 10.53731/g6esn-r2018
+license: CC-BY-4.0
 image: duck-head-drawing.jpg
 imageAlt: Color drawing of the head of a fulvous whistling duck, labeled by hand Dendrocygna fulva.
 imageCaption: "[Bird head drawing 575](https://www.flickr.com/photos/smithsonian/17189185436/). Robert Ridgway Papers, Smithsonian Institution Archives, [no known copyright restrictions](https://www.flickr.com/commons/usage/)."

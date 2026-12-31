@@ -12,6 +12,7 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags: [Open Access]
 doi: 10.53731/hgwm1-z5w44
+license: CC-BY-4.0
 mastodon: false
 ---
 

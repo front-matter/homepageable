@@ -11,6 +11,7 @@ authors:
        ror: https://ror.org/00f2yqf98
 tags: [Open Access]
 doi: 10.53731/85fmf-1d064
+license: CC-BY-4.0
 mastodon: false
 ---
 

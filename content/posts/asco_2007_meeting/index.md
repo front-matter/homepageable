@@ -12,6 +12,7 @@ authors:
        ror: https://ror.org/00f2yqf98
 tags: [Cancer]
 doi: 10.53731/dztwr-00q83
+license: CC-BY-4.0
 mastodon: false
 ---
 
