@@ -1,0 +1,44 @@
+{{- /* Returns the metadata of a post as commonmeta (https://commonmeta.org), for
+  commonmeta.Convert, a template function of the Hugo built with goldmark-citeproc.
+  The abstract is left out: it would be most of the BibTeX.
+
+  Authors are maps with name (or family and given), orcid and url, or plain names.
+  The family name is the last word of a name, and a name without spaces is an
+  organization. */ -}}
+{{- $contributors := slice }}
+{{- range .Params.authors }}
+  {{- $author := . }}
+  {{- if not (reflect.IsMap .) }}{{ $author = dict "name" . }}{{ end }}
+  {{- $family := $author.family | default "" }}
+  {{- $given := $author.given | default "" }}
+  {{- $words := split ($author.name | default "") " " }}
+  {{- if and (not $family) (gt (len $words) 1) }}
+    {{- $family = index (last 1 $words) 0 }}
+    {{- $given = delimit (first (sub (len $words) 1) $words) " " }}
+  {{- end }}
+  {{- $contributor := dict "roles" (slice "Author") }}
+  {{- if $family }}
+    {{- $person := dict "family_name" $family "given_name" $given }}
+    {{- with $author.orcid }}{{ $person = merge $person (dict "id" (printf "https://orcid.org/%s" .)) }}{{ end }}
+    {{- $contributor = merge $contributor (dict "type" "Person" "person" $person) }}
+  {{- else }}
+    {{- $contributor = merge $contributor (dict "type" "Organization" "organization" (dict "name" $author.name)) }}
+  {{- end }}
+  {{- $contributors = $contributors | append $contributor }}
+{{- end }}
+{{- $container := dict "type" "Blog" "title" site.Title }}
+{{- with .CurrentSection.Params.issn }}
+  {{- $container = merge $container (dict "identifiers" (slice (dict "identifier" . "identifier_type" "ISSN"))) }}
+{{- end }}
+{{- $work := dict
+  "id" .Permalink
+  "type" "BlogPost"
+  "url" .Permalink
+  "title" (.Title | plainify | htmlUnescape | strings.TrimSpace)
+  "contributors" $contributors
+  "container" $container
+  "publisher" (dict "name" site.Title)
+  "date_published" (.Date.Format "2006-01-02") }}
+{{- with .Params.doi }}{{ $work = merge $work (dict "id" (printf "https://doi.org/%s" (lower .))) }}{{ end }}
+{{- with .Params.license }}{{ $work = merge $work (dict "license" (dict "id" . "url" (index hugo.Data.licenses .).url)) }}{{ end }}
+{{- return $work }}

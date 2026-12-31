@@ -47,18 +47,20 @@
             </span>
           {{- end }}</a>.</p>
       {{- end }}
-      {{- /* As Quarto's appendix with `citation` (v1.11, format-html-appendix.ts),
-             without its heading. */}}
-      <section id="citation" aria-label="Citation" class="mt-2 text-gray-900 dark:text-gray-100">
-        <div class="mb-[0.4em] text-[0.9em]">For attribution, please cite this work as:</div>
-        <div class="group flex items-start gap-3 border border-gray-200 p-[1em] text-[0.9em] dark:border-neutral-700">
-          <div class="csl-entry min-w-0 flex-1 [&_a]:wrap-anywhere [&_a]:text-green-600 dark:[&_a]:text-green-500">{{ partial "post-citation.html" . }}</div>
-          {{- /* Enabled by the script. Seen on hover and keyboard focus, and always
-                 on touch screens, which have no hover. */}}
-          <button type="button" hidden title="Copy citation" aria-label="Copy citation" class="shrink-0 cursor-pointer transition-opacity [@media(hover:hover)]:not-group-hover:not-focus-visible:opacity-0 text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100">
-            {{- partial "utils/icon.html" (dict "name" "copy" "attributes" `class="size-5" aria-hidden="true"`) }}
-            {{- partial "utils/icon.html" (dict "name" "check" "attributes" `class="hidden size-5 text-green-600 dark:text-green-500"`) -}}
-          </button>
+      {{- /* As Quarto's appendix with `citation` (v1.11, format-html-appendix.ts). */}}
+      {{- $work := partial "post-commonmeta.html" . }}
+      {{- $box := "group flex items-start gap-3 border border-gray-200 p-[1em] text-[0.9em] dark:border-neutral-700" }}
+      <section id="citation" aria-labelledby="citation-heading" class="mt-10 text-gray-900 dark:text-gray-100">
+        <h2 id="citation-heading" class="text-3xl font-semibold tracking-tight">Citation</h2>
+        <div class="mt-2 mb-[0.4em] text-[0.9em]">BibTeX citation:</div>
+        <div class="{{ $box }}">
+          <pre class="min-w-0 flex-1 whitespace-pre-wrap wrap-anywhere" data-copy><code>{{ commonmeta.Convert "bibtex" $work | strings.TrimSpace }}</code></pre>
+          {{- partial "inline/copy-button.html" "Copy BibTeX" }}
+        </div>
+        <div class="mt-4 mb-[0.4em] text-[0.9em]">For attribution, please cite this work as:</div>
+        <div class="{{ $box }}">
+          <div class="csl-entry min-w-0 flex-1 [&_a]:wrap-anywhere [&_a]:text-green-600 dark:[&_a]:text-green-500" data-copy>{{ commonmeta.Convert "citation" $work }}</div>
+          {{- partial "inline/copy-button.html" "Copy citation" }}
         </div>
         <span role="status" class="sr-only"></span>
         {{- $js := resources.Get "js/copy-citation.js" | minify | fingerprint }}
@@ -84,3 +86,12 @@
     {{- end }}
   </main>
 {{ end }}
+
+{{- /* Shown by assets/js/copy-citation.js. Seen on hover and keyboard focus, and
+       always on touch screens, which have no hover. */}}
+{{- define "_partials/inline/copy-button.html" }}
+  <button type="button" hidden title="{{ . }}" aria-label="{{ . }}" class="shrink-0 cursor-pointer transition-opacity [@media(hover:hover)]:not-group-hover:not-focus-visible:opacity-0 text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100">
+    {{- partial "utils/icon.html" (dict "name" "copy" "attributes" `class="size-5" aria-hidden="true"`) }}
+    {{- partial "utils/icon.html" (dict "name" "check" "attributes" `class="hidden size-5 text-green-600 dark:text-green-500"`) -}}
+  </button>
+{{- end }}

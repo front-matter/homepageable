@@ -40,6 +40,8 @@ The blog has an RSS feed at `/posts/index.xml` with the latest 50 posts, and the
 
 The head of each post has metadata for search engines and reference managers, from `layouts/_partials/post-metadata.html`: Schema.org `BlogPosting` as JSON-LD (`schema-org.html`), `citation_*` meta tags for Google Scholar and Zotero, and Open Graph tags. It is taken from the front matter by the template of the JSON Feed, so there is nothing to add to a post. The DOI and ISSN of the blog are in `content/posts/_index.md`.
 
+The BibTeX and the formatted citation below each post are written by `commonmeta.Convert`, from the metadata in `layouts/_partials/post-commonmeta.html`.
+
 In the JSON Feeds, `_references` lists the works a post cites, each with `id` (the DOI as URL, or else the URL) and `reference` (the formatted reference as plain text), and `_affiliations` lists the affiliations of an author, each with `name` and, if known, `id` (the ROR ID as URL).
 
 Grants go in the front matter as `funding`, and are listed as `_funding` in the JSON Feed, in the structure of [Egon Willighagen's extension](https://github.com/egonw/JSONFeed-extensions):
