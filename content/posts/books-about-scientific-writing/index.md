@@ -18,7 +18,7 @@ image: 9780521878906.jpeg
 
 Last weekend I visited my brother-in-law in Cambridge (UK). In the Cambridge University Press bookstore I found the wonderful little book How to Write and Illustrate a Scientific Paper by Björn Gustavii [-@gustaviiHowWriteIllustrate2003]. On less than 150 pages B. Gustavii gives a good summary of the typical problems and their solutions. He encourages the reader to avoid unnecessary verbosity, use the active voice more often, draw less complicated charts and to be very careful with statistics.
 
-A few years ago I bought an old copy of Scientific Writing by Lester S. King and Charles G. Roland (Journal of the American Medical Association 1968). King and Roland encourage the reader to avoid unnecessary verbosity and use the active voice more often (they don't talk much about graphs and statistics). Scientific writing seemed to have almost the same problems 40 years ago. This raises two interesting questions:
+A few years ago I bought an old copy of Scientific Writing by Lester S. King and Charles G. Roland [-@kingScientificWriting1968]. King and Roland encourage the reader to avoid unnecessary verbosity and use the active voice more often (they don't talk much about graphs and statistics). Scientific writing seemed to have almost the same problems 40 years ago. This raises two interesting questions:
 
 - Could the writing of the average scientific paper be improved and are we in need of these books?
 - Does the quality of the writing help in getting a paper accepted? In other words, should I make the effort and improve my writing skills or should I rather do experiments?

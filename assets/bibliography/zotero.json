@@ -121468,5 +121468,33 @@
         ]
       ]
     }
+  },
+  {
+    "id": "kingScientificWriting1968",
+    "type": "book",
+    "call-number": "Q179 .K55",
+    "citation-key": "kingScientificWriting1968",
+    "language": "en",
+    "number-of-pages": "133",
+    "publisher": "American Medical Association",
+    "publisher-place": "Chicago",
+    "title": "Scientific Writing",
+    "author": [
+      {
+        "family": "King",
+        "given": "Lester S."
+      },
+      {
+        "family": "Roland",
+        "given": "Charles G."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "1968"
+        ]
+      ]
+    }
   }
 ]
