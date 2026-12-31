@@ -85,6 +85,12 @@ body {
    (div#refs, div.csl-entry). The rules are Pandoc's CSS for citations
    (templates/styles.citations.html), which Quarto uses too. Pandoc sets the
    space between entries from the style's entry-spacing, 0 for APA. */
+/* Break long links and words that don't fit in a line, so that pages don't scroll
+   sideways on phones. */
+.post-body {
+  overflow-wrap: break-word;
+}
+
 /* Headings in posts, including References, without Hextra's line below and
    with less space between the heading and what follows. */
 .post-body h2 {
