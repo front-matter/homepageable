@@ -1,4 +1,6 @@
-# Licenses of posts, by SPDX id (the `license` front matter key).
+# Licenses of posts, by SPDX id (the `license` front matter key),
+# with the names of their icons in icons.yaml.
 CC-BY-4.0:
   name: Creative Commons Attribution 4.0
   url: https://creativecommons.org/licenses/by/4.0/
+  icons: [cc, cc-by]

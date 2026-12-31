@@ -34,7 +34,12 @@
         {{- /* An SPDX id, e.g. CC-BY-4.0. */}}
         {{- $license := index hugo.Data.licenses . }}
         {{- if not $license }}{{ errorf "%s: license %q is not in data/licenses.yaml" $.File.Path . }}{{ end }}
-        <p class="mt-12 text-sm text-gray-500 dark:text-gray-400">© {{ $.Date.Format "2006" }} {{ with $.Params.authors }}{{ range $i, $a := . }}{{ if $i }}, {{ end }}{{ if reflect.IsMap $a }}{{ $a.name }}{{ else }}{{ $a }}{{ end }}{{ end }}{{ end }}. Published under the <a rel="license" href="{{ $license.url }}" class="text-green-600 dark:text-green-500">{{ $license.name }}</a> license.</p>
+        <p class="mt-12 text-sm text-gray-500 dark:text-gray-400">© {{ $.Date.Format "2006" }} {{ with $.Params.authors }}{{ range $i, $a := . }}{{ if $i }}, {{ end }}{{ if reflect.IsMap $a }}{{ $a.name }}{{ else }}{{ $a }}{{ end }}{{ end }}{{ end }}. Published under the <a rel="license" href="{{ $license.url }}" class="text-green-600 dark:text-green-500">{{ $license.name }} license
+          {{- with $license.icons }}
+            <span class="ml-1 inline-flex gap-1 align-[-0.2em]" aria-hidden="true">
+              {{- range . }}{{ partial "utils/icon.html" (dict "name" . "attributes" `class="h-[1.2em] w-[1.2em]"`) }}{{ end -}}
+            </span>
+          {{- end }}</a></p>
       {{- end }}
       {{- /* As Quarto's appendix with `citation` (v1.11, format-html-appendix.ts). */}}
       <section id="citation" class="mt-4 text-gray-900 dark:text-gray-100">
