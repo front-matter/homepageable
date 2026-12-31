@@ -121322,5 +121322,151 @@
         ]
       ]
     }
+  },
+  {
+    "id": "gustaviiHowWriteIllustrate2003",
+    "type": "book",
+    "call-number": "T11 .G86 2003",
+    "citation-key": "gustaviiHowWriteIllustrate2003",
+    "ISBN": "978-0-521-82323-4",
+    "number-of-pages": "141",
+    "publisher": "Cambridge University Press",
+    "publisher-place": "Cambridge ; New York",
+    "source": "Library of Congress ISBN",
+    "title": "How to write & illustrate a scientific paper",
+    "author": [
+      {
+        "family": "Gustavii",
+        "given": "Björn"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2003"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "goodmanMedicalWritingPrescription2006",
+    "type": "book",
+    "citation-key": "goodmanMedicalWritingPrescription2006",
+    "edition": "3",
+    "ISBN": "978-0-521-85857-1",
+    "language": "en",
+    "number-of-pages": "253",
+    "publisher": "Cambridge University Press",
+    "publisher-place": "Cambridge",
+    "title": "Medical Writing: A Prescription for Clarity",
+    "author": [
+      {
+        "family": "Goodman",
+        "given": "Neville W."
+      },
+      {
+        "family": "Edwards",
+        "given": "Martin B."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2006"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "strunkElementsStyle2000",
+    "type": "book",
+    "citation-key": "strunkElementsStyle2000",
+    "edition": "4",
+    "ISBN": "978-0-205-30902-3",
+    "language": "en",
+    "number-of-pages": "105",
+    "publisher": "Longman",
+    "publisher-place": "New York",
+    "title": "The Elements of Style",
+    "author": [
+      {
+        "family": "Strunk",
+        "given": "William",
+        "suffix": "Jr."
+      },
+      {
+        "family": "White",
+        "given": "E. B."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2000"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "tufteVisualDisplayQuantitative2001",
+    "type": "book",
+    "citation-key": "tufteVisualDisplayQuantitative2001",
+    "edition": "2",
+    "ISBN": "978-0-9613921-4-7",
+    "language": "en",
+    "number-of-pages": "197",
+    "publisher": "Graphics Press",
+    "publisher-place": "Cheshire, Conn.",
+    "title": "The Visual Display of Quantitative Information",
+    "author": [
+      {
+        "family": "Tufte",
+        "given": "Edward R."
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2001"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "haynesClinicalEpidemiologyHow2006",
+    "type": "book",
+    "citation-key": "haynesClinicalEpidemiologyHow2006",
+    "edition": "3",
+    "ISBN": "978-0-7817-4524-6",
+    "language": "en",
+    "number-of-pages": "496",
+    "publisher": "Lippincott Williams & Wilkins",
+    "publisher-place": "Philadelphia",
+    "title": "Clinical Epidemiology: How to Do Clinical Practice Research",
+    "author": [
+      {
+        "family": "Haynes",
+        "given": "R. Brian"
+      },
+      {
+        "family": "Sackett",
+        "given": "David L."
+      },
+      {
+        "family": "Guyatt",
+        "given": "Gordon H."
+      },
+      {
+        "family": "Tugwell",
+        "given": "Peter"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2006"
+        ]
+      ]
+    }
   }
 ]
