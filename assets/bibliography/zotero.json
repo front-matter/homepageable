@@ -121568,5 +121568,29 @@
         ]
       ]
     }
+  },
+  {
+    "id": "goldacreBadScience2008",
+    "type": "book",
+    "citation-key": "goldacreBadScience2008",
+    "ISBN": "978-0-00-724019-7",
+    "language": "en",
+    "number-of-pages": "338",
+    "publisher": "Fourth Estate",
+    "publisher-place": "London",
+    "title": "Bad Science",
+    "author": [
+      {
+        "family": "Goldacre",
+        "given": "Ben"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008"
+        ]
+      ]
+    }
   }
 ]

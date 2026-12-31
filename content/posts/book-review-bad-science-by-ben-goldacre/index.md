@@ -16,7 +16,7 @@ license: CC-BY-4.0
 image: 51YX1oB8D-L._SX328_BO1-204-203-200_.jpg
 ---
 
-Ben Goldacre: Bad Science. Published September 2008 by Fourth Estate Ltd. Paperback, 352 pages, ISBN 0007240198
+Ben Goldacre [-@goldacreBadScience2008]: Bad Science.
 
 [Ben Goldacre](https://web.archive.org/web/20150922174108/http://network.nature.com/people/UA495AB88/profile), blogger of the [Bad Science](https://web.archive.org/web/20150922174108/http://www.badscience.net/) column in the Guardian newspaper, in September published a book based on material from his blog. Just like the newspaper column, the book is primarily intended for a general audience rather than the trained scientist or medical doctor. And it helps to live in Great Britain, where most of the examples of bad science given in the book happened.
 
