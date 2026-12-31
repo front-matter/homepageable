@@ -121496,5 +121496,77 @@
         ]
       ]
     }
+  },
+  {
+    "id": "yauVisualizeThisFlowingData2011",
+    "type": "book",
+    "citation-key": "yauVisualizeThisFlowingData2011",
+    "ISBN": "978-0-470-94488-2",
+    "language": "en",
+    "number-of-pages": "358",
+    "publisher": "Wiley",
+    "publisher-place": "Indianapolis, Ind.",
+    "title": "Visualize This: The FlowingData Guide to Design, Visualization, and Statistics",
+    "author": [
+      {
+        "family": "Yau",
+        "given": "Nathan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2011"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "nielsenReinventingDiscoveryNew2011",
+    "type": "book",
+    "citation-key": "nielsenReinventingDiscoveryNew2011",
+    "ISBN": "978-0-691-14890-8",
+    "language": "en",
+    "number-of-pages": "264",
+    "publisher": "Princeton University Press",
+    "publisher-place": "Princeton, N.J.",
+    "title": "Reinventing Discovery: The New Era of Networked Science",
+    "author": [
+      {
+        "family": "Nielsen",
+        "given": "Michael"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2011"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "shirkyCognitiveSurplusCreativity2010",
+    "type": "book",
+    "citation-key": "shirkyCognitiveSurplusCreativity2010",
+    "ISBN": "978-1-59420-253-7",
+    "language": "en",
+    "number-of-pages": "242",
+    "publisher": "Penguin Press",
+    "publisher-place": "New York",
+    "title": "Cognitive Surplus: Creativity and Generosity in a Connected Age",
+    "author": [
+      {
+        "family": "Shirky",
+        "given": "Clay"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2010"
+        ]
+      ]
+    }
   }
 ]

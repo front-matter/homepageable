@@ -17,7 +17,7 @@ license: CC-BY-4.0
 image: visualize-this-drop.jpg
 ---
 
-In July Wiley published the book ****[Visualize This – The Flowing Data Guide to Design, Visualization and Statistics](https://web.archive.org/web/20120611111645/http://book.flowingdata.com/)****. The book is written by Nathan Yau, and he is of course also behind the popular [FlowingData](https://web.archive.org/web/20120611111645/http://flowingdata.com/) blog about the same topic. This is a short review of the book.
+In July Wiley published the book ****Visualize This – The Flowing Data Guide to Design, Visualization and Statistics**** [@yauVisualizeThisFlowingData2011]. The book is written by Nathan Yau, and he is of course also behind the popular [FlowingData](https://web.archive.org/web/20120611111645/http://flowingdata.com/) blog about the same topic. This is a short review of the book.
 
 Please keep in mind that I'm no expert in data visualization. The book is written for people like me, an expert in the topic will probably look at the book differently.
 

@@ -16,7 +16,7 @@ license: CC-BY-4.0
 image: Reinventing_Discovery.jpeg
 ---
 
-Reinventing Discovery, the book by Michael Nielsen we all have been waiting for, has finally been published on Friday. Today I flew to Boston for the Microsoft Research eScience Workshop: Transforming Scholarly Communication, and reading the book on the plane was the perfect preparation for the workshop.
+Reinventing Discovery, the book by Michael Nielsen [-@nielsenReinventingDiscoveryNew2011] we all have been waiting for, has finally been published on Friday. Today I flew to Boston for the Microsoft Research eScience Workshop: Transforming Scholarly Communication, and reading the book on the plane was the perfect preparation for the workshop.
 
 Michael says in the book:
 
