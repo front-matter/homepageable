@@ -1,7 +1,7 @@
 {{- /* The metadata of a post, as in Quarto's default title block (v1.11,
   templates/title-metadata.html and title-block.scss), under small uppercase
   headings in two columns: authors next to their affiliations, if any author
-  has one, then the published and modified dates, and the DOI.
+  has one, then the published and modified dates, the DOI, and the tags.
 
   Authors are maps with Quarto's keys: name, url (the name links to it),
   orcid (the bare ORCID, shown as ORCID icon), and affiliations (maps with
@@ -82,6 +82,16 @@
           <a href="https://doi.org/{{ . }}" class="{{ $link }} [overflow-wrap:anywhere]">https://doi.org/{{ . }}</a>
         </p>
       </div>
+      </div>
+    {{- end }}
+    {{- with .GetTerms "tags" }}
+      <div>
+        <div class="{{ $heading }}">{{ cond (gt (len .) 1) "Tags" "Tag" }}</div>
+        <div class="{{ $contents }}">
+          <p class="mb-[0.1em]">
+            {{- range $i, $tag := . }}{{ if $i }}, {{ end }}<a href="{{ .RelPermalink }}" class="{{ $link }}">{{ .LinkTitle }}</a>{{ end -}}
+          </p>
+        </div>
       </div>
     {{- end }}
   </div>
