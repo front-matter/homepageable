@@ -12,6 +12,8 @@ tags:
 - Open Infrastructure
 - Metadata
 - Commonmeta
+keywords:
+- Information Systems
 doi: 10.53731/sq5vs-mvv29
 rogueScholarId: fzgg6-ata09
 license: CC-BY-4.0

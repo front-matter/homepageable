@@ -10,6 +10,8 @@ authors:
   - name: Front Matter
 tags:
 - Rogue Scholar
+keywords:
+- Information Systems
 doi: 10.53731/9s79t-dn14
 rogueScholarId: h8njz-96w98
 license: CC-BY-4.0

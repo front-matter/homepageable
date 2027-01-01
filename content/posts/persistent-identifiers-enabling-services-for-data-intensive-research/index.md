@@ -11,6 +11,9 @@ authors:
     ror: https://ror.org/04wxnsj81
 tags:
 - Meeting Report
+keywords:
+- Information Systems
+- Research Data Management Practices
 doi: 10.53731/r796skh-97aq74v-ag4gb
 rogueScholarId: t89ad-nve39
 license: CC-BY-4.0

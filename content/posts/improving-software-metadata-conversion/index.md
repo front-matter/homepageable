@@ -10,6 +10,10 @@ authors:
   - name: Front Matter
 tags:
 - Metadata
+keywords:
+- Information Systems
+- Information Systems and Management
+- Scientific Computing and Data Management
 doi: 10.53731/rdv0jyq-vpb7a9j-zwqzg
 rogueScholarId: 35gtw-3vy02
 license: CC-BY-4.0

@@ -11,6 +11,10 @@ authors:
     ror: https://ror.org/008zgvp64
 tags:
 - Feature
+keywords:
+- Information Systems
+- Information Systems and Management
+- Academic Publishing and Open Access
 doi: 10.53731/r294649-6f79289-8cvzy
 rogueScholarId: h2g8x-ejt39
 license: CC-BY-4.0

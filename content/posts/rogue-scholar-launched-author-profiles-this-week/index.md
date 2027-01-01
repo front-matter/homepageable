@@ -10,6 +10,8 @@ authors:
 tags:
 - Rogue Scholar
 - InvenioRDM
+keywords:
+- Information Systems
 doi: 10.53731/204cn-q6m42
 rogueScholarId: vf0af-gzy05
 license: CC-BY-4.0

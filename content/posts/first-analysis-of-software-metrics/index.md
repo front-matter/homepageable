@@ -11,6 +11,9 @@ authors:
     ror: https://ror.org/008zgvp64
 tags:
 - Feature
+keywords:
+- Information Systems
+- Software Engineering Research
 doi: 10.53731/r294649-6f79289-8cvzx
 rogueScholarId: cszfm-sme84
 license: CC-BY-4.0

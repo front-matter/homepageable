@@ -11,6 +11,8 @@ authors:
 tags:
 - Rogue Scholar
 - Open Infrastructure
+keywords:
+- Information Systems
 doi: 10.53731/c09py-3we11
 rogueScholarId: gkvx0-0v643
 license: CC-BY-4.0

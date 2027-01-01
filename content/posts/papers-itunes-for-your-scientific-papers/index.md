@@ -11,6 +11,8 @@ authors:
      - name: Medizinische Hochschule Hannover
        ror: https://ror.org/00f2yqf98
 tags: [News]
+keywords:
+- Information Systems
 doi: 10.53731/yhebc-avy02
 rogueScholarId: wwscz-pr295
 license: CC-BY-4.0

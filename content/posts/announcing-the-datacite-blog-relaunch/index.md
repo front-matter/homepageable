@@ -11,6 +11,9 @@ authors:
     ror: https://ror.org/04wxnsj81
 tags:
 - News
+keywords:
+- Information Systems
+- Web Data Mining and Analysis
 doi: 10.53731/r79szbh-97aq74v-ag4ze
 rogueScholarId: eza1n-99g80
 license: CC-BY-4.0

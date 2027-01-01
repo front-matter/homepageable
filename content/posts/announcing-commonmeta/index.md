@@ -11,6 +11,8 @@ authors:
 tags:
 - Metadata
 - Commonmeta
+keywords:
+- Information Systems
 doi: 10.53731/cp7apdj-jk5f471
 rogueScholarId: mbps3-mv665
 license: CC-BY-4.0

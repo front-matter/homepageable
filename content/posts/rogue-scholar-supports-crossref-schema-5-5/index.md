@@ -12,6 +12,8 @@ tags:
 - Metadata
 - Commonmeta
 - InvenioRDM
+keywords:
+- Information Systems
 doi: 10.53731/kct5e-8fn82
 rogueScholarId: 50qss-rnh02
 license: CC-BY-4.0

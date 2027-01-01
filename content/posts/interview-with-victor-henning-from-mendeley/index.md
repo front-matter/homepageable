@@ -11,6 +11,8 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags:
 - Interviews
+keywords:
+- Information Systems
 doi: 10.53731/eewgt6b-bh097qd
 rogueScholarId: jh7gj-gwt03
 license: CC-BY-4.0

@@ -12,6 +12,8 @@ authors:
 tags:
 - Meeting Report
 - Open Infrastructure
+keywords:
+- Information Systems
 doi: 10.53731/r294649-6f79289-8cw6b
 rogueScholarId: 3cm3w-2xy08
 license: CC-BY-4.0

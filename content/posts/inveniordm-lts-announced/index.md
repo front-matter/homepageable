@@ -11,6 +11,9 @@ authors:
 tags:
 - Open Infrastructure
 - InvenioRDM
+keywords:
+- Information Systems
+- Research Data Management Practices
 doi: 10.53731/r8c26t1-97aq74v-ag66m
 rogueScholarId: hm9se-2hc54
 license: CC-BY-4.0

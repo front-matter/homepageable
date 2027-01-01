@@ -11,6 +11,8 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags:
 - Meeting Report
+keywords:
+- Information Systems
 doi: 10.53731/r294649-6f79289-8cw52
 rogueScholarId: jd82b-2a085
 license: CC-BY-4.0

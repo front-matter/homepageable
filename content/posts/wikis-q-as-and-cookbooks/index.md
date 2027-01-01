@@ -12,6 +12,8 @@ authors:
 tags:
 - Meeting Report
 - Science Hack
+keywords:
+- Information Systems
 doi: 10.53731/r294649-6f79289-8cw64
 rogueScholarId: 6zwph-0f745
 license: CC-BY-4.0

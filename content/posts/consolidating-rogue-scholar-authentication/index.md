@@ -11,6 +11,9 @@ authors:
 tags:
 - Rogue Scholar
 - InvenioRDM
+keywords:
+- Information Systems
+- Research Data Management Practices
 doi: 10.53731/5q274-3e235
 rogueScholarId: gwcxt-xed02
 license: CC-BY-4.0

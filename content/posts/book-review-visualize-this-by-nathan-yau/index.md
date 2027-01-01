@@ -12,6 +12,10 @@ authors:
 tags:
 - Book Review
 - Chart
+keywords:
+- Information Systems
+- Computer Vision and Pattern Recognition
+- Data Visualization and Analytics
 doi: 10.53731/r294649-6f79289-8cw6f
 rogueScholarId: bmxtn-13w48
 license: CC-BY-4.0

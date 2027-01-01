@@ -11,6 +11,8 @@ authors:
     ror: https://ror.org/008zgvp64
 tags:
 - Chart
+keywords:
+- Information Systems
 doi: 10.53731/r294649-6f79289-8cw15
 rogueScholarId: b02sv-tpv23
 license: CC-BY-4.0

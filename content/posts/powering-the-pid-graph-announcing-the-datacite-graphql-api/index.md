@@ -11,6 +11,10 @@ authors:
     ror: https://ror.org/04wxnsj81
 tags:
 - Metadata
+keywords:
+- Information Systems
+- Computer Vision and Pattern Recognition
+- Graph Theory and Algorithms
 doi: 10.53731/r79rkf1-97aq74v-ag4pj
 rogueScholarId: vjmrk-jye97
 funding:

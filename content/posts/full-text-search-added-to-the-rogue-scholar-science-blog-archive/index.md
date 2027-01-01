@@ -11,6 +11,10 @@ authors:
 tags:
 - Feature
 - Rogue Scholar
+keywords:
+- Information Systems
+- Safety Research
+- Academic integrity and plagiarism
 doi: 10.53731/80awr-zcc48
 rogueScholarId: 28sg2-v9r46
 license: CC-BY-4.0

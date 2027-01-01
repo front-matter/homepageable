@@ -10,6 +10,8 @@ authors:
   - name: Front Matter
 tags:
 - Open Infrastructure
+keywords:
+- Information Systems
 doi: 10.53731/4nwxn-frt36
 rogueScholarId: 6sp6m-3w504
 license: CC-BY-4.0

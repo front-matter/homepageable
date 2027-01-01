@@ -11,6 +11,10 @@ authors:
 tags:
 - Rogue Scholar
 - Open Infrastructure
+keywords:
+- Information Systems
+- Information Systems and Management
+- Scientific Computing and Data Management
 doi: 10.53731/8gmaq-t7s42
 rogueScholarId: yr8nb-m8s34
 license: CC-BY-4.0

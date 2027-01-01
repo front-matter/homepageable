@@ -11,6 +11,10 @@ authors:
     ror: https://ror.org/008zgvp64
 tags:
 - Markdown
+keywords:
+- Information Systems
+- Computational Theory and Mathematics
+- Mathematics, Computing, and Information Processing
 doi: 10.53731/r294649-6f79289-8cvzt
 rogueScholarId: p5m95-s4682
 license: CC-BY-4.0

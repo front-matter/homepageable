@@ -11,6 +11,9 @@ authors:
     ror: https://ror.org/04wxnsj81
 tags:
 - Meeting Report
+keywords:
+- Information Systems
+- Library Science and Information Systems
 doi: 10.53731/r79y01h-97aq74v-ag5dw
 rogueScholarId: qhyw6-0dk03
 license: CC-BY-4.0

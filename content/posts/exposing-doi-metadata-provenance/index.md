@@ -11,6 +11,10 @@ authors:
     ror: https://ror.org/04wxnsj81
 tags:
 - Metadata
+keywords:
+- Information Systems
+- Information Systems and Management
+- Scientific Computing and Data Management
 doi: 10.53731/r79sd61-97aq74v-ag4w1
 rogueScholarId: dr8ps-gmj19
 license: CC-BY-4.0

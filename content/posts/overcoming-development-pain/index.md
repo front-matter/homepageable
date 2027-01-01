@@ -11,6 +11,8 @@ authors:
     ror: https://ror.org/04wxnsj81
 tags:
 - Feature
+keywords:
+- Information Systems
 doi: 10.53731/r79t1hh-97aq74v-ag504
 rogueScholarId: khqmm-jtv33
 license: CC-BY-4.0

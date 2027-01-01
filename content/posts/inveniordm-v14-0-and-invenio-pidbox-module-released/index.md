@@ -11,6 +11,10 @@ tags:
 - InvenioRDM
 - Commonmeta
 - Rogue Scholar
+keywords:
+- Information Systems
+- Information Systems and Management
+- Scientific Computing and Data Management
 doi: 10.53731/fqvcp-0bw56
 rogueScholarId: nfty5-6e271
 license: CC-BY-4.0

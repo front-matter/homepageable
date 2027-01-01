@@ -11,6 +11,10 @@ authors:
 tags:
 - News
 - Rogue Scholar
+keywords:
+- Information Systems
+- Information Systems and Management
+- Academic Publishing and Open Access
 doi: 10.53731/9z6rz5d-djbay0y
 rogueScholarId: 9bnrc-a6y78
 license: CC-BY-4.0

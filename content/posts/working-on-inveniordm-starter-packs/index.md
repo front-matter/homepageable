@@ -9,6 +9,8 @@ authors:
   - name: Front Matter
 tags:
 - InvenioRDM
+keywords:
+- Information Systems
 doi: 10.53731/xsm86-jq449
 rogueScholarId: njpng-gge16
 license: CC-BY-4.0

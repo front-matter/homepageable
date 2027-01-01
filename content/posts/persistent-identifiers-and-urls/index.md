@@ -11,6 +11,9 @@ authors:
     ror: https://ror.org/008zgvp64
 tags:
 - Feature
+keywords:
+- Information Systems
+- Web Data Mining and Analysis
 doi: 10.53731/r294649-6f79289-8cvzr
 rogueScholarId: 2rxjn-6x448
 license: CC-BY-4.0

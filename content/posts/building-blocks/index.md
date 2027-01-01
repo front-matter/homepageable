@@ -11,6 +11,9 @@ authors:
 tags:
 - Rogue Scholar
 - Open Infrastructure
+keywords:
+- Information Systems
+- Web and Library Services
 doi: 10.53731/eyf75cj-jsgv26c
 rogueScholarId: xpb31-7k544
 license: CC-BY-4.0

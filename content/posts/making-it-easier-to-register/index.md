@@ -11,6 +11,9 @@ authors:
 tags:
 - Feature
 - Rogue Scholar
+keywords:
+- Information Systems
+- Research Data Management Practices
 doi: 10.53731/sgavn-wr288
 rogueScholarId: vxn4a-wgb76
 license: CC-BY-4.0

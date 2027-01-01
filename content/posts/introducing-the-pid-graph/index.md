@@ -11,6 +11,9 @@ authors:
     ror: https://ror.org/04wxnsj81
 tags:
 - Metadata
+keywords:
+- Information Systems
+- Research Data Management Practices
 doi: 10.53731/ewrv712-2k7rx6d
 rogueScholarId: q2stn-fjh79
 funding:

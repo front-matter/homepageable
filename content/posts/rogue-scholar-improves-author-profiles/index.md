@@ -11,6 +11,8 @@ tags:
 - Rogue Scholar
 - InvenioRDM
 - Commonmeta
+keywords:
+- Information Systems
 doi: 10.53731/ahkac-qfx88
 rogueScholarId: 393m4-r7m89
 license: CC-BY-4.0

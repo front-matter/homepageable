@@ -11,6 +11,10 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags:
 - Feature
+keywords:
+- Information Systems
+- History and Philosophy of Science
+- Academic Writing and Publishing
 doi: 10.53731/r294649-6f79289-8cw9c
 rogueScholarId: tx4qt-hbq70
 license: CC-BY-4.0

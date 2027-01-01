@@ -10,6 +10,9 @@ authors:
 tags:
 - Metadata
 - Commonmeta
+keywords:
+- Information Systems
+- Library Science and Information Systems
 doi: 10.53731/kdqkf-nf052
 rogueScholarId: fktsh-g4g95
 license: CC-BY-4.0

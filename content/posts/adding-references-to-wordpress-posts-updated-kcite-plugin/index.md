@@ -11,6 +11,10 @@ authors:
 tags:
 - Rogue Scholar
 - Metadata
+keywords:
+- Information Systems
+- Information Systems and Management
+- Academic Publishing and Open Access
 doi: 10.53731/326tr-95k32
 rogueScholarId: 9rtkj-36y78
 license: CC-BY-4.0

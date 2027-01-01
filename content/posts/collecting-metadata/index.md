@@ -11,6 +11,9 @@ authors:
 tags:
 - Rogue Scholar
 - Metadata
+keywords:
+- Information Systems
+- Research Data Management Practices
 doi: 10.53731/yaws9-eyt23
 rogueScholarId: sjs7r-2zm11
 license: CC-BY-4.0

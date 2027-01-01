@@ -10,6 +10,10 @@ authors:
   - name: Front Matter
 tags:
 - Rogue Scholar
+keywords:
+- Information Systems
+- Information Systems and Management
+- Academic Publishing and Open Access
 doi: 10.53731/9yf86-p8541
 rogueScholarId: cpzt0-xne08
 license: CC-BY-4.0
