@@ -1,6 +1,6 @@
 ---
-title: Wikis, Q&amp;As and Cookbooks
-description: 'Last week I attended the Transforming Scholarly Communication workshop in Cambridge, Massachusetts. The main goal of the workshop was to come up with practical recommendations for the topics #resources #review #literature #media #recognition and #platforms:'
+title: Wikis, Q&As and Cookbooks
+description: 'Last week I attended the Transforming Scholarly Communication workshop in Cambridge, Massachusetts. The main goal of the workshop was to come up with practical recommendations for the topics #resources #review #literature #media #recognition and #platforms'
 date: '2011-10-31T00:00:00Z'
 lastmod: '2025-01-07T23:45:44Z'
 authors:
