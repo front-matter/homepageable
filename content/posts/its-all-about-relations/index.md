@@ -38,10 +38,12 @@ This Tuesday we released version 5 of the Lagotto software [@fennerLagotto501201
 
 <!-- -->
 
-    { "subj_id": "https://doi.org/10.1098/rspb.2015.2857",
-      "obj_id": "https://doi.org/10.5061/DRYAD.7BQ5T",
-      "relation_type_id": "cites",
-      "sourceid": "europepmc_fulltext" }
+```json
+{ "subj_id": "https://doi.org/10.1098/rspb.2015.2857",
+  "obj_id": "https://doi.org/10.5061/DRYAD.7BQ5T",
+  "relation_type_id": "cites",
+  "sourceid": "europepmc_fulltext" }
+```
 
 1.  A **contributor** model to aggregate resources by contributor, using the ORCID ID as persistent identifier.
 2.  Support for **Github**, describing the relations between software release, code repository, and repository owner, for the by now more than 7,000 DataCite DOIs for software linked to a Github release.

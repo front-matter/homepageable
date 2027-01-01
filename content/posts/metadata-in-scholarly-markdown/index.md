@@ -24,75 +24,81 @@ Scholarly documents often need metadata that describe them: typically author(s),
 
 The best place for metadata is the document itself, and the metadata should be stored in machine-readable format. Another requirement is flexibility in what we can store, and we shouldn't limit ourselves to a predefined list. Pandoc for example allows only three attributes in the [title block](http://johnmacfarlane.net/pandoc/README.html):
 
-    % title
-    % author(s) (separated by semicolons)
-    % date
+```
+% title
+% author(s) (separated by semicolons)
+% date
+```
 
 For Scholarly Markdown we have another requirement: the metadata should be writeable and readable by humans. [YAML](http://en.wikipedia.org/wiki/YAML) is the perfect format for this. JSON is closely related to YAML (and is in fact a subset of YAML 1.2), but YAML can also be written with whitespace instead of curly braces. The static website generator Jekyll - which I use to parse the markdown for this blog into HTML - uses YAML at the beginning of markdown documents to store metadata, and we can easily extend this functionality. Carl Boettinger posted a comment yesterday saying that YAML support is on the Pandoc development roadmap.
 
 Below is the YAML for (Ethan P. White, 2013), where I reposted a paper written in markdown:
 
-    ---
-    layout: post
-    title: "Nine simple ways to make it easier to (re)use your data"
-    tags: [example, citation]
-    authors:
-     - name: Ethan P. White
-       orcid: 0000-0001-6728-7745
-       affiliation: Dept. of Biology and the Ecology Center, Utah State University, Logan, UT, USA, 84341
-     - name: Elita Baldrige
-       orcid: 0000-0003-1639-5951
-       affiliation: Dept. of Biology and the Ecology Center, Utah State University, Logan, UT, USA, 84341
-     - name: Zachary T. Brym
-       affiliation: Dept. of Biology and the Ecology Center, Utah State University, Logan, UT, USA, 84341
-     - name: Kenneth J. Locey
-       affiliation: Dept. of Biology, Utah State University, Logan, UT, USA, 84341
-     - name: Daniel J. McGlinn
-       affiliation: Dept. of Biology and the Ecology Center, Utah State University, Logan, UT, USA, 84341
-     - name: Sarah R. Supp
-       affiliation: Dept. of Biology and the Ecology Center, Utah State University, Logan, UT, USA, 84341
-    ---
+```yaml
+---
+layout: post
+title: "Nine simple ways to make it easier to (re)use your data"
+tags: [example, citation]
+authors:
+ - name: Ethan P. White
+   orcid: 0000-0001-6728-7745
+   affiliation: Dept. of Biology and the Ecology Center, Utah State University, Logan, UT, USA, 84341
+ - name: Elita Baldrige
+   orcid: 0000-0003-1639-5951
+   affiliation: Dept. of Biology and the Ecology Center, Utah State University, Logan, UT, USA, 84341
+ - name: Zachary T. Brym
+   affiliation: Dept. of Biology and the Ecology Center, Utah State University, Logan, UT, USA, 84341
+ - name: Kenneth J. Locey
+   affiliation: Dept. of Biology, Utah State University, Logan, UT, USA, 84341
+ - name: Daniel J. McGlinn
+   affiliation: Dept. of Biology and the Ecology Center, Utah State University, Logan, UT, USA, 84341
+ - name: Sarah R. Supp
+   affiliation: Dept. of Biology and the Ecology Center, Utah State University, Logan, UT, USA, 84341
+---
+```
 
 In JSON the same information would look like this (and Jekyll is able to parse it, since JSON is a subset of YAML 1.2):
 
-    ---
+```
+---
+{
+  "layout": "post",
+  "title": "Nine simple ways to make it easier to (re)use your data",
+  "tags": [
+    "example",
+    "citation"
+  ],
+  "authors": [
     {
-      "layout": "post",
-      "title": "Nine simple ways to make it easier to (re)use your data",
-      "tags": [
-        "example",
-        "citation"
-      ],
-      "authors": [
-        {
-          "name": "Ethan P. White",
-          "orcid": "0000-0001-6728-7745",
-          "affiliation": "Dept. of Biology and the Ecology Center, Utah State University, Logan, UT, USA, 84341"
-        },
-        {
-          "name": "Elita Baldrige",
-          "orcid": "0000-0003-1639-5951",
-          "affiliation": "Dept. of Biology and the Ecology Center, Utah State University, Logan, UT, USA, 84341"
-        },
-        {
-          "name": "Zachary T. Brym",
-          "affiliation": "Dept. of Biology and the Ecology Center, Utah State University, Logan, UT, USA, 84341"
-        },
-        {
-          "name": "Kenneth J. Locey",
-          "affiliation": "Dept. of Biology, Utah State University, Logan, UT, USA, 84341"
-        },
-        {
-          "name": "Daniel J. McGlinn",
-          "affiliation": "Dept. of Biology and the Ecology Center, Utah State University, Logan, UT, USA, 84341"
-        },
-        {
-          "name": "Sarah R. Supp",
-          "affiliation": "Dept. of Biology and the Ecology Center, Utah State University, Logan, UT, USA, 84341"
-        }
-      ]
+      "name": "Ethan P. White",
+      "orcid": "0000-0001-6728-7745",
+      "affiliation": "Dept. of Biology and the Ecology Center, Utah State University, Logan, UT, USA, 84341"
+    },
+    {
+      "name": "Elita Baldrige",
+      "orcid": "0000-0003-1639-5951",
+      "affiliation": "Dept. of Biology and the Ecology Center, Utah State University, Logan, UT, USA, 84341"
+    },
+    {
+      "name": "Zachary T. Brym",
+      "affiliation": "Dept. of Biology and the Ecology Center, Utah State University, Logan, UT, USA, 84341"
+    },
+    {
+      "name": "Kenneth J. Locey",
+      "affiliation": "Dept. of Biology, Utah State University, Logan, UT, USA, 84341"
+    },
+    {
+      "name": "Daniel J. McGlinn",
+      "affiliation": "Dept. of Biology and the Ecology Center, Utah State University, Logan, UT, USA, 84341"
+    },
+    {
+      "name": "Sarah R. Supp",
+      "affiliation": "Dept. of Biology and the Ecology Center, Utah State University, Logan, UT, USA, 84341"
     }
-    ---
+  ]
+}
+---
+```
 
 You can see that the author information required for manuscript submission can easily be written in YAML (email addresses were removed to protect privacy). JSON is also possible for people where this is a better fit into their workflow, but it is more difficult to write for humans because of the curly braces, and because all strings need to be in double quotes.
 

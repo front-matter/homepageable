@@ -41,38 +41,40 @@ DOI registration for blog posts is not very common. I started DOI registration f
 
 The initial work involves generating metadata in schema.org format:
 
-    {
-        "@context": "https://schema.org",
-        "@type": "BlogPosting",
-        "@id": "https://doi.org/10.53731/rb7xw01-97aq74v-ag7qh",
-        "url": "https://blog.front-matter.io/posts/the-front-matter-blog-now-uses-dois",
-        "name": "The Front Matter blog now uses DOIs",
-        "headline": "The Front Matter blog now uses DOIs",
-        "description": [
-            "Yesterday I started registering DOIs for all Front Matter blog posts. I have registered 100 blog posts by now, and will have completed the registration process for all 450 blog posts on Monday. The DOIs are registered with Crossref which Front Matter joined in August. ..."
-        ],
-        "author": {
-            "@type": "Person",
-            "@id": "https://orcid.org/0000-0003-1419-2405",
-            "name": "Martin Fenner",
-            "image": "https://www.gravatar.com/avatar/8adea77ad740876f5cb832f92d49f08d?s=250&amp;d=mm&amp;r=x"
-        },
-        "isPartOf": {
-            "@type": "Blog",
-            "name": "Front Matter",
-            "issn": "2749-9952"
-        },
-        "publisher": {
-            "@type": "Organization",
-            "name": "Front Matter"
-        },
-        "keywords": "news",
-        "inLanguage": "en",
-        "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-        "dateCreated": "2021-10-14T08:49:04Z",
-        "dateModified": "2021-10-14T14:14:52Z",
-        "datePublished": "2021-10-14T13:43:48Z"
-    }
+```json
+{
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": "https://doi.org/10.53731/rb7xw01-97aq74v-ag7qh",
+    "url": "https://blog.front-matter.io/posts/the-front-matter-blog-now-uses-dois",
+    "name": "The Front Matter blog now uses DOIs",
+    "headline": "The Front Matter blog now uses DOIs",
+    "description": [
+        "Yesterday I started registering DOIs for all Front Matter blog posts. I have registered 100 blog posts by now, and will have completed the registration process for all 450 blog posts on Monday. The DOIs are registered with Crossref which Front Matter joined in August. ..."
+    ],
+    "author": {
+        "@type": "Person",
+        "@id": "https://orcid.org/0000-0003-1419-2405",
+        "name": "Martin Fenner",
+        "image": "https://www.gravatar.com/avatar/8adea77ad740876f5cb832f92d49f08d?s=250&amp;d=mm&amp;r=x"
+    },
+    "isPartOf": {
+        "@type": "Blog",
+        "name": "Front Matter",
+        "issn": "2749-9952"
+    },
+    "publisher": {
+        "@type": "Organization",
+        "name": "Front Matter"
+    },
+    "keywords": "news",
+    "inLanguage": "en",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "dateCreated": "2021-10-14T08:49:04Z",
+    "dateModified": "2021-10-14T14:14:52Z",
+    "datePublished": "2021-10-14T13:43:48Z"
+}
+```
 
 It makes sense to not only think about metadata required for DOI registration, but also include recommended metadata such as license, language, description and ORCID ID.
 

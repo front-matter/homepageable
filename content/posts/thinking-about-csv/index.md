@@ -548,16 +548,20 @@ The beauty of this approach from a DataCite perspective is that we can now build
 
 There are obviously synergies with [CommonMark](http://commonmark.org/), *a strongly defined, highly compatible specification of Markdown*. Markdown is a lightweight markup format for text documents, similar to CSV being a lightweight format for data. Tables is one of the things in markdown that are not really lightweight, and CommonMark doesn't (yet) include a syntax for table formatting. We could use CSVY to make tables really simple in markdown. The metadata for the table can be added to the YAML header (something that is commonly used for markdown documents), and the CSV can be added directly to the markdown file. I use `,,,` to indicate that this is a table.
 
-    ,,,CSVconf Speakers
-    id,name,title
-    rsmithunna,Richard Smith-Unna,"Easy, massive-scale reuse of scientific outputs"
-    amoser,Aurelia Moser,"This is Not a Map: Building Interactive Maps with CSVs, Creative Themes, and Curious Geometries"
-    tdoehman,Till Doehmen,There and back again - Automatic detection and conversion of logical table structures
-    ,,,
+```
+,,,CSVconf Speakers
+id,name,title
+rsmithunna,Richard Smith-Unna,"Easy, massive-scale reuse of scientific outputs"
+amoser,Aurelia Moser,"This is Not a Map: Building Interactive Maps with CSVs, Creative Themes, and Curious Geometries"
+tdoehman,Till Doehmen,There and back again - Automatic detection and conversion of logical table structures
+,,,
+```
 
 Alternatively we might want to read in the CSV from an external file, using a tag that could look like this:
 
-    ,[CSVconf Speakers](/_data/speakers.csvy)
+```
+,[CSVconf Speakers](/_data/speakers.csvy)
+```
 
 CSVY is compatible with [CSV on the Web](https://www.w3.org/2013/csvw/wiki/Main_Page) and [data packages](https://frictionlessdata.io/specs/data-package/) described above as it should be easy to convert the CSVY file with YAML header into a CSV file and JSON file with the metadata, and then host the two files on the web using the CSV on the Web recommendations.
 

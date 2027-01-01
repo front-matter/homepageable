@@ -26,42 +26,46 @@ The standard local file formats for bibliographic data are probably bibtex and R
 
 ## bibtex
 
-    \@article{fenner2012a,
-      title = {One-click science marketing},
-      volume = {11},
-      url = {http://dx.doi.org/10.1038/nmat3283},
-      doi = {10.1038/nmat3283},
-      number = {4},
-      journal = {Nature Materials},
-      publisher = {Nature Publishing Group},
-      author = {Fenner, Martin},
-      year = {2012},
-      month = {mar},
-      pages = {261-263}
-    }
+```bibtex
+@article{fenner2012a,
+  title = {One-click science marketing},
+  volume = {11},
+  url = {http://dx.doi.org/10.1038/nmat3283},
+  doi = {10.1038/nmat3283},
+  number = {4},
+  journal = {Nature Materials},
+  publisher = {Nature Publishing Group},
+  author = {Fenner, Martin},
+  year = {2012},
+  month = {mar},
+  pages = {261-263}
+}
+```
 
 One obvious solution would be to store bibliographic data in XML or JSON. These formats have very good support in all programming languages, and they are the formats used by APIs on the web. There have been some efforts to standardize these formats for bibliographic data, e.g. [BibJSON](http://www.bibjson.org/), [MODS](http://www.loc.gov/standards/mods/), [BibTeX XML](http://bibtexml.sourceforge.net/) or Endnote XML.
 
 ## BibTeX XML
 
-    <bibtex:entry id='fenner2012a'>
-      <bibtex:article>
-        <bibtex:title>One-click science marketing</bibtex:title>
-        <bibtex:volume>11</bibtex:volume>
-        <bibtex:url>http://dx.doi.org/10.1038/nmat3283</bibtex:url>
-        <bibtex:doi>10.1038/nmat3283</bibtex:doi>
-        <bibtex:number>4</bibtex:number>
-        <bibtex:journal>Nature Materials</bibtex:journal>
-        <bibtex:publisher>Nature Publishing Group</bibtex:publisher>
-        <bibtex:person>
-          <bibtex:first>Martin</bibtex:first>
-          <bibtex:last>Fenner</bibtex:last>
-        <bibtex:person><bibtex:author/>
-        <bibtex:year>2012</bibtex:year>
-        <bibtex:month>mar</bibtex:month>
-        <bibtex:pages>261-263</bibtex:pages>
-      </bibtex:article>
-    </bibtex:entry>
+```xml
+<bibtex:entry id='fenner2012a'>
+  <bibtex:article>
+    <bibtex:title>One-click science marketing</bibtex:title>
+    <bibtex:volume>11</bibtex:volume>
+    <bibtex:url>http://dx.doi.org/10.1038/nmat3283</bibtex:url>
+    <bibtex:doi>10.1038/nmat3283</bibtex:doi>
+    <bibtex:number>4</bibtex:number>
+    <bibtex:journal>Nature Materials</bibtex:journal>
+    <bibtex:publisher>Nature Publishing Group</bibtex:publisher>
+    <bibtex:person>
+      <bibtex:first>Martin</bibtex:first>
+      <bibtex:last>Fenner</bibtex:last>
+    <bibtex:person><bibtex:author/>
+    <bibtex:year>2012</bibtex:year>
+    <bibtex:month>mar</bibtex:month>
+    <bibtex:pages>261-263</bibtex:pages>
+  </bibtex:article>
+</bibtex:entry>
+```
 
 My problem with these formats is that they are made for computers talking to each other and not humans. I personally think that a file with bibliographic data should be human-readable, similar to why I like markdown [@fennerCallScholarlyMarkdown2012a] for writing scientific documents.
 
@@ -81,24 +85,26 @@ Although some commercial applications still use proprietary citation styles, CSL
 
 ## Citeproc YAML
 
-    - title: One-click science marketing
-      volume: '11'
-      URL: http://dx.doi.org/10.1038/nmat3283
-      DOI: 10.1038/nmat3283
-      issue: '4'
-      container-title: Nature Materials
-      publisher: Nature Publishing Group
-      author:
-      - family: Fenner
-        given: Martin
-        orcid: 0000-0003-1419-2405
-      page: 261-263
-      id: fenner2012a
-      type: article-journal
-      issued:
-        date-parts:
-          - 2012
-          - 3
+```yaml
+- title: One-click science marketing
+  volume: '11'
+  URL: http://dx.doi.org/10.1038/nmat3283
+  DOI: 10.1038/nmat3283
+  issue: '4'
+  container-title: Nature Materials
+  publisher: Nature Publishing Group
+  author:
+  - family: Fenner
+    given: Martin
+    orcid: 0000-0003-1419-2405
+  page: 261-263
+  id: fenner2012a
+  type: article-journal
+  issued:
+    date-parts:
+      - 2012
+      - 3
+```
 
 I hope you agree that this format is not only structured and can be understood by computers, but is also very readable by humans. You may have noticed that I have inserted my ORCID, something that is very difficult to do with bibtex where all authors are stored in one text string (see above).
 

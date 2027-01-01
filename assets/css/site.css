@@ -114,6 +114,12 @@ body {
   position: absolute;
 }
 
+/* Code in posts is often only part of a file, which isn't an error to mark. */
+:is(.post-body, .dark .post-body) .chroma .err {
+  background: none;
+  color: inherit;
+}
+
 :is(#refs, .references) div.csl-entry {
   clear: both;
   margin-bottom: 0em;

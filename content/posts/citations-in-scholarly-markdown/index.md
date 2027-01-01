@@ -31,10 +31,12 @@ Part of the motivation for using scholarly markdown is that we can come up with 
 
 The best practice for scholarly markdown could therefore be to treat citations as links, using DOIs or other standard identifiers (PMID, ArXiV, etc.) where possible. Because we typically want to list the citations as references at the end of the document, reference-style links should be preferred over inline links. From the [markdown syntax documentation](http://daringfireball.net/projects/markdown/syntax#link):
 
-    This is [an example][id] reference-style link.
+```markdown
+This is [an example][id] reference-style link.
 
-    This is [an example](http://example.com/ "Title") inline link.
-    [id]: http://example.com/  "Optional Title Here"
+This is [an example](http://example.com/ "Title") inline link.
+[id]: http://example.com/  "Optional Title Here"
+```
 
 It might be tempting to use sequential numbers as id for the reference-style links, but the order of links can of course change during writing. It may make sense to think of the id in reference-style links as a citekey, and people should be free use that functionality of their reference manager. The citekey is used to link to the reference list at the bottom of the document, different from linking to the citekey in a separate bibtex file.
 
@@ -42,7 +44,9 @@ All of the above can be done in any text editor. This also includes the text edi
 
 One problem with this approach is of course that all links are inline in the resulting HTML, without a references section at the end of the document. This may be fine, as we can provide citation information in the title attribute, available upon hovering over the link (try hovering over this link [@ioannidisWhyMostPublished2005], the journal eLife is doing something similar [@kerenyiHistoneDemethylaseLsd12013]). The markdown could look like this (using the *Vancouver* citation style):
 
-    [@Ioannidis2005]: http://dx.doi.org/10.1371/journal.pmed.0020124 "Ioannidis JPA. Why Most Published Research Findings Are False. PLoS Medicine. Public Library of Science; 2005;2(8):e124. Available from: http://dx.doi.org/10.1371/journal.pmed.0020124"
+```markdown
+[@Ioannidis2005]: http://dx.doi.org/10.1371/journal.pmed.0020124 "Ioannidis JPA. Why Most Published Research Findings Are False. PLoS Medicine. Public Library of Science; 2005;2(8):e124. Available from: http://dx.doi.org/10.1371/journal.pmed.0020124"
+```
 
 The title attribute now uses a citation style, but this is optional information and can easily be reformatted as we have the DOI.
 

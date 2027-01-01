@@ -41,16 +41,18 @@ For the generation of metadata, we need to strike a balance between simple autho
 
 The metadata provided by the author are the typical metadata for blog posts, provided via [YAML front matter](https://gohugo.io/content/front-matter/) at the beginning of each post:
 
-    ---
-    layout: post
-    title: Eating your own Dog Food
-    author: mfenner
-    date: 2016-12-19
-    tags:
-    - datacite
-    - doi
-    - metadata
-    ---
+```yaml
+---
+layout: post
+title: Eating your own Dog Food
+author: mfenner
+date: 2016-12-19
+tags:
+- datacite
+- doi
+- metadata
+---
+```
 
 We can reuse all these metadata when generating DataCite metadata, using the tags as `subjects`.
 

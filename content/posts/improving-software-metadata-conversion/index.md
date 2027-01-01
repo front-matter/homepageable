@@ -33,48 +33,52 @@ You can install briard via the command line with `gem install briard`, enabling 
 
 Convert CFF metadata for the **ruby-cff** library into a formatted citation using the **Vancouver** citation style and the German language locale:
 
-    briard https://github.com/citation-file-format/ruby-cff -t citation --style vancouver --locale de
+```
+briard https://github.com/citation-file-format/ruby-cff -t citation --style vancouver --locale de
 
-    Haines R, The Ruby Citation File Format Developers. Ruby CFF Library [Internet]. GitHub. GitHub; 2021. Verfügbar unter: https://github.com/citation-file-format/ruby-cff
+Haines R, The Ruby Citation File Format Developers. Ruby CFF Library [Internet]. GitHub. GitHub; 2021. Verfügbar unter: https://github.com/citation-file-format/ruby-cff
+```
 
 Generate a CFF file from a GitHub repository archived in Zenodo with DOI metadata:
 
-    briard 10.5281/zenodo.5217599 -t cff
+```
+briard 10.5281/zenodo.5217599 -t cff
 
-    ---
-    cff-version: 1.2.0
-    message: If you use Ruby CFF Library in your work, please cite it using the following
-      metadata
-    doi: https://doi.org/10.5281/zenodo.5217599
-    repository-code: https://zenodo.org/record/5217599
-    title: Ruby CFF Library
-    authors:
-    - given-names: Robert
-      family-names: Haines
-      orcid: https://orcid.org/0000-0002-9538-7919
-      affiliation: The University of Manchester, UK
-    - name: The Ruby Citation File Format Developers
-    abstract: This library provides a Ruby interface to manipulate Citation File Format
-      files
-    version: 0.9.0
-    keywords:
-    - ruby
-    - credit
-    - software citation
-    - research software
-    - software sustainability
-    - metadata
-    - citation file format
-    - CFF
-    date-released: '2021-08-18'
-    references:
-      identifiers:
-      - type: url
-        value: https://github.com/citation-file-format/ruby-cff/tree/v0.9.0
-      - type: doi
-        value: 10.5281/zenodo.1184077
-      - type: url
-        value: https://zenodo.org/communities/zenodo
+---
+cff-version: 1.2.0
+message: If you use Ruby CFF Library in your work, please cite it using the following
+  metadata
+doi: https://doi.org/10.5281/zenodo.5217599
+repository-code: https://zenodo.org/record/5217599
+title: Ruby CFF Library
+authors:
+- given-names: Robert
+  family-names: Haines
+  orcid: https://orcid.org/0000-0002-9538-7919
+  affiliation: The University of Manchester, UK
+- name: The Ruby Citation File Format Developers
+abstract: This library provides a Ruby interface to manipulate Citation File Format
+  files
+version: 0.9.0
+keywords:
+- ruby
+- credit
+- software citation
+- research software
+- software sustainability
+- metadata
+- citation file format
+- CFF
+date-released: '2021-08-18'
+references:
+  identifiers:
+  - type: url
+    value: https://github.com/citation-file-format/ruby-cff/tree/v0.9.0
+  - type: doi
+    value: 10.5281/zenodo.1184077
+  - type: url
+    value: https://zenodo.org/communities/zenodo
+```
 
 As a command-line tool, briard can be integrated with a number of workflows, including [GitHub Actions](https://docs.github.com/en/actions) used in GitHub software development workflows.
 

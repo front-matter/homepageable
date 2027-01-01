@@ -22,11 +22,15 @@ Last week I released updated Python [@Commonmetapy2025], and Go [@martinfennerFr
 
 An example command-line call would look like this:
 
-    commonmeta convert https://pubmed.ncbi.nlm.nih.gov/17160063 --from openalex
+```bash
+commonmeta convert https://pubmed.ncbi.nlm.nih.gov/17160063 --from openalex
+```
 
 Or you could fetch a random sample of 100 preprints:
 
-    commonmeta list --sample --type preprint -n 100 --from openalex
+```bash
+commonmeta list --sample --type preprint -n 100 --from openalex
+```
 
 OpenAlex is an impressive service for the scholarly community, launched three years ago when the Microsoft Academic Graph database stopped being updated. I particularly like the following features:
 

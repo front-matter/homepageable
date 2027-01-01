@@ -19,7 +19,9 @@ image: photo-1441974231531-c6227db76b6e.jpg
 
 DOI content negotiation is one of the oldest DataCite services, launched in 2012. Content negotiation makes it easy to fetch DataCite metadata in other metadata formats, for example *BibTeX* or *schema.org*, or as formatted citation in one of more than 5,000 citation styles. For example:
 
-    curl -LH "Accept: application/x-bibtex" https://doi.org/10.5438/0000-0C2G
+```bash
+curl -LH "Accept: application/x-bibtex" https://doi.org/10.5438/0000-0C2G
+```
 
 In 2017 we updated the service, both adding new content types (e.g. schema.org), and improving the support for existing content types [@ContentNegotiationUpdate2017].
 
@@ -31,7 +33,9 @@ We know that many organizations make heavy use of custom content types for DataC
 
 On October 1st, 2019 we will retire support for custom content types via the DOI resolver `https://doi.org`. You can continue to use custom content types by using the DataCite content negotiation service at data.datacite.org directly, e.g.
 
-    curl -LH "Accept: application/x-bibtex" https://data.datacite.org/10.5438/0000-0C2G
+```bash
+curl -LH "Accept: application/x-bibtex" https://data.datacite.org/10.5438/0000-0C2G
+```
 
 Starting January 1st, 2020 custom content types will no longer be supported.
 

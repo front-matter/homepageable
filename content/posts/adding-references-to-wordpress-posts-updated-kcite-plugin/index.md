@@ -54,7 +54,9 @@ Kcite works by collecting reference metadata for DOIs, PubMed, or random web res
 
 The plugin makes it very easy to cite DOI resources, just use a Wordpress shortcode in a blog post:
 
-    [cite]10.59350/xqerh-wam97[/cite]
+```
+[cite]10.59350/xqerh-wam97[/cite]
+```
 
 The Rogue Scholar blogger (and Advisory Board member) Henry Rzepa has made heavy use of the plugin for many years, and ultimately convinced me to update the plugin. Last week, I did that and released a [fixed kcite version](https://github.com/front-matter/kcite). You can download the latest version (1.7.97) [here](https://github.com/front-matter/kcite/tags) as zip file, that you can upload to your Wordpress instance:
 

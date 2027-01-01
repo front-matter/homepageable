@@ -38,7 +38,9 @@ A typical use case for InvenioRDM is an institutional repository hosting all pub
 
 Another use case is sample data for a fresh InvenioRDM instance. Instead of fake demo data provided by the InvenioRDM software, commonmeta allows you to easily bulk import metadata in various formats. One functionality is particularly useful for this: the Crossref sample API, returning a random set of DOIs with metadata. To tell commonmeta to fetch 100 DOI records from Crossref member 246 (Cold Spring Harbor Laboratory) of content type *posted-content* – i.e. preprints from [bioRxiv](https://www.biorxiv.org/) or [medRxiv](https://www.medrxiv.org/), and upload them to the InvenioRDM developer instance on your local computer, issue the following command:
 
-    commonmeta push --sample --member 246 --type posted-content -n 100 -f crossref -t inveniordm --host localhost --token xxx
+```bash
+commonmeta push --sample --member 246 --type posted-content -n 100 -f crossref -t inveniordm --host localhost --token xxx
+```
 
 The [DataCite sample API](https://support.datacite.org/docs/api-sampling) unfortunately has severe performance issues but in principle you can do the same with DataCite metadata.
 

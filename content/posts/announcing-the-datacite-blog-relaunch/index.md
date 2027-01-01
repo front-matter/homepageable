@@ -28,13 +28,15 @@ Below are some tips if you also want to add formal references to your blog:
 
 <!-- -->
 
-    pandoc:
-      extensions:
-        - normalize
-        - smart
-        - mathjax
-        - csl: _styles/apa.csl
-        - bibliography: bibliography/references.bib
+```yaml
+pandoc:
+  extensions:
+    - normalize
+    - smart
+    - mathjax
+    - csl: _styles/apa.csl
+    - bibliography: bibliography/references.bib
+```
 
 The DataCite blog uses the [APA citation style](http://www.apastyle.org/) and stores the references in BibTex format. Pandoc uses the [Citation Style Language](http://citationstyles.org/), so it is easy to switch to any of the 5000+ available styles.
 

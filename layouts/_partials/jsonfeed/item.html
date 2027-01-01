@@ -23,6 +23,13 @@
 {{- $permalink := .Permalink -}}
 {{- $ids := partialCached "jsonfeed/ids.html" . -}}
 {{- $html := partial "post-content.html" . -}}
+{{- /* Code without the highlighting and the copy button of the theme. */ -}}
+{{- range findRESubmatch `(?s)<div class="hextra-code-block[^>]*>\s*<div>(?:<div class="highlight">)?<pre[^>]*><code(?: class="(language-[^"]*)"[^>]*)?>(.*?)</code></pre>(?:</div>)?</div>\s*<div class="hextra-code-copy-btn-container.*?</button>\s*</div>\s*</div>` $html -}}
+  {{- $class := "" -}}
+  {{- with index . 1 }}{{ $class = printf ` class="%s"` . }}{{ end -}}
+  {{- $code := index . 2 | replaceRE `</?span[^>]*>` "" | strings.TrimRight "\n" -}}
+  {{- $html = replace $html (index . 0) (printf "<pre><code%s>%s\n</code></pre>" $class $code) -}}
+{{- end -}}
 {{- $html = $html | replaceRE `(src|href)="#` (printf `$1="%s#` $permalink) -}}
 {{- $html = $html | replaceRE `(src|href)="/([^/"][^"]*)?"` (printf `$1="%s$2"` site.BaseURL) -}}
 {{- $html = $html | replaceRE `(src|href)="([^"#/:]+(/[^"]*)?)"` (printf `$1="%s$2"` $permalink) -}}

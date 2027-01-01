@@ -22,28 +22,32 @@ Yesterday I released version 0.13 of the [commonmeta-py](https://pypi.org/projec
 
 The command-line interface takes any supported persistent identifier or file as input, and returns the metadata in the desired format as output. For example a book chapter with a Crossref DOI formatted as BibTex:
 
-    poetry run commonmeta convert 10.1007/978-3-662-46370-3_13 -t bibtex
+```
+poetry run commonmeta convert 10.1007/978-3-662-46370-3_13 -t bibtex
 
-    \@inbook{10.1007/978-3-662-46370-3_13,
-        author = {Diercks, Ronald L. and Ludvigsen, Tom Clement},
-        booktitle = {Shoulder Stiffness},
-        copyright = {https://www.springernature.com/gp/researchers/text-and-data-mining},
-        doi = {10.1007/978-3-662-46370-3_13},
-        isbn = {9783662463703},
-        month = feb,
-        pages = {155--158},
-        publisher = {Springer Science and Business Media LLC},
-        title = {Clinical Symptoms and Physical Examinations},
-        url = {https://link.springer.com/10.1007/978-3-662-46370-3_13},
-        urldate = {2015},
-        year = {2015}
-    }
+@inbook{10.1007/978-3-662-46370-3_13,
+    author = {Diercks, Ronald L. and Ludvigsen, Tom Clement},
+    booktitle = {Shoulder Stiffness},
+    copyright = {https://www.springernature.com/gp/researchers/text-and-data-mining},
+    doi = {10.1007/978-3-662-46370-3_13},
+    isbn = {9783662463703},
+    month = feb,
+    pages = {155--158},
+    publisher = {Springer Science and Business Media LLC},
+    title = {Clinical Symptoms and Physical Examinations},
+    url = {https://link.springer.com/10.1007/978-3-662-46370-3_13},
+    urldate = {2015},
+    year = {2015}
+}
+```
 
 The JSON Schema validation optionally raises an error if metadata are missing or in the wrong format
 
-    poetry run commonmeta convert 10.1371/journal.pmed.0030277.g001 -t datacite --show-errors
+```
+poetry run commonmeta convert 10.1371/journal.pmed.0030277.g001 -t datacite --show-errors
 
-    Error: 'contributors' is a required property
+Error: 'contributors' is a required property
+```
 
 In this example the Crossref DOI for a component (a figure from a PLOS paper) has no contributor, not needed for Crossref components but required by the [Commonmeta JSON Schema](https://www.commonmeta.org/schema) and also for all DataCite DOIs (the format we try to convert to).
 

@@ -32,11 +32,15 @@ Unfortunately it was difficult to find a URL for many DOIs in our reference set 
 
 Some publishers require a cookie, and that can cause problems for automated tools. We can use the popular command line tool `curl` with the options `-L` to follow redirects and `-I` to only send the header (as we care about the location and not the content of the page).
 
-    curl -I -L "http://dx.doi.org/10.1080/13658816.2010.531020"
+```bash
+curl -I -L "http://dx.doi.org/10.1080/13658816.2010.531020"
+```
 
 This command will lead us not to a page specific for that article, but to a "Cookie absent" page. You can work around this by having curl accept cookies:
 
-    curl -I -L --cookie "tmp" "http://dx.doi.org/10.1080/13658816.2010.531020"
+```bash
+curl -I -L --cookie "tmp" "http://dx.doi.org/10.1080/13658816.2010.531020"
+```
 
 Unfortunately not all tools do this. The way Facebook tracks likes, shares, comments, etc. is a prominent example.
 
@@ -44,7 +48,9 @@ Unfortunately not all tools do this. The way Facebook tracks likes, shares, comm
 
 Some DOIs never resolve using a HEAD request, and curl stops after 50 redirects:
 
-    curl -I -L "http://dx.doi.org/10.1097/SLA.0b013e318235e525"
+```bash
+curl -I -L "http://dx.doi.org/10.1097/SLA.0b013e318235e525"
+```
 
 This error may relate to the "requiring a cookie" error above.
 
@@ -52,7 +58,9 @@ This error may relate to the "requiring a cookie" error above.
 
 Some DOis HEAD requests result in a "405 Method Not Allowed" error. The reason is that the journal platform doesn't accept the HEAD request, but wants a GET instead.
 
-    curl -I -L "http://dx.doi.org/10.1002/sam.10120"
+```bash
+curl -I -L "http://dx.doi.org/10.1002/sam.10120"
+```
 
 The [HTTP 1.1 protocol](http://www.w3.org/Protocols/rfc2616/rfc2616-sec9.html) says about HEAD:
 
@@ -64,13 +72,17 @@ We can work around this error by using a GET request, which unfortunately create
 
 Some DOIs never resolve using a HEAD because curl reports "Empty reply from server" and we don't get a HTTP 200 status code.
 
-    curl -I -L "http://dx.doi.org/10.1016/j.cca.2011.04.012"
+```bash
+curl -I -L "http://dx.doi.org/10.1016/j.cca.2011.04.012"
+```
 
 You can again work around this by using the location information before the last redirect, but maybe resolving a DOI should not result in curl routinely throwing an error. It looks as if this error is related to "method not allowed", as a GET request resolves to a landing page.
 
 This problem is not specific to the `curl` tool, we get exactly the same error with `wget`:
 
-    wget -S --spider "http://dx.doi.org/10.1016/j.cca.2011.04.012"
+```bash
+wget -S --spider "http://dx.doi.org/10.1016/j.cca.2011.04.012"
+```
 
 ## Timeout errors
 
@@ -84,7 +96,9 @@ We didn't specifically look into this error, which is a well-known problem with 
 
 As Karl Ward has pointed out in the comments there are other ways to get to the URL from the DOI name, e.g. using content negotiation:
 
-    curl -LH "Accept: application/vnd.crossref.unixref+xml" "http://dx.doi.org/10.1016/j.cca.2011.04.012"
+```bash
+curl -LH "Accept: application/vnd.crossref.unixref+xml" "http://dx.doi.org/10.1016/j.cca.2011.04.012"
+```
 
 The URL is stored in the `doi_data/resource` attribute. The URL stored there is unfortunately not always the final landing page for the article, e.g. for the DOI name used in the example above.
 

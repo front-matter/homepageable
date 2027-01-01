@@ -28,9 +28,11 @@ I think what we need is the best of both worlds. We should use the Pandoc citati
 
 We also want to support a simpler solution for shorter texts or when people don't want to use a separate bibtex file. Here we would add the citations as links, ideally in a syntax very similar to Pandoc citation keys:
 
-    Johnson [@Johnson2006] didn't agree with ...
+```markdown
+Johnson [@Johnson2006] didn't agree with ...
 
-    [@Johnson2006]: http://dx.doi.org/10.1002/aris.201 "Data sharing in the sciences"
+[@Johnson2006]: http://dx.doi.org/10.1002/aris.201 "Data sharing in the sciences"
+```
 
 We need to write a tool that parses the markdown before Pandoc, fetches the citation metadata for these links in bibtex format (e.g. using CrossRef Content Negotiation), and adds them to the existing bibtex file (or creates a new bibtex file). The next time the markdown is parsed, the citation is already "cached" in the bibtex file. Those people who don't have such a tool would see the citation as link (****???****), with the essential information (DOI or URL) preserved so that a downstream tool can fetch the bibliographic information. Some people were worried about typos in DOIs and URLs. They can add additional information - e.g. the title of the paper - in double quotes to allow checking of the correct DOI.
 

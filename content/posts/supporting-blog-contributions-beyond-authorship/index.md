@@ -42,47 +42,51 @@ Rogue Scholar and Crossref support other contributor roles currently not used by
 
 The rOpenSci blogs (in English, Spanish, and French) use [JSON Feed](https://www.jsonfeed.org/version/1.1/) as syndication format, and that is how Rogue Scholar automatically receives content and metadata. JSON Feed supports custom extensions that start with an underscore, e.g.
 
-          "authors": [
-            {
-              "name": "Maëlle Salmon",
-              "url": "https://orcid.org/0000-0002-2815-0399",
-              "avatar": "https://ropensci.org/img/team/maelle_salmon.jpg",
-              "_roles": ["author"]
-            },
-            {
-              "name": "Steffi LaZerte",
-              "url": "https://orcid.org/0000-0002-7690-8360",
-              "avatar": "https://github.com/steffilazerte.png",
-              "_roles": ["editor"]
-            },
-            {
-              "name": "Yanina Bellini Saibene",
-              "url": "https://orcid.org/0000-0002-4522-7466",
-              "avatar": "https://github.com/yabellini.png",
-              "_roles": ["author"]
-            }
-          ],
+```json
+      "authors": [
+        {
+          "name": "Maëlle Salmon",
+          "url": "https://orcid.org/0000-0002-2815-0399",
+          "avatar": "https://ropensci.org/img/team/maelle_salmon.jpg",
+          "_roles": ["author"]
+        },
+        {
+          "name": "Steffi LaZerte",
+          "url": "https://orcid.org/0000-0002-7690-8360",
+          "avatar": "https://github.com/steffilazerte.png",
+          "_roles": ["editor"]
+        },
+        {
+          "name": "Yanina Bellini Saibene",
+          "url": "https://orcid.org/0000-0002-4522-7466",
+          "avatar": "https://github.com/yabellini.png",
+          "_roles": ["author"]
+        }
+      ],
+```
 
 For blogs using Atom feeds, the specification allows mixing in other namespaces that define custom XML elements. For contributor roles we can use the [relators vocabulary](https://id.loc.gov/vocabulary/relators.html) from the Library of Congress that defines the above three roles (edt editor, trl translator, ive interviewee, but also rev reviewer), e.g.
 
-    <feed xmlns="http://www.w3.org/2005/Atom"
-          xmlns:mrel="http://id.loc.gov/vocabulary/relators/">
-      ...
-      <author>
-        <name>Maëlle Salmon</name>
-        <uri>https://orcid.org/0000-0002-2815-0399</uri>
-       </author>
-       <author>
-         <name>Steffi LaZerte</name>
-         <uri>https://orcid.org/0000-0002-7690-8360</uri>
-         <mrel:roleTerm valueURI="http://id.loc.gov/vocabulary/relators/edt">edt</mrel:roleTerm>
-       </author>
-       <author>
-         <name>Yanina Bellini Saibene</name>
-         <uri>https://orcid.org/0000-0002-4522-7466</uri>
-       </author>
-       ...
-      </feed>
+```xml
+<feed xmlns="http://www.w3.org/2005/Atom"
+      xmlns:mrel="http://id.loc.gov/vocabulary/relators/">
+  ...
+  <author>
+    <name>Maëlle Salmon</name>
+    <uri>https://orcid.org/0000-0002-2815-0399</uri>
+   </author>
+   <author>
+     <name>Steffi LaZerte</name>
+     <uri>https://orcid.org/0000-0002-7690-8360</uri>
+     <mrel:roleTerm valueURI="http://id.loc.gov/vocabulary/relators/edt">edt</mrel:roleTerm>
+   </author>
+   <author>
+     <name>Yanina Bellini Saibene</name>
+     <uri>https://orcid.org/0000-0002-4522-7466</uri>
+   </author>
+   ...
+  </feed>
+```
 
 Blogs that provide a JSON API and are database-driven (e.g. WordPress, Blogger, Ghost, or Substack) can be extended if they are open source, e.g. via a WordPress plugin.
 

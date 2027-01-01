@@ -31,32 +31,34 @@ A large number of tools integrate with AWS, three services that have become esse
 
 <!-- -->
 
-    resource "aws_route_table" "production" {
-        vpc_id = "${aws_vpc.production.id}"
-        route {
-            cidr_block = "0.0.0.0/0"
-            gateway_id = "${aws_internet_gateway.production.id}"
-        }
-
-        tags {
-            Name = "production"
-        }
+```terraform
+resource "aws_route_table" "production" {
+    vpc_id = "${aws_vpc.production.id}"
+    route {
+        cidr_block = "0.0.0.0/0"
+        gateway_id = "${aws_internet_gateway.production.id}"
     }
 
-    resource "aws_main_route_table_association" "production" {
-        vpc_id = "${aws_vpc.production.id}"
-        route_table_id = "${aws_route_table.production.id}"
+    tags {
+        Name = "production"
     }
+}
 
-    resource "aws_route_table_association" "production" {
-        subnet_id = "${aws_subnet.production.id}"
-        route_table_id = "${aws_route_table.production.id}"
-    }
+resource "aws_main_route_table_association" "production" {
+    vpc_id = "${aws_vpc.production.id}"
+    route_table_id = "${aws_route_table.production.id}"
+}
 
-    resource "aws_security_group" "production" {
-      name = "production"
-      description = "production"
-      vpc_id = "${aws_vpc.production.id}"
+resource "aws_route_table_association" "production" {
+    subnet_id = "${aws_subnet.production.id}"
+    route_table_id = "${aws_route_table.production.id}"
+}
+
+resource "aws_security_group" "production" {
+  name = "production"
+  description = "production"
+  vpc_id = "${aws_vpc.production.id}"
+```
 
 - **Packer** automates the creation of machine and container images. We use Packer to automatically build Amazon Machine Images (AMIs) that we then deploy as EC2 instances using terraform
 
@@ -69,18 +71,20 @@ A large number of tools integrate with AWS, three services that have become esse
 
 <!-- -->
 
-    ==> default: [2015-12-22T23:03:53+00:00] INFO: template[/etc/nginx/sites-enabled/dlm.conf] updated file contents /etc/nginx/sites-enabled/dlm.conf
-    ==> default:
-    ==> default: - update content in file /etc/nginx/sites-enabled/dlm.conf from c2a428 to fe08d6
-    ==> default:
-    ==> default: --- /etc/nginx/sites-enabled/dlm.conf  2015-12-22 22:31:52.136854399 +0000
-    ==> default:
-    ==> default: +++ /etc/nginx/sites-enabled/.dlm.conf20151222-13309-1bw1o6p 2015-12-22 23:03:53.161869265 +0000
-    ==> default:
-    ==> default: @@ -1,4 +1,4 @@
-    ==> default:
-    ==> default: -upstream $backend {
-    ==> default:
+```
+==> default: [2015-12-22T23:03:53+00:00] INFO: template[/etc/nginx/sites-enabled/dlm.conf] updated file contents /etc/nginx/sites-enabled/dlm.conf
+==> default:
+==> default: - update content in file /etc/nginx/sites-enabled/dlm.conf from c2a428 to fe08d6
+==> default:
+==> default: --- /etc/nginx/sites-enabled/dlm.conf  2015-12-22 22:31:52.136854399 +0000
+==> default:
+==> default: +++ /etc/nginx/sites-enabled/.dlm.conf20151222-13309-1bw1o6p 2015-12-22 23:03:53.161869265 +0000
+==> default:
+==> default: @@ -1,4 +1,4 @@
+==> default:
+==> default: -upstream $backend {
+==> default:
+```
 
 Terraform, Packer and Chef are open source. We use [Atlas](https://hashicorp.com/atlas.html) (commercial, but free for small installations) to combine them into a web-based team workflow. We hope to complete the migration for all DataCite services in the coming months.
 

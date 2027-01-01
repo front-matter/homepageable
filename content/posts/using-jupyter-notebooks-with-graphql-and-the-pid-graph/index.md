@@ -36,21 +36,23 @@ An example notebook can best explain this. We have created a GitHub repository f
 
 The GraphQL query in the notebook is as follows:
 
-    {
-      researcher(id: "https://orcid.org/0000-0003-1419-2405") {
+```graphql
+{
+  researcher(id: "https://orcid.org/0000-0003-1419-2405") {
+    id
+    name
+    publications(first: 50) {
+      totalCount
+      nodes {
         id
-        name
-        publications(first: 50) {
-          totalCount
-          nodes {
-            id
-            relatedIdentifiers {
-              relatedIdentifier
-            }
-          }
+        relatedIdentifiers {
+          relatedIdentifier
         }
       }
     }
+  }
+}
+```
 
 This query will return the first 50 publications with DataCite DOIs linked to my ORCID ID, together with information about content referenced by these publications. The Jupyter notebook is then processing the JSON API response with two major outputs:
 

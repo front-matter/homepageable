@@ -30,7 +30,9 @@ When using the DOI as `id`/`guid` another potential issue may come up with new p
 
 There are still details to sort out, but if you have a blog participating in Rogue Scholar, you can install the commonmeta [Go](https://pkg.go.dev/github.com/front-matter/commonmeta) or [Python](https://pypi.org/project/commonmeta-py/) library and generate a DOI string with the DOI prefix assigned to your blog:
 
-    commonmeta encode 10.5555
+```bash
+commonmeta encode 10.5555
+```
 
 This will return a string similar to [`https://doi.org/10.5555/5raav-08t93`](https://doi.org/10.5555/5raav-08t93) and you can include this string in the RSS feed of your blog. When the blog post is published, Rogue Scholar will register the DOI with the metadata for the post included in the feed.
 

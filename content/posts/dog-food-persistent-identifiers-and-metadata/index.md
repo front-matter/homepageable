@@ -50,7 +50,9 @@ For the blogs participating in the Rogue Scholar, I am collecting this informati
 
 RSS and Atom both use XML, rather than JSON, which is much more pleasant to work with. Therefore – after the initial conversion of RSS or Atom XML – I can use [JSON Feed](https://www.jsonfeed.org/) to describe blog metadata, and the format can be extended to the needs of the Rogue Scholar. To fetch the JSON Feed of a blog included in the Rogue Scholar, use the identifier. Either by appending `.json` to the identifier (e.g. <https://rogue-scholar.org/h56tk29.json>) or by entering the identifier ([https://rogue-scholar.org/h56tk29](https://rogue-scholar.org/h56tk29.json)) in your RSS reader. The reader will automatically find the JSON Feed via the link tag in the page header:
 
-    <link title="Jabberwocky Ecology" type="application/feed+json" href="https://rogue-scholar.org/h56tk29.json"/>
+```html
+<link title="Jabberwocky Ecology" type="application/feed+json" href="https://rogue-scholar.org/h56tk29.json"/>
+```
 
 The RSS Reader (assuming it supports JSON Feed, as most readers do) will subscribe you to the JSON Feed of the blog, simplifying the reading of science blogs. More work is needed to polish the RSS/Atom Feed conversion to JSON Feed done by the Rogue Scholar and streamline subscribing to multiple blogs at once, e.g. using OPML [@fennerStartingRogueScholar2023a].
 

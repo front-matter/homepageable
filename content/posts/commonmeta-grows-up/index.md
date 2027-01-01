@@ -31,12 +31,16 @@ Support for schema v0.14 has been implemented in the [commonmeta](https://github
 
 Also this week a web service at <https://commonmeta.org> has launched that supports metadata conversion via content negotiation, working similarly to the [DOI content](https://citation.crosscite.org/docs.html) negotiation offered by Crossref and DataCite. The service was built with the new commonmeta Go library, and currently supports metadata conversion from the Crossref or DataCite metadata formats into commonmeta. For example:
 
-    curl -LH "Accept: application/vnd.commonmeta+json" https://commonmeta.org/10.1126/science.169.3946.635
+```bash
+curl -LH "Accept: application/vnd.commonmeta+json" https://commonmeta.org/10.1126/science.169.3946.635
 
-    curl -LH "Accept: application/vnd.commonmeta+json" https://commonmeta.org/10.5524/100005
+curl -LH "Accept: application/vnd.commonmeta+json" https://commonmeta.org/10.5524/100005
+```
 
 Link-based content negotiation in the format implemented by Crossref is also supported, e.g. to access the service via a web browser:
 
-    curl https://commonmeta.org/10.1126/science.169.3946.635/transform/application/vnd.commonmeta+json
+```bash
+curl https://commonmeta.org/10.1126/science.169.3946.635/transform/application/vnd.commonmeta+json
+```
 
 The service will grow as the Go library adds support to more formats, but the commonmeta output can already used as input for the commonmeta libraries written in Go, Python, or Ruby, or to develop commonmeta support in other languages.

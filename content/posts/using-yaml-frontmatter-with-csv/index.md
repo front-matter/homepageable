@@ -24,33 +24,37 @@ If for some reason you think that the above sounds very similar to the situation
 
 [YAML frontmatter](http://jekyllrb.com/docs/frontmatter/) is a popular way to add metadata to markdown files. [YAML](http://yaml.org/) is a data serialization format that is very human-readable (in contrast to XML and to a lesser degree JSON). Frontmatter simply means to have the YAML section at the beginning of the document, e.g. the following, taken from the [Pandoc documentation](http://pandoc.org/README.html):
 
-    ---
-    title:  'This is the title: it contains a colon'
-    author:
-    - name: Author One
-      affiliation: University of Somewhere
-    - name: Author Two
-      affiliation: University of Nowhere
-    tags: [nothing, nothingness]
-    abstract: |
-      This is the abstract.
+```yaml
+---
+title:  'This is the title: it contains a colon'
+author:
+- name: Author One
+  affiliation: University of Somewhere
+- name: Author Two
+  affiliation: University of Nowhere
+tags: [nothing, nothingness]
+abstract: |
+  This is the abstract.
 
-      It consists of two paragraphs.
-    ---
+  It consists of two paragraphs.
+---
+```
 
 By adding a similar section to CSV files we can add arbitrary metadata, including longer text such as a file description. In other words, all the metadata required to submit a CSV to a data repository and obtain a DOI. This makes data submission even simpler than using a zip bundle as discussed in an earlier post [@fennerReferenceListsTables2016], or using the DataUp tool [@strasserDataUpToolHelp2014], a Microsoft Excel add-in that is unfortunately no longer available.
 
 Javier has picked `.csvy` as file extension for this modified file format (I like `.ycsv` a little bit better). I don't think we need to define what metadata can go into the YAML frontmatter, because there a number of different use cases. The only exception would be a standardized way to describe the columns in the CSV file, e.g.:
 
-    ---
-    columns:
-      - title: Purchase Date
-        type: date
-      - title: Item
-        type: string
-      - title: Amount (€)
-        type: float
-    ---
+```yaml
+---
+columns:
+  - title: Purchase Date
+    type: date
+  - title: Item
+    type: string
+  - title: Amount (€)
+    type: float
+---
+```
 
 The best alternative to using CSV in combination with YAML is JSON, but that format is probably less popular than CSV for the typical data scientist (I like JSON for nested data, which would be very painful in CSV). Most people generate a separate file for CSV metadata now, risking that the data and metadata are separated.
 

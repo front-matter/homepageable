@@ -21,7 +21,9 @@ Continuing the work on streamlining the DOI assignment for new blog posts in the
 
 When working as Technical Director at the DOI registration agency [DataCite](https://datacite.org), I was always jealous of persistent identifier systems that put more thought into the structure of the identifier. DOIs are made up of a prefix that starts with 10.x (where x can be four or five digits), followed by a suffix that can basically be anything. For example this:
 
-    https://doi.org/10.1002/(SICI)1099-1409(199908/10)3:6/7<672::AID-JPP192>3.0.CO;2-8
+```
+https://doi.org/10.1002/(SICI)1099-1409(199908/10)3:6/7<672::AID-JPP192>3.0.CO;2-8
+```
 
 This DOI suffix is actually a [SICI](https://en.wikipedia.org/wiki/Serial_Item_and_Contribution_Identifier) (Serial Item and Contribution Identifier), adopted as a NISO standard in 1996 and used for some early DOIs (and [withdrawn in 2012](https://www.niso.org/sites/default/files/stories/2017-09/SS_State_of_the_Standards_Jan_2013_isqv25no1.pdf)). There are three big problems with this DOI:
 
@@ -59,37 +61,53 @@ When the Rogue Scholar science blog archive started registering DOIs for blog po
 
 As a bonus I implemented a new **decode** command in the commonmeta library that can be used from the command line:
 
-    commonmeta decode https://doi.org/10.59350/kqy47-4zz67
+```bash
+commonmeta decode https://doi.org/10.59350/kqy47-4zz67
+```
 
 This command returns `678542152703`, the random number used to generate that DOI suffix. The checksum is `67`, and if the checksum is wrong an error message is returned, as is the case for DOIs registered with older versions of the commonmeta Go library:
 
-    commonmeta decode https://doi.org/10.54900/d3ck1-skq19
+```bash
+commonmeta decode https://doi.org/10.54900/d3ck1-skq19
+```
 
 This returns an error:
 
-    wrong checksum 19 for identifier d3ck1-skq19
+```
+wrong checksum 19 for identifier d3ck1-skq19
+```
 
 Commonmeta also understands DOIs from other organizations using base32-encoding, e.g. repositories running the InvenioRDM software:
 
-    commonmeta decode https://doi.org/10.22002/fcw7t-a3s32
+```bash
+commonmeta decode https://doi.org/10.22002/fcw7t-a3s32
+```
 
 The DataCite and Make Data Count blogs:
 
-    commonmeta decode https://doi.org/10.60804/1nhk-qd72
+```bash
+commonmeta decode https://doi.org/10.60804/1nhk-qd72
+```
 
 The ROR organizational identifier also uses Crockford base32-encoding and mod 97-10 checksums (I came up with the identifier format in late 2018 when helping launch the initial ROR service):
 
-    commonmeta decode https://ror.org/00pd74e08
+```bash
+commonmeta decode https://ror.org/00pd74e08
+```
 
 This command returns `23501966`. ROR uses no hyphens and seven digits (where the first digit is always 0).
 
 ORCID doesn't use base32-encoding and uses mod 11-2 checksums, and it uses the [same identifier format as ISNI](https://support.orcid.org/hc/en-us/articles/360006897674-Structure-of-the-ORCID-Identifier) (International Standard Name Identifier). The **decode** command checks the checksum and also looks at the number range reserved for ORCID.
 
-    commonmeta decode https://orcid.org/0000-0003-1419-240X
+```bash
+commonmeta decode https://orcid.org/0000-0003-1419-240X
+```
 
 This made-up ORCID ID (my ORCID ID with a different checksum) results in this:
 
-    wrong checksum X for identifier 0000-0003-1419-240X
+```
+wrong checksum X for identifier 0000-0003-1419-240X
+```
 
 ## Conclusions
 

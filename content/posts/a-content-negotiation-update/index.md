@@ -23,36 +23,48 @@ In this blog post we will give an introduction to DOI content negotiation, descr
 
 DOI Content Negotiation uses the HTTP **Accept** header together with the DOI expressed as URL. This is best explained by an example, using a recent post from this blog:
 
-    curl -LH "Accept: application/x-bibtex" https://doi.org/10.5438/0000-0C2G
+```bash
+curl -LH "Accept: application/x-bibtex" https://doi.org/10.5438/0000-0C2G
+```
 
 This command returns BibTeX metadata for this DOI:
 
-    \@misc{https://doi.org/10.5438/0000-0C2G,
-      doi = {10.5438/0000-0C2G},
-      url = {https://doi.org/10.5438/0000-0C2G},
-      author = {Cruse, Patricia},
-      publisher = {DataCite},
-      title = {The OI Project gets underway planning an Open Organization Identifier Registry},
-      year = {2017}
-    }
+```bibtex
+@misc{https://doi.org/10.5438/0000-0C2G,
+  doi = {10.5438/0000-0C2G},
+  url = {https://doi.org/10.5438/0000-0C2G},
+  author = {Cruse, Patricia},
+  publisher = {DataCite},
+  title = {The OI Project gets underway planning an Open Organization Identifier Registry},
+  year = {2017}
+}
+```
 
 Or maybe you want to go directly to the content, in this case the JATS XML for the blog post [@fennerUsingSchemaorgDOI2017]:
 
-    curl -LH "Accept: application/xml" https://doi.org/10.5438/0000-0C2G
+```bash
+curl -LH "Accept: application/xml" https://doi.org/10.5438/0000-0C2G
+```
 
 Sometimes it is easier to use a normal link instead, e.g. in a web browser where sending HTTP headers is a bit involved.
 
-    curl -L https://data.datacite.org/application/x-bibtex/10.5438/0000-0C2G
+```bash
+curl -L https://data.datacite.org/application/x-bibtex/10.5438/0000-0C2G
+```
 
 For this to work you have to go directly to the DataCite content negotiation service at **data.datacite.org** instead of using the **doi.org** DOI proxy.
 
 The most popular use of DOI content negotiation is citation formatting in any of the 1000s of citation styles provided by the Citation Style Language ([CSL](http://citationstyles.org/)) project. For this we combine DOI content negotiation, which generates a JSON file from the metadata in a format that CSL understands ([Citeproc JSON](https://bitbucket.org/fbennett/citeproc-js/)), with our DOI citation formatting service [@garzaThreeThingsYou2016], which generates the formatted citation:
 
-    curl -LH "Accept: text/x-bibliography; style=apa" https://doi.org/10.5438/0000-0C2G
+```bash
+curl -LH "Accept: text/x-bibliography; style=apa" https://doi.org/10.5438/0000-0C2G
+```
 
 This command returns a citation formatted in [APA style](http://www.apastyle.org/):
 
-    Cruse, P. (2017). The OI Project gets underway planning an Open Organization Identifier Registry. DataCite. https://doi.org/10.5438/0000-0C2G
+```
+Cruse, P. (2017). The OI Project gets underway planning an Open Organization Identifier Registry. DataCite. https://doi.org/10.5438/0000-0C2G
+```
 
 There is an easier way to get this information from DataCite if you don't feel comfortable using the command line. First find the DOI you want to cite in DataCite Search, e.g. <https://search.datacite.org/works/10.5438/0000-0C2G> in this case.
 

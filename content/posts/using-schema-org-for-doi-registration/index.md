@@ -36,101 +36,105 @@ DataCite has recently added support for schema.org in JSON-LD format to [DOI con
 
 The DataCite blog now uses schema.org in JSON-LD format to embed metadata in machine-readable format, for example for the blog post mentioned earlier:
 
-    {
-        "@context": "http://schema.org",
-        "@type": "BlogPosting",
-        "@id": "https://doi.org/10.5438/4K3M-NYVG",
-        "name": "Eating your own Dog Food",
-        "alternateName": "MS-49-3632-5083",
-        "url": "https://blog.datacite.org/eating-your-own-dog-food/",
-        "author": [
-            {
-                "@type": "Person",
-                "@id": "http://orcid.org/0000-0003-1419-2405",
-                "givenName": "Martin",
-                "familyName": "Fenner",
-                "name": "Martin Fenner"
-            }
-        ],
-        "publisher": {
-            "@type": "Organization",
-            "name": "DataCite"
+```json
+{
+    "@context": "http://schema.org",
+    "@type": "BlogPosting",
+    "@id": "https://doi.org/10.5438/4K3M-NYVG",
+    "name": "Eating your own Dog Food",
+    "alternateName": "MS-49-3632-5083",
+    "url": "https://blog.datacite.org/eating-your-own-dog-food/",
+    "author": [
+        {
+            "@type": "Person",
+            "@id": "http://orcid.org/0000-0003-1419-2405",
+            "givenName": "Martin",
+            "familyName": "Fenner",
+            "name": "Martin Fenner"
+        }
+    ],
+    "publisher": {
+        "@type": "Organization",
+        "name": "DataCite"
+    },
+    "dateCreated": "2016-12-20",
+    "datePublished": "2016-12-20",
+    "dateModified": "2016-12-20",
+    "keywords": "datacite, doi, metadata, featured",
+    "version": "1.0",
+    "description": "Eating your own dog food is a slang term to describe that an organization should itself use the products and services it provides. For DataCite this means that we should use DOIs with appropriate metadata and strategies for long-term preservation for...",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "image": "https://blog.datacite.org/images/2016/12/230785.jpg",
+    "encoding": {
+        "@type": "MediaObject",
+        "@id": "https://blog.datacite.org/eating-your-own-dog-food/4K3M-NYVG.xml",
+        "fileFormat": "application/xml"
+    },
+    "isPartOf": {
+        "@type": "Blog",
+        "@id": "https://doi.org/10.5438/0000-00SS",
+        "name": "DataCite Blog"
+    },
+    "citation": [
+        {
+            "@type": "CreativeWork",
+            "@id": "https://doi.org/10.5438/0012"
         },
-        "dateCreated": "2016-12-20",
-        "datePublished": "2016-12-20",
-        "dateModified": "2016-12-20",
-        "keywords": "datacite, doi, metadata, featured",
-        "version": "1.0",
-        "description": "Eating your own dog food is a slang term to describe that an organization should itself use the products and services it provides. For DataCite this means that we should use DOIs with appropriate metadata and strategies for long-term preservation for...",
-        "license": "https://creativecommons.org/licenses/by/4.0/",
-        "image": "https://blog.datacite.org/images/2016/12/230785.jpg",
-        "encoding": {
-            "@type": "MediaObject",
-            "@id": "https://blog.datacite.org/eating-your-own-dog-food/4K3M-NYVG.xml",
-            "fileFormat": "application/xml"
-        },
-        "isPartOf": {
-            "@type": "Blog",
-            "@id": "https://doi.org/10.5438/0000-00SS",
-            "name": "DataCite Blog"
-        },
-        "citation": [
-            {
-                "@type": "CreativeWork",
-                "@id": "https://doi.org/10.5438/0012"
-            },
-            {
-                "@type": "CreativeWork",
-                "@id": "https://doi.org/10.5438/55E5-T5C0"
-            }
-        ]
-    }
+        {
+            "@type": "CreativeWork",
+            "@id": "https://doi.org/10.5438/55E5-T5C0"
+        }
+    ]
+}
+```
 
 If you are familiar with the DataCite Metadata Schema, it is easy to see how schema.org metadata can be converted into DataCite metadata and used with the DataCite Metadata Store, DataCite's DOI registration and management service. The properties required by DataCite metadata (DOI, author, title, publisher, publicationYear, resourceTypeGeneral) are standard metadata for blog posts with the exception of the DOI. You can see that the JSON-LD `@id` is the DOI expressed as HTTPS URL (and that the `@id`for authors is their ORCID ID). And there are some naming differences e.g. `name` vs. `title`. The DataCite metadata corresponding to the above schema.org metadata look like this (and [can be downloaded](http://data.crosscite.org/application/vnd.datacite.datacite+xml/10.5438/4K3M-NYVG) via DOI content negotiation):
 
-    <resource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-      xmlns="http://datacite.org/schema/kernel-4"
-      xsi:schemaLocation="http://datacite.org/schema/kernel-4 http://schema.datacite.org/meta/kernel-4/metadata.xsd">
-      <identifier identifierType="DOI">10.5438/4K3M-NYVG</identifier>
-      <creators>
-        <creator>
-          <creatorName>Fenner, Martin</creatorName>
-          <givenName>Martin</givenName>
-          <familyName>Fenner</familyName>
-          <nameIdentifier schemeURI="http://orcid.org/" nameIdentifierScheme="ORCID">0000-0003-1419-2405</nameIdentifier>
-        </creator>
-      </creators>
-      <titles>
-        <title>Eating your own Dog Food</title>
-      </titles>
-      <publisher>DataCite</publisher>
-      <publicationYear>2016</publicationYear>
-      <resourceType resourceTypeGeneral="Text">BlogPosting</resourceType>
-      <alternateIdentifiers>
-        <alternateIdentifier alternateIdentifierType="Local accession number">MS-49-3632-5083</alternateIdentifier>
-      </alternateIdentifiers>
-      <subjects>
-        <subject>datacite</subject>
-        <subject>doi</subject>
-        <subject>metadata</subject>
-        </subjects>
-      <dates>
-        <date dateType="Created">2016-12-20</date>
-        <date dateType="Issued">2016-12-20</date>
-        <date dateType="Updated">2016-12-20</date>
-      </dates>
-      <relatedIdentifiers>
-        <relatedIdentifier relatedIdentifierType="DOI" relationType="References">10.5438/0012</relatedIdentifier>
-        <relatedIdentifier relatedIdentifierType="DOI" relationType="References">10.5438/55E5-T5C0</relatedIdentifier>
-        <relatedIdentifier relatedIdentifierType="DOI" relationType="IsPartOf">10.5438/0000-00SS</relatedIdentifier>
-      </relatedIdentifiers>
-      <version>1.0</version>
-      <descriptions>
-        <description descriptionType="Abstract">
-          Eating your own dog food is a slang term to describe that an organization should itself use the products and services it provides. For DataCite this means that we should use DOIs with appropriate metadata and strategies for long-term preservation for...
-        </description>
-      </descriptions>
-    </resource>
+```xml
+<resource xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns="http://datacite.org/schema/kernel-4"
+  xsi:schemaLocation="http://datacite.org/schema/kernel-4 http://schema.datacite.org/meta/kernel-4/metadata.xsd">
+  <identifier identifierType="DOI">10.5438/4K3M-NYVG</identifier>
+  <creators>
+    <creator>
+      <creatorName>Fenner, Martin</creatorName>
+      <givenName>Martin</givenName>
+      <familyName>Fenner</familyName>
+      <nameIdentifier schemeURI="http://orcid.org/" nameIdentifierScheme="ORCID">0000-0003-1419-2405</nameIdentifier>
+    </creator>
+  </creators>
+  <titles>
+    <title>Eating your own Dog Food</title>
+  </titles>
+  <publisher>DataCite</publisher>
+  <publicationYear>2016</publicationYear>
+  <resourceType resourceTypeGeneral="Text">BlogPosting</resourceType>
+  <alternateIdentifiers>
+    <alternateIdentifier alternateIdentifierType="Local accession number">MS-49-3632-5083</alternateIdentifier>
+  </alternateIdentifiers>
+  <subjects>
+    <subject>datacite</subject>
+    <subject>doi</subject>
+    <subject>metadata</subject>
+    </subjects>
+  <dates>
+    <date dateType="Created">2016-12-20</date>
+    <date dateType="Issued">2016-12-20</date>
+    <date dateType="Updated">2016-12-20</date>
+  </dates>
+  <relatedIdentifiers>
+    <relatedIdentifier relatedIdentifierType="DOI" relationType="References">10.5438/0012</relatedIdentifier>
+    <relatedIdentifier relatedIdentifierType="DOI" relationType="References">10.5438/55E5-T5C0</relatedIdentifier>
+    <relatedIdentifier relatedIdentifierType="DOI" relationType="IsPartOf">10.5438/0000-00SS</relatedIdentifier>
+  </relatedIdentifiers>
+  <version>1.0</version>
+  <descriptions>
+    <description descriptionType="Abstract">
+      Eating your own dog food is a slang term to describe that an organization should itself use the products and services it provides. For DataCite this means that we should use DOIs with appropriate metadata and strategies for long-term preservation for...
+    </description>
+  </descriptions>
+</resource>
+```
 
 Schema.org metadata in JSON-LD format can be added to Wordpress blogs using a [plugin](https://wordpress.org/plugins/wp-structuring-markup/), and more generally can be added to any webpage using tools such as [Google Tag Manager](https://moz.com/blog/using-google-tag-manager-to-dynamically-generate-schema-org-json-ld-tags).
 

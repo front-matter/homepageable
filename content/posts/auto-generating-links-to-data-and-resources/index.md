@@ -42,11 +42,13 @@ The list includes the IGSN, the database identifiers studied by @kafkasDatabaseC
 
 This blog uses the Pandoc markdown processor and the Jekyll static website generator. The easiest way to implement this functionality was by writing a filter for the liquid templating engine used by Jekyll, and provide this filter as a Jekyll plugin. The Jekyll plugin can be found at [mfenner/jekyll-scholmd](https://github.com/mfenner/jekyll-scholmd). The plugin expects the name of the identifier, followed by a colon and optional space, followed by the identifier:
 
-    GenBank:  M10090
-    IGSN:  JRH964436
-    MGI:  96922
-    UniProt:  P02144
-    PDB:  1mbn
+```
+GenBank:  M10090
+IGSN:  JRH964436
+MGI:  96922
+UniProt:  P02144
+PDB:  1mbn
+```
 
 This input is automatically translated into [GenBank:M10090](http://www.ebi.ac.uk/ena/data/view/M10090), [IGSN:JRH964436](http://hdl.handle.net/10273/JRH964436), [MGI:96922](http://www.findmice.org/summary?gaccid/96922), and information about the human myoglobin protein ([UniProt:P02144](http://www.uniprot.org/uniprot/P02144), [PDB:1mbn](http://www.rcsb.org/pdb/explore/explore.do?structureId=1mbn)) is generated in a similar fashion.
 

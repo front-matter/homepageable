@@ -21,15 +21,17 @@ CSV in many ways is for data what Markdown is for text documents: a very simple 
 
 The DataCite blog uses the [Jekyll](https://jekyllrb.com/) static site generator, and all blog posts are written in Markdown format. All posts have their metadata in YAML format at the beginning of the file (separated by `---` from the main text).
 
-    ---
-    layout: post
-    title: Publishing tabular data as blog post
-    author: mfenner
-    tags:
-     - csv
-     - metadata
-     - blog
-    ---
+```yaml
+---
+layout: post
+title: Publishing tabular data as blog post
+author: mfenner
+tags:
+ - csv
+ - metadata
+ - blog
+---
+```
 
 Markdown is a nice format for writing texts, but doesn't work so well for tabular data, as the current Markdown table implementations are difficult to edit and read for humans for all but the simplest tables. CSV is a much better fit for tabular data, and can be written both with a general text editor, or with a spreadsheet program or other specialized tool.
 

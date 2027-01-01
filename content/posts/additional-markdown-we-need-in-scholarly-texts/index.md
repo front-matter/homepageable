@@ -33,15 +33,17 @@ In practice this means that scholarly markdown should support most, but not all 
 
 Optional metadata about a document. Typically used for title, authors (including affiliation), and publication date, but should be flexible enough to handle any kind of metadata (keywords, copyright, etc.).
 
-    ---
-    layout: post
-    title: "Additional Markdown we need in Scholarly Texts"
-    tags: [markdown]
-    authors:
-     - name: Martin Fenner
-       orcid: 0000-0003-1419-2405
-    copyright: http://creativecommons.org/licenses/by/3.0/deed.en
-    ---
+```yaml
+---
+layout: post
+title: "Additional Markdown we need in Scholarly Texts"
+tags: [markdown]
+authors:
+ - name: Martin Fenner
+   orcid: 0000-0003-1419-2405
+copyright: http://creativecommons.org/licenses/by/3.0/deed.en
+---
+```
 
 ## Typography
 

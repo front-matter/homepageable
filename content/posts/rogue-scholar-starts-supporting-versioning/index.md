@@ -42,10 +42,14 @@ As Rogue Scholar is currently archiving the full-text of all posts with image li
 
 Rogue Scholar automatically imports blog post metadata and content via blog RSS feeds (or Atom, JSON Feed, or a JSON API). Unfortunately there is no standard metadata in these feeds to indicate the blog post version. As a workaround for static site generators (Hugo, Jekyll, Quarto, etc.), we can customize the RSS or Atom feed by adding a link attribute that points to the previous version of the post:
 
-    <link href="https://doi.org/10.5555/12345" />
+```html
+<link href="https://doi.org/10.5555/12345" />
+```
 
 For JSONFeed, you can add custom metadata (starting with an underscore) to an item (post):
 
-    "_prev_id": "https://doi.org/10.5555/12345" />
+```
+"_prev_id": "https://doi.org/10.5555/12345" />
+```
 
 For blogs with a JSON API (e.g. WordPress) one could extend the API to include the GUID/ID of the previous version of the post. This is more work and not always possible, e.g. because the blogging platform uses proprietary software (Blogger, Substack, etc.). For the time being, it is probably easiest to do versioning semi-manually. Please send an email to [support](mailto:info@rogue-scholar.org) if you have published a blog post with Rogue Scholar that is a new version of another post.

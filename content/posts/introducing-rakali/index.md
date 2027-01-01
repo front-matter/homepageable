@@ -38,8 +38,10 @@ The most interesting aspect of Rakali is probably validation via JSON Schema. Fi
 
 Validation of XML documents using [DTDs](https://en.wikipedia.org/wiki/Document_type_definition), [RELAX NG](http://relaxng.org/) and other standards has of course been around for a long time, but validation of JSON documents is still relatively new. Since many Pandoc document conversion workflows don't involve any XML I thought it would make more sense to validate against the AST, and we can use JSON Schema for that. I have started a [Github repository](https://github.com/rakali/pandoc-schemata) with schemata for the Pandoc AST, and hope to evolve them over time using Rakali as a tool. An example log output (from the Rakali test suite, stopping file conversion because title and layout metadata are missing) looks like this:
 
-    Validation Error: The property '#/0/unMeta' did not contain a required property of 'title' in schema 9b6d454d-e609-537b-b761-9599b6c01072# for file empty.md
-    Validation Error: The property '#/0/unMeta' did not contain a required property of 'layout' in schema 9b6d454d-e609-537b-b761-9599b6c01072# for file empty.md
-    Fatal: Conversion of file empty.md failed.
+```
+Validation Error: The property '#/0/unMeta' did not contain a required property of 'title' in schema 9b6d454d-e609-537b-b761-9599b6c01072# for file empty.md
+Validation Error: The property '#/0/unMeta' did not contain a required property of 'layout' in schema 9b6d454d-e609-537b-b761-9599b6c01072# for file empty.md
+Fatal: Conversion of file empty.md failed.
+```
 
 As I had argued before, the challenge for building open source tools for science is to not duplicate the work of others [@fennerDontReinventWheel2014], and to integrate well with existing tools by focussing on one aspect and doing that aspect well. It also helps to think about infrastructure (the roads [@fennerBuildRoadsNot2014]) instead of only focussing on the user-facing aspects. There are obviously many document conversion tools out there, but Pandoc is certainly one of the oldest and most established ones for scholarly content. Rakali therefore builds on top of Pandoc and tries to play well with other existing tools and services, e.g. by using the UNIX `stdout` and `stderr` for reporting, and by using a file-based approach that works well with version control systems such as git. And since Rakali is a Ruby gem it can not only be used as a standalone command line tool, but can also be easily integrated into other Ruby applications.

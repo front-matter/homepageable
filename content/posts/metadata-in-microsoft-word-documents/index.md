@@ -21,17 +21,23 @@ Metadata such as author, title, journal or persistent identifier are essential f
 
 Storing metadata in text-based formats is usually straightforward. This blog post is written in markdown with a [YAML header](http://yaml.org/) - think of YAML as the more human-readable version of JSON - at the beginning of the document:
 
-    ---
-    title: Metadata in Microsoft Word documents
-    ---
+```yaml
+---
+title: Metadata in Microsoft Word documents
+---
+```
 
 This is then translated into this HTML when the blog post is published:
 
-    <meta property="dc:title" content="Metadata in Microsoft Word documents" />
+```html
+<meta property="dc:title" content="Metadata in Microsoft Word documents" />
+```
 
 XML is of course a very natural format for metadata, here for example [JATS](http://jats.nlm.nih.gov/publishing/tag-library/1.0/index.html) used for scholarly articles:
 
-    <article-title>Metadata in Microsoft Word documents</article-title>
+```xml
+<article-title>Metadata in Microsoft Word documents</article-title>
+```
 
 Many scholarly documents start out as Microsoft Word documents. And while the `docx` format introduced by Microsoft in Microsoft Office 2007 [is XML-based](http://officeopenxml.com/), few users are aware of this fact. And probably even fewer users (including myself) ever go to the `Properties…` settings of a `docx` document and add a `title`, `keywords` or other metadata (the `author` is usually set automatically).
 
@@ -41,7 +47,9 @@ The best place for metadata is with the document (not *in* the document), and if
 
 In the case of `docx`, the metadata support is actually pretty good, using the standard [Dublin Core](http://dublincore.org/), and storing the metadata in a separate file called `core.xml`. You can see this file if you unzip your `docx` file (e.g. after giving it a `zip` extension). The `core.xml` file for this blog post (after converting the markdown file to `docx` using [Pandoc](https://pandoc.org)) looks like this:
 
-    <?xml version="1.0" encoding="UTF-8"?>
-    <cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:dcmitype="http://purl.org/dc/dcmitype/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><dc:title>Metadata in Microsoft Word documents</dc:title><dc:creator></dc:creator></cp:coreProperties>
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:dcmitype="http://purl.org/dc/dcmitype/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><dc:title>Metadata in Microsoft Word documents</dc:title><dc:creator></dc:creator></cp:coreProperties>
+```
 
 Because `docx` is XML, we can read/write this file not only in Microsoft Word, e.g. using macros, but also outside of Microsoft Word, e.g. in workflows that converts `docx` documents into other formats, or tools that check `docx` files for required metadata (e.g. by using rakali [@fennerIntroducingRakali2014] that I wrote last year). So please encourage authors to use the Microsoft Word `Properties…` settings, and update existing tools to take advantage of the Dublin Core metadata stored in every `docx` file.

@@ -22,26 +22,34 @@ All three formats have been around for a while, BibTeX for example since 1985. R
 
 None of the three bibliographic file formats mentioned above can handle unique author identifiers. If we take for example [this paper](https://web.archive.org/web/20120610135415/http://sciencecard.org/articles/d6n) from ScienceCard, then the authors would look like this in BibTeX:
 
-    author = {Kirstein, Janine and Dougan, David and Gerth, Ulf and Hecker, Michael and Turgay, Kürşad}
+```
+author = {Kirstein, Janine and Dougan, David and Gerth, Ulf and Hecker, Michael and Turgay, Kürşad}
+```
 
 And like this in RIS:
 
-    AU  - Kirstein, Janine 
-    AU  - Dougan, David 
-    AU  - Gerth, Ulf 
-    AU  - Hecker, Michael 
-    AU  - Turgay, Kürşad
+```
+AU  - Kirstein, Janine 
+AU  - Dougan, David 
+AU  - Gerth, Ulf 
+AU  - Hecker, Michael 
+AU  - Turgay, Kürşad
+```
 
 I suggest we extend the BibTeX format to understand author identifiers like this:
 
-    orcid = {1274643, 8474644, 847412, 9183414, 7461414}
+```
+orcid = {1274643, 8474644, 847412, 9183414, 7461414}
+```
 
 And RIS:
 
-    AI  - 1274643 
-    AI  - 8474644 
-    AI  - 847412 
-    AI  - 9183414 
-    AI  - 7461414
+```
+AI  - 1274643 
+AI  - 8474644 
+AI  - 847412 
+AI  - 9183414 
+AI  - 7461414
+```
 
 This would look similar in Endnote XML. Will we see these changes to BibTeX, RIS and Endnote XML in 2012? I don't know, but I very much hope so. Imagine what your Zotero, Mendeley or Endnote could do if the application knew about unique author identifiers, e.g. find all papers by a particular author, alert me when a particular author publishes something new, or organize your reference library by author.

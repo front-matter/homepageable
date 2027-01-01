@@ -24,15 +24,17 @@ On August 19, [GitHub announced](https://github.blog/2021-08-19-enhanced-support
 <figcaption>Cite this repository GitHub example</figcaption>
 </figure>
 
-    \@misc{Haines_Ruby_CFF_Library_2021,
-      author = {Haines, Robert and {The Ruby Citation File
-      Format Developers}},
-      doi = {10.5281/zenodo.1184077},
-      month = {8},
-      title = {{Ruby CFF Library}},
-      url = {https://github.com/citation-file-format/ruby-cff},
-      year = {2021}
-    }
+```bibtex
+@misc{Haines_Ruby_CFF_Library_2021,
+  author = {Haines, Robert and {The Ruby Citation File
+  Format Developers}},
+  doi = {10.5281/zenodo.1184077},
+  month = {8},
+  title = {{Ruby CFF Library}},
+  url = {https://github.com/citation-file-format/ruby-cff},
+  year = {2021}
+}
+```
 
 This is an important step forward for wider software citation adoption, as it allows software authors to provide the required information necessary for citing software directly in a GitHub code repository, and for tools and workflows to integrate with this information. Within days of the initial GitHub announcement via a tweet by GitHub CEO Nat Friedman, we saw support for this new workflow by the scholarly repository [Zenodo](https://twitter.com/ZENODO_ORG/status/1420357001490706442) and the reference manager [Zotero](https://twitter.com/zotero/status/1420515377390530560) (see below). The [swh-indexer](https://docs.softwareheritage.org/devel/swh-indexer/metadata-workflow.html) by [Software Heritage](https://www.softwareheritage.org/) (SWH) already indexed and supported searching over the CITATION.cff files available on the HEAD/master branch of a repository archived in SWH.
 

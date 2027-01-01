@@ -35,7 +35,9 @@ Links to resources can change, particularly over long periods of time. Persisten
 
 All DOIs have metadata attached to them. The metadata are supplied by the resource provider, e.g. publisher, and exposed in services run by registration agencies, for example metadata search and content negotiation (see below). There is a minimal set of required metadata for every DOI, but beyond that, different registration agencies will use different metadata schemata, and most metadata are optional. Metadata are important to build centralized discovery services, making it easier to describe a resource, e.g. journal article citing another article. Some of the more recent additions to metadata schemata include persistent identifiers for people ([ORCID](http://orcid.org/)) and funding agencies ([FundRef](http://www.crossref.org/fundref/)), and license information. The following API call will retrieve all publications registered with CrossRef that use a [Creative Commons Attribution license](http://creativecommons.org/licenses/by/3.0/deed.en_US) (and where this information has been provided by the publisher):
 
-    http://api.crossref.org/funders/10.13039/100000001/works?filter=license.url:http://creativecommons.org/licenses/by/3.0/deed.en_US
+```
+http://api.crossref.org/funders/10.13039/100000001/works?filter=license.url:http://creativecommons.org/licenses/by/3.0/deed.en_US
+```
 
 ## DOIs support link tracking
 
@@ -47,20 +49,22 @@ The DOI system [originated from an initiative by scholarly publishers](http://ww
 
 But many DOIs are assigned by one of the other 8 [registration agencies](http://www.doi.org/RA_Coverage.html). You probably know [DataCite](http://www.datacite.org/), but did you know that the [Publications Office of the European Union (OP)](http://publications.europa.eu/index_en.htm) and the [Entertainment Identifier Registry (EIDR)](http://www.eidr.org/) also assign DOIs? The distinction is important, because some of the functionality is a service of the registration agency - metadata search for example is offered by CrossRef ([http://search.crossref.org](http://search.crossref.org/)) and DataCite ([http://search.datacite.org](http://search.datacite.org/)), but you can't search for a DataCite DOI in the CrossRef metadata search. There is an API to find out the registration agency behind a DOI so that you know what services to expect:
 
-    http://api.crossref.org/works/10.6084/m9.figshare.821213/agency
+```
+http://api.crossref.org/works/10.6084/m9.figshare.821213/agency
 
-    {
-      "status": "ok",
-      "message-type": "work-agency",
-      "message-version": "1.0.0",
-      "message": {
-        "DOI": "10.6084/m9.figshare.821213",
-        "agency": {
-          "id": "datacite",
-          "label": "DataCite"
-        }
-      }
+{
+  "status": "ok",
+  "message-type": "work-agency",
+  "message-version": "1.0.0",
+  "message": {
+    "DOI": "10.6084/m9.figshare.821213",
+    "agency": {
+      "id": "datacite",
+      "label": "DataCite"
     }
+  }
+}
+```
 
 ## DOIs are URLs
 
@@ -70,13 +74,17 @@ But many DOIs are assigned by one of the other 8 [registration agencies](http://
 
 Because DOIs can be expressed as URLs, DOIs [should only include characters allowed in URLs](http://www.crossref.org/02publishers/15doi_guidelines.html), something that wasn't always true in the past and can cause problems, e.g. when using SICIs ([Serial Item and Contribution Identifier](https://en.wikipedia.org/wiki/Serial_Item_and_Contribution_Identifier)), an extension of the ISSN for journals:
 
-    10.4567/0361-9230(1997)42:<OaEoSR>2.0.TX;2-B
+```
+10.4567/0361-9230(1997)42:<OaEoSR>2.0.TX;2-B
+```
 
 ### Content negotiation
 
 The DOI resolver at *doi.org* (or *dx.doi.org*) normally resolves to the resource location, e.g. a landing page at a publisher website. Requests that are not for content type `text/html` are redirected to the registration agency metadata service (currently for CrossRef, DataCite and mEDRA DOIs). Using [content negotiation](http://www.crosscite.org/cn/), we can ask the metadata service to send us the metadata in a format we specify (e.g. Citeproc JSON, bibtex or even a formatted citation in one of thousands of citation styles) instead of getting redirected to the resource. This is a great way to collect bibliographic information, e.g. to format citations for a manuscript. In theory we could also use content negotiation to get a particular representation of a resource, e.g. `application/pdf` for a PDF of a paper or `text/csv` for a dataset in CSV format. This is not widely support and I don't know the details of the implementation in the DOI resolver, but you can try this (content negotation is easier with the command line than with a browser):
 
-    curl -LH "Accept: application/pdf" http://dx.doi.org/10.7717/peerj.500 >peerj.500.pdf
+```bash
+curl -LH "Accept: application/pdf" http://dx.doi.org/10.7717/peerj.500 >peerj.500.pdf
+```
 
 This will save the PDF of the 500th PeerJ paper published last week.
 

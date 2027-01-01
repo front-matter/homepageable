@@ -66,6 +66,8 @@ IMAGE_TYPES = {
     "image/svg+xml": ".svg",
     "image/webp": ".webp",
 }
+# The start of a code block without a language.
+PLAIN_CODE = re.compile(r"<pre>\s*<code>")
 # A Markdown link to a DOI: the text is the first group, the DOI the second.
 DOI_LINK = re.compile(r"\[([^\]]*)\]\(https://doi\.org/([^)\s]+)\)")
 # Stands for a line break in a table cell: Pandoc writes tables with <br> as HTML.
@@ -408,7 +410,11 @@ def simplify_table(match: re.Match[str]) -> str:
 
 
 def pandoc(html: str, shift: int = 0) -> str:
-    """Convert HTML to GitHub-flavoured Markdown."""
+    """Convert HTML to GitHub-flavoured Markdown, with fenced code blocks.
+
+    Pandoc indents code without a language, which Hextra doesn't style.
+    """
+    html = PLAIN_CODE.sub(r'<pre class="text"><code>', html)
     args = ["pandoc", "-f", "html", "-t", "gfm", "--wrap=none"]
     result = subprocess.run(
         [*args, f"--shift-heading-level-by={shift}"],
@@ -417,7 +423,8 @@ def pandoc(html: str, shift: int = 0) -> str:
         text=True,
         check=True,
     )
-    return result.stdout.replace(CELL_BREAK, "<br>").strip()
+    markdown = re.sub(r"^``` ?text$", "```", result.stdout, flags=re.M)
+    return markdown.replace(CELL_BREAK, "<br>").strip()
 
 
 def callout(match: re.Match[str]) -> str:

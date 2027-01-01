@@ -27,64 +27,72 @@ This blog post is an example for such a document. The page is written in ****mar
 
 In R you have
 
-    cat('Hello, R world!\n')
+```
+cat('Hello, R world!\n')
 
-    Hello, R world!
+Hello, R world!
+```
 
 Or Python
 
-    print "Hello, Python world!"
+```
+print "Hello, Python world!"
 
-    Hello, Python world!
+Hello, Python world!
+```
 
 Or Ruby
 
-    puts 'Hello, Ruby world!'
+```
+puts 'Hello, Ruby world!'
 
-    Hello, Ruby world!
+Hello, Ruby world!
+```
 
 You can also embed code within text blocks (inline), so that `3.48 * 723` becomes ****2516.04****. Another important option is to generate figures using the embedded code, e.g. the following figure taken from a recent publication.
 
-    # code for figure 1: density plots for citation counts for PLOS Biology
-    # articles published in 2010
+```r
+# code for figure 1: density plots for citation counts for PLOS Biology
+# articles published in 2010
 
-    # load May 20, 2013 ALM report
-    alm <- read.csv("data/alm_report_plos_biology_2013-05-20.csv", stringsAsFactors = FALSE)
+# load May 20, 2013 ALM report
+alm <- read.csv("data/alm_report_plos_biology_2013-05-20.csv", stringsAsFactors = FALSE)
 
-    # only look at research articles
-    alm <- subset(alm, alm$article_type == "Research Article")
+# only look at research articles
+alm <- subset(alm, alm$article_type == "Research Article")
 
-    # only look at papers published in 2010
-    alm$publication_date <- as.Date(alm$publication_date)
-    alm <- subset(alm, alm$publication_date > "2010-01-01" & alm$publication_date <=
-        "2010-12-31")
+# only look at papers published in 2010
+alm$publication_date <- as.Date(alm$publication_date)
+alm <- subset(alm, alm$publication_date > "2010-01-01" & alm$publication_date <=
+    "2010-12-31")
 
-    # labels
-    colnames <- dimnames(alm)[[2]]
-    plos.color <- "#1ebd21"
-    plos.source <- "scopus"
+# labels
+colnames <- dimnames(alm)[[2]]
+plos.color <- "#1ebd21"
+plos.source <- "scopus"
 
-    plos.xlab <- "Scopus Citations"
-    plos.ylab <- "Probability"
+plos.xlab <- "Scopus Citations"
+plos.ylab <- "Probability"
 
-    quantile <- quantile(alm[, plos.source], c(0.1, 0.5, 0.9), na.rm = TRUE)
+quantile <- quantile(alm[, plos.source], c(0.1, 0.5, 0.9), na.rm = TRUE)
 
-    # plot the chart
-    opar <- par(mai = c(0.5, 0.75, 0.5, 0.5), omi = c(0.25, 0.1, 0.25, 0.1), mgp = c(3,
-        0.5, 0.5), fg = "black", cex.main = 2, cex.lab = 1.5, col = plos.color,
-        col.main = plos.color, col.lab = plos.color, xaxs = "i", yaxs = "i")
+# plot the chart
+opar <- par(mai = c(0.5, 0.75, 0.5, 0.5), omi = c(0.25, 0.1, 0.25, 0.1), mgp = c(3,
+    0.5, 0.5), fg = "black", cex.main = 2, cex.lab = 1.5, col = plos.color,
+    col.main = plos.color, col.lab = plos.color, xaxs = "i", yaxs = "i")
 
-    d <- density(alm[, plos.source], from = 0, to = 100)
-    d$x <- append(d$x, 0)
-    d$y <- append(d$y, 0)
-    plot(d, type = "n", main = NA, xlab = NA, ylab = NA, xlim = c(0, 100), frame.plot = FALSE)
-    polygon(d, col = plos.color, border = NA)
-    mtext(plos.xlab, side = 1, col = plos.color, cex = 1.25, outer = TRUE, adj = 1,
-        at = 1)
-    mtext(plos.ylab, side = 2, col = plos.color, cex = 1.25, outer = TRUE, adj = 0,
-        at = 1, las = 1)
+d <- density(alm[, plos.source], from = 0, to = 100)
+d$x <- append(d$x, 0)
+d$y <- append(d$y, 0)
+plot(d, type = "n", main = NA, xlab = NA, ylab = NA, xlim = c(0, 100), frame.plot = FALSE)
+polygon(d, col = plos.color, border = NA)
+mtext(plos.xlab, side = 1, col = plos.color, cex = 1.25, outer = TRUE, adj = 1,
+    at = 1)
+mtext(plos.ylab, side = 2, col = plos.color, cex = 1.25, outer = TRUE, adj = 0,
+    at = 1, las = 1)
 
-    par(opar)
+par(opar)
+```
 
 <figure>
 <img src="pbio.1001687.g001.png" alt="Figure 1. Citation counts for PLOS Biology articles published in 2010. Scopus citation counts plotted as a probability distribution for all 197 PLOS Biology research articles published in 2010. Data collected May 20, 2013. Median 19 citations; 10% of papers have at least 50 citations. From Fenner (2013)." />

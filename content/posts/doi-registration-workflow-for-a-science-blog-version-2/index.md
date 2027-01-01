@@ -88,28 +88,30 @@ This blog (using the Ghost platform) displays DOIs like this in a sidebar:
 
 The changes to the backend and frontend explained above are good enough for occasional blog posts or to get started with Rogue Scholar. After a blog post is published, Rogue Scholar will register a DOI within 20 minutes [@fennerStreamliningArchivingScience2023] and show that DOI on the website or via API. You can then copy/paste that DOI into your new canonical URL field. A simple improvement would be notifications of new DOI registrations by email, similar to what Crossref is sending to Front Matter as the Crossref member:
 
-    <?xml version="1.0" encoding="UTF-8"?>
-    <doi_batch_diagnostic status="completed" sp="ds5">
-       <submission_id>1590342900</submission_id>
-       <batch_id>8a637b09-fda6-4980-baa1-147497683bd9</batch_id>
-       <record_diagnostic status="Success">
-          <doi>10.53731/w6nzs-jta75</doi>
-          <msg>Successfully added</msg>
-          <citations_diagnostic>
-             <citation key="ref1" status="resolved_reference">10.53731/gvb08-7kc16</citation>
-             <citation key="ref2" status="resolved_reference">Cite to nonCR doi: 10.5281/zenodo.1324300</citation>
-             <citation key="ref3" status="resolved_reference">10.1371/journal.pone.0115253</citation>
-             <citation key="ref4" status="resolved_reference">10.59350/p000s-pth40</citation>
-             <citation key="ref5" status="resolved_reference">10.53731/r79x921-97aq74v-ag5a2</citation>
-          </citations_diagnostic>
-       </record_diagnostic>
-       <batch_data>
-          <record_count>1</record_count>
-          <success_count>1</success_count>
-          <warning_count>0</warning_count>
-          <failure_count>0</failure_count>
-       </batch_data>
-    </doi_batch_diagnostic>
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<doi_batch_diagnostic status="completed" sp="ds5">
+   <submission_id>1590342900</submission_id>
+   <batch_id>8a637b09-fda6-4980-baa1-147497683bd9</batch_id>
+   <record_diagnostic status="Success">
+      <doi>10.53731/w6nzs-jta75</doi>
+      <msg>Successfully added</msg>
+      <citations_diagnostic>
+         <citation key="ref1" status="resolved_reference">10.53731/gvb08-7kc16</citation>
+         <citation key="ref2" status="resolved_reference">Cite to nonCR doi: 10.5281/zenodo.1324300</citation>
+         <citation key="ref3" status="resolved_reference">10.1371/journal.pone.0115253</citation>
+         <citation key="ref4" status="resolved_reference">10.59350/p000s-pth40</citation>
+         <citation key="ref5" status="resolved_reference">10.53731/r79x921-97aq74v-ag5a2</citation>
+      </citations_diagnostic>
+   </record_diagnostic>
+   <batch_data>
+      <record_count>1</record_count>
+      <success_count>1</success_count>
+      <warning_count>0</warning_count>
+      <failure_count>0</failure_count>
+   </batch_data>
+</doi_batch_diagnostic>
+```
 
 But maybe including a clickable link to the DOI just registered and some basic metadata that were registered (as it takes a few hours until the metadata show up in the Crossref REST API).
 

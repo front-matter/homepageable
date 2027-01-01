@@ -32,15 +32,21 @@ The path forward I have decided to take is to improve the Rogue Scholar backend 
 
 It will take time to refactor the Rogue Scholar backend, but a good starting point is commonmeta metadata conversions, which are central to several Rogue Scholar functionalities, as described above. I have started to work on implementing commonmeta metadata conversions in Go, and today I am launching the [first public version](https://github.com/front-matter/commonmeta/releases/tag/v0.1.14) which converts Crossref and DataCite metadata into the commonmeta format, both for single DOIs and for lists of DOIs. Installing the commonmeta Go application means downloading a single 3 MB binary (versions for Linux, Windows or Mac) from [GitHub](https://github.com/front-matter/commonmeta/releases), a very different experience from Javascript, Python (or Ruby). You can then use the command line to fetch the metadata for a particular DOI (Crossref or DataCite), e.g.
 
-    commonmeta convert 10.59350/s859z-eqy17
+```bash
+commonmeta convert 10.59350/s859z-eqy17
+```
 
 You can do the same with commonmeta-py but would have to worry about Python versions, virtual environments, and installing dependencies (similarly with commonmeta-ruby). Another advantage of Go is that it is really fast. This will only show if you convert lots of scholarly works, you can try out fetching a random sample of 1,000 DOIs from Crossref:
 
-    commonmeta sample -n 1000
+```bash
+commonmeta sample -n 1000
+```
 
 One use case for the commonmeta command-line application is the quick collection of scholarly metadata in bulk for coverage analysis, which is then typically done with notebooks written in Python, R, or Javascript. The following command will fetch all Rogue Scholar blog posts (up to 1,000 posts, Front Matter is Crossref member *31795*) with funding information and ORCID IDs for at least one author, and store the results (79 blog posts) in `funding.json`:
 
-    commonmeta list -n 1000 --member 31795 --has-award --has-orcid > funding.json
+```bash
+commonmeta list -n 1000 --member 31795 --has-award --has-orcid > funding.json
+```
 
 Combined with the Open Data provided by Crossref, DataCite, ORCID, ROR, and others via API and bulk download, this approach can dramatically change how we study research information on our path towards decentralized and federated research information sources [@babiniNotOnlyOpen2024].
 

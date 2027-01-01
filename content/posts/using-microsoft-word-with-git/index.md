@@ -25,15 +25,17 @@ Approaches to overcome these challenges are to a) integrate the Word documents i
 
 This approach is not ideal, as git was written with source code in text format in mind and for example doesn't understand what has changed between two revisions of a Word document. Some people will tell you to never store binary files in a version control system, but don't listen to them. Instead give git a tool to convert Word documents into plain text, and git will then happily tell you what has changed between revisions. Several tools can do this, but since earlier this month Pandoc can read Word documents in `docx` format. Do the following to have Pandoc convert Word documents into markdown, and to compare the revisions by word and not by line (which makes more sense):
 
-    # .gitattributes file in root folder of your git project
-    *.docx diff=pandoc
+```
+# .gitattributes file in root folder of your git project
+*.docx diff=pandoc
 
-    # .gitconfig file in your home folder
-    [diff "pandoc"]
-      textconv=pandoc --to=markdown
-      prompt = false
-    [alias]
-      wdiff = diff --word-diff=color --unified=1
+# .gitconfig file in your home folder
+[diff "pandoc"]
+  textconv=pandoc --to=markdown
+  prompt = false
+[alias]
+  wdiff = diff --word-diff=color --unified=1
+```
 
 You can then use `git wdiff important_file.docx` to see the changes (with deletions in red and insertions in green), or `git log -p --word-diff=color important_file.docx` to see all changes over time.
 

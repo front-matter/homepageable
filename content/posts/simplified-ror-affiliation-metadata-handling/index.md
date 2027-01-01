@@ -33,13 +33,17 @@ This YAML file contains only a small subset of the metadata made available via R
 
 ROR releases an updated data dump once a month, a 59 MB compressed file containing metadata for all records in JSON and CSV formats. To extract all records from the 257 MB uncompressed JSON file and store the metadata needed for InvenioRDM in a YAML file is not difficult, but it requires automation and is a good task for the Go programming language. I updated the commonmeta Go library to do this with version v0.17.5 [@martinfennerFrontmatterCommonmetaV01752025] released today. To convert a ROR data dump in JSON format into a YAML file InvenioRDM can understand, run this command:
 
-    commonmeta transform v1.63-2025-04-03-ror-data_schema_v2.json --from ror --to inveniordm --file affiliations_ror.yaml
+```bash
+commonmeta transform v1.63-2025-04-03-ror-data_schema_v2.json --from ror --to inveniordm --file affiliations_ror.yaml
+```
 
 This step takes about five seconds. You can also generate a compressed version by adding the `--compress` flag. This brings the size of the YAML file containing all 115K ROR records down from 21 MB to 4.1 MB.
 
 But you can go one step further. commonmeta is a single Go binary without dependencies. In version v0.17 I added the compressed ROR records in InvenioRDM YAML format to the commonmeta binary, increasing the file size from 4 MB to 8 MB. You can now output the same YAML file with this command (i.e., without the ROR JSON input file):
 
-    commonmeta transform --to inveniordm --file affiliations_ror.yaml
+```bash
+commonmeta transform --to inveniordm --file affiliations_ror.yaml
+```
 
 This command runs without any network operations. As Golang programs are distributed as a single binary, embedding files is a convenient way to distribute metadata and/or content together with code.
 
@@ -49,15 +53,21 @@ The process of downloading the latest ROR data dump could also be optimized. One
 
 For a smooth start with InvenioRDM, I am maintaining the [InvenioRDM Starter](https://starter.front-matter.io/) project that includes a prebuilt InvenioRDM Docker image and can be started with the included [Docker Compose file](https://github.com/front-matter/invenio-rdm-starter/blob/main/docker-compose.yml). The commonmeta Go library can provide data to load into your InvenioRDM Starter instance by querying DataCite, Crossref, or other InvenioRDM instances (not working yet with Zenodo because the API is highly customized to be backward-compatible). One obvious use case is to load Crossref or DataCite DOI metadata from authors from a particular institution using the ROR identifier, for example 1000 Crossref records from the University of Münster (ROR ID https://ror.org/00pd74e08):
 
-    commonmeta push -f crossref -t inveniordm --ror 00pd74e08 -n 1000 --host localhost --token xxx
+```bash
+commonmeta push -f crossref -t inveniordm --ror 00pd74e08 -n 1000 --host localhost --token xxx
+```
 
 To do the same query with DataCite, replace the `-f` (from) flag:
 
-    commonmeta push -f datacite -t inveniordm --ror 00pd74e08 -n 1000 --host localhost --token xxx
+```bash
+commonmeta push -f datacite -t inveniordm --ror 00pd74e08 -n 1000 --host localhost --token xxx
+```
 
 You first need to create an account and set up a token in your InvenioRDM Starter instance running at https://localhost. And you need to do one additional step: load all ROR affiliations that you need. You have two options: a) load the file with all ROR affiliations created above, or b) only load the ROR affiliations you need for your test data. The former is challenging as the import of more than 100K affiliations via API can be tricky. To do the latter, you can generate an JSON file with your metadata first and generate an `affiliations_ror.yaml` file with the `--vocabulary` flag:
 
-    commonmeta list -f crossref -t inveniordm --ror 00pd74e08 -n 1000 --vocabulary
+```bash
+commonmeta list -f crossref -t inveniordm --ror 00pd74e08 -n 1000 --vocabulary
+```
 
 There is unfortunately still a bit work needed to get all this working. But the end result is something like this in your InvenioRDM Starter instance:
 

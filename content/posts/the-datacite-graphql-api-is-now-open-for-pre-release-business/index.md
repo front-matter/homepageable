@@ -28,91 +28,97 @@ Today DataCite is announcing the pre-release version of the DataCite GraphQL API
 
 A typical starting point for a query in the PID Graph using GraphQL is a resource such as a dataset, researcher, organization, etc. identified by it's PID. For example:
 
-    {
-      dataset(id: "https://doi.org/10.7910/dvn/nfzli3/cynkam") {
-        titles {
-          title
-        }
-      }
+```graphql
+{
+  dataset(id: "https://doi.org/10.7910/dvn/nfzli3/cynkam") {
+    titles {
+      title
     }
+  }
+}
 
-    {
-      publication(id: "https://doi.org/10.5438/jwvf-8a66") {
-        titles {
-          title
-        }
-      }
+{
+  publication(id: "https://doi.org/10.5438/jwvf-8a66") {
+    titles {
+      title
     }
+  }
+}
 
-    {
-      software(id: "https://doi.org/10.5281/zenodo.1013940") {
-        titles {
-          title
-        }
-      }
+{
+  software(id: "https://doi.org/10.5281/zenodo.1013940") {
+    titles {
+      title
     }
+  }
+}
 
-    {
-      researcher(id: "https://orcid.org/0000-0002-1642-628X") {
-        givenName
-        familyName
-      }
-    }
+{
+  researcher(id: "https://orcid.org/0000-0002-1642-628X") {
+    givenName
+    familyName
+  }
+}
 
-    {
-      organization(id: "https://ror.org/05rrcem69") {
-        name
-      }
-    }
+{
+  organization(id: "https://ror.org/05rrcem69") {
+    name
+  }
+}
+```
 
 Some of these PIDs are obviously not provided by DataCite, but the DataCite GraphQL supports them as well via a wrapper layer over, for example, the [ROR](https://ror.org/) API.
 
 GraphQL allows you to specify exactly the fields the query should return, including linked resources. For example all publications (with a DataCite DOI) authored by a particular researcher, and including the titles and relatedIdentifiers for those publications:
 
-    {
-      researcher(id: "https://orcid.org/0000-0002-4695-7874") {
-        id
-        name
-        givenName
-        familyName
-        publications {
-          totalCount
-          edges {
-            node {
-              id
-              titles {
-                title
-              }
-              relatedIdentifiers {
-                relationType
-                relatedIdentifier
-              }
-            }
-          }
-        }
-      }
-    }
-
-In addition to retrieving a specific resource using the PID, you can also do queries. For resources with DOIs, the query syntax is exactly the same as in DataCite Search or DOI Fabrica. For example:
-
-    {
-      softwares(query: "subjects.subject:python") {
-        totalCount
-        
-        nodes {
+```graphql
+{
+  researcher(id: "https://orcid.org/0000-0002-4695-7874") {
+    id
+    name
+    givenName
+    familyName
+    publications {
+      totalCount
+      edges {
+        node {
           id
           titles {
             title
           }
-          fundingReferences {
-            funderIdentifier
-            funderName
-            awardTitle
-            awardNumber
+          relatedIdentifiers {
+            relationType
+            relatedIdentifier
           }
         }
       }
     }
+  }
+}
+```
+
+In addition to retrieving a specific resource using the PID, you can also do queries. For resources with DOIs, the query syntax is exactly the same as in DataCite Search or DOI Fabrica. For example:
+
+```graphql
+{
+  softwares(query: "subjects.subject:python") {
+    totalCount
+    
+    nodes {
+      id
+      titles {
+        title
+      }
+      fundingReferences {
+        funderIdentifier
+        funderName
+        awardTitle
+        awardNumber
+      }
+    }
+  }
+}
+```
 
 <figure>
 <div class="iframe">
