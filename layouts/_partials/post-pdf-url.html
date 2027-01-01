@@ -1,0 +1,20 @@
+{{- /*
+  Returns the addresses of the PDF of a post archived by Rogue Scholar, or nil
+  without a rogueScholarId in the front matter:
+
+  - record: the page of the record
+  - file:   the PDF, as in citation_pdf_url on that page
+  - api:    the PDF for scripts on other websites, redirects to a signed URL
+*/ -}}
+{{- $urls := "" }}
+{{- with .Params.rogueScholarId }}
+  {{- if not (findRE `^[0-9a-z]{5}-[0-9a-z]{5}$` .) }}{{ errorf "%s: rogueScholarId %q is not the ID of a Rogue Scholar record" $.File.Path . }}{{ end }}
+  {{- if not $.Params.doi }}{{ errorf "%s: rogueScholarId needs a doi" $.File.Path }}{{ end }}
+  {{- $file := printf "%s.pdf" (replace $.Params.doi "/" "_") }}
+  {{- $urls = dict
+    "record" (printf "https://rogue-scholar.org/records/%s" .)
+    "file" (printf "https://rogue-scholar.org/records/%s/files/%s" . $file)
+    "api" (printf "https://rogue-scholar.org/api/records/%s/files/%s/content" . $file)
+  }}
+{{- end }}
+{{- return $urls }}

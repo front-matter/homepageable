@@ -44,6 +44,14 @@ The citation below each post comes from the metadata in `layouts/_partials/post-
 
 In the JSON Feeds, `_references` lists the works a post cites, each with `id` (the DOI as URL, or else the URL) and `reference` (the formatted reference as plain text), and `_affiliations` lists the affiliations of an author, each with `name` and, if known, `id` (the ROR ID as URL).
 
+Posts archived by [Rogue Scholar](https://rogue-scholar.org) have a "View PDF" button for their archived PDF, and its address as `citation_pdf_url` in the head of the page. Both need the ID of the record in the front matter, as `rogueScholarId`. Once new posts are archived, add their IDs, matched by DOI, with:
+
+```bash
+make rogue-scholar-ids
+```
+
+The viewer (`layouts/_partials/post-pdf.html`, `assets/js/pdf-viewer.js`) uses [pdf.js](https://mozilla.github.io/pdf.js/) in `static/pdfjs/`. To update it, change `PDFJS_VERSION` and `PDFJS_INTEGRITY` in the `Makefile`, and run `make pdfjs`. The PDFs are loaded from Rogue Scholar, which has to allow this with CORS headers, as does its S3 bucket.
+
 Grants go in the front matter as `funding`, and are listed as `_funding` in the JSON Feed, in the structure of [Egon Willighagen's extension](https://github.com/egonw/JSONFeed-extensions):
 
 ```yaml

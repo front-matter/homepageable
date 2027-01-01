@@ -24,6 +24,9 @@
 <meta name="citation_publisher" content="{{ site.Title }}" />
 <meta name="citation_language" content="{{ .Params.language | default "en" }}" />
 <meta name="citation_fulltext_html_url" content="{{ .Permalink }}" />
+{{- with partial "post-pdf-url.html" . }}
+  <meta name="citation_pdf_url" content="{{ .file }}" />
+{{- end }}
 {{- with .Params.tags }}
   <meta name="citation_keywords" content="{{ delimit . "; " }}" />
 {{- end }}

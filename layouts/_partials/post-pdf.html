@@ -1,0 +1,54 @@
+{{- /*
+  The PDF of a post archived by Rogue Scholar, in a viewer like the one of dernek
+  and InvenioRDM: pdf.js (static/pdfjs), run by assets/js/pdf-viewer.js when the
+  visitor presses "View PDF". Nothing is requested from Rogue Scholar before that.
+  Without JavaScript there is only the download link. A post turns it on with
+  rogueScholarId, see readme.md.
+*/ -}}
+{{- with partial "post-pdf-url.html" . }}
+  {{- $button := "inline-flex h-8 cursor-pointer items-center justify-center gap-1.5 rounded-md border border-gray-300 bg-white px-2 text-xs font-medium shadow-sm transition-colors hover:bg-gray-100 dark:border-neutral-600 dark:bg-neutral-800 dark:hover:bg-neutral-700" }}
+  {{- $link := "text-green-600 hover:text-green-500 dark:text-green-500 dark:hover:text-green-400" }}
+  {{- $download := printf "%s?download=1" .file }}
+  {{- $js := resources.Get "js/pdf-viewer.js" | minify | fingerprint }}
+  <section id="pdf" aria-label="PDF" class="mt-8 scroll-mt-20 text-gray-900 dark:text-gray-100" data-src="{{ .api }}" data-pdfjs="{{ "pdfjs/" | relURL }}">
+    <p class="text-[0.9em]">This post is <a class="{{ $link }}" href="{{ .record }}">archived by Rogue Scholar</a> as <a class="{{ $link }}" href="{{ $download }}">PDF</a>.<span data-note hidden> Viewing it here connects your browser to rogue-scholar.org.</span></p>
+    <button type="button" data-open hidden class="mt-4 cursor-pointer rounded-md bg-green-600 px-4 py-2 text-sm font-medium text-white hover:bg-green-500">View PDF</button>
+    <p data-status role="status" class="mt-4 text-sm text-gray-500 empty:hidden dark:text-gray-400"></p>
+    <div data-viewer hidden class="mt-4 flex flex-col overflow-hidden rounded-lg bg-white shadow-md h-[80vh] [&:fullscreen]:rounded-none dark:bg-neutral-800">
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b border-gray-200 bg-gray-50 px-2 py-2 text-xs dark:border-neutral-700 dark:bg-neutral-900">
+        <div class="flex items-center gap-1">
+          <button type="button" data-action="previous" class="{{ $button }}" title="Previous page" aria-label="Previous page">{{ partial "utils/icon.html" (dict "name" "chevron-left" "attributes" `class="size-3.5" aria-hidden="true"`) }}</button>
+          <input type="number" data-page-number min="1" value="1" inputmode="numeric" autocomplete="off" aria-label="Page" class="h-8 w-12 rounded-md border border-gray-300 bg-white px-1.5 text-right tabular-nums dark:border-neutral-600 dark:bg-neutral-800 dark:scheme-dark">
+          <span data-pages-count class="min-w-8 tabular-nums"></span>
+          <button type="button" data-action="next" class="{{ $button }}" title="Next page" aria-label="Next page">{{ partial "utils/icon.html" (dict "name" "chevron-right" "attributes" `class="size-3.5" aria-hidden="true"`) }}</button>
+        </div>
+        <div class="flex items-center gap-1">
+          <button type="button" data-action="zoom-out" class="{{ $button }}" title="Zoom out" aria-label="Zoom out">{{ partial "utils/icon.html" (dict "name" "pdf-minus" "attributes" `class="size-3.5" aria-hidden="true"`) }}</button>
+          <span class="inline-flex items-center"><select data-scale autocomplete="off" aria-label="Zoom" class="h-8 w-34 cursor-pointer appearance-none rounded-md border border-gray-300 bg-white py-0 pr-8 pl-3 font-medium shadow-sm hover:bg-gray-100 dark:border-neutral-600 dark:bg-neutral-800 dark:scheme-dark dark:hover:bg-neutral-700">
+            <option value="auto" selected>Automatic</option>
+            <option value="page-actual">Actual size</option>
+            <option value="page-fit">Page fit</option>
+            <option value="page-width">Page width</option>
+            <option value="custom" data-custom disabled hidden></option>
+            {{- range slice 50 75 100 125 150 200 300 400 }}
+            <option value="{{ div (float .) 100 }}">{{ . }}%</option>
+            {{- end }}
+          </select>
+          {{- partial "utils/icon.html" (dict "name" "chevron-down" "attributes" `class="pointer-events-none -ml-6.5 mr-3 size-3.5" aria-hidden="true"`) }}</span>
+          <button type="button" data-action="zoom-in" class="{{ $button }}" title="Zoom in" aria-label="Zoom in">{{ partial "utils/icon.html" (dict "name" "pdf-plus" "attributes" `class="size-3.5" aria-hidden="true"`) }}</button>
+        </div>
+        <div class="flex items-center gap-1">
+          <a href="{{ $download }}" class="{{ $button }}" title="Download" aria-label="Download">{{ partial "utils/icon.html" (dict "name" "download" "attributes" `class="size-3.5" aria-hidden="true"`) }}</a>
+          <button type="button" data-action="fullscreen" class="{{ $button }}" title="Full screen" aria-label="Full screen">{{ partial "utils/icon.html" (dict "name" "pdf-fullscreen" "attributes" `class="size-3.5" aria-hidden="true"`) }}</button>
+        </div>
+      </div>
+      {{- /* PDFViewer needs an absolutely positioned scroll container. */}}
+      <div class="relative min-h-0 flex-1 bg-gray-200 dark:bg-neutral-900">
+        <div data-container class="absolute inset-0 overflow-auto" tabindex="0" aria-label="Pages">
+          <div class="pdfViewer"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+{{- end }}

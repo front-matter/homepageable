@@ -105,6 +105,7 @@
         <script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
       </section>
     </article>
+    {{- partial "post-pdf.html" . }}
     {{- partial "comments.html" . }}
     {{- if or .PrevInSection .NextInSection }}
       <nav aria-label="More posts" class="mt-16 grid grid-cols-2 gap-8 border-t border-gray-200 pt-8 dark:border-neutral-800">

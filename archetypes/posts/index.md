@@ -12,6 +12,7 @@ authors:
 tags: []
 {{- /* A new DOI, not registered yet. */}}
 doi: {{ commonmeta.EncodeDOI "10.53731" | strings.TrimPrefix "https://doi.org/" }}
+# rogueScholarId: is added by `make rogue-scholar-ids` once archived
 license: CC-BY-4.0
 # image: cover.png # in this directory
 # imageAlt: What the image shows.

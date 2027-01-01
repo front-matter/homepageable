@@ -65,6 +65,21 @@ then moved to an archive file on the same server.
 Legal basis: our legitimate interest in understanding and improving the use of
 our website (Art. 6(1)(f) GDPR).
 
+## Archived PDFs from Rogue Scholar
+
+Below blog posts, you can view the archived PDF of the post. No data is sent to
+Rogue Scholar until you press "View PDF". Your browser then requests the file from
+[rogue-scholar.org](https://rogue-scholar.org), the science blog archive that
+Front Matter operates, which forwards it to its file storage, operated by Hetzner
+Online GmbH in Germany.
+
+These servers receive your IP address, the time of the request, your browser and
+operating system, and the address of our website. As the request names the file,
+they can also tell which blog post you are reading. The viewer itself is part of
+our website.
+
+Legal basis: your consent by pressing the button (Art. 6(1)(a) GDPR).
+
 ## Comments from Mastodon
 
 Below some blog posts, you can load comments. These are public replies to a post
