@@ -35,4 +35,4 @@ Finally, the blog uses the [Hextra](https://github.com/imfing/hextra) theme that
 
 Rogue Scholar continues to support all blogging platforms that provide an RSS Feed of full-text content with an open license, but please reach out if you are interested in adding references to a Hugo-powered scholarly blog.
 
-*Update December 31: added paragraph about archiving seven blog posts from my first blog published in 2007.*
+*Update December 31, 2026: added paragraph about archiving seven blog posts from my first blog published in 2007.*
