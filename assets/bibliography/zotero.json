@@ -114807,6 +114807,12 @@
     "title": "front-matter/commonmeta: v0.6.32",
     "URL": "https://zenodo.org/doi/10.5281/zenodo.14671594",
     "version": "v0.6.32",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
     "issued": {
       "date-parts": [
         [
