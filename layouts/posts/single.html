@@ -47,23 +47,38 @@
             </span>
           {{- end }}</a>.</p>
       {{- end }}
-      {{- /* As Quarto's appendix with `citation` (v1.11, format-html-appendix.ts). */}}
+      {{- /* The citation in the format chosen in the menu. Without JavaScript the
+             menu is hidden and the formatted citation is shown. */}}
       {{- $work := partial "post-commonmeta.html" . }}
-      {{- $box := "group flex items-start gap-3 border border-gray-200 p-[1em] text-[0.9em] dark:border-neutral-700" }}
+      {{- $formats := slice
+        (dict "id" "bibtex" "label" "BibTeX" "text" (commonmeta.Convert "bibtex" $work))
+        (dict "id" "ris" "label" "RIS" "text" (commonmeta.Convert "ris" $work))
+        (dict "id" "csl" "label" "CSL-JSON" "text" (partial "inline/csl-json.html" $work))
+      }}
       <section id="citation" aria-labelledby="citation-heading" class="mt-10 text-gray-900 dark:text-gray-100">
-        <h2 id="citation-heading" class="text-3xl font-semibold tracking-tight">Citation</h2>
-        <div class="mt-2 mb-[0.4em] text-[0.9em]">BibTeX citation:</div>
-        <div class="{{ $box }}">
-          <pre class="min-w-0 flex-1 whitespace-pre-wrap wrap-anywhere" data-copy><code>{{ commonmeta.Convert "bibtex" $work | strings.TrimSpace }}</code></pre>
-          {{- partial "inline/copy-button.html" "Copy BibTeX" }}
+        <div class="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
+          <h2 id="citation-heading" class="text-3xl font-semibold tracking-tight">Citation</h2>
+          <select hidden autocomplete="off" aria-label="Citation format" class="cursor-pointer border border-gray-200 bg-white px-2 py-1 text-sm dark:border-neutral-700 dark:bg-neutral-900 dark:scheme-dark">
+            <option value="citation" selected>Formatted Citation</option>
+            {{- range $formats }}
+            <option value="{{ .id }}">{{ .label }}</option>
+            {{- end }}
+          </select>
         </div>
-        <div class="mt-4 mb-[0.4em] text-[0.9em]">For attribution, please cite this work as:</div>
-        <div class="{{ $box }}">
-          <div class="csl-entry min-w-0 flex-1 [&_a]:wrap-anywhere [&_a]:text-green-600 dark:[&_a]:text-green-500" data-copy>{{ commonmeta.Convert "citation" $work }}</div>
-          {{- partial "inline/copy-button.html" "Copy citation" }}
+        <div class="group mt-3 flex items-start gap-3 border border-gray-200 p-[1em] text-[0.9em] dark:border-neutral-700">
+          <div class="csl-entry min-w-0 flex-1 [&_a]:wrap-anywhere [&_a]:text-green-600 dark:[&_a]:text-green-500" data-format="citation">{{ commonmeta.Convert "citation" $work }}</div>
+          {{- range $formats }}
+          <pre hidden class="min-w-0 flex-1 whitespace-pre-wrap wrap-anywhere" data-format="{{ .id }}"><code>{{ strings.TrimRight "\r\n" .text }}</code></pre>
+          {{- end }}
+          {{- /* Seen on hover and keyboard focus, and always on touch screens, which
+                 have no hover. */}}
+          <button type="button" hidden title="Copy" aria-label="Copy citation" class="shrink-0 cursor-pointer transition-opacity [@media(hover:hover)]:not-group-hover:not-focus-visible:opacity-0 text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100">
+            {{- partial "utils/icon.html" (dict "name" "copy" "attributes" `class="size-5" aria-hidden="true"`) }}
+            {{- partial "utils/icon.html" (dict "name" "check" "attributes" `class="hidden size-5 text-green-600 dark:text-green-500"`) -}}
+          </button>
         </div>
         <span role="status" class="sr-only"></span>
-        {{- $js := resources.Get "js/copy-citation.js" | minify | fingerprint }}
+        {{- $js := resources.Get "js/citation.js" | minify | fingerprint }}
         <script defer src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
       </section>
     </article>
@@ -87,11 +102,16 @@
   </main>
 {{ end }}
 
-{{- /* Shown by assets/js/copy-citation.js. Seen on hover and keyboard focus, and
-       always on touch screens, which have no hover. */}}
-{{- define "_partials/inline/copy-button.html" }}
-  <button type="button" hidden title="{{ . }}" aria-label="{{ . }}" class="shrink-0 cursor-pointer transition-opacity [@media(hover:hover)]:not-group-hover:not-focus-visible:opacity-0 text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100">
-    {{- partial "utils/icon.html" (dict "name" "copy" "attributes" `class="size-5" aria-hidden="true"`) }}
-    {{- partial "utils/icon.html" (dict "name" "check" "attributes" `class="hidden size-5 text-green-600 dark:text-green-500"`) -}}
-  </button>
+{{- /* CSL-JSON as Zotero exports it: an array, without the empty dates that
+       commonmeta writes. */}}
+{{- define "_partials/inline/csl-json.html" }}
+  {{- $item := dict }}
+  {{- range $key, $value := commonmeta.Convert "csl" . | transform.Unmarshal }}
+    {{- if and (reflect.IsMap $value) (isset $value "date-parts") }}
+      {{- with index $value "date-parts" }}{{ $item = merge $item (dict $key (dict "date-parts" .)) }}{{ end }}
+    {{- else }}
+      {{- $item = merge $item (dict $key $value) }}
+    {{- end }}
+  {{- end }}
+  {{- return (slice $item | jsonify (dict "indent" "  " "noHTMLEscape" true)) }}
 {{- end }}
