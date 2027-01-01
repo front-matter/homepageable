@@ -6,6 +6,8 @@
 /resources/_gen/
 /hugo_stats.json
 /assets/css/tailwind.css
+# PDFs downloaded with scripts/download_archive.py
+/assets/archive/
 .hugo_build.lock
 
 # misc

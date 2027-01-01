@@ -41,14 +41,13 @@ jobs:
           # All commits, for the modification dates.
           fetch-depth: 0
 
-      # The images in content/ are stored with Git LFS. The archived PDFs are
-      # too, but the build doesn't read them.
+      # The images in content/ are stored with Git LFS.
       - name: Fetch the images
         run: |
           apk add --no-cache git-lfs
           git config --global --add safe.directory "$PWD"
           git lfs install --local
-          git lfs pull --exclude "assets/archive/**"
+          git lfs pull
 
       # Stock Hugo can't load goldmark extensions, so use Hugo built with
       # goldmark-citeproc. Static (no cgo), so it runs on the Alpine image.

@@ -43,8 +43,7 @@ jobs:
           filter: blob:none
 
       # The images in content/ are stored with Git LFS, whose downloads count
-      # towards a monthly quota: cache them and only fetch new ones. The
-      # archived PDFs are in LFS, too, but the build doesn't read them.
+      # towards a monthly quota: cache them and only fetch new ones.
       - name: Cache the images
         uses: actions/cache@v6
         with:
@@ -53,7 +52,7 @@ jobs:
           restore-keys: lfs-images-
 
       - name: Fetch the images
-        run: git lfs pull --exclude "assets/archive/**"
+        run: git lfs pull
 
       # Stock Hugo can't load goldmark extensions, so use Hugo built with
       # goldmark-citeproc. It fetches the Hextra module with the runner's Go.

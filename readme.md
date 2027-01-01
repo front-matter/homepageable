@@ -22,7 +22,7 @@ Hugo publishes the CSS that the Tailwind CLI compiles to `assets/css/tailwind.cs
 - `assets/css/site.css` is the Tailwind entry point. Tailwind scans `layouts/` and `content/` for class names. Hextra's own styles use the `hx:` prefix, so the two builds don't collide. The compiled `assets/css/tailwind.css` is not committed.
 - `data/` holds team members (`people.yaml`), extra icons (`icons.yaml`), and the committed copies of the defter profiles (`defter/`).
 - `assets/bibliography/zotero.json` is the Zotero library as CSL-JSON, which blog posts cite from and profile pages take their featured works from.
-- `assets/archive/` holds blog posts archived as PDF/A-3a, the source for `scripts/import_pdf.py`. The PDFs, like the images in `content/`, are stored with [Git LFS](https://git-lfs.com): run `git lfs install` before cloning, as the site doesn't build without the images; `scripts/download_archive.py` downloads new ones from [Rogue Scholar](https://rogue-scholar.org).
+- The images in `content/` are stored with [Git LFS](https://git-lfs.com): run `git lfs install` before cloning, as the site doesn't build without them.
 
 ### Writing blog posts
 
@@ -103,7 +103,7 @@ One-time setup:
 
 ### Importing archived blog posts
 
-`scripts/import_pdf.py` turns posts archived as PDF/A-3a, with the post as HTML attachment, into Hugo posts:
+`scripts/import_pdf.py` turns posts archived as PDF/A-3a, with the post as HTML attachment, into Hugo posts. `scripts/download_archive.py` downloads the PDFs from Rogue Scholar into `assets/archive/`, which isn't committed:
 
 ```bash
 uv run scripts/download_archive.py
@@ -133,7 +133,7 @@ Set `HUGO_PARAMS_DEFTER_URL` to use another defter server.
 
 The site is published to [GitHub Pages](https://docs.github.com/en/pages) at <https://front-matter.de/> by the GitHub Actions workflow in `.github/workflows/pages.yaml`. It downloads Hugo with goldmark-citeproc from the [releases of goldmark-citeproc](https://github.com/front-matter/goldmark-citeproc/releases), builds the site and publishes `public/`, on every push to `main`, daily (to pick up changes in defter), and when started by hand from the Actions tab. GitHub stops the daily runs after 60 days without activity in the repository.
 
-The images in `content/` and the PDFs in `assets/archive/` are stored with Git LFS. The workflow caches the images, because LFS downloads count towards a monthly quota.
+The images in `content/` are stored with Git LFS. The workflow caches them, because LFS downloads count towards a monthly quota.
 
 To update goldmark-citeproc, set `GOLDMARK_CITEPROC_VERSION` in the workflow, and `HUGO_CITEPROC_SHA256` to the checksum in the release's `checksums.txt`. Do the same in the workflow for Codeberg.
 
