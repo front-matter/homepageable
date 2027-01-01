@@ -11,8 +11,6 @@ authors:
 tags:
 - Metadata
 - Commonmeta
-keywords:
-- Information Systems
 - Library Science and Information Systems
 doi: 10.53731/fawv321-14359c4
 rogueScholarId: kck5v-wss22

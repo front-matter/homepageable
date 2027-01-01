@@ -11,8 +11,7 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags:
 - Feature
-keywords:
-- Information Systems
+- Social Media in Health Education
 doi: 10.53731/r294649-6f79289-8cwa2
 rogueScholarId: 06vwn-91s25
 license: CC-BY-4.0

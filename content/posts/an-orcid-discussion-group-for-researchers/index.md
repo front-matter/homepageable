@@ -11,8 +11,7 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags:
 - News
-keywords:
-- Information Systems
+- Research Data Management Practices
 doi: 10.53731/r294649-6f79289-8cw81
 rogueScholarId: 2mmh5-zwy71
 license: CC-BY-4.0

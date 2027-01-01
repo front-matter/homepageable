@@ -11,9 +11,6 @@ authors:
     ror: https://ror.org/04wxnsj81
 tags:
 - Open Infrastructure
-keywords:
-- Information Systems
-- Computer Networks and Communications
 - Software System Performance and Reliability
 doi: 10.53731/r79rw6h-97aq74v-ag4r1
 rogueScholarId: 1axzf-kme56

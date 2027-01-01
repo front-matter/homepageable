@@ -11,9 +11,6 @@ tags:
 - Rogue Scholar
 - Commonmeta
 - InvenioRDM
-keywords:
-- Information Systems
-- Information Systems and Management
 - Academic Publishing and Open Access
 doi: 10.53731/1jbsg-kqm79
 rogueScholarId: a0034-3kg75

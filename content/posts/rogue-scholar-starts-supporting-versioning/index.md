@@ -10,9 +10,6 @@ authors:
 tags:
 - Rogue Scholar
 - InvenioRDM
-keywords:
-- Information Systems
-- Information Systems and Management
 - Scientific Computing and Data Management
 doi: 10.53731/nxp08-a9947
 rogueScholarId: 5j371-brt83

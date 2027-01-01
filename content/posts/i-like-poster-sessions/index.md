@@ -11,8 +11,7 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags:
 - Meeting Report
-keywords:
-- Information Systems
+- Academic Writing and Publishing
 doi: 10.53731/r294649-6f79289-8cwap
 rogueScholarId: 1171y-rza20
 license: CC-BY-4.0

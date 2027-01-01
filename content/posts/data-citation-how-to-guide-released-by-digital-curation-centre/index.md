@@ -9,8 +9,8 @@ authors:
   affiliations:
   - name: Medizinische Hochschule Hannover
     ror: https://ror.org/00f2yqf98
-keywords:
-- Information Systems
+tags:
+- Research Data Management Practices
 doi: 10.53731/ddkjr75-55ff0rf
 rogueScholarId: 62fgm-b1h21
 license: CC-BY-4.0

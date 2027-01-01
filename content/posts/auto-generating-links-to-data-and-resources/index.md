@@ -11,9 +11,6 @@ authors:
     ror: https://ror.org/008zgvp64
 tags:
 - Feature
-keywords:
-- Information Systems
-- Molecular Biology
 - Biomedical Text Mining and Ontologies
 doi: 10.53731/r294649-6f79289-8cw16
 rogueScholarId: 9f9z0-ap494

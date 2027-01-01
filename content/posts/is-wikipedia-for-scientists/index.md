@@ -11,8 +11,7 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags:
 - Feature
-keywords:
-- Information Systems
+- Wikis in Education and Collaboration
 doi: 10.53731/r294649-6f79289-8cwa4
 rogueScholarId: hrvp2-gqc14
 license: CC-BY-4.0

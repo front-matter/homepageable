@@ -10,10 +10,8 @@ authors:
     affiliations:
      - name: Medizinische Hochschule Hannover
        ror: https://ror.org/00f2yqf98
-tags: [Open Access]
-keywords:
-- Information Systems
-- Information Systems and Management
+tags:
+- Open Access
 - Academic Publishing and Open Access
 doi: 10.53731/5yhan-apd10
 rogueScholarId: 18bvr-qtj50

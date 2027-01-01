@@ -50,10 +50,10 @@ Posts archived by [Rogue Scholar](https://rogue-scholar.org) have a "View PDF" b
 make rogue-scholar-ids
 ```
 
-`tags` are our own keywords, and link to the other posts with the tag. `keywords` are the [OpenAlex](https://openalex.org) subfields and topic that Rogue Scholar gives a post, shown in parentheses with a link to OpenAlex, using the addresses in `data/keywords.json`. Posts with a topic don't show the subfield listed last, which is that of the topic. To add or update them, run:
+`tags` are our own tags, followed by the [OpenAlex](https://openalex.org) subfields and topic that Rogue Scholar gives a post. The title block shows which of the two a tag is. The subfield of the blog, Information Systems, is left out, and so is that of the topic. The pages of these tags link to OpenAlex, using the addresses in `data/openalex.json`. They aren't among the tags in the JSON Feed, as Rogue Scholar adds them itself. To add or update them, run:
 
 ```bash
-make keywords
+make openalex-tags
 ```
 
 The works citing a post are listed below its references, in the same format. Rogue Scholar keeps track of them, and they are saved in `data/citations.json`. To update them, run:

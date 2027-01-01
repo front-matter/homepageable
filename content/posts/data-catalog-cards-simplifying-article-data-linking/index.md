@@ -11,8 +11,6 @@ authors:
     ror: https://ror.org/04wxnsj81
 tags:
 - Feature
-keywords:
-- Information Systems
 - Research Data Management Practices
 doi: 10.53731/r79xk11-97aq74v-ag5ca
 rogueScholarId: nsasd-tda25

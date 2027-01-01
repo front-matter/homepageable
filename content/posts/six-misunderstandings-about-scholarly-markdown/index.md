@@ -11,9 +11,6 @@ authors:
     ror: https://ror.org/008zgvp64
 tags:
 - Markdown
-keywords:
-- Information Systems
-- History and Philosophy of Science
 - Publishing and Scholarly Communication
 doi: 10.53731/r294649-6f79289-8cw0j
 rogueScholarId: macsk-y9124

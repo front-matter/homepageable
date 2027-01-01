@@ -10,9 +10,6 @@ authors:
   - name: Front Matter
 tags:
 - Chart
-keywords:
-- Information Systems
-- Computer Science Applications
 - Open Source Software Innovations
 doi: 10.53731/rbqhe51-97aq74v-ag89n
 rogueScholarId: kn9fv-4vz47

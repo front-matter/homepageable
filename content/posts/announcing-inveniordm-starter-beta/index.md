@@ -12,8 +12,6 @@ tags:
 - Rogue Scholar
 - Open Infrastructure
 - InvenioRDM
-keywords:
-- Information Systems
 doi: 10.53731/jxecm-0me48
 rogueScholarId: 8596p-tce57
 license: CC-BY-4.0

@@ -11,9 +11,6 @@ authors:
     ror: https://ror.org/04wxnsj81
 tags:
 - Open Infrastructure
-keywords:
-- Information Systems
-- Information Systems and Management
 - Scientific Computing and Data Management
 doi: 10.53731/r796bk1-97aq74v-ag4dq
 rogueScholarId: 9pj30-bma68

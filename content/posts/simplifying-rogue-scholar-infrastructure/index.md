@@ -11,8 +11,6 @@ authors:
 tags:
 - Rogue Scholar
 - Open Infrastructure
-keywords:
-- Information Systems
 - Research Data Management Practices
 doi: 10.53731/ne1kh-9mn38
 rogueScholarId: 7d1z7-3z741

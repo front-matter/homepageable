@@ -12,8 +12,6 @@ authors:
 tags:
 - Metadata
 - Open Infrastructure
-keywords:
-- Information Systems
 - Research Data Management Practices
 doi: 10.53731/r79x5j1-97aq74v-ag59c
 rogueScholarId: x6xe6-ghw85

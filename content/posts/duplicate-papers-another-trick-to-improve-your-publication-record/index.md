@@ -11,8 +11,7 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags:
 - Feature
-keywords:
-- Information Systems
+- Medical Research and Practices
 doi: 10.53731/r294649-6f79289-8cw9p
 rogueScholarId: mjf50-2d605
 license: CC-BY-4.0

@@ -11,9 +11,6 @@ authors:
 tags:
 - Meeting Report
 - Metadata
-keywords:
-- Information Systems
-- Biomedical Engineering
 - Biomedical and Engineering Education
 doi: 10.53731/rckvde5-tzg61kj-7zvc1
 rogueScholarId: 91j3p-90x90

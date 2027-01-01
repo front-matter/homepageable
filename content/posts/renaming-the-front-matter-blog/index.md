@@ -9,8 +9,6 @@ authors:
   - name: Front Matter
 tags:
 - News
-keywords:
-- Information Systems
 doi: 10.53731/xm5m2-3j810
 rogueScholarId: zvdbf-w7g90
 license: CC-BY-4.0

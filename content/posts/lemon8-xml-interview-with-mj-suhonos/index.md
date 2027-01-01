@@ -11,8 +11,7 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags:
 - Interviews
-keywords:
-- Information Systems
+- Digital Humanities and Scholarship
 doi: 10.53731/ew3e999-93v00dz
 rogueScholarId: eskjt-d1278
 license: CC-BY-4.0

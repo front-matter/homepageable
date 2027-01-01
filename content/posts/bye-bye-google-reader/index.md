@@ -11,8 +11,7 @@ authors:
     ror: https://ror.org/008zgvp64
 tags:
 - News
-keywords:
-- Information Systems
+- Web and Library Services
 doi: 10.53731/r294649-6f79289-8cw27
 rogueScholarId: 51wmg-p7383
 license: CC-BY-4.0

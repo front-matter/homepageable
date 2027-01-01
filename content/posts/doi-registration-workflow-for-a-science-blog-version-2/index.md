@@ -10,9 +10,6 @@ authors:
   - name: Front Matter
 tags:
 - Rogue Scholar
-keywords:
-- Information Systems
-- Information Systems and Management
 - Scientific Computing and Data Management
 doi: 10.53731/fz73s-sv368
 rogueScholarId: s8xvw-rkm21

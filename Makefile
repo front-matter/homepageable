@@ -4,7 +4,7 @@ VERSION := $(shell sed -n 's/^ *GOLDMARK_CITEPROC_VERSION: *//p' .github/workflo
 HUGO := .bin/hugo-citeproc-$(VERSION)
 CSS := tailwindcss -i assets/css/site.css -o assets/css/tailwind.css
 
-.PHONY: serve build post bibliography rogue-scholar-ids keywords citations pdfjs mastodon test
+.PHONY: serve build post bibliography rogue-scholar-ids openalex-tags citations pdfjs mastodon test
 
 CITEPROC_VERSION := v0.2.2
 CITEPROC := .bin/citeproc-$(CITEPROC_VERSION)
@@ -39,9 +39,9 @@ rogue-scholar-ids:
 	uv run scripts/add_rogue_scholar_ids.py
 
 # Add the OpenAlex subfields and topics of posts, as classified by Rogue Scholar,
-# to their front matter, with the links in data/keywords.json.
-keywords:
-	uv run scripts/add_keywords.py
+# to their tags, with the links in data/openalex.json.
+openalex-tags:
+	uv run scripts/add_openalex_tags.py
 
 # Fetch the works citing the posts from Rogue Scholar into data/citations.json.
 citations:

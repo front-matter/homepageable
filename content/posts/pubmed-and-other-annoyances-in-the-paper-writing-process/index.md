@@ -11,8 +11,7 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags:
 - Feature
-keywords:
-- Information Systems
+- Publishing and Scholarly Communication
 doi: 10.53731/r294649-6f79289-8cwa5
 rogueScholarId: na4ta-f7r21
 license: CC-BY-4.0

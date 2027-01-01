@@ -11,8 +11,7 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags:
 - Feature
-keywords:
-- Information Systems
+- Digital and Traditional Archives Management
 doi: 10.53731/r294649-6f79289-8cw4p
 rogueScholarId: hrqx1-6bc60
 license: CC-BY-4.0

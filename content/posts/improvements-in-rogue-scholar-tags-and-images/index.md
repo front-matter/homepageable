@@ -10,8 +10,6 @@ authors:
   - name: Front Matter
 tags:
 - Rogue Scholar
-keywords:
-- Information Systems
 - Research Data Management Practices
 doi: 10.53731/7pqhx-z0y63
 rogueScholarId: hv2gq-3as50

@@ -13,8 +13,6 @@ tags:
 - InvenioRDM
 - Commonmeta
 - News
-keywords:
-- Information Systems
 doi: 10.53731/t5qvs-sw351
 rogueScholarId: hzmvn-whg96
 license: CC-BY-4.0

@@ -10,9 +10,8 @@ authors:
     affiliations:
       - name: Medizinische Hochschule Hannover
         ror: https://ror.org/00f2yqf98
-tags: [News]
-keywords:
-- Information Systems
+tags:
+- News
 doi: 10.53731/z8ckz-mxq05
 rogueScholarId: hcyfq-8fe76
 license: CC-BY-4.0

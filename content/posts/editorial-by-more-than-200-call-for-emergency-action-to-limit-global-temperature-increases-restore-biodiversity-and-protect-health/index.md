@@ -10,9 +10,6 @@ authors:
   - name: Front Matter
 tags:
 - Research Blogging
-keywords:
-- Information Systems
-- Health, Toxicology and Mutagenesis
 - Climate Change and Health Impacts
 doi: 10.53731/r9nqx6h-97aq74v-ag7bw
 rogueScholarId: bdmx0-mkf65

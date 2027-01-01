@@ -9,9 +9,8 @@ authors:
     affiliations:
      - name: Medizinische Hochschule Hannover
        ror: https://ror.org/00f2yqf98
-tags: [Open Access]
-keywords:
-- Information Systems
+tags:
+- Open Access
 doi: 10.53731/85fmf-1d064
 rogueScholarId: v36yz-pd154
 license: CC-BY-4.0

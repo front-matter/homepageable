@@ -12,9 +12,6 @@ tags:
 - Meeting Report
 - Rogue Scholar
 - InvenioRDM
-keywords:
-- Information Systems
-- Information Systems and Management
 - Academic Publishing and Open Access
 doi: 10.53731/1aw0b-pr243
 rogueScholarId: 90b4z-rb126

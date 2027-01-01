@@ -11,9 +11,6 @@ authors:
 tags:
 - Rogue Scholar
 - InvenioRDM
-keywords:
-- Information Systems
-- Information Systems and Management
 - Academic Publishing and Open Access
 doi: 10.53731/pk03d-24338
 rogueScholarId: q4gww-bae42

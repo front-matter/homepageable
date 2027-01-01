@@ -25,7 +25,7 @@
 {{- end -}}
 {{- with $item.summary }}{{ $post = merge $post (dict "description" .) }}{{ end -}}
 {{- with $item.image }}{{ $post = merge $post (dict "image" .) }}{{ end -}}
-{{- with $item.tags }}{{ $post = merge $post (dict "keywords" .) }}{{ end -}}
+{{- with .Params.tags }}{{ $post = merge $post (dict "keywords" .) }}{{ end -}}
 {{- with .Params.license }}{{ $post = merge $post (dict "license" (index hugo.Data.licenses .).url) }}{{ end -}}
 {{- $part := dict "@type" "Blog" "name" site.Title "url" $blog.Permalink -}}
 {{- with $blog.Params.doi }}{{ $part = merge $part (dict "@id" (printf "https://doi.org/%s" .)) }}{{ end -}}

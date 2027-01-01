@@ -5,6 +5,9 @@
   find updated posts. The post is in several feeds: use partialCached with its
   RelPermalink.
 
+  tags are the blog's own: those from OpenAlex come from Rogue Scholar, which adds
+  them to its record itself.
+
   _references is an extension with the works in the post's list of references:
   the id is their DOI as URL, or else their URL, from the Zotero library, and
   reference is the formatted reference as plain text. A work with neither
@@ -64,7 +67,9 @@
   {{- end -}}
 {{- end -}}
 {{- with $people }}{{ $item = merge $item (dict "authors" .) }}{{ end -}}
-{{- with .Params.tags }}{{ $item = merge $item (dict "tags" .) }}{{ end -}}
+{{- $tags := slice -}}
+{{- range .Params.tags }}{{ if not (index hugo.Data.openalex .) }}{{ $tags = $tags | append . }}{{ end }}{{ end -}}
+{{- with $tags }}{{ $item = merge $item (dict "tags" .) }}{{ end -}}
 {{- $funding := slice -}}
 {{- range .Params.funding -}}
   {{- if not (and .funder.name (or .award.title .award.uri)) -}}

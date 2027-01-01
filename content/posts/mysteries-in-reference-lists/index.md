@@ -11,8 +11,6 @@ authors:
     ror: https://ror.org/04wxnsj81
 tags:
 - Research Blogging
-keywords:
-- Information Systems
 doi: 10.53731/r79z0kh-97aq74v-ag5hb
 rogueScholarId: qmxee-yty63
 license: CC-BY-4.0

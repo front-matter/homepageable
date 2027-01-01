@@ -11,8 +11,7 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags:
 - Feature
-keywords:
-- Information Systems
+- Biomedical Text Mining and Ontologies
 doi: 10.53731/r294649-6f79289-8cw7w
 rogueScholarId: 3ebng-anx05
 license: CC-BY-4.0

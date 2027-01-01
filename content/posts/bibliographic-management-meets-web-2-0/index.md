@@ -11,8 +11,7 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags:
 - Meeting Report
-keywords:
-- Information Systems
+- Web and Library Services
 doi: 10.53731/r294649-6f79289-8cw34
 rogueScholarId: zr5fc-02w41
 license: CC-BY-4.0

@@ -11,8 +11,6 @@ authors:
     ror: https://ror.org/04wxnsj81
 tags:
 - Open Infrastructure
-keywords:
-- Information Systems
 doi: 10.53731/r79yhah-97aq74v-ag5fv
 rogueScholarId: swag1-e5758
 license: CC-BY-4.0

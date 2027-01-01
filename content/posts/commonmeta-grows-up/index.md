@@ -11,8 +11,6 @@ authors:
 tags:
 - Metadata
 - Commonmeta
-keywords:
-- Information Systems
 doi: 10.53731/zkrxq-mj859
 rogueScholarId: xpmvk-p2z53
 license: CC-BY-4.0

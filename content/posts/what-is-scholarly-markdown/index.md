@@ -12,8 +12,6 @@ authors:
 tags:
 - Meeting Report
 - Markdown
-keywords:
-- Information Systems
 doi: 10.53731/r294649-6f79289-8cw1c
 rogueScholarId: arvgd-avm79
 license: CC-BY-4.0

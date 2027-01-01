@@ -9,8 +9,8 @@ authors:
     orcid: 0000-0003-1419-2405
     affiliations:
       - name: Front Matter
+# OpenAlex subfields and topics are added by `make openalex-tags` once archived
 tags: []
-# keywords: are added by `make keywords` once archived
 {{- /* A new DOI, not registered yet. */}}
 doi: {{ commonmeta.EncodeDOI "10.53731" | strings.TrimPrefix "https://doi.org/" }}
 # rogueScholarId: is added by `make rogue-scholar-ids` once archived

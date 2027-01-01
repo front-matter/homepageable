@@ -11,8 +11,6 @@ authors:
 tags:
 - Feature
 - Rogue Scholar
-keywords:
-- Information Systems
 doi: 10.53731/ybhah-9jy85
 rogueScholarId: 90et4-fdg90
 license: CC-BY-4.0

@@ -11,9 +11,6 @@ authors:
     ror: https://ror.org/008zgvp64
 tags:
 - Meeting Report
-keywords:
-- Information Systems
-- History and Philosophy of Science
 - Academic Writing and Publishing
 doi: 10.53731/r294649-6f79289-8cw02
 rogueScholarId: wdrgn-vnd19

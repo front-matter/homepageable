@@ -11,8 +11,7 @@ authors:
     ror: https://ror.org/008zgvp64
 tags:
 - Feature
-keywords:
-- Information Systems
+- Academic Publishing and Open Access
 doi: 10.53731/r294649-6f79289-8cw22
 rogueScholarId: gse3p-3yp11
 license: CC-BY-4.0

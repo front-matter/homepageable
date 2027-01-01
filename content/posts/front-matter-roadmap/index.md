@@ -10,8 +10,6 @@ authors:
   - name: Front Matter
 tags:
 - News
-keywords:
-- Information Systems
 - Research Data Management Practices
 doi: 10.53731/cbdtfp1-1798beh
 rogueScholarId: nzrq7-9wr14

@@ -11,8 +11,7 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags:
 - Feature
-keywords:
-- Information Systems
+- Meta-analysis and systematic reviews
 doi: 10.53731/r294649-6f79289-8cwb0
 rogueScholarId: 2zsky-shm56
 license: CC-BY-4.0

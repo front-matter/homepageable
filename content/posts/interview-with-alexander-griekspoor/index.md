@@ -11,8 +11,7 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags:
 - Interviews
-keywords:
-- Information Systems
+- History of Computing Technologies
 doi: 10.53731/fy8ppqw-wctn03p
 rogueScholarId: rd6yh-37x33
 license: CC-BY-4.0

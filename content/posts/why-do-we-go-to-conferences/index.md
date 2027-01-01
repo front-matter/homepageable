@@ -11,8 +11,7 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags:
 - Meeting Report
-keywords:
-- Information Systems
+- Conferences and Exhibitions Management
 doi: 10.53731/r294649-6f79289-8cw3q
 rogueScholarId: m4yg4-tss88
 license: CC-BY-4.0

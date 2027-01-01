@@ -11,8 +11,7 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags:
 - Feature
-keywords:
-- Information Systems
+- Testicular diseases and treatments
 doi: 10.53731/r294649-6f79289-8cw7v
 rogueScholarId: c79ev-qj748
 license: CC-BY-4.0

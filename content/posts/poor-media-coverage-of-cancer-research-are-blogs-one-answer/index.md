@@ -11,8 +11,7 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags:
 - Research Blogging
-keywords:
-- Information Systems
+- Climate Change Communication and Perception
 doi: 10.53731/r294649-6f79289-8cw96
 rogueScholarId: 45x1f-3sv62
 license: CC-BY-4.0

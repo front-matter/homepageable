@@ -9,8 +9,8 @@ authors:
   affiliations:
   - name: Public Library of Science
     ror: https://ror.org/008zgvp64
-keywords:
-- Information Systems
+tags:
+- Digital Humanities and Scholarship
 doi: 10.53731/r294649-6f79289-8cw1g
 rogueScholarId: xrma6-yj891
 license: CC-BY-4.0

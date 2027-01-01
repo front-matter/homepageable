@@ -12,8 +12,6 @@ authors:
 tags:
 - Meeting Report
 - Interviews
-keywords:
-- Information Systems
 doi: 10.53731/r294649-6f79289-8cw39
 rogueScholarId: 23b8m-vp106
 license: CC-BY-4.0

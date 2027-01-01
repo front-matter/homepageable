@@ -11,8 +11,6 @@ authors:
 tags:
 - Metadata
 - Rogue Scholar
-keywords:
-- Information Systems
 doi: 10.53731/2j1hr-5xc16
 rogueScholarId: tpww1-tbn52
 license: CC-BY-4.0

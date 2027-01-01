@@ -11,9 +11,6 @@ authors:
     ror: https://ror.org/04wxnsj81
 tags:
 - Feature
-keywords:
-- Information Systems
-- Artificial Intelligence
 - Advanced Graph Neural Networks
 doi: 10.53731/r79s7a1-97aq74v-ag4tq
 rogueScholarId: h4kfc-00076

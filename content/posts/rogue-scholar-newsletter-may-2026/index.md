@@ -10,8 +10,6 @@ authors:
 tags:
 - Rogue Scholar
 - Newsletter
-keywords:
-- Information Systems
 doi: 10.53731/sp36e-a2s46
 rogueScholarId: gx0yn-nh687
 license: CC-BY-4.0

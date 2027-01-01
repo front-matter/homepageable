@@ -11,8 +11,6 @@ authors:
 tags:
 - Open Infrastructure
 - Feature
-keywords:
-- Information Systems
 - Research Data Management Practices
 doi: 10.53731/ymbv8-7jm78
 rogueScholarId: 9def8-g5938

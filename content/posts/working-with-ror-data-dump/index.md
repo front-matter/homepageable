@@ -11,8 +11,6 @@ authors:
 tags:
 - Open Infrastructure
 - Rogue Scholar
-keywords:
-- Information Systems
 - Library Science and Information Systems
 doi: 10.53731/f0g5b-68326
 rogueScholarId: nchr2-5xr80

@@ -11,8 +11,6 @@ authors:
     ror: https://ror.org/04wxnsj81
 tags:
 - News
-keywords:
-- Information Systems
 doi: 10.53731/r795jkh-97aq74v-ag4bs
 rogueScholarId: gdzvd-zct85
 funding:

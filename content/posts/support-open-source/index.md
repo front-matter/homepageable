@@ -10,9 +10,6 @@ authors:
   - name: Front Matter
 tags:
 - Feature
-keywords:
-- Information Systems
-- Computer Science Applications
 - Open Source Software Innovations
 doi: 10.53731/r8n4c91-97aq74v-ag6v9
 rogueScholarId: rdyj0-skv03

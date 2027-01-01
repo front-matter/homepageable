@@ -11,9 +11,6 @@ authors:
     ror: https://ror.org/04wxnsj81
 tags:
 - News
-keywords:
-- Information Systems
-- Information Systems and Management
 - Scientific Computing and Data Management
 doi: 10.53731/r796hz1-97aq74v-ag4f3
 rogueScholarId: nvp78-k5915

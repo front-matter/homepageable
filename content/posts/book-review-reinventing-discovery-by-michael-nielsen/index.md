@@ -11,8 +11,6 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags:
 - Book Review
-keywords:
-- Information Systems
 doi: 10.53731/r294649-6f79289-8cw65
 rogueScholarId: chp0x-tpa72
 license: CC-BY-4.0

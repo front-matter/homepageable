@@ -11,8 +11,6 @@ authors:
 tags:
 - News
 - Rogue Scholar
-keywords:
-- Information Systems
 doi: 10.53731/ch2e1-1cm64
 rogueScholarId: a835f-3vc73
 license: CC-BY-4.0

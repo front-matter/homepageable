@@ -11,9 +11,6 @@ authors:
 tags:
 - Feature
 - Rogue Scholar
-keywords:
-- Information Systems
-- Information Systems and Management
 - Academic Publishing and Open Access
 doi: 10.53731/27w59-wrs22
 rogueScholarId: 208c4-kg060

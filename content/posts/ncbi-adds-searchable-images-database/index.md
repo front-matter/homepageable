@@ -11,8 +11,7 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags:
 - News
-keywords:
-- Information Systems
+- Genetics, Bioinformatics, and Biomedical Research
 doi: 10.53731/r294649-6f79289-8cw82
 rogueScholarId: qb798-a9n55
 license: CC-BY-4.0

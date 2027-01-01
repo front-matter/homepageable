@@ -10,9 +10,6 @@ authors:
   - name: Front Matter
 tags:
 - Metadata
-keywords:
-- Information Systems
-- Computer Vision and Pattern Recognition
 - Image Retrieval and Classification Techniques
 doi: 10.53731/c6dwz6z-zzz0b3q
 rogueScholarId: w0dms-xrw48

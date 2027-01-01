@@ -11,8 +11,7 @@ authors:
     ror: https://ror.org/00f2yqf98
 tags:
 - Feature
-keywords:
-- Information Systems
+- Pharmaceutical industry and healthcare
 doi: 10.53731/r294649-6f79289-8cw9w
 rogueScholarId: 9beh1-qp478
 license: CC-BY-4.0

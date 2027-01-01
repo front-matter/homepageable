@@ -11,9 +11,6 @@ authors:
     ror: https://ror.org/04wxnsj81
 tags:
 - Open Infrastructure
-keywords:
-- Information Systems
-- Computer Vision and Pattern Recognition
 - Graph Theory and Algorithms
 doi: 10.53731/r79sa71-97aq74v-ag4vc
 rogueScholarId: xna90-1gz90

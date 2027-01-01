@@ -12,8 +12,6 @@ tags:
 - Rogue Scholar
 - Open Infrastructure
 - InvenioRDM
-keywords:
-- Information Systems
 - Research Data Management Practices
 doi: 10.53731/sdazp-kzn55
 rogueScholarId: 4qq42-hth04
