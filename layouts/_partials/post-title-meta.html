@@ -3,7 +3,7 @@
   headings in two columns: authors next to their affiliations, if any author
   has one, then the published and modified dates, the DOI, the keywords, and the
   tags. Keywords are OpenAlex subfields and topics, as shown in parentheses
-  with a link to OpenAlex.
+  with a link to OpenAlex. The subfield a topic belongs to isn't shown.
 
   Authors are maps with Quarto's keys: name, url (the name links to it),
   orcid (the bare ORCID, shown as ORCID icon), and affiliations (maps with
@@ -93,7 +93,20 @@
       </div>
       </div>
     {{- end }}
-    {{- with .Params.keywords }}
+    {{- /* The subfield listed last is that of the topic. */}}
+    {{- $subfields := slice }}
+    {{- $topics := slice }}
+    {{- range .Params.keywords }}
+      {{- if in (index hugo.Data.keywords .) "openalex.org/T" }}
+        {{- $topics = $topics | append . }}
+      {{- else }}
+        {{- $subfields = $subfields | append . }}
+      {{- end }}
+    {{- end }}
+    {{- if and $topics $subfields }}
+      {{- $subfields = first (sub (len $subfields) 1) $subfields }}
+    {{- end }}
+    {{- with $subfields | append $topics }}
       <div>
         <div class="{{ $heading }}">Keywords</div>
         <div class="{{ $contents }}">
