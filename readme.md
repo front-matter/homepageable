@@ -40,7 +40,7 @@ The blog has an RSS feed at `/posts/index.xml` with the latest 50 posts, and the
 
 The head of each post has metadata for search engines and reference managers, from `layouts/_partials/post-metadata.html`: Schema.org `BlogPosting` as JSON-LD (`schema-org.html`), `citation_*` meta tags for Google Scholar and Zotero, and Open Graph tags. It is taken from the front matter by the template of the JSON Feed, so there is nothing to add to a post. The DOI and ISSN of the blog are in `content/posts/_index.md`.
 
-The citation below each post comes from the metadata in `layouts/_partials/post-commonmeta.html`. These are shown as Commonmeta, and converted to a formatted citation, BibTeX, RIS and CSL-JSON by `commonmeta.Convert`. The styles of the formatted citation are listed in `data/citation_styles.yaml`; they are embedded in [citeproc](https://github.com/front-matter/citeproc).
+The citation below each post comes from the metadata in `layouts/_partials/post-commonmeta.html`. These are shown as Commonmeta, and converted to a formatted citation, BibTeX, RIS, CSL-JSON and Schema.org by `commonmeta.Convert`. The styles of the formatted citation are listed in `data/citation_styles.yaml`; they are embedded in [citeproc](https://github.com/front-matter/citeproc).
 
 In the JSON Feeds, `_references` lists the works a post cites, each with `id` (the DOI as URL, or else the URL) and `reference` (the formatted reference as plain text), and `_affiliations` lists the affiliations of an author, each with `name` and, if known, `id` (the ROR ID as URL).
 
