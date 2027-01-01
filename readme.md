@@ -50,7 +50,7 @@ Posts archived by [Rogue Scholar](https://rogue-scholar.org) have a "View PDF" b
 make rogue-scholar-ids
 ```
 
-`tags` are our own keywords, and link to the other posts with the tag. `keywords` are the [OpenAlex](https://openalex.org) subfields and topic that Rogue Scholar gives a post, and link to OpenAlex. Posts show which of the two a keyword is in parentheses, based on the addresses in `data/keywords.json`. To add or update them, run:
+`tags` are our own keywords, and link to the other posts with the tag. `keywords` are the [OpenAlex](https://openalex.org) subfields and topic that Rogue Scholar gives a post, shown in parentheses with a link to OpenAlex, using the addresses in `data/keywords.json`. To add or update them, run:
 
 ```bash
 make keywords

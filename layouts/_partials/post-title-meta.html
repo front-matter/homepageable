@@ -2,8 +2,8 @@
   templates/title-metadata.html and title-block.scss), under small uppercase
   headings in two columns: authors next to their affiliations, if any author
   has one, then the published and modified dates, the DOI, the keywords, and the
-  tags. Keywords are OpenAlex subfields and topics, as shown in parentheses,
-  and link to OpenAlex.
+  tags. Keywords are OpenAlex subfields and topics, as shown in parentheses
+  with a link to OpenAlex.
 
   Authors are maps with Quarto's keys: name, url (the name links to it),
   orcid (the bare ORCID, shown as ORCID icon), and affiliations (maps with
@@ -95,11 +95,11 @@
     {{- end }}
     {{- with .Params.keywords }}
       <div>
-        <div class="{{ $heading }}">{{ cond (gt (len .) 1) "Keywords" "Keyword" }}</div>
+        <div class="{{ $heading }}">Keywords</div>
         <div class="{{ $contents }}">
           <p class="mb-[0.1em]">
             {{- range $i, $keyword := . }}{{ if $i }}, {{ end }}
-              {{- with index hugo.Data.keywords $keyword }}<a href="{{ . }}" class="{{ $link }}">{{ $keyword }}</a> ({{ cond (in . "/subfields/") "Subfield" "Topic" }}){{ else }}{{ $keyword }}{{ end }}
+              {{- $keyword }}{{ with index hugo.Data.keywords $keyword }} (<a href="{{ . }}" class="{{ $link }}">{{ cond (in . "/subfields/") "Subfield" "Topic" }}</a>){{ end }}
             {{- end -}}
           </p>
         </div>
@@ -107,7 +107,7 @@
     {{- end }}
     {{- with .GetTerms "tags" }}
       <div>
-        <div class="{{ $heading }}">{{ cond (gt (len .) 1) "Tags" "Tag" }}</div>
+        <div class="{{ $heading }}">Tags</div>
         <div class="{{ $contents }}">
           <p class="mb-[0.1em]">
             {{- range $i, $tag := . }}{{ if $i }}, {{ end }}<a href="{{ .RelPermalink }}" class="{{ $link }}">{{ .LinkTitle }}</a>{{ end -}}
