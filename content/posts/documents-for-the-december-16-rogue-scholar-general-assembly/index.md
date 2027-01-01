@@ -41,7 +41,7 @@ The agenda is as follows:
 The required documents for the business part of the meeting are available in the Rogue Scholar Codeberg repository:
 
 - Bylaws ([Satzung](https://codeberg.org/rogue-scholar/org/src/branch/main/Satzung.md), [English translation](https://codeberg.org/rogue-scholar/org/src/branch/main/en/bylaws.md))
-- Rules of procedure of the general assembly ([Geschäftsordnung der Mitgliederversammlung](https://codeberg.org/rogue-scholar/org/src/branch/main/Geschaeftsordnung-Mitgliederversammlung.md), English translation)
+- Rules of procedure of the general assembly ([Geschäftsordnung der Mitgliederversammlung](https://codeberg.org/rogue-scholar/org/src/branch/main/Geschaeftsordnung-Mitgliederversammlung.md), [English translation](https://codeberg.org/rogue-scholar/org/src/branch/main/en/general-assembly-rules-of-procedure.md))
 - Rules of procedure of the board ([Geschäftsordnung Gesamtvorstand](https://codeberg.org/rogue-scholar/org/src/branch/main/Geschaeftsordnung-Gesamtvorstand.md), [English translation](https://codeberg.org/rogue-scholar/org/src/branch/main/en/board-rules-of-procedure.md))
 - Fee regulations ([Beitragsordnung](https://codeberg.org/rogue-scholar/org/src/branch/main/Beitragsordnung.md), [English translation](https://codeberg.org/rogue-scholar/org/src/branch/main/en/fee-regulations.md))
 - Financial regulations ([Finanzordnung](https://codeberg.org/rogue-scholar/org/src/branch/main/Finanzordnung.md), [English translation](https://codeberg.org/rogue-scholar/org/src/branch/main/en/financial-regulations.md))

@@ -18,7 +18,7 @@ license: CC-BY-4.0
 mastodon: false
 ---
 
-The latest issue of the journal Cell (May 4, paid access) has an article by Laura Bonetta entitled Scientists enter the Blogosphere [@bonettaScientistsEnterBlogosphere2007]. In her article she describes some of the most popular science blogs and the people behind them.
+The latest issue of the journal Cell (May 4) has an article by Laura Bonetta [-@bonettaScientistsEnterBlogosphere2007] entitled *Scientists enter the Blogosphere*. In her article she describes some of the most popular science blogs and the people behind them.
 
 ## Blogs are unfamiliar to most scientists
 
@@ -30,7 +30,7 @@ The fact that this article was published in a reputable scientific journal is qu
 
 ## Why peer review is important
 
-[Open Access Publishing](https://web.archive.org/web/20080410071725/http://www.plos.org/oa/index.html) is one important driving force behind newer journals that take advantage of the new technical possibilities offered by the internet. PLoS ONE takes the idea of Open Access one step further and adds new features: annotations and discussions. These features were obviously stolen from the blogosphere where online comments are an important part of almost all weblogs. But what is stopping scientist of going the whole way and publish their research findings in their weblog? The answer is peer review: without the critical appraisal of your colleagues (or competitors), your scientific work will not be accepted in the community. Since production and distribution of scientific articles have (almost) become commodities in the age of the internet, peer review became the most important asset of science journals – and nobody knows this better than the editors of Cell. Peer review guaranties that scientific articles are interesting. Interestingness translates into revenue for the journal and scientific reputation (and consequently grant money) for the author. Interestingness of a journal is measured by it’s impact factor, which roughly measures how often it’s articles are cited by other journal articles.
+[Open Access Publishing](https://web.archive.org/web/20080410071725/http://www.plos.org/oa/index.html) is one important driving force behind newer journals that take advantage of the new technical possibilities offered by the internet. PLoS ONE takes the idea of Open Access one step further and adds new features: annotations and discussions. These features were obviously stolen from the blogosphere where online comments are an important part of almost all weblogs. But what is stopping scientist of going the whole way and publish their research findings in their weblog? The answer is peer review: without the critical appraisal of your colleagues (or competitors), your scientific work will not be accepted in the community. Since production and distribution of scientific articles have (almost) become commodities in the age of the internet, peer review became the most important asset of science journals – and nobody knows this better than the editors of Cell. Peer review guaranties that scientific articles are interesting. Interestingness translates into revenue for the journal and scientific reputation (and consequently grant money) for the author. Interestingness of a journal is measured by its impact factor, which roughly measures how often its articles are cited by other journal articles.
 
 ## Can blogs compete with scientific journals?
 
