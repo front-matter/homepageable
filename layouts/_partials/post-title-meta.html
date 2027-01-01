@@ -99,7 +99,7 @@
         <div class="{{ $contents }}">
           <p class="mb-[0.1em]">
             {{- range $i, $keyword := . }}{{ if $i }}, {{ end }}
-              {{- $keyword }}{{ with index hugo.Data.keywords $keyword }} (<a href="{{ . }}" class="{{ $link }}">{{ cond (in . "/subfields/") "Subfield" "Topic" }}</a>){{ end }}
+              {{- $keyword }}{{ with index hugo.Data.keywords $keyword }} (<a href="{{ . }}" target="_blank" rel="noopener noreferrer" class="{{ $link }}">{{ cond (in . "/subfields/") "Subfield" "Topic" }}</a>){{ end }}
             {{- end -}}
           </p>
         </div>
