@@ -1,0 +1,4350 @@
+{
+ "citations": {
+  "10.53731/1aw0b-pr243": [
+   "10.53731/f0g5b-68326",
+   "10.53731/fpgmp-q8r11",
+   "10.53731/qbr4h-8rc32"
+  ],
+  "10.53731/1cy73-6m923": [
+   "10.53731/9swze-jr923"
+  ],
+  "10.53731/1dfxr-hs665": [
+   "10.53731/3w1ye-q6z42",
+   "10.53731/kv08z-vhj21",
+   "10.53731/mndd9-1d509",
+   "10.53731/n4vfp-nwb08",
+   "10.59350/8x2f1-h6d21"
+  ],
+  "10.53731/1jbsg-kqm79": [
+   "10.53731/k0rjt-qgs07",
+   "10.53731/vnnzj-rr921",
+   "10.59350/ezrsn-psn52"
+  ],
+  "10.53731/1xbh4-mnt50": [
+   "10.59350/ezrsn-psn52"
+  ],
+  "10.53731/204cn-q6m42": [
+   "10.53731/271ka-7r796",
+   "10.53731/ahkac-qfx88"
+  ],
+  "10.53731/2j1hr-5xc16": [
+   "10.53731/2vcn2-qq962"
+  ],
+  "10.53731/2kkkq-p4h51": [
+   "10.53731/frdn9-grw19",
+   "10.53731/n65p5-58463"
+  ],
+  "10.53731/31k6z-6a925": [
+   "10.53731/3c6pm-xbp04"
+  ],
+  "10.53731/326tr-95k32": [
+   "10.53731/1xbh4-mnt50",
+   "10.59350/rzepa.29562"
+  ],
+  "10.53731/3c6pm-xbp04": [
+   "10.59350/cf885-kee54",
+   "10.59350/er1mn-m5q69"
+  ],
+  "10.53731/3htrx-1a525": [
+   "10.53731/9zb20-k8z13",
+   "10.53731/gg3ez-7d428",
+   "10.53731/kct5e-8fn82",
+   "10.53731/qpfy8-66j66"
+  ],
+  "10.53731/3qz7g-26k21": [
+   "10.53731/eeget-tb780"
+  ],
+  "10.53731/3w1ye-q6z42": [
+   "10.59350/8x2f1-h6d21"
+  ],
+  "10.53731/3w24g-cdz85": [
+   "10.53731/wfp26-6ej12"
+  ],
+  "10.53731/43qt9-x6p52": [
+   "10.53731/6kfyy-nq280",
+   "10.53731/8gmaq-t7s42",
+   "10.53731/mshsw-mjc18"
+  ],
+  "10.53731/4bvt3-hmd07": [
+   "10.53731/3htrx-1a525",
+   "10.53731/qpfy8-66j66",
+   "10.53731/zyg15-qv911",
+   "10.59350/e36m5-hrr26"
+  ],
+  "10.53731/4nwxn-frt36": [
+   "10.53731/dzznx-zkn71",
+   "10.53731/jxecm-0me48"
+  ],
+  "10.53731/4pr0j-7pq24": [
+   "10.59350/fpc9w-ccj82"
+  ],
+  "10.53731/5q274-3e235": [
+   "10.53731/j79xq-nqz17",
+   "10.53731/s7y9a-es04",
+   "10.53731/tb8z7-7ft90"
+  ],
+  "10.53731/5vvnh-tnm55": [
+   "10.53731/1dfxr-hs665"
+  ],
+  "10.53731/69k7z-w7030": [
+   "10.53731/9nam9-w9k29",
+   "10.53731/xxm2e-9f976"
+  ],
+  "10.53731/6cf2w-r3a86": [
+   "10.53731/m9d5v-xmr74"
+  ],
+  "10.53731/6kfyy-nq280": [
+   "10.53731/2vcn2-qq962",
+   "10.53731/fz73s-sv368",
+   "10.53731/pk03d-24338",
+   "10.53731/srw6n-p3r85"
+  ],
+  "10.53731/6mkrk-dzh02": [
+   "10.53731/j77gv-54g66",
+   "10.53731/yaws9-eyt23",
+   "10.59350/8x2f1-h6d21"
+  ],
+  "10.53731/6r1dx-wdp04": [
+   "10.53731/27w59-wrs22",
+   "10.53731/7pqhx-z0y63"
+  ],
+  "10.53731/76vm1-yme44": [
+   "10.53731/dp6ra-trw41",
+   "10.53731/fpgmp-q8r11",
+   "10.53731/j79xq-nqz17",
+   "10.53731/vbfpd-vg206",
+   "10.53731/zvzh7-e8v51"
+  ],
+  "10.53731/809xc-y7r79": [
+   "10.53731/dp6ra-trw41",
+   "10.53731/wfp26-6ej12"
+  ],
+  "10.53731/80awr-zcc48": [
+   "10.53731/6r1dx-wdp04",
+   "10.53731/ch2e1-1cm64"
+  ],
+  "10.53731/88drdpz-znvdjr9": [
+   "10.53731/yaq8z-te090"
+  ],
+  "10.53731/89zgc-ptr93": [
+   "10.59350/5c7kb-zvg49"
+  ],
+  "10.53731/8dg89-gnc10": [
+   "10.53731/eh0m8-aca27",
+   "10.53731/qkhhf-jnr10"
+  ],
+  "10.53731/8gj67xy-yz5r80q": [
+   "10.53731/t5qvs-sw351"
+  ],
+  "10.53731/8gmaq-t7s42": [
+   "10.53731/qq42q-bbg27"
+  ],
+  "10.53731/8gwcz-gv749": [
+   "10.53731/aa1rk-1xf54"
+  ],
+  "10.53731/9cdnt-2k006": [
+   "10.53731/c09py-3we11",
+   "10.53731/ch2e1-1cm64",
+   "10.53731/ybhah-9jy85"
+  ],
+  "10.53731/9nam9-w9k29": [
+   "10.53731/zh0af-01d30"
+  ],
+  "10.53731/9r3yj-zwy78": [
+   "10.53731/vnnzj-rr921"
+  ],
+  "10.53731/9s79t-dn14": [
+   "10.53731/qpfy8-66j66"
+  ],
+  "10.53731/9t6xx-kht30": [
+   "10.53731/204cn-q6m42",
+   "10.53731/d0wwa-gwz14",
+   "10.53731/kct5e-8fn82"
+  ],
+  "10.53731/9yf86-p8541": [
+   "10.53731/bdrgt-cjh09",
+   "10.53731/m65a8-6sm21",
+   "10.53731/mshsw-mjc18",
+   "10.53731/t5qvs-sw351",
+   "10.53731/tvsdw-12637",
+   "10.53731/vbfpd-vg206"
+  ],
+  "10.53731/9z6rz5d-djbay0y": [
+   "10.53731/br9f5xa-a556w2t",
+   "10.53731/eyf75cj-jsgv26c"
+  ],
+  "10.53731/9zb20-k8z13": [
+   "10.53731/4pr0j-7pq24",
+   "10.53731/76vm1-yme44",
+   "10.53731/8gwcz-gv749",
+   "10.53731/9s79t-dn14",
+   "10.53731/gg3ez-7d428",
+   "10.53731/qpfy8-66j66"
+  ],
+  "10.53731/a0d9m3n-n7r8h0m": [
+   "10.1108/jd-02-2025-0053",
+   "10.1515/bfp-2025-0028",
+   "10.54900/xn57k-gyw73"
+  ],
+  "10.53731/a7v8h-8px31": [
+   "10.53731/1aw0b-pr243"
+  ],
+  "10.53731/aapzk-01136": [
+   "10.53731/mgmcc-yvt53"
+  ],
+  "10.53731/ahkac-qfx88": [
+   "10.53731/fqvcp-0bw56",
+   "10.53731/vnnzj-rr921"
+  ],
+  "10.53731/apaab-tkq88": [
+   "10.53731/w68am-hdp24"
+  ],
+  "10.53731/ar11b-5ea39": [
+   "10.53731/azg9q-3vn50",
+   "10.53731/ch2e1-1cm64",
+   "10.53731/gzrse-p5d35",
+   "10.53731/ne1kh-9mn38",
+   "10.53731/qq4a5-6zc45"
+  ],
+  "10.53731/axtz227-73n18e7": [
+   "10.53731/r294649-6f79289-8cw10",
+   "10.59350/e36m5-hrr26"
+  ],
+  "10.53731/azg9q-3vn50": [
+   "10.53731/k0rjt-qgs07",
+   "10.53731/kdqkf-nf052"
+  ],
+  "10.53731/b8j4w-zpk40": [
+   "10.53731/2j1hr-5xc16",
+   "10.53731/j77gv-54g66",
+   "10.53731/mgmcc-yvt53"
+  ],
+  "10.53731/bdrgt-cjh09": [
+   "10.53731/frdn9-grw19"
+  ],
+  "10.53731/bkkzj8g-gd14mb6": [
+   "10.53731/br9f5xa-a556w2t",
+   "10.53731/t5qvs-sw351"
+  ],
+  "10.53731/br9f5xa-a556w2t": [
+   "10.1002/asi.70126",
+   "10.53731/cbdtfp1-1798beh",
+   "10.53731/eyf75cj-jsgv26c",
+   "10.53731/kv08z-vhj21",
+   "10.59350/8x2f1-h6d21"
+  ],
+  "10.53731/c09py-3we11": [
+   "10.53731/gqvhe-je521"
+  ],
+  "10.53731/c6913yb-bwqqcty": [
+   "10.58763/rc202214"
+  ],
+  "10.53731/c99ks6c-c04z2dh": [
+   "10.53731/r294649-6f79289-8cw1p"
+  ],
+  "10.53731/cbdtfp1-1798beh": [
+   "10.53731/eyf75cj-jsgv26c"
+  ],
+  "10.53731/cbvm43q-qdk3s1s": [
+   "10.53731/k0rjt-qgs07"
+  ],
+  "10.53731/ch2e1-1cm64": [
+   "10.53731/fgyjr-hg721"
+  ],
+  "10.53731/cp7apdj-jk5f471": [
+   "10.53731/293b8-kbq75",
+   "10.53731/azg9q-3vn50",
+   "10.53731/b8j4w-zpk40",
+   "10.53731/k0rjt-qgs07",
+   "10.53731/kdqkf-nf052"
+  ],
+  "10.53731/d6vdvbt-tffmezj": [
+   "10.53731/dv8z6-a6s33",
+   "10.59350/cf885-kee54"
+  ],
+  "10.53731/dd5h7-z5y55": [
+   "10.53731/8dg89-gnc10"
+  ],
+  "10.53731/dp6ra-trw41": [
+   "10.53731/wfp26-6ej12"
+  ],
+  "10.53731/dv8z6-a6s33": [
+   "10.53731/27w59-wrs22",
+   "10.53731/a7v8h-8px31",
+   "10.53731/jg09j-8ng60",
+   "10.53731/mshsw-mjc18"
+  ],
+  "10.53731/dzr4d0a-anr8e6y": [
+   "10.53731/r294649-6f79289-8cw7w"
+  ],
+  "10.53731/dztwr-00q83": [
+   "10.53731/r294649-6f79289-8cw8t",
+   "10.53731/r294649-6f79289-8cwaj"
+  ],
+  "10.53731/dzznx-zkn71": [
+   "10.53731/fpgmp-q8r11",
+   "10.53731/j79xq-nqz17"
+  ],
+  "10.53731/e18npj3-3akbqq0": [
+   "10.1002/asi.21263"
+  ],
+  "10.53731/e52as-jt976": [
+   "10.53731/3qz7g-26k21"
+  ],
+  "10.53731/eeget-tb780": [
+   "10.53731/5h5mn-gv214",
+   "10.53731/srw6n-p3r85"
+  ],
+  "10.53731/eewgt6b-bh097qd": [
+   "10.53731/r294649-6f79289-8cw6g"
+  ],
+  "10.53731/ewrv712-2k7rx6d": [
+   "10.53731/t5qvs-sw351"
+  ],
+  "10.53731/f0g5b-68326": [
+   "10.53731/dd5h7-z5y55"
+  ],
+  "10.53731/f117g-8r09": [
+   "10.53731/2vcn2-qq962",
+   "10.53731/n65p5-58463"
+  ],
+  "10.53731/f1mhr-wps22": [
+   "10.53731/dnfg0-hge29",
+   "10.53731/hv15p-dx796"
+  ],
+  "10.53731/f6tvb-se107": [
+   "10.53731/70w29-6n384"
+  ],
+  "10.53731/fawv321-14359c4": [
+   "10.53731/k0rjt-qgs07",
+   "10.53731/ne1kh-9mn38"
+  ],
+  "10.53731/fezg09h-hgn1gzm": [
+   "10.53731/br9f5xa-a556w2t"
+  ],
+  "10.53731/fk0rs-6z338": [
+   "10.53731/sp36e-a2s46"
+  ],
+  "10.53731/fnv8b-qfy78": [
+   "10.53731/xxm2e-9f976"
+  ],
+  "10.53731/fqvcp-0bw56": [
+   "10.53731/1jbsg-kqm79"
+  ],
+  "10.53731/ftm7mbj-jpteh8h": [
+   "10.53731/j24pt-fm768",
+   "10.53731/r294649-6f79289-8cw5e",
+   "10.53731/zhd58-b0j59"
+  ],
+  "10.53731/fy5gh-g0w69": [
+   "10.53731/7qcr3-0m590",
+   "10.53731/m9d5v-xmr74"
+  ],
+  "10.53731/fy8ppqw-wctn03p": [
+   "10.53731/apaab-tkq88"
+  ],
+  "10.53731/fz73s-sv368": [
+   "10.53731/70w29-6n384"
+  ],
+  "10.53731/fzyp4-7sj47": [
+   "10.53731/sp36e-a2s46"
+  ],
+  "10.53731/g60vh-3ng48": [
+   "10.53731/1dfxr-hs665",
+   "10.53731/ys8cq-f7659",
+   "10.59350/8x2f1-h6d21"
+  ],
+  "10.53731/gg3ez-7d428": [
+   "10.53731/qpfy8-66j66",
+   "10.53731/wtvvs-f4h04"
+  ],
+  "10.53731/ggtnh-1as93": [
+   "10.53731/1cy73-6m923",
+   "10.53731/9zb20-k8z13"
+  ],
+  "10.53731/gvb08-7kc16": [
+   "10.53731/fz73s-sv368",
+   "10.53731/w6nzs-jta75"
+  ],
+  "10.53731/gzrse-p5d35": [
+   "10.53731/ch2e1-1cm64",
+   "10.53731/qq4a5-6zc45",
+   "10.53731/xs2mj-epe20"
+  ],
+  "10.53731/hhtx0-wb293": [
+   "10.53731/27w59-wrs22",
+   "10.53731/apaab-tkq88",
+   "10.53731/ch2e1-1cm64",
+   "10.53731/g60vh-3ng48",
+   "10.53731/kv08z-vhj21",
+   "10.53731/t5qvs-sw351",
+   "10.53731/vbfpd-vg206",
+   "10.53731/w68am-hdp24"
+  ],
+  "10.53731/j77gv-54g66": [
+   "10.53731/gqjqv-ntp57",
+   "10.53731/ne1kh-9mn38",
+   "10.59350/8x2f1-h6d21"
+  ],
+  "10.53731/jeatk-t8t07": [
+   "10.53731/dp6ra-trw41",
+   "10.53731/eh0m8-aca27",
+   "10.53731/qkhhf-jnr10"
+  ],
+  "10.53731/jg09j-8ng60": [
+   "10.53731/31k6z-6a925",
+   "10.53731/mshsw-mjc18"
+  ],
+  "10.53731/jxecm-0me48": [
+   "10.53731/8gmaq-t7s42",
+   "10.53731/fqvcp-0bw56",
+   "10.53731/m7gng-jmm19",
+   "10.53731/xsm86-jq449"
+  ],
+  "10.53731/k0rjt-qgs07": [
+   "10.53731/zhd58-b0j59"
+  ],
+  "10.53731/kct5e-8fn82": [
+   "10.53731/271ka-7r796"
+  ],
+  "10.53731/kdqkf-nf052": [
+   "10.53731/271ka-7r796",
+   "10.53731/ahkac-qfx88",
+   "10.53731/fqvcp-0bw56",
+   "10.53731/k0rjt-qgs07"
+  ],
+  "10.53731/kv08z-vhj21": [
+   "10.53731/9r3yj-zwy78",
+   "10.53731/vnnzj-rr921"
+  ],
+  "10.53731/kx45q-14h82": [
+   "10.53731/f6tvb-se107"
+  ],
+  "10.53731/m65a8-6sm21": [
+   "10.53731/aa1rk-1xf54",
+   "10.53731/d0wwa-gwz14",
+   "10.53731/n65p5-58463",
+   "10.53731/rftfk-qv692",
+   "10.53731/t5qvs-sw351"
+  ],
+  "10.53731/m7gng-jmm19": [
+   "10.53731/8dg89-gnc10",
+   "10.53731/dd5h7-z5y55",
+   "10.53731/dzznx-zkn71",
+   "10.53731/fpgmp-q8r11",
+   "10.53731/zh0af-01d30"
+  ],
+  "10.53731/m9d5v-xmr74": [
+   "10.53731/2vcn2-qq962",
+   "10.53731/6kfyy-nq280",
+   "10.59350/cf885-kee54"
+  ],
+  "10.53731/m9fs5-nap05": [
+   "10.53731/6mkrk-dzh02",
+   "10.53731/89zgc-ptr93",
+   "10.53731/azg9q-3vn50"
+  ],
+  "10.53731/mgmcc-yvt53": [
+   "10.53731/azg9q-3vn50"
+  ],
+  "10.53731/mh9a1-dw902": [
+   "10.53731/2kkkq-p4h51",
+   "10.53731/hhtx0-wb293"
+  ],
+  "10.53731/mqwrg-sz979": [
+   "10.53731/r294649-6f79289-8cw2s"
+  ],
+  "10.53731/n4vfp-nwb08": [
+   "10.53731/293b8-kbq75",
+   "10.53731/aapzk-01136",
+   "10.53731/azg9q-3vn50"
+  ],
+  "10.53731/n65p5-58463": [
+   "10.53731/s7y9a-es04"
+  ],
+  "10.53731/ne1kh-9mn38": [
+   "10.53731/azg9q-3vn50"
+  ],
+  "10.53731/nxp08-a9947": [
+   "10.53731/9ngtw-59207",
+   "10.53731/kzg6q-mes47",
+   "10.59350/418q4-gng78"
+  ],
+  "10.53731/pk03d-24338": [
+   "10.53731/kzg6q-mes47"
+  ],
+  "10.53731/pzvna-jcs28": [
+   "10.53731/3c6pm-xbp04"
+  ],
+  "10.53731/qkhhf-jnr10": [
+   "10.53731/1xbh4-mnt50"
+  ],
+  "10.53731/qq4a5-6zc45": [
+   "10.53731/hhtx0-wb293"
+  ],
+  "10.53731/r294649-6f79289-8cvzn": [
+   "10.53731/m7gng-jmm19",
+   "10.53731/mh9a1-dw902"
+  ],
+  "10.53731/r294649-6f79289-8cw02": [
+   "10.53731/j24pt-fm768",
+   "10.53731/r294649-6f79289-8cw01",
+   "10.53731/zhd58-b0j59"
+  ],
+  "10.53731/r294649-6f79289-8cw04": [
+   "10.53731/r294649-6f79289-8cw02"
+  ],
+  "10.53731/r294649-6f79289-8cw05": [
+   "10.53731/r294649-6f79289-8cw04"
+  ],
+  "10.53731/r294649-6f79289-8cw07": [
+   "10.53731/r294649-6f79289-8cvzt",
+   "10.59350/5c7kb-zvg49"
+  ],
+  "10.53731/r294649-6f79289-8cw0a": [
+   "10.1007/s12145-015-0231-5"
+  ],
+  "10.53731/r294649-6f79289-8cw0j": [
+   "10.53731/f6tvb-se107"
+  ],
+  "10.53731/r294649-6f79289-8cw0k": [
+   "10.53731/3w1ye-q6z42",
+   "10.53731/r294649-6f79289-8cw0g"
+  ],
+  "10.53731/r294649-6f79289-8cw0m": [
+   "10.53731/r294649-6f79289-8cw0k",
+   "10.53731/r294649-6f79289-8cw0n"
+  ],
+  "10.53731/r294649-6f79289-8cw0q": [
+   "10.53731/r294649-6f79289-8cw0j"
+  ],
+  "10.53731/r294649-6f79289-8cw12": [
+   "10.53731/r294649-6f79289-8cvzt",
+   "10.53731/r294649-6f79289-8cw04"
+  ],
+  "10.53731/r294649-6f79289-8cw16": [
+   "10.53731/r294649-6f79289-8cw0g"
+  ],
+  "10.53731/r294649-6f79289-8cw19": [
+   "10.53731/r294649-6f79289-8cw04"
+  ],
+  "10.53731/r294649-6f79289-8cw1b": [
+   "10.53731/eyf75cj-jsgv26c"
+  ],
+  "10.53731/r294649-6f79289-8cw1c": [
+   "10.53731/r294649-6f79289-8cvzt",
+   "10.53731/r294649-6f79289-8cw0j",
+   "10.53731/r294649-6f79289-8cw1b"
+  ],
+  "10.53731/r294649-6f79289-8cw1g": [
+   "10.53731/r294649-6f79289-8cw0g"
+  ],
+  "10.53731/r294649-6f79289-8cw1h": [
+   "10.53731/avg2ykg-gdxppcd",
+   "10.53731/br9f5xa-a556w2t",
+   "10.59350/5c7kb-zvg49"
+  ],
+  "10.53731/r294649-6f79289-8cw1q": [
+   "10.53731/avg2ykg-gdxppcd",
+   "10.53731/f6tvb-se107",
+   "10.53731/r294649-6f79289-8cw1p",
+   "10.53731/t5qvs-sw351"
+  ],
+  "10.53731/r294649-6f79289-8cw1r": [
+   "10.53731/r294649-6f79289-8cw1p"
+  ],
+  "10.53731/r294649-6f79289-8cw1y": [
+   "10.1016/b978-1-84334-788-0.00012-4"
+  ],
+  "10.53731/r294649-6f79289-8cw2j": [
+   "10.53731/aapzk-01136"
+  ],
+  "10.53731/r294649-6f79289-8cw2r": [
+   "10.1371/journal.pone.0078080",
+   "10.3390/publications7020030"
+  ],
+  "10.53731/r294649-6f79289-8cw30": [
+   "10.53731/r294649-6f79289-8cw38"
+  ],
+  "10.53731/r294649-6f79289-8cw36": [
+   "10.53731/r294649-6f79289-8cw70",
+   "10.53731/t5qvs-sw351"
+  ],
+  "10.53731/r294649-6f79289-8cw3b": [
+   "10.53731/27w59-wrs22",
+   "10.53731/xs2mj-epe20"
+  ],
+  "10.53731/r294649-6f79289-8cw3h": [
+   "10.53731/t5qvs-sw351"
+  ],
+  "10.53731/r294649-6f79289-8cw3k": [
+   "10.53731/r294649-6f79289-8cw4f"
+  ],
+  "10.53731/r294649-6f79289-8cw40": [
+   "10.53731/r294649-6f79289-8cw3j",
+   "10.53731/r294649-6f79289-8cw4f",
+   "10.53731/r294649-6f79289-8cw5e"
+  ],
+  "10.53731/r294649-6f79289-8cw42": [
+   "10.1007/978-3-319-00026-8_8",
+   "10.53731/apaab-tkq88",
+   "10.53731/r294649-6f79289-8cw34",
+   "10.53731/zhd58-b0j59"
+  ],
+  "10.53731/r294649-6f79289-8cw45": [
+   "10.53731/31k6z-6a925"
+  ],
+  "10.53731/r294649-6f79289-8cw4c": [
+   "10.59350/5c7kb-zvg49"
+  ],
+  "10.53731/r294649-6f79289-8cw4h": [
+   "10.53731/r294649-6f79289-8cw4n"
+  ],
+  "10.53731/r294649-6f79289-8cw4n": [
+   "10.53731/r294649-6f79289-8cw8b"
+  ],
+  "10.53731/r294649-6f79289-8cw4r": [
+   "10.53731/t5qvs-sw351"
+  ],
+  "10.53731/r294649-6f79289-8cw4s": [
+   "10.53731/r294649-6f79289-8cw89"
+  ],
+  "10.53731/r294649-6f79289-8cw50": [
+   "10.59350/5c7kb-zvg49"
+  ],
+  "10.53731/r294649-6f79289-8cw56": [
+   "10.59350/5c7kb-zvg49"
+  ],
+  "10.53731/r294649-6f79289-8cw59": [
+   "10.1177/0270467616668760",
+   "10.53731/r294649-6f79289-8cw70"
+  ],
+  "10.53731/r294649-6f79289-8cw5j": [
+   "10.53731/r294649-6f79289-8cw84"
+  ],
+  "10.53731/r294649-6f79289-8cw5n": [
+   "10.53731/t5qvs-sw351"
+  ],
+  "10.53731/r294649-6f79289-8cw5y": [
+   "10.53731/r294649-6f79289-8cw2x"
+  ],
+  "10.53731/r294649-6f79289-8cw62": [
+   "10.53731/204cn-q6m42"
+  ],
+  "10.53731/r294649-6f79289-8cw69": [
+   "10.5334/dsj-2017-023"
+  ],
+  "10.53731/r294649-6f79289-8cw6a": [
+   "10.53731/t5qvs-sw351"
+  ],
+  "10.53731/r294649-6f79289-8cw6h": [
+   "10.1002/asi.23036",
+   "10.1186/1756-0500-5-494",
+   "10.4055/cios23374"
+  ],
+  "10.53731/r294649-6f79289-8cw6x": [
+   "10.53731/r294649-6f79289-8cvzp"
+  ],
+  "10.53731/r294649-6f79289-8cw76": [
+   "10.53731/1dfxr-hs665"
+  ],
+  "10.53731/r294649-6f79289-8cw7e": [
+   "10.1007/978-3-319-12823-8_47",
+   "10.3145/epi.2012.mar.14"
+  ],
+  "10.53731/r294649-6f79289-8cw7h": [
+   "10.2196/80684",
+   "10.2196/preprints.37272",
+   "10.2196/preprints.38687",
+   "10.2196/preprints.40655",
+   "10.2196/preprints.43563",
+   "10.2196/preprints.44131",
+   "10.2196/preprints.44835",
+   "10.2196/preprints.45767",
+   "10.2196/preprints.46653",
+   "10.2196/preprints.54133",
+   "10.2196/preprints.57628",
+   "10.2196/preprints.60780",
+   "10.2196/preprints.65585",
+   "10.2196/preprints.67627",
+   "10.2196/preprints.71757",
+   "10.2196/preprints.80684"
+  ],
+  "10.53731/r294649-6f79289-8cw7n": [
+   "10.53731/r294649-6f79289-8cw1b"
+  ],
+  "10.53731/r294649-6f79289-8cw7p": [
+   "10.53731/apaab-tkq88"
+  ],
+  "10.53731/r294649-6f79289-8cw7z": [
+   "10.53731/eyf75cj-jsgv26c",
+   "10.53731/kv08z-vhj21"
+  ],
+  "10.53731/r294649-6f79289-8cw83": [
+   "10.1186/2047-217x-2-7"
+  ],
+  "10.53731/r294649-6f79289-8cw87": [
+   "10.53731/r294649-6f79289-8cw84"
+  ],
+  "10.53731/r294649-6f79289-8cw89": [
+   "10.53731/r294649-6f79289-8cw22",
+   "10.53731/r294649-6f79289-8cw84"
+  ],
+  "10.53731/r294649-6f79289-8cw8d": [
+   "10.53731/r294649-6f79289-8cw84"
+  ],
+  "10.53731/r294649-6f79289-8cw8e": [
+   "10.1007/s13312-022-2478-5"
+  ],
+  "10.53731/r294649-6f79289-8cw8m": [
+   "10.33225/ppc/12.01.36"
+  ],
+  "10.53731/r294649-6f79289-8cw8n": [
+   "10.53731/r294649-6f79289-8cw9b"
+  ],
+  "10.53731/r294649-6f79289-8cw8r": [
+   "10.53731/r294649-6f79289-8cw8m",
+   "10.53731/r294649-6f79289-8cw8q"
+  ],
+  "10.53731/r294649-6f79289-8cw99": [
+   "10.53731/r294649-6f79289-8cw1p"
+  ],
+  "10.53731/r294649-6f79289-8cw9r": [
+   "10.53731/r294649-6f79289-8cw1p"
+  ],
+  "10.53731/r294649-6f79289-8cw9x": [
+   "10.53731/r294649-6f79289-8cw1p"
+  ],
+  "10.53731/r294649-6f79289-8cwa9": [
+   "10.53731/r294649-6f79289-8cw1p"
+  ],
+  "10.53731/r294649-6f79289-8cwaj": [
+   "10.53731/r294649-6f79289-8cw1p"
+  ],
+  "10.53731/r294649-6f79289-8cwat": [
+   "10.53731/27w59-wrs22"
+  ],
+  "10.53731/r294649-6f79289-8cwav": [
+   "10.53731/r294649-6f79289-8cw1p"
+  ],
+  "10.53731/r294649-6f79289-8cwax": [
+   "10.53731/r294649-6f79289-8cw4t"
+  ],
+  "10.53731/r294649-6f79289-8cwb6": [
+   "10.53731/t5qvs-sw351"
+  ],
+  "10.53731/r5fw0-tdd11": [
+   "10.53731/204cn-q6m42",
+   "10.53731/ahkac-qfx88",
+   "10.53731/xxm2e-9f976"
+  ],
+  "10.53731/r795v41-97aq74v-ag4cd": [
+   "10.53731/6mkrk-dzh02",
+   "10.53731/r79xk11-97aq74v-ag5ca"
+  ],
+  "10.53731/r796hz1-97aq74v-ag4f3": [
+   "10.53731/t5qvs-sw351"
+  ],
+  "10.53731/r796n5h-97aq74v-ag4fn": [
+   "10.53731/r79szbh-97aq74v-ag4ze"
+  ],
+  "10.53731/r79qwf1-97aq74v-ag4j1": [
+   "10.53731/r87krmh-97aq74v-ag5x0"
+  ],
+  "10.53731/r79r7fh-97aq74v-ag4m5": [
+   "10.53731/204cn-q6m42"
+  ],
+  "10.53731/r79ra81-97aq74v-ag4mr": [
+   "10.1101/2023.02.27.530238"
+  ],
+  "10.53731/r79rdp1-97aq74v-ag4nb": [
+   "10.53731/4pr0j-7pq24",
+   "10.53731/76vm1-yme44",
+   "10.53731/8gwcz-gv749"
+  ],
+  "10.53731/r79rkf1-97aq74v-ag4pj": [
+   "10.1186/s12967-021-03149-x"
+  ],
+  "10.53731/r79sa71-97aq74v-ag4vc": [
+   "10.53731/r79s4nh-97aq74v-ag4t1",
+   "10.53731/r79s7a1-97aq74v-ag4tq"
+  ],
+  "10.53731/r79spkh-97aq74v-ag4xz": [
+   "10.53731/r79sjwh-97aq74v-ag4xc"
+  ],
+  "10.53731/r79tfth-97aq74v-ag53f": [
+   "10.53731/r79xbr1-97aq74v-ag5ar"
+  ],
+  "10.53731/r79tt01-97aq74v-ag55w": [
+   "10.53731/r7971ah-97aq74v-ag4gw",
+   "10.53731/t5qvs-sw351"
+  ],
+  "10.53731/r79vxn1-97aq74v-ag58n": [
+   "10.53731/n4vfp-nwb08",
+   "10.53731/r79zrr1-97aq74v-ag5k1"
+  ],
+  "10.53731/r79x5j1-97aq74v-ag59c": [
+   "10.1007/s11192-024-05160-7"
+  ],
+  "10.53731/r79x921-97aq74v-ag5a2": [
+   "10.53731/6kfyy-nq280",
+   "10.53731/r79zrr1-97aq74v-ag5k1",
+   "10.53731/w6nzs-jta75"
+  ],
+  "10.53731/r79xf41-97aq74v-ag5bc": [
+   "10.53731/r79x5j1-97aq74v-ag59c"
+  ],
+  "10.53731/r79xvx1-97aq74v-ag5d5": [
+   "10.53731/r79zrr1-97aq74v-ag5k1"
+  ],
+  "10.53731/r79yhah-97aq74v-ag5fv": [
+   "10.53731/t5qvs-sw351"
+  ],
+  "10.53731/r79z0kh-97aq74v-ag5hb": [
+   "10.53731/mgmcc-yvt53",
+   "10.53731/r79s7a1-97aq74v-ag4tq"
+  ],
+  "10.53731/r79zrr1-97aq74v-ag5k1": [
+   "10.1162/dint_a_00030"
+  ],
+  "10.53731/r7adm61-97aq74v-ag5kv": [
+   "10.53731/azg9q-3vn50",
+   "10.53731/r79s2b1-97aq74v-ag4sc"
+  ],
+  "10.53731/r7adsah-97aq74v-ag5mp": [
+   "10.53731/t5qvs-sw351"
+  ],
+  "10.53731/r7ae36h-97aq74v-ag5pw": [
+   "10.3233/jnr-220002",
+   "10.5334/jors.242"
+  ],
+  "10.53731/r7ae7bh-97aq74v-ag5qn": [
+   "10.53731/t5qvs-sw351"
+  ],
+  "10.53731/r87krmh-97aq74v-ag5x0": [
+   "10.53731/c09py-3we11",
+   "10.53731/t5qvs-sw351"
+  ],
+  "10.53731/r8c26t1-97aq74v-ag66m": [
+   "10.53731/1aw0b-pr243",
+   "10.53731/k0rjt-qgs07",
+   "10.53731/t5qvs-sw351",
+   "10.53731/xszpd-6z265"
+  ],
+  "10.53731/r9531p1-97aq74v-ag78v": [
+   "10.53731/rdv0jyq-vpb7a9j-zwqzg"
+  ],
+  "10.53731/rb7xw01-97aq74v-ag7qh": [
+   "10.53731/t5qvs-sw351"
+  ],
+  "10.53731/rbjgna1-97aq74v-ag811": [
+   "10.53731/rdv0jyq-vpb7a9j-zwqzg"
+  ],
+  "10.53731/rc3j5sn-tzg61kj-7ztra": [
+   "10.53731/6mkrk-dzh02"
+  ],
+  "10.53731/rckvde5-tzg61kj-7zvc1": [
+   "10.53731/rdv0jyq-vpb7a9j-zwqzg"
+  ],
+  "10.53731/rftfk-qv692": [
+   "10.53731/1cy73-6m923",
+   "10.53731/9r3yj-zwy78",
+   "10.53731/aa1rk-1xf54",
+   "10.53731/j79xq-nqz17",
+   "10.53731/n65p5-58463",
+   "10.53731/s7y9a-es04",
+   "10.53731/t5qvs-sw351",
+   "10.53731/vbfpd-vg206",
+   "10.59350/418q4-gng78"
+  ],
+  "10.53731/s1cvy-6b584": [
+   "10.53731/r294649-6f79289-8cw8p",
+   "10.53731/r294649-6f79289-8cw8q"
+  ],
+  "10.53731/sdazp-kzn55": [
+   "10.53731/dv8z6-a6s33",
+   "10.53731/jg09j-8ng60",
+   "10.53731/k0rjt-qgs07",
+   "10.53731/kv08z-vhj21",
+   "10.53731/pk03d-24338",
+   "10.53731/t5qvs-sw351",
+   "10.53731/vbfpd-vg206"
+  ],
+  "10.53731/sgavn-wr288": [
+   "10.53731/bxgh0-dhj87"
+  ],
+  "10.53731/tb8z7-7ft90": [
+   "10.53731/dp6ra-trw41",
+   "10.53731/fzyp4-7sj47",
+   "10.53731/j79xq-nqz17"
+  ],
+  "10.53731/vbfpd-vg206": [
+   "10.53731/sp36e-a2s46"
+  ],
+  "10.53731/wa7k5-v4t16": [
+   "10.53731/n7vvs-h6995",
+   "10.53731/nfa3v-h9q90"
+  ],
+  "10.53731/wtf9v-y0n52": [
+   "10.53731/srw6n-p3r85"
+  ],
+  "10.53731/wtvvs-f4h04": [
+   "10.53731/1aw0b-pr243",
+   "10.53731/809xc-y7r79",
+   "10.53731/qbr4h-8rc32"
+  ],
+  "10.53731/xkfsa-xkk56": [
+   "10.53731/mshsw-mjc18",
+   "10.59350/8x2f1-h6d21"
+  ],
+  "10.53731/xszpd-6z265": [
+   "10.53731/gvb08-7kc16",
+   "10.53731/n4vfp-nwb08",
+   "10.53731/ne1kh-9mn38"
+  ],
+  "10.53731/yaq8z-te090": [
+   "10.53731/p5aym-fhj14"
+  ],
+  "10.53731/yhebc-avy02": [
+   "10.53731/9jsby1d-dsjt9xj",
+   "10.53731/g6esn-r2018",
+   "10.53731/r294649-6f79289-8cw98"
+  ],
+  "10.53731/yjq4w-5yr32": [
+   "10.53731/1xbh4-mnt50",
+   "10.59350/rzepa.29562"
+  ],
+  "10.53731/ymbv8-7jm78": [
+   "10.53731/f0g5b-68326"
+  ],
+  "10.53731/ys8cq-f7659": [
+   "10.53731/p5aym-fhj14"
+  ],
+  "10.53731/z9v2s-bh329": [
+   "10.1515/bfp-2025-0028",
+   "10.53731/7pqhx-z0y63",
+   "10.53731/89zgc-ptr93",
+   "10.53731/frdn9-grw19",
+   "10.53731/h4b6c-h1444",
+   "10.53731/nfa3v-h9q90",
+   "10.53731/rftfk-qv692",
+   "10.53731/srw6n-p3r85",
+   "10.53731/t5qvs-sw351",
+   "10.53731/vbfpd-vg206"
+  ],
+  "10.53731/zkrxq-mj859": [
+   "10.53731/43qt9-x6p52"
+  ],
+  "10.53731/zvzh7-e8v51": [
+   "10.53731/srw6n-p3r85"
+  ],
+  "10.53731/zyg15-qv911": [
+   "10.53731/1jbsg-kqm79",
+   "10.53731/1xbh4-mnt50",
+   "10.53731/vbfpd-vg206",
+   "10.53731/yjq4w-5yr32",
+   "10.59350/ezrsn-psn52",
+   "10.59350/f33zw-5ry04",
+   "10.59350/yckwd-9vm79"
+  ]
+ },
+ "works": {
+  "10.1002/asi.21263": {
+   "id": "https://doi.org/10.1002/asi.21263",
+   "type": "JournalArticle",
+   "title": "From artifacts to aggregations: Modeling scientific life cycles on the semantic Web",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Pepe",
+      "given_name": "Alberto"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Mayernik",
+      "given_name": "Matthew"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Borgman",
+      "given_name": "Christine L."
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Van de Sompel",
+      "given_name": "Herbert"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Journal of the American Society for Information Science and Technology",
+    "volume": "61",
+    "issue": "3",
+    "first_page": "567",
+    "last_page": "582"
+   },
+   "date_published": "2009-12-15"
+  },
+  "10.1002/asi.23036": {
+   "id": "https://doi.org/10.1002/asi.23036",
+   "type": "JournalArticle",
+   "title": "Microsoft academic search and Google scholar citations: Comparative analysis of author profiles",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Ortega",
+      "given_name": "José Luis"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Aguillo",
+      "given_name": "Isidro F."
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Journal of the Association for Information Science and Technology",
+    "volume": "65",
+    "issue": "6",
+    "first_page": "1149",
+    "last_page": "1156"
+   },
+   "date_published": "2014-02-26"
+  },
+  "10.1002/asi.70126": {
+   "id": "https://doi.org/10.1002/asi.70126",
+   "type": "JournalArticle",
+   "title": "The future of scholarly blogs: Scholarly bloggers' perspectives on long‐term preservation",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Ochsner",
+      "given_name": "Catharina"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Pampel",
+      "given_name": "Heinz"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Journal of the Association for Information Science and Technology",
+    "volume": "77",
+    "issue": "11",
+    "first_page": "1457",
+    "last_page": "1473"
+   },
+   "date_published": "2026-10-07"
+  },
+  "10.1007/978-3-319-00026-8_8": {
+   "id": "https://doi.org/10.1007/978-3-319-00026-8_8",
+   "type": "BookChapter",
+   "title": "Reference Management",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Fenner",
+      "given_name": "Martin"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Scheliga",
+      "given_name": "Kaja"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Bartling",
+      "given_name": "Sönke"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Opening Science",
+    "first_page": "125",
+    "last_page": "137"
+   },
+   "date_published": "2013-12-17",
+   "publisher": {
+    "name": "Springer International Publishing"
+   }
+  },
+  "10.1007/978-3-319-12823-8_47": {
+   "id": "https://doi.org/10.1007/978-3-319-12823-8_47",
+   "type": "BookChapter",
+   "title": "Transforming Publication List of LIS-TW in Author Identification Services to Open Linked Data for Mobile Application",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Chen",
+      "given_name": "Chao-Chen"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Liang",
+      "given_name": "Hong-Shiu"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Sie",
+      "given_name": "Shun-Hong"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Lecture Notes in Computer Science",
+    "first_page": "423",
+    "last_page": "427"
+   },
+   "date_published": "2014",
+   "publisher": {
+    "name": "Springer International Publishing"
+   }
+  },
+  "10.1007/s11192-024-05160-7": {
+   "id": "https://doi.org/10.1007/s11192-024-05160-7",
+   "type": "JournalArticle",
+   "title": "The OpenCitations Index: description of a database providing open citation data",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Heibi",
+      "given_name": "Ivan"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Moretti",
+      "given_name": "Arianna"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Peroni",
+      "given_name": "Silvio"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Soricetti",
+      "given_name": "Marta"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Scientometrics",
+    "volume": "129",
+    "issue": "12",
+    "first_page": "7923",
+    "last_page": "7942"
+   },
+   "date_published": "2024-09-28"
+  },
+  "10.1007/s12145-015-0231-5": {
+   "id": "https://doi.org/10.1007/s12145-015-0231-5",
+   "type": "JournalArticle",
+   "title": "DOI for geoscience data - how early practices shape present perceptions",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Klump",
+      "given_name": "Jens"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Huber",
+      "given_name": "Robert"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Diepenbroek",
+      "given_name": "Michael"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Earth Science Informatics",
+    "volume": "9",
+    "issue": "1",
+    "first_page": "123",
+    "last_page": "136"
+   },
+   "date_published": "2015-07-22"
+  },
+  "10.1007/s13312-022-2478-5": {
+   "id": "https://doi.org/10.1007/s13312-022-2478-5",
+   "type": "JournalArticle",
+   "title": "Referencing Made Easy: Reference Management Softwares",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Saxena",
+      "given_name": "Romit"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Kaushik",
+      "given_name": "Jaya Shankar"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Indian Pediatrics",
+    "volume": "59",
+    "issue": "3",
+    "first_page": "245",
+    "last_page": "249"
+   },
+   "date_published": "2021-09-04"
+  },
+  "10.1016/b978-1-84334-788-0.00012-4": {
+   "id": "https://doi.org/10.1016/b978-1-84334-788-0.00012-4",
+   "type": "BookChapter",
+   "title": "Altmetrics and Research Support",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Yang",
+      "given_name": "Sharon Q."
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Li",
+      "given_name": "Lili"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Emerging Technologies for Librarians",
+    "first_page": "225",
+    "last_page": "247"
+   },
+   "date_published": "2016",
+   "publisher": {
+    "name": "Elsevier"
+   }
+  },
+  "10.1101/2023.02.27.530238": {
+   "id": "https://doi.org/10.1101/2023.02.27.530238",
+   "type": "Preprint",
+   "title": "From Policy to Practice: Tracking an Open Science Funding Initiative",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Ratan",
+      "given_name": "Kristen"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "McIntosh",
+      "given_name": "Souad"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Shah",
+      "given_name": "Hetal V."
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Lewis",
+      "given_name": "Matt"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Dumanis",
+      "given_name": "Sonya B."
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Vines",
+      "given_name": "Timothy H."
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Schekman",
+      "given_name": "Randy"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Riley",
+      "given_name": "Ekemini A"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "bioRxiv"
+   },
+   "date_published": "2023-02-28"
+  },
+  "10.1108/jd-02-2025-0053": {
+   "id": "https://doi.org/10.1108/jd-02-2025-0053",
+   "type": "JournalArticle",
+   "title": "Scholarly blogs: an analysis of infrastructural aspects based on German scholarly blogs",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Ochsner",
+      "given_name": "Catharina"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Pampel",
+      "given_name": "Heinz"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Höfting",
+      "given_name": "Jonas"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Rothfritz",
+      "given_name": "Laura"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Journal of Documentation",
+    "volume": "81",
+    "issue": "7",
+    "first_page": "520",
+    "last_page": "544"
+   },
+   "date_published": "2025-10-14"
+  },
+  "10.1162/dint_a_00030": {
+   "id": "https://doi.org/10.1162/dint_a_00030",
+   "type": "JournalArticle",
+   "title": "FAIR Data Reuse – the Path through Data Citation",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Groth",
+      "given_name": "Paul"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Cousijn",
+      "given_name": "Helena"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Clark",
+      "given_name": "Tim"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Goble",
+      "given_name": "Carole"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Data Intelligence",
+    "volume": "2",
+    "issue": "1-2",
+    "first_page": "78",
+    "last_page": "86"
+   },
+   "date_published": "2020-01"
+  },
+  "10.1177/0270467616668760": {
+   "id": "https://doi.org/10.1177/0270467616668760",
+   "type": "JournalArticle",
+   "title": "How Do Scientists Define Openness? Exploring the Relationship Between Open Science Policies and Research Practice",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Levin",
+      "given_name": "Nadine"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Leonelli",
+      "given_name": "Sabina"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Weckowska",
+      "given_name": "Dagmara"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Castle",
+      "given_name": "David"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Dupré",
+      "given_name": "John"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Bulletin of Science, Technology &amp; Society",
+    "volume": "36",
+    "issue": "2",
+    "first_page": "128",
+    "last_page": "141"
+   },
+   "date_published": "2016-06"
+  },
+  "10.1186/1756-0500-5-494": {
+   "id": "https://doi.org/10.1186/1756-0500-5-494",
+   "type": "JournalArticle",
+   "title": "Open by default: a proposed copyright license and waiver agreement for open access research and data in peer-reviewed journals",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Hrynaszkiewicz",
+      "given_name": "Iain"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Cockerill",
+      "given_name": "Matthew J"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "BMC Research Notes",
+    "volume": "5",
+    "issue": "1"
+   },
+   "date_published": "2012-09-07"
+  },
+  "10.1186/2047-217x-2-7": {
+   "id": "https://doi.org/10.1186/2047-217x-2-7",
+   "type": "JournalArticle",
+   "title": "Quantifying the use of bioresources for promoting their sharing in scientific research",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "group",
+      "given_name": "BRIF working"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Mabile",
+      "given_name": "Laurence"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Dalgleish",
+      "given_name": "Raymond"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Thorisson",
+      "given_name": "Gudmundur A"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Deschênes",
+      "given_name": "Mylène"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Hewitt",
+      "given_name": "Robert"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Carpenter",
+      "given_name": "Jane"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Bravo",
+      "given_name": "Elena"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Filocamo",
+      "given_name": "Mirella"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Gourraud",
+      "given_name": "Pierre Antoine"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Harris",
+      "given_name": "Jennifer R"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Hofman",
+      "given_name": "Paul"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Kauffmann",
+      "given_name": "Francine"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Muñoz-Fernàndez",
+      "given_name": "Maria Angeles"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Pasterk",
+      "given_name": "Markus"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Cambon-Thomsen",
+      "given_name": "Anne"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "GigaScience",
+    "volume": "2",
+    "issue": "1"
+   },
+   "date_published": "2013-05-01"
+  },
+  "10.1186/s12967-021-03149-x": {
+   "id": "https://doi.org/10.1186/s12967-021-03149-x",
+   "type": "JournalArticle",
+   "title": "A large National Institute for Health Research (NIHR) Biomedical Research Centre facilitates impactful cross-disciplinary and collaborative translational research publications and research collaboration networks: a bibliometric evaluation study",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Kiparoglou",
+      "given_name": "Vasiliki"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Brown",
+      "given_name": "Laurence A."
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "McShane",
+      "given_name": "Helen"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Channon",
+      "given_name": "Keith M."
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Shah",
+      "given_name": "Syed Ghulam Sarwar"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Journal of Translational Medicine",
+    "volume": "19",
+    "issue": "1"
+   },
+   "date_published": "2021-11-27"
+  },
+  "10.1371/journal.pone.0078080": {
+   "id": "https://doi.org/10.1371/journal.pone.0078080",
+   "type": "JournalArticle",
+   "title": "Making Research Data Repositories Visible: The re3data.org Registry",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Pampel",
+      "given_name": "Heinz"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Vierkant",
+      "given_name": "Paul"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Scholze",
+      "given_name": "Frank"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Bertelmann",
+      "given_name": "Roland"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Kindling",
+      "given_name": "Maxi"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Klump",
+      "given_name": "Jens"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Goebelbecker",
+      "given_name": "Hans-Jürgen"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Gundlach",
+      "given_name": "Jens"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Schirmbacher",
+      "given_name": "Peter"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Dierolf",
+      "given_name": "Uwe"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "PLoS ONE",
+    "volume": "8",
+    "issue": "11",
+    "first_page": "e78080"
+   },
+   "date_published": "2013-11-04"
+  },
+  "10.1515/bfp-2025-0028": {
+   "id": "https://doi.org/10.1515/bfp-2025-0028",
+   "type": "JournalArticle",
+   "title": "Wissenschaftsblogs in Deutschland: Eine Analyse infrastruktureller Aspekte",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Ochsner",
+      "given_name": "Catharina"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Pampel",
+      "given_name": "Heinz"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Höfting",
+      "given_name": "Jonas"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Rothfritz",
+      "given_name": "Laura"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Bibliothek Forschung und Praxis",
+    "volume": "49",
+    "issue": "3",
+    "first_page": "417",
+    "last_page": "437"
+   },
+   "date_published": "2025-10-24"
+  },
+  "10.2196/80684": {
+   "id": "https://doi.org/10.2196/80684",
+   "type": "JournalArticle",
+   "title": "Is Gamification the New Panacea for Health Behavioral Changes? Implications for the Health and Life Insurance Industry",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Salami",
+      "given_name": "Abbas"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Papastylianou",
+      "given_name": "Tasos"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Adeoye",
+      "given_name": "Marvellous"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Ronayne",
+      "given_name": "John"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Bixby",
+      "given_name": "Honor"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Stawski",
+      "given_name": "Robert S"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Fromson",
+      "given_name": "Bernard"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Doltis",
+      "given_name": "Matt"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Mahmoud",
+      "given_name": "Osama"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Di Cesare",
+      "given_name": "Mariachiara"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "JMIR Serious Games",
+    "volume": "14",
+    "first_page": "e80684",
+    "last_page": "e80684"
+   },
+   "date_published": "2026-04-13"
+  },
+  "10.2196/preprints.37272": {
+   "id": "https://doi.org/10.2196/preprints.37272",
+   "type": "Preprint",
+   "title": "Racial disparities in patient provider communication in telehealth versus face-to-face visits: a focus on Asian and Native Hawaiian and Other Pacific Islander cancer patients (Preprint)",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Acoba",
+      "given_name": "Jared David"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Yin",
+      "given_name": "Chelsea"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Meno",
+      "given_name": "Michael"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Abe",
+      "given_name": "Justin"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Pagano",
+      "given_name": "Ian"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Tamashiro",
+      "given_name": "Sharon"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Fujinaga",
+      "given_name": "Kristy"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Braun-Inglis",
+      "given_name": "Christa"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Fukui",
+      "given_name": "Jami"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "date_published": "2022-02-13",
+   "publisher": {
+    "name": "JMIR Publications Inc."
+   }
+  },
+  "10.2196/preprints.38687": {
+   "id": "https://doi.org/10.2196/preprints.38687",
+   "type": "Preprint",
+   "title": "Health Information and Misinformation: A Framework to Guide Research and Practice (Preprint)",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Fridman",
+      "given_name": "Ilona"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Johnson",
+      "given_name": "Skyler"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Elston Lafata",
+      "given_name": "Jennifer"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "date_published": "2022-04-12",
+   "publisher": {
+    "name": "JMIR Publications Inc."
+   }
+  },
+  "10.2196/preprints.40655": {
+   "id": "https://doi.org/10.2196/preprints.40655",
+   "type": "Preprint",
+   "title": "Use of vocal biomarkers for remote monitoring of Covid-19 and Long Covid in clinical practice and research: recommendations for successful implementation (Preprint)",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Fischer",
+      "given_name": "Aurelie"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Elbeji",
+      "given_name": "Abir"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Aguayo",
+      "given_name": "Gloria"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Fagherazzi",
+      "given_name": "Guy"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "date_published": "2022-06-30",
+   "publisher": {
+    "name": "JMIR Publications Inc."
+   }
+  },
+  "10.2196/preprints.43563": {
+   "id": "https://doi.org/10.2196/preprints.43563",
+   "type": "Preprint",
+   "title": "Functional Impairment in Individuals Exposed to Violence Based on Electronical Forensic Medical Record Mining and Their Profile Identification: Controlled Observational Study (Preprint)",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Lerner",
+      "given_name": "Ivan"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Chariot",
+      "given_name": "Patrick"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Lefèvre",
+      "given_name": "Thomas"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "date_published": "2022-10-15",
+   "publisher": {
+    "name": "JMIR Publications Inc."
+   }
+  },
+  "10.2196/preprints.44131": {
+   "id": "https://doi.org/10.2196/preprints.44131",
+   "type": "Preprint",
+   "title": "Investigating Employees’ Concerns and Wishes Regarding Digital Stress Management Interventions With Value Sensitive Design: Mixed Methods Study (Preprint)",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Kerr",
+      "given_name": "Jasmine I"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Naegelin",
+      "given_name": "Mara"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Benk",
+      "given_name": "Michaela"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "v Wangenheim",
+      "given_name": "Florian"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Meins",
+      "given_name": "Erika"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Viganò",
+      "given_name": "Eleonora"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Ferrario",
+      "given_name": "Andrea"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "date_published": "2022-11-07",
+   "publisher": {
+    "name": "JMIR Publications Inc."
+   }
+  },
+  "10.2196/preprints.44835": {
+   "id": "https://doi.org/10.2196/preprints.44835",
+   "type": "Preprint",
+   "title": "Natural Language Processing for Clinical Laboratory Data Repository Systems: Implementation and Evaluation for Respiratory Viruses (Preprint)",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Dolatabadi",
+      "given_name": "Elham"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Chen",
+      "given_name": "Branson"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Buchan",
+      "given_name": "Sarah A"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Austin",
+      "given_name": "Alex Marchand"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Azimaee",
+      "given_name": "Mahmoud"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "McGeer",
+      "given_name": "Allison"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Mubareka",
+      "given_name": "Samira"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Kwong",
+      "given_name": "Jeffrey C"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "date_published": "2022-12-05",
+   "publisher": {
+    "name": "JMIR Publications Inc."
+   }
+  },
+  "10.2196/preprints.45767": {
+   "id": "https://doi.org/10.2196/preprints.45767",
+   "type": "Preprint",
+   "title": "Using Social Media to Help Understand Patient-Reported Health Outcomes of Post–COVID-19 Condition: Natural Language Processing Approach (Preprint)",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Dolatabadi",
+      "given_name": "Elham"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Moyano",
+      "given_name": "Diana"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Bales",
+      "given_name": "Michael"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Spasojevic",
+      "given_name": "Sofija"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Bhambhoria",
+      "given_name": "Rohan"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Bhatti",
+      "given_name": "Junaid"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Debnath",
+      "given_name": "Shyamolima"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Hoell",
+      "given_name": "Nicholas"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Li",
+      "given_name": "Xin"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Leng",
+      "given_name": "Celine"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Nanda",
+      "given_name": "Sasha"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Saab",
+      "given_name": "Jad"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Sahak",
+      "given_name": "Esmat"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Sie",
+      "given_name": "Fanny"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Uppal",
+      "given_name": "Sara"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Vadlamudi",
+      "given_name": "Nirma Khatri"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Vladimirova",
+      "given_name": "Antoaneta"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Yakimovich",
+      "given_name": "Artur"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Yang",
+      "given_name": "Xiaoxue"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Kocak",
+      "given_name": "Sedef Akinli"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Cheung",
+      "given_name": "Angela M"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "date_published": "2023-01-16",
+   "publisher": {
+    "name": "JMIR Publications Inc."
+   }
+  },
+  "10.2196/preprints.46653": {
+   "id": "https://doi.org/10.2196/preprints.46653",
+   "type": "Preprint",
+   "title": "Development and Testing of a Data Capture Device for Use With Clinical Incentive Spirometers: Testing and Usability Study (Preprint)",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Burns",
+      "given_name": "Michael L"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Sinha",
+      "given_name": "Anik"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Hoffmann",
+      "given_name": "Alexander"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Wu",
+      "given_name": "Zewen"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Medina Inchauste",
+      "given_name": "Tomas"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Retsky",
+      "given_name": "Aaron"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Chesney",
+      "given_name": "David"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Kheterpal",
+      "given_name": "Sachin"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Shah",
+      "given_name": "Nirav"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "date_published": "2023-02-20",
+   "publisher": {
+    "name": "JMIR Publications Inc."
+   }
+  },
+  "10.2196/preprints.54133": {
+   "id": "https://doi.org/10.2196/preprints.54133",
+   "type": "Preprint",
+   "title": "SONAR: Enabling Robust Automated Harmonization of Heterogeneous Data through Ensemble Machine Learning (Preprint)",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Yang",
+      "given_name": "Doris"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Zhou",
+      "given_name": "Doudou"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Cai",
+      "given_name": "Steven"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Gan",
+      "given_name": "Ziming"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Pencina",
+      "given_name": "Michael"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Avillach",
+      "given_name": "Paul"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Cai",
+      "given_name": "Tianxi"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Hong",
+      "given_name": "Chuan"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "date_published": "2023-10-30",
+   "publisher": {
+    "name": "JMIR Publications Inc."
+   }
+  },
+  "10.2196/preprints.57628": {
+   "id": "https://doi.org/10.2196/preprints.57628",
+   "type": "Preprint",
+   "title": "Human Factors, Human-Centered Design, and Usability of Sensor-Based Digital Health Technologies: Scoping Review (Preprint)",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Tandon",
+      "given_name": "Animesh"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Cobb",
+      "given_name": "Bryan"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Centra",
+      "given_name": "Jacob"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Izmailova",
+      "given_name": "Elena"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Manyakov",
+      "given_name": "Nikolay V"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "McClenahan",
+      "given_name": "Samantha"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Patel",
+      "given_name": "Smit"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Sezgin",
+      "given_name": "Emre"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Vairavan",
+      "given_name": "Srinivasan"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Vrijens",
+      "given_name": "Bernard"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Bakker",
+      "given_name": "Jessie P"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "DiMe",
+      "given_name": "Digital Health Measurement Collaborative Community (DATAcc) hosted by"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "date_published": "2024-02-22",
+   "publisher": {
+    "name": "JMIR Publications Inc."
+   }
+  },
+  "10.2196/preprints.60780": {
+   "id": "https://doi.org/10.2196/preprints.60780",
+   "type": "Preprint",
+   "title": "The use of scientific evidence by young in social media interactions to overcome health disinformation in their daily lives, Social Media Analytics on Reddit (Preprint)",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Soler-Gallart",
+      "given_name": "Marta"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Pulido",
+      "given_name": "Cristina M."
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Bellavista",
+      "given_name": "Joan"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Ramis",
+      "given_name": "Mimar"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "date_published": "2024-05-21",
+   "publisher": {
+    "name": "JMIR Publications Inc."
+   }
+  },
+  "10.2196/preprints.65585": {
+   "id": "https://doi.org/10.2196/preprints.65585",
+   "type": "Preprint",
+   "title": "Explainable machine learning framework for dynamic monitoring of disease prognostic risk (Preprint)",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Ishikawa",
+      "given_name": "Tetsuo"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Shinoda",
+      "given_name": "Masahiro"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Oya",
+      "given_name": "Megumi"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Ashizaki",
+      "given_name": "Koichi"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Ota",
+      "given_name": "Shinichiro"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Kamachi",
+      "given_name": "Kenichi"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Sakurada",
+      "given_name": "Kazuhiro"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Kawakami",
+      "given_name": "Eiryo"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Shinkai",
+      "given_name": "Masaharu"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "date_published": "2024-08-20",
+   "publisher": {
+    "name": "JMIR Publications Inc."
+   }
+  },
+  "10.2196/preprints.67627": {
+   "id": "https://doi.org/10.2196/preprints.67627",
+   "type": "Preprint",
+   "title": "Trends in Mental Health Outcomes of College Students Amid the Pandemic (Roadmap mHealth App): Longitudinal Observational Study (Preprint)",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Jayaraj",
+      "given_name": "Gautham"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Cao",
+      "given_name": "Xiao"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Horwitz",
+      "given_name": "Adam"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Rozwadowski",
+      "given_name": "Michelle"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Shea",
+      "given_name": "Skyla"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Hanauer",
+      "given_name": "Shira N"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Hanauer",
+      "given_name": "David A"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Tewari",
+      "given_name": "Muneesh"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Shedden",
+      "given_name": "Kerby"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Choi",
+      "given_name": "Sung Won"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "date_published": "2024-10-21",
+   "publisher": {
+    "name": "JMIR Publications Inc."
+   }
+  },
+  "10.2196/preprints.71757": {
+   "id": "https://doi.org/10.2196/preprints.71757",
+   "type": "Preprint",
+   "title": "Detecting, Characterizing and Mitigating Implicit and Explicit Racial Biases in Healthcare Datasets with Subgroup Learnability (Preprint)",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Gulamali",
+      "given_name": "Faris"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Sawant",
+      "given_name": "Ashwin"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Liharska",
+      "given_name": "Lora"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Horowitz",
+      "given_name": "Carol"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Chan",
+      "given_name": "Lili"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Hofer",
+      "given_name": "Ira"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Singh",
+      "given_name": "Karandeep"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Richardson",
+      "given_name": "Lynne"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Mensah",
+      "given_name": "Emmanuel"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Charney",
+      "given_name": "Alexander"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Reich",
+      "given_name": "David"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Hu",
+      "given_name": "Jianying"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Nadkarni",
+      "given_name": "Girish"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "date_published": "2025-01-25",
+   "publisher": {
+    "name": "JMIR Publications Inc."
+   }
+  },
+  "10.2196/preprints.80684": {
+   "id": "https://doi.org/10.2196/preprints.80684",
+   "type": "Preprint",
+   "title": "Gamification in Health Behaviour Change: A Narrative Review with Implications for the Health and Life Insurance Industry (Preprint)",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "salami",
+      "given_name": "Abass"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Papastylianou",
+      "given_name": "Tasos"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Adeoye",
+      "given_name": "Marvellous"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Ronayne",
+      "given_name": "John"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Bixby",
+      "given_name": "Honor"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Stawski",
+      "given_name": "Robert"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Fromson",
+      "given_name": "Bernard"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Doltis",
+      "given_name": "Matt"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Mahmoud",
+      "given_name": "Osama"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Di Cesare",
+      "given_name": "Mariachiara"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "date_published": "2025-07-15",
+   "publisher": {
+    "name": "JMIR Publications Inc."
+   }
+  },
+  "10.3145/epi.2012.mar.14": {
+   "id": "https://doi.org/10.3145/epi.2012.mar.14",
+   "type": "JournalArticle",
+   "title": "<i>Orcid</i>: un sistema global para la identificación de investigadores",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "García-Gómez",
+      "given_name": "Consol"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "El Profesional de la Informacion",
+    "volume": "21",
+    "issue": "2",
+    "first_page": "210",
+    "last_page": "212"
+   },
+   "date_published": "2012-01-01"
+  },
+  "10.3233/jnr-220002": {
+   "id": "https://doi.org/10.3233/jnr-220002",
+   "type": "JournalArticle",
+   "title": "Guidelines for collaborative development of sustainable data treatment software",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Wuttke",
+      "given_name": "Joachim"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Cottrell",
+      "given_name": "Stephen"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Gonzalez",
+      "given_name": "Miguel A."
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Kaestner",
+      "given_name": "Anders"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Markvardsen",
+      "given_name": "Anders"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Rod",
+      "given_name": "Thomas H."
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Rozyczko",
+      "given_name": "Piotr"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Vardanyan",
+      "given_name": "Gagik"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Journal of Neutron Research",
+    "volume": "24",
+    "issue": "1",
+    "first_page": "33",
+    "last_page": "72"
+   },
+   "date_published": "2022-03-22"
+  },
+  "10.33225/ppc/12.01.36": {
+   "id": "https://doi.org/10.33225/ppc/12.01.36",
+   "type": "JournalArticle",
+   "title": "OPEN ACCESS IN THE DISSEMINATION OF SCIENTIFIC KNOWLEDGE IN PSYCHOLOGY",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Martínez-Quintana",
+      "given_name": "Mario Ulises"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Penagos-Corzo",
+      "given_name": "Julio C."
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Problems of Psychology in the 21st Century",
+    "volume": "1",
+    "issue": "1",
+    "first_page": "36",
+    "last_page": "46"
+   },
+   "date_published": "2012-04-05"
+  },
+  "10.3390/publications7020030": {
+   "id": "https://doi.org/10.3390/publications7020030",
+   "type": "JournalArticle",
+   "title": "Balancing Multiple Roles of Repositories: Developing a Comprehensive Repository at Carnegie Mellon University",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Scherer",
+      "given_name": "David"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Valen",
+      "given_name": "Daniel"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Publications",
+    "volume": "7",
+    "issue": "2",
+    "first_page": "30"
+   },
+   "date_published": "2019-04-26"
+  },
+  "10.4055/cios23374": {
+   "id": "https://doi.org/10.4055/cios23374",
+   "type": "JournalArticle",
+   "title": "The 100 Most Impactful Articles on Total Shoulder Arthroplasty: An Altmetric Analysis",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Fares",
+      "given_name": "Mohamad Y."
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Vadhera",
+      "given_name": "Amar S."
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Daher",
+      "given_name": "Mohammad"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Boufadel",
+      "given_name": "Peter"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Koa",
+      "given_name": "Jonathan"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Singh",
+      "given_name": "Jaspal"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Abboud",
+      "given_name": "Joseph A."
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Clinics in Orthopedic Surgery",
+    "volume": "16",
+    "issue": "3",
+    "first_page": "441"
+   },
+   "date_published": "2024"
+  },
+  "10.5334/dsj-2017-023": {
+   "id": "https://doi.org/10.5334/dsj-2017-023",
+   "type": "JournalArticle",
+   "title": "Identifiers for Earth Science Data Sets: Where We Have Been and Where We Need to Go",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Goldstein",
+      "given_name": "Justin C."
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Mayernik",
+      "given_name": "Matthew S."
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Ramapriyan",
+      "given_name": "Hampapuram K."
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Data Science Journal",
+    "volume": "16",
+    "issue": "0",
+    "first_page": "23"
+   },
+   "date_published": "2017-04-21"
+  },
+  "10.5334/jors.242": {
+   "id": "https://doi.org/10.5334/jors.242",
+   "type": "JournalArticle",
+   "title": "The State of Sustainable Research Software: Learning from the Workshop on Sustainable Software for Science: Practice and Experiences (WSSSPE5.1)",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Katz",
+      "given_name": "Daniel S."
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Druskat",
+      "given_name": "Stephan"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Haines",
+      "given_name": "Robert"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Jay",
+      "given_name": "Caroline"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Struck",
+      "given_name": "Alexander"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Journal of Open Research Software",
+    "volume": "7",
+    "issue": "1",
+    "first_page": "11"
+   },
+   "date_published": "2019-04-02"
+  },
+  "10.53731/w6nzs-jta75": {
+   "id": "https://doi.org/10.53731/w6nzs-jta75",
+   "type": "BlogPost",
+   "title": "DOI registration workflow for a science blog",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Fenner",
+      "given_name": "Martin"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Front Matter"
+   },
+   "date_published": "2023-09-22"
+  },
+  "10.53731/xs2mj-epe20": {
+   "id": "https://doi.org/10.53731/xs2mj-epe20",
+   "type": "BlogPost",
+   "title": "The Open Access Week in the Scholarly Blogosphere",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Pampel",
+      "given_name": "Heinz"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Syldavia Gazette"
+   },
+   "date_published": "2023-10-24"
+  },
+  "10.54900/xn57k-gyw73": {
+   "id": "https://doi.org/10.54900/xn57k-gyw73",
+   "type": "BlogPost",
+   "title": "Ten simple rules for scholarly blogging",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Ochsner",
+      "given_name": "Catharina"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Pampel",
+      "given_name": "Heinz"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Fenner",
+      "given_name": "Martin"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Upstream"
+   },
+   "date_published": "2026-07-28"
+  },
+  "10.58763/rc202214": {
+   "id": "https://doi.org/10.58763/rc202214",
+   "type": "JournalArticle",
+   "title": "Patterns of scientific communication on E-commerce: a bibliometric study in the Scopus database",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Ledesma",
+      "given_name": "Fernando"
+     },
+     "roles": [
+      "Author"
+     ]
+    },
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Malave González",
+      "given_name": "Beltrán Enrique"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Región Científica"
+   },
+   "date_published": "2022-07-27"
+  },
+  "10.59350/418q4-gng78": {
+   "id": "https://doi.org/10.59350/418q4-gng78",
+   "type": "BlogPost",
+   "title": "Four Ps for Building Massive Collective Knowledge Systems",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Madhavapeddy",
+      "given_name": "Anil"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Anil Madhavapeddy's feed"
+   },
+   "date_published": "2025-11-23"
+  },
+  "10.59350/5c7kb-zvg49": {
+   "id": "https://doi.org/10.59350/5c7kb-zvg49",
+   "type": "BlogPost",
+   "title": "DOIs für Wissenschaftsblogs? – Ein Interview mit Martin Fenner zu Rogue Scholar",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Pampel",
+      "given_name": "Heinz"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "wisspub.net"
+   },
+   "date_published": "2023-07-13"
+  },
+  "10.59350/8x2f1-h6d21": {
+   "id": "https://doi.org/10.59350/8x2f1-h6d21",
+   "type": "BlogPost",
+   "title": "GoatCounter, Rogue Scholar and more new things",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Willighagen",
+      "given_name": "Egon"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "chem-bla-ics"
+   },
+   "date_published": "2024-07-21"
+  },
+  "10.59350/cf885-kee54": {
+   "id": "https://doi.org/10.59350/cf885-kee54",
+   "type": "BlogPost",
+   "title": "Blog updates",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Willighagen",
+      "given_name": "Egon"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "chem-bla-ics"
+   },
+   "date_published": "2025-01-19"
+  },
+  "10.59350/e36m5-hrr26": {
+   "id": "https://doi.org/10.59350/e36m5-hrr26",
+   "type": "BlogPost",
+   "title": "Referencing and citing a science-based blog post.",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Rzepa",
+      "given_name": "Henry"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Henry Rzepa's Blog"
+   },
+   "date_published": "2025-04-08"
+  },
+  "10.59350/er1mn-m5q69": {
+   "id": "https://doi.org/10.59350/er1mn-m5q69",
+   "type": "BlogPost",
+   "title": "FAIR blog-to-blog citations",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Willighagen",
+      "given_name": "Egon"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "chem-bla-ics"
+   },
+   "date_published": "2024-12-30"
+  },
+  "10.59350/ezrsn-psn52": {
+   "id": "https://doi.org/10.59350/ezrsn-psn52",
+   "type": "BlogPost",
+   "title": "Rogue Scholar keeps challenging the functionality of my blog",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Willighagen",
+      "given_name": "Egon"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "chem-bla-ics"
+   },
+   "date_published": "2026-08-23"
+  },
+  "10.59350/f33zw-5ry04": {
+   "id": "https://doi.org/10.59350/f33zw-5ry04",
+   "type": "BlogPost",
+   "title": "Crossref, how do I get old blog post URLs linked to the new DOIs?",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Willighagen",
+      "given_name": "Egon"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "chem-bla-ics"
+   },
+   "date_published": "2026-08-31"
+  },
+  "10.59350/fpc9w-ccj82": {
+   "id": "https://doi.org/10.59350/fpc9w-ccj82",
+   "type": "BlogPost",
+   "title": "Publish, Review, Curate to upend scholarly publishing",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Madhavapeddy",
+      "given_name": "Anil"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Anil Madhavapeddy's feed"
+   },
+   "date_published": "2025-12-08"
+  },
+  "10.59350/rzepa.29562": {
+   "id": "https://doi.org/10.59350/rzepa.29562",
+   "type": "BlogPost",
+   "title": "The spin-offs from adding citations to blog posts.",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Rzepa",
+      "given_name": "Henry"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Henry Rzepa's Blog"
+   },
+   "date_published": "2025-08-19"
+  },
+  "10.59350/yckwd-9vm79": {
+   "id": "https://doi.org/10.59350/yckwd-9vm79",
+   "type": "BlogPost",
+   "title": "Open Science Upgrade: Adding Blog Posts to my Website and Linking to Rogue Scholar",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Rutz",
+      "given_name": "Adriano"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Adriano Rutz"
+   },
+   "date_published": "2025-08-04"
+  }
+ }
+}

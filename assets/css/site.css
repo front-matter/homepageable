@@ -103,37 +103,37 @@ body {
   margin-top: 0.5rem;
 }
 
-#refs div.csl-entry {
+:is(#refs, .references) div.csl-entry {
   clear: both;
   margin-bottom: 0em;
 }
 
 /* Citations link to the entries: keep an entry clear of Hextra's sticky navbar
    when the page scrolls to it. */
-#refs div.csl-entry {
+:is(#refs, .references) div.csl-entry {
   scroll-margin-top: var(--hextra-navbar-height);
 }
 
-#refs[data-entry-spacing='1'] div.csl-entry {
+:is(#refs, .references)[data-entry-spacing='1'] div.csl-entry {
   margin-bottom: 1em;
 }
 
-#refs.hanging-indent div.csl-entry {
+:is(#refs, .references).hanging-indent div.csl-entry {
   margin-left: 2em;
   text-indent: -2em;
 }
 
-#refs div.csl-left-margin {
+:is(#refs, .references) div.csl-left-margin {
   min-width: 2em;
   float: left;
 }
 
-#refs div.csl-right-inline {
+:is(#refs, .references) div.csl-right-inline {
   margin-left: 2em;
   padding-left: 1em;
 }
 
-#refs div.csl-indent {
+:is(#refs, .references) div.csl-indent {
   margin-left: 2em;
 }
 
@@ -144,22 +144,22 @@ body {
 }
 
 .content .citation a,
-#refs a {
+:is(#refs, .references) a {
   color: var(--color-green-600);
   overflow-wrap: anywhere;
 }
 
 .content .citation a:hover,
-#refs a:hover {
+:is(#refs, .references) a:hover {
   color: var(--color-green-500);
 }
 
 .dark .content .citation a,
-.dark #refs a {
+.dark :is(#refs, .references) a {
   color: var(--color-green-500);
 }
 
 .dark .content .citation a:hover,
-.dark #refs a:hover {
+.dark :is(#refs, .references) a:hover {
   color: var(--color-green-400);
 }

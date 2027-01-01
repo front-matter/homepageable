@@ -4,7 +4,7 @@ VERSION := $(shell sed -n 's/^ *GOLDMARK_CITEPROC_VERSION: *//p' .github/workflo
 HUGO := .bin/hugo-citeproc-$(VERSION)
 CSS := tailwindcss -i assets/css/site.css -o assets/css/tailwind.css
 
-.PHONY: serve build post bibliography rogue-scholar-ids pdfjs mastodon test
+.PHONY: serve build post bibliography rogue-scholar-ids citations pdfjs mastodon test
 
 CITEPROC_VERSION := v0.2.2
 CITEPROC := .bin/citeproc-$(CITEPROC_VERSION)
@@ -37,6 +37,10 @@ bibliography: $(CITEPROC)
 # Add the Rogue Scholar record IDs of newly archived posts to their front matter.
 rogue-scholar-ids:
 	uv run scripts/add_rogue_scholar_ids.py
+
+# Fetch the works citing the posts from Rogue Scholar into data/citations.json.
+citations:
+	uv run scripts/fetch_citations.py
 
 # Copy pdf.js (Apache-2.0) for the PDF viewer into static/pdfjs, as in dernek:
 # from the npm package, checked against its integrity hash, without npm.

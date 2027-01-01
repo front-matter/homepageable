@@ -35,7 +35,8 @@
         <div class="mt-2">{{ partial "post-title-meta.html" . }}</div>
       </header>
       {{- /* Hextra styles Markdown in .content. */}}
-      <div class="content post-body text-lg">{{ partial "post-content.html" . }}</div>
+      <div class="content post-body text-lg">{{ partial "post-content.html" . }}
+        {{- partial "post-citations.html" . }}</div>
       {{- /* The citation in the format chosen in the first menu, and the style in
              the second, for the formatted citation. Without JavaScript the menus
              are hidden and the formatted citation in APA style is shown. */}}

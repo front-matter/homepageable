@@ -50,6 +50,14 @@ Posts archived by [Rogue Scholar](https://rogue-scholar.org) have a "View PDF" b
 make rogue-scholar-ids
 ```
 
+The works citing a post are listed below its references, in the same format. Rogue Scholar keeps track of them, and they are saved in `data/citations.json`. To update them, run:
+
+```bash
+make citations
+```
+
+The metadata of citing posts of this blog comes from the posts themselves. Works that Rogue Scholar has no metadata of yet are left out. The citations aren't part of the JSON Feed.
+
 The viewer (`layouts/_partials/post-pdf.html`, `assets/js/pdf-viewer.js`) uses [pdf.js](https://mozilla.github.io/pdf.js/) in `static/pdfjs/`. To update it, change `PDFJS_VERSION` and `PDFJS_INTEGRITY` in the `Makefile`, and run `make pdfjs`. The PDFs are loaded from Rogue Scholar, which has to allow this with CORS headers, as does its S3 bucket.
 
 Grants go in the front matter as `funding`, and are listed as `_funding` in the JSON Feed, in the structure of [Egon Willighagen's extension](https://github.com/egonw/JSONFeed-extensions):

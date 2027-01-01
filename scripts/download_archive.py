@@ -31,9 +31,10 @@ class DownloadFailedError(Exception):
     """A file can't be downloaded."""
 
 
-def get(url: str, attempts: int = 4) -> bytes:
+def get(url: str, attempts: int = 4, accept: str = "*/*") -> bytes:
     """Return the body of a URL, retrying after network errors."""
-    request = urllib.request.Request(url, headers={"User-Agent": "front-matter.de"})
+    headers = {"User-Agent": "front-matter.de", "Accept": accept}
+    request = urllib.request.Request(url, headers=headers)
     for attempt in range(attempts):
         try:
             with urllib.request.urlopen(request, timeout=120) as response:

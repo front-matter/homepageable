@@ -1,0 +1,37 @@
+{{- /*
+  The works citing a post, as Rogue Scholar knows them, below the references and
+  formatted like them. data/citations.json is written by `make citations`. The
+  metadata of the blog's own posts comes from the posts. Not part of
+  post-content.html, which is also the content of the post in the feeds.
+*/ -}}
+{{- $data := hugo.Data.citations }}
+{{- $posts := partialCached "inline/posts-by-doi.html" . }}
+{{- with index $data.citations (lower (.Params.doi | default "")) }}
+  {{- $entries := slice }}
+  {{- range . }}
+    {{- $work := index $data.works . }}
+    {{- with index $posts . }}{{ $work = merge (partial "post-commonmeta.html" .) (dict "publisher" nil) }}{{ end }}
+    {{- with $work }}
+      {{- /* Like the references: by author, date and title. */}}
+      {{- $names := slice }}
+      {{- range .contributors }}{{ $names = $names | append (printf "%s %s" (or (index . "person").family_name (index . "organization").name) (index . "person").given_name) }}{{ end }}
+      {{- $entries = $entries | append (dict "key" (lower (printf "%s %s %s" (delimit $names ", ") .date_published .title)) "work" .) }}
+    {{- end }}
+  {{- end }}
+  {{- with $entries }}
+    <h2>Citations<span class="hx:absolute hx:-mt-20" id="citations"></span><a href="#citations" class="subheading-anchor" aria-label="Permalink for this section"></a></h2>
+    <div class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+      {{- range sort . "key" }}
+      <div class="csl-entry" role="listitem">{{ commonmeta.Convert "citation" .work | safeHTML }}</div>
+      {{- end }}
+    </div>
+  {{- end }}
+{{- end }}
+
+{{- define "_partials/inline/posts-by-doi.html" }}
+  {{- $posts := newScratch }}
+  {{- range $page := where site.RegularPages "Section" "posts" }}
+    {{- with .Params.doi }}{{ $posts.SetInMap "posts" (lower .) $page }}{{ end }}
+  {{- end }}
+  {{- return $posts.Get "posts" }}
+{{- end }}
