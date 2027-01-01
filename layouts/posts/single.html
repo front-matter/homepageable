@@ -85,7 +85,7 @@
             <div{{ if $i }} hidden{{ end }} class="csl-entry [&_a]:wrap-anywhere [&_a]:text-green-600 dark:[&_a]:text-green-500" data-format="citation" data-style="{{ .id }}" data-extension="txt">{{ commonmeta.Convert "citation" $cited (dict "style" .id) | replaceRE `<div class="csl-left-margin">[^<]*</div>` "" | safeHTML }}</div>
             {{- end }}
             {{- range $formats }}
-            <pre hidden class="whitespace-pre-wrap wrap-anywhere" data-format="{{ .id }}" data-extension="{{ .extension }}"><code>{{ strings.TrimRight "\r\n" .text }}</code></pre>
+            <pre hidden class="text-[0.85em] whitespace-pre-wrap wrap-anywhere" data-format="{{ .id }}" data-extension="{{ .extension }}"><code>{{ strings.TrimRight "\r\n" .text }}</code></pre>
             {{- end }}
           </div>
         </div>
