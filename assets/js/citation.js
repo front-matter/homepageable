@@ -1,10 +1,11 @@
-// The citation of a post (layouts/posts/single.html): the menu chooses the
-// format, and the button copies the one shown. Without a clipboard (no HTTPS)
+// The citation of a post (layouts/posts/single.html): the menus choose the
+// format and the style, and the button copies the citation shown. Without a clipboard (no HTTPS)
 // the button stays hidden.
 (() => {
   const section = document.getElementById("citation");
   if (!section) return;
-  const menu = section.querySelector("select");
+  const formatMenu = document.getElementById("citation-format");
+  const styleMenu = document.getElementById("citation-style");
   const formats = [...section.querySelectorAll("[data-format]")];
   const button = section.querySelector("button");
   const [copy, check] = button.querySelectorAll("svg");
@@ -18,13 +19,19 @@
     status.textContent = message;
   };
 
-  menu.addEventListener("change", () => {
+  // Only the formatted citation has styles.
+  const show = () => {
     for (const format of formats) {
-      format.hidden = format.dataset.format !== menu.value;
+      const { format: name, style } = format.dataset;
+      format.hidden =
+        name !== formatMenu.value || (style !== undefined && style !== styleMenu.value);
     }
+    styleMenu.parentElement.hidden = formatMenu.value !== "citation";
     report(false, "");
-  });
-  menu.parentElement.hidden = false;
+  };
+  formatMenu.addEventListener("change", show);
+  styleMenu.addEventListener("change", show);
+  formatMenu.closest("[hidden]").hidden = false;
 
   if (!navigator.clipboard) return;
 

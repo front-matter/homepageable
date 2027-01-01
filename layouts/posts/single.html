@@ -47,9 +47,13 @@
             </span>
           {{- end }}</a>.</p>
       {{- end }}
-      {{- /* The citation in the format chosen in the menu. Without JavaScript the
-             menu is hidden and the formatted citation is shown. */}}
+      {{- /* The citation in the format chosen in the first menu, and the style in
+             the second, for the formatted citation. Without JavaScript the menus
+             are hidden and the formatted citation in APA style is shown. */}}
       {{- $work := partial "post-commonmeta.html" . }}
+      {{- /* The blog has the name of its publisher, which some styles would repeat. */}}
+      {{- $cited := $work }}
+      {{- if eq $work.publisher.name $work.container.title }}{{ $cited = merge $work (dict "publisher" nil) }}{{ end }}
       {{- $formats := slice
         (dict "id" "bibtex" "label" "BibTeX" "text" (commonmeta.Convert "bibtex" $work))
         (dict "id" "ris" "label" "RIS" "text" (commonmeta.Convert "ris" $work))
@@ -60,17 +64,26 @@
         <div class="text-[0.9em]">For attribution, please cite this work as:</div>
         <div class="mt-2 overflow-hidden rounded-lg bg-white shadow-md dark:bg-neutral-800">
           {{- /* Without the browser's styles, to align with the text below. */}}
-          <div hidden class="flex items-center border-b border-gray-200 bg-gray-50 px-[1em] py-2 text-[0.9em] dark:border-neutral-700 dark:bg-neutral-900">
-            <select autocomplete="off" aria-label="Citation format" class="cursor-pointer appearance-none bg-transparent p-0 pr-6 font-medium dark:bg-neutral-900 dark:scheme-dark">
+          <div hidden class="flex flex-wrap items-center gap-x-6 gap-y-1 border-b border-gray-200 bg-gray-50 px-[1em] py-2 text-[0.9em] dark:border-neutral-700 dark:bg-neutral-900">
+            <span class="inline-flex items-center"><select id="citation-format" autocomplete="off" aria-label="Citation format" class="field-sizing-content cursor-pointer appearance-none bg-transparent p-0 pr-6 font-medium dark:bg-neutral-900 dark:scheme-dark">
               <option value="citation" selected>Formatted Citation</option>
               {{- range $formats }}
               <option value="{{ .id }}">{{ .label }}</option>
               {{- end }}
             </select>
-            {{- partial "utils/icon.html" (dict "name" "chevron-down" "attributes" `class="pointer-events-none -ml-5 size-4" aria-hidden="true"`) }}
+            {{- partial "utils/icon.html" (dict "name" "chevron-down" "attributes" `class="pointer-events-none -ml-5 size-4" aria-hidden="true"`) }}</span>
+            <span class="inline-flex items-center"><select id="citation-style" autocomplete="off" aria-label="Citation style" class="field-sizing-content cursor-pointer appearance-none bg-transparent p-0 pr-6 font-medium dark:bg-neutral-900 dark:scheme-dark">
+              {{- range $i, $style := hugo.Data.citation_styles }}
+              <option value="{{ .id }}"{{ if not $i }} selected{{ end }}>{{ .name }}</option>
+              {{- end }}
+            </select>
+            {{- partial "utils/icon.html" (dict "name" "chevron-down" "attributes" `class="pointer-events-none -ml-5 size-4" aria-hidden="true"`) }}</span>
           </div>
           <div class="group flex items-start gap-3 p-[1em] text-[0.9em]">
-            <div class="csl-entry min-w-0 flex-1 [&_a]:wrap-anywhere [&_a]:text-green-600 dark:[&_a]:text-green-500" data-format="citation">{{ commonmeta.Convert "citation" $work }}</div>
+            {{- range $i, $style := hugo.Data.citation_styles }}
+            {{- /* Without the number that some styles give each work in a list. */}}
+            <div{{ if $i }} hidden{{ end }} class="csl-entry min-w-0 flex-1 [&_a]:wrap-anywhere [&_a]:text-green-600 dark:[&_a]:text-green-500" data-format="citation" data-style="{{ .id }}">{{ commonmeta.Convert "citation" $cited (dict "style" .id) | replaceRE `<div class="csl-left-margin">[^<]*</div>` "" | safeHTML }}</div>
+            {{- end }}
             {{- range $formats }}
             <pre hidden class="min-w-0 flex-1 whitespace-pre-wrap wrap-anywhere" data-format="{{ .id }}"><code>{{ strings.TrimRight "\r\n" .text }}</code></pre>
             {{- end }}

@@ -1,0 +1,15 @@
+# The styles of the formatted citation of posts, in the order of the menu. The
+# ids are the names of the styles embedded in citeproc. The first is shown by
+# default.
+- id: apa
+  name: APA
+- id: chicago-author-date
+  name: Chicago
+- id: harvard-cite-them-right
+  name: Harvard
+- id: ieee
+  name: IEEE
+- id: modern-language-association
+  name: MLA
+- id: vancouver-nlm
+  name: Vancouver
