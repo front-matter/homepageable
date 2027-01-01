@@ -103,6 +103,17 @@ body {
   margin-top: 0.5rem;
 }
 
+/* The permalink after a heading takes no space, so that it doesn't wrap onto a
+   line of its own. It is cut off where there is no room for it. */
+.post-body :is(h2, h3, h4, h5, h6) {
+  position: relative;
+  overflow-x: clip;
+}
+
+.post-body .subheading-anchor {
+  position: absolute;
+}
+
 :is(#refs, .references) div.csl-entry {
   clear: both;
   margin-bottom: 0em;
