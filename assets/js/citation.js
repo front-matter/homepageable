@@ -24,7 +24,7 @@
     }
     report(false, "");
   });
-  menu.hidden = false;
+  menu.parentElement.hidden = false;
 
   if (!navigator.clipboard) return;
 
