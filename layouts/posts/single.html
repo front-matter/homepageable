@@ -36,17 +36,6 @@
       </header>
       {{- /* Hextra styles Markdown in .content. */}}
       <div class="content post-body text-lg">{{ partial "post-content.html" . }}</div>
-      {{- with .Params.license }}
-        {{- /* An SPDX id, e.g. CC-BY-4.0. */}}
-        {{- $license := index hugo.Data.licenses . }}
-        {{- if not $license }}{{ errorf "%s: license %q is not in data/licenses.yaml" $.File.Path . }}{{ end }}
-        <p class="mt-12 text-sm text-gray-500 dark:text-gray-400">© {{ $.Date.Format "2006" }} {{ with $.Params.authors }}{{ range $i, $a := . }}{{ if $i }}, {{ end }}{{ if reflect.IsMap $a }}{{ $a.name }}{{ else }}{{ $a }}{{ end }}{{ end }}{{ end }}. Published under the <a rel="license" href="{{ $license.url }}" class="text-green-600 dark:text-green-500">{{ $license.name }} license
-          {{- with $license.icons }}
-            <span class="ml-1 inline-flex gap-1 align-[-0.2em]" aria-hidden="true">
-              {{- range . }}{{ partial "utils/icon.html" (dict "name" . "attributes" `class="h-[1.2em] w-[1.2em]"`) }}{{ end -}}
-            </span>
-          {{- end }}</a>.</p>
-      {{- end }}
       {{- /* The citation in the format chosen in the first menu, and the style in
              the second, for the formatted citation. Without JavaScript the menus
              are hidden and the formatted citation in APA style is shown. */}}
@@ -61,7 +50,7 @@
         (dict "id" "commonmeta" "extension" "json" "label" "Commonmeta" "text" (merge $work (dict "schema_version" "https://commonmeta.org/commonmeta_v1.0.json") | jsonify (dict "indent" "  " "noHTMLEscape" true)))
         (dict "id" "schemaorg" "extension" "json" "label" "Schema.org" "text" (commonmeta.Convert "schemaorg" $work | transform.Unmarshal | jsonify (dict "indent" "  " "noHTMLEscape" true)))
       }}
-      <section id="citation" aria-label="Citation" data-filename="{{ .File.ContentBaseName }}" class="mt-2 text-gray-900 dark:text-gray-100">
+      <section id="citation" aria-label="Citation" data-filename="{{ .File.ContentBaseName }}" class="mt-12 text-gray-900 dark:text-gray-100">
         <div class="text-[0.9em]">For attribution, please cite this work as:</div>
         <div class="mt-2 overflow-hidden rounded-lg bg-white shadow-md dark:bg-neutral-800">
           {{- /* The menus look like the copy button, not like the browser's menus. */}}
@@ -106,6 +95,17 @@
       </section>
     </article>
     {{- partial "post-pdf.html" . }}
+    {{- with .Params.license }}
+      {{- /* An SPDX id, e.g. CC-BY-4.0. */}}
+      {{- $license := index hugo.Data.licenses . }}
+      {{- if not $license }}{{ errorf "%s: license %q is not in data/licenses.yaml" $.File.Path . }}{{ end }}
+      <p class="mt-8 text-sm text-gray-500 dark:text-gray-400">Copyright © {{ with $.Params.authors }}{{ range $i, $a := . }}{{ if $i }}, {{ end }}{{ if reflect.IsMap $a }}{{ $a.name }}{{ else }}{{ $a }}{{ end }}{{ end }} {{ end }}{{ $.Date.Format "2006" }}. Distributed under the terms of the <a rel="license" href="{{ $license.url }}" class="text-green-600 dark:text-green-500">{{ $license.name }}
+        {{- with $license.icons }}
+          <span class="ml-1 inline-flex gap-1 align-[-0.2em]" aria-hidden="true">
+            {{- range . }}{{ partial "utils/icon.html" (dict "name" . "attributes" `class="h-[1.2em] w-[1.2em]"`) }}{{ end -}}
+          </span>
+        {{- end }}</a>{{ with $license.terms }}, {{ . }}{{ end }}.</p>
+    {{- end }}
     {{- partial "comments.html" . }}
     {{- if or .PrevInSection .NextInSection }}
       <nav aria-label="More posts" class="mt-16 grid grid-cols-2 gap-8 border-t border-gray-200 pt-8 dark:border-neutral-800">
