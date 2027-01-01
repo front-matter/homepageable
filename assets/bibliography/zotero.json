@@ -96001,6 +96001,12 @@
     "title": "commonmeta-ruby",
     "URL": "https://zenodo.org/doi/10.5281/zenodo.5785518",
     "version": "v3.13",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
     "issued": {
       "date-parts": [
         [
@@ -96607,6 +96613,12 @@
     "title": "front-matter/commonmeta: v0.35.2",
     "URL": "https://zenodo.org/doi/10.5281/zenodo.14217167",
     "version": "v0.35.2",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
     "issued": {
       "date-parts": [
         [
@@ -96891,6 +96903,12 @@
     "title": "commonmeta-py",
     "URL": "https://zenodo.org/doi/10.5281/zenodo.8340374",
     "version": "0.113",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
     "issued": {
       "date-parts": [
         [
@@ -98275,6 +98293,12 @@
     "publisher": "DataCite",
     "title": "Omniauth-globus: provides basic support for authenticating a client application via the Globus service.",
     "URL": "https://github.com/datacite/omniauth-globus",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
     "issued": {
       "date-parts": [
         [
@@ -114574,6 +114598,12 @@
     "title": "omniauth-orcid: v.1.0",
     "URL": "https://zenodo.org/record/21429",
     "version": "v.1.0",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
     "issued": {
       "date-parts": [
         [
@@ -114750,6 +114780,12 @@
     "title": "omniauth-orcid: v.1.1.5",
     "URL": "https://zenodo.org/record/59983",
     "version": "v.1.1.5",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
     "issued": {
       "date-parts": [
         [
