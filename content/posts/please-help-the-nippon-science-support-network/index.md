@@ -9,6 +9,8 @@ authors:
   affiliations:
   - name: Medizinische Hochschule Hannover
     ror: https://ror.org/00f2yqf98
+tags:
+- News
 doi: 10.53731/90ctgyp-ph7eq2a
 rogueScholarId: hcqtn-bkk07
 license: CC-BY-4.0
