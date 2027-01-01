@@ -27,9 +27,9 @@ The problem? We have this service already. ****Scopus****, ****Researcher ID****
 
 ![](SafariSnapshot002-500x349.jpeg "SafariSnapshot002")
 
-Will we soon see a similar offering from ****Mendeley**** or ****ResearchGate****? There is of course nothing wrong with competition, and there is no reason why we can't have more than one place that provides researcher profiles. But as I have argued before [@fennerScientificAttributionPrinciples2010],
+Will we soon see a similar offering from ****Mendeley**** or ****ResearchGate****? There is of course nothing wrong with competition, and there is no reason why we can't have more than one place that provides researcher profiles. But as I have argued before [@fennerThoughtsPrinciplesScientific2010],
 
-****Systems that measure and evaluate scientific contributions can and should be separate from the databases that hold the scholarly record.****
+> Systems that measure and evaluate scientific contributions can and should be separate from the databases that hold the scholarly record.
 
 It is not only a waste of resources (both Google Scholar's and the individual researchers' who maintain their profiles) to many many different bibliographic databases, but it also makes it impossible to compare citation metrics. In the examples above Alonzo Church has a H-index of 19 at Google Scholar, but only 11 at Microsoft Academic Search (and probably again a different one somewhere else). This means that we can only use an H-index when we mention where (and when) it was calculated.
 
@@ -37,6 +37,6 @@ The better solution is a common [open bibliography](https://web.archive.org/web/
 
 From a researcher perspective it makes little sense to have many different places where you can maintain your publications. It makes much more sense to do this once and then see the information reused in different services. This is the approach the Open Researcher & Contributor ID initiative is [taking](https://web.archive.org/web/20120610140256/http://www.orcid.org/principles):
 
-****All profile data contributed to ORCID by researchers or claimed by them will be available in standard formats for free download (subject to the researchers' own privacy settings) that is updated once a year and released under the CC0 waiver.****
+> All profile data contributed to ORCID by researchers or claimed by them will be available in standard formats for free download (subject to the researchers' own privacy settings) that is updated once a year and released under the CC0 waiver.
 
 Disclaimer: I sit on the Board of Directors of the Open Researcher & Contributor ID (ORCID) initiative which aims to help solve this and related problems.
