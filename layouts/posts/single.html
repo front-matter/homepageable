@@ -99,12 +99,7 @@
       {{- /* An SPDX id, e.g. CC-BY-4.0. */}}
       {{- $license := index hugo.Data.licenses . }}
       {{- if not $license }}{{ errorf "%s: license %q is not in data/licenses.yaml" $.File.Path . }}{{ end }}
-      <p class="mt-8 text-sm text-gray-500 dark:text-gray-400">Copyright © {{ with $.Params.authors }}{{ range $i, $a := . }}{{ if $i }}, {{ end }}{{ if reflect.IsMap $a }}{{ $a.name }}{{ else }}{{ $a }}{{ end }}{{ end }} {{ end }}{{ $.Date.Format "2006" }}. Distributed under the terms of the <a rel="license" href="{{ $license.url }}" class="text-green-600 dark:text-green-500">{{ $license.name }}
-        {{- with $license.icons }}
-          <span class="ml-1 inline-flex gap-1 align-[-0.2em]" aria-hidden="true">
-            {{- range . }}{{ partial "utils/icon.html" (dict "name" . "attributes" `class="h-[1.2em] w-[1.2em]"`) }}{{ end -}}
-          </span>
-        {{- end }}</a>{{ with $license.terms }}, {{ . }}{{ end }}.</p>
+      <p class="mt-8 text-sm text-gray-500 dark:text-gray-400">Copyright © {{ with $.Params.authors }}{{ range $i, $a := . }}{{ if $i }}, {{ end }}{{ if reflect.IsMap $a }}{{ $a.name }}{{ else }}{{ $a }}{{ end }}{{ end }} {{ end }}{{ $.Date.Format "2006" }}. Distributed under the terms of the <a rel="license" href="{{ $license.url }}" class="text-green-600 dark:text-green-500">{{ $license.name }}</a>{{ with $license.terms }}, {{ . }}{{ end }}.</p>
     {{- end }}
     {{- partial "comments.html" . }}
     {{- if or .PrevInSection .NextInSection }}

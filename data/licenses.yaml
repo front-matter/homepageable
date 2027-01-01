@@ -1,8 +1,6 @@
-# Licenses of posts, by SPDX id (the `license` front matter key),
-# with the names of their icons in icons.yaml. The terms follow the name in the
-# copyright statement, which is the one in the PDFs of Rogue Scholar.
+# Licenses of posts, by SPDX id (the `license` front matter key). The terms follow
+# the name in the copyright statement, which is the one in the PDFs of Rogue Scholar.
 CC-BY-4.0:
   name: Creative Commons Attribution 4.0 International License
   url: https://creativecommons.org/licenses/by/4.0/
-  icons: [cc, cc-by]
   terms: which permits unrestricted use, distribution, and reproduction in any medium, provided the original author and source are credited
