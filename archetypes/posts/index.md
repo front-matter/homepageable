@@ -10,6 +10,7 @@ authors:
     affiliations:
       - name: Front Matter
 tags: []
+# keywords: are added by `make keywords` once archived
 {{- /* A new DOI, not registered yet. */}}
 doi: {{ commonmeta.EncodeDOI "10.53731" | strings.TrimPrefix "https://doi.org/" }}
 # rogueScholarId: is added by `make rogue-scholar-ids` once archived
