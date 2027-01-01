@@ -78,6 +78,9 @@
   "10.53731/4pr0j-7pq24": [
    "10.59350/fpc9w-ccj82"
   ],
+  "10.53731/5h5mn-gv214": [
+   "10.59350/m2z5q-apz13"
+  ],
   "10.53731/5q274-3e235": [
    "10.53731/j79xq-nqz17",
    "10.53731/s7y9a-es04",
@@ -912,7 +915,8 @@
    "10.53731/rftfk-qv692",
    "10.53731/srw6n-p3r85",
    "10.53731/t5qvs-sw351",
-   "10.53731/vbfpd-vg206"
+   "10.53731/vbfpd-vg206",
+   "10.59350/m2z5q-apz13"
   ],
   "10.53731/zkrxq-mj859": [
    "10.53731/43qt9-x6p52"
@@ -2706,6 +2710,27 @@
     "title": "Anil Madhavapeddy's feed"
    },
    "date_published": "2025-12-08"
+  },
+  "10.59350/m2z5q-apz13": {
+   "id": "https://doi.org/10.59350/m2z5q-apz13",
+   "type": "BlogPost",
+   "title": "Welcome to the Rogue Scholar Blog",
+   "contributors": [
+    {
+     "type": "Person",
+     "person": {
+      "family_name": "Fenner",
+      "given_name": "Martin"
+     },
+     "roles": [
+      "Author"
+     ]
+    }
+   ],
+   "container": {
+    "title": "Rogue Scholar Blog"
+   },
+   "date_published": "2026-12-28"
   },
   "10.59350/rzepa.29562": {
    "id": "https://doi.org/10.59350/rzepa.29562",
