@@ -12,6 +12,7 @@ authors:
 tags:
 - Research Blogging
 doi: 10.53731/r294649-6f79289-8cw4r
+rogueScholarId: xcp87-w7a39
 license: CC-BY-4.0
 image: 7942175_28dd6be677.jpg
 nocite: '@fishmanCancerMediaHow2010'

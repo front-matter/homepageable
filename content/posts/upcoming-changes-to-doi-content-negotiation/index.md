@@ -12,6 +12,7 @@ authors:
 tags:
 - Metadata
 doi: 10.53731/r79s2b1-97aq74v-ag4sc
+rogueScholarId: gqama-5rg83
 license: CC-BY-4.0
 image: photo-1441974231531-c6227db76b6e.jpg
 ---

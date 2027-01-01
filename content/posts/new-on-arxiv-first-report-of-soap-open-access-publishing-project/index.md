@@ -12,6 +12,7 @@ authors:
 tags:
 - Feature
 doi: 10.53731/r294649-6f79289-8cw8d
+rogueScholarId: 6010s-zv925
 license: CC-BY-4.0
 nocite: '@dallmeier-tiessenFirstResultsSOAP2010'
 ---

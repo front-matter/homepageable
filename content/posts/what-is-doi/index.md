@@ -12,6 +12,7 @@ authors:
 tags:
 - Meeting Report
 doi: 10.53731/r294649-6f79289-8cw0a
+rogueScholarId: jmtnp-e2419
 license: CC-BY-4.0
 image: DALL-E-2022-08-29-11.52.30---garden-gnome-with-an-umbrella-on-the--london-tower-bridge-as-a-William-turner-painting.png
 ---

@@ -10,6 +10,7 @@ authors:
   - name: Medizinische Hochschule Hannover
     ror: https://ror.org/00f2yqf98
 doi: 10.53731/9xpwtq8-84qkgwd
+rogueScholarId: 2tv3x-khx93
 license: CC-BY-4.0
 ---
 

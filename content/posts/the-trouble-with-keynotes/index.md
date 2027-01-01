@@ -12,6 +12,7 @@ authors:
 tags:
 - Meeting Report
 doi: 10.53731/r294649-6f79289-8cw14
+rogueScholarId: 9fd2y-9cf51
 license: CC-BY-4.0
 image: DALL-E-2022-08-29-21.40.47---a-garden-gnome-with-umbrella-in-front-of-Kensington-Palace-on-a-rainy-day-with-a-rainbow.png
 ---

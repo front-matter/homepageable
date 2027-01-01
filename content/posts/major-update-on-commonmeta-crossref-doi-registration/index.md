@@ -13,6 +13,7 @@ tags:
 - Rogue Scholar
 - Commonmeta
 doi: 10.53731/69k7z-w7030
+rogueScholarId: 9ehta-24f79
 license: CC-BY-4.0
 image: photo-1615746360032-1ecf87f250fb.jpg
 ---

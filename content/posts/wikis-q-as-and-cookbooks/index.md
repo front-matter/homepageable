@@ -13,6 +13,7 @@ tags:
 - Meeting Report
 - Science Hack
 doi: 10.53731/r294649-6f79289-8cw64
+rogueScholarId: 6zwph-0f745
 license: CC-BY-4.0
 image: 16FA8A88-7E03-4237-B6B2-E0CDA03AABF4.jpeg
 ---

@@ -12,6 +12,7 @@ authors:
 tags:
 - News
 doi: 10.53731/r294649-6f79289-8cw1y
+rogueScholarId: mf40a-xtn49
 funding:
 - award:
     title: ORCID and DATACITE Interoperability Network

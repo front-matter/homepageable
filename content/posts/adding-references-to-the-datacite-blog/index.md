@@ -12,6 +12,7 @@ authors:
 tags:
 - News
 doi: 10.53731/r796n5h-97aq74v-ag4fn
+rogueScholarId: ajwbz-2xq23
 license: CC-BY-4.0
 image: Bildschirmfoto-2015-09-15-um-20-19-48.png
 ---

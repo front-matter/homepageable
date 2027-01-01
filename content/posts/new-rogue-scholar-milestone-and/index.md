@@ -11,6 +11,7 @@ authors:
 tags:
 - Rogue Scholar
 doi: 10.53731/gqvhe-je521
+rogueScholarId: 5kt13-xhx25
 license: CC-BY-4.0
 image: photo-1571334374861-5e51ddfc58ce.jpg
 ---

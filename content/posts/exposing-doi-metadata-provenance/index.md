@@ -12,6 +12,7 @@ authors:
 tags:
 - Metadata
 doi: 10.53731/r79sd61-97aq74v-ag4w1
+rogueScholarId: dr8ps-gmj19
 license: CC-BY-4.0
 image: DALL-E-2022-08-29-21.47.48---a-garden-gnome-with-umbrella-in-a-barrel-at-Niagara-Falls--digital-art.png
 ---

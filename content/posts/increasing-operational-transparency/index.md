@@ -11,6 +11,7 @@ tags:
 - Open Infrastructure
 - Rogue Scholar
 doi: 10.53731/3w24g-cdz85
+rogueScholarId: 8vd01-vp065
 license: CC-BY-4.0
 image: photo-1689805047033-8e8bad2d99c7.jpg
 ---

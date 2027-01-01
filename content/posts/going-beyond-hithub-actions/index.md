@@ -12,6 +12,7 @@ tags:
 - Rogue Scholar
 - Open Infrastructure
 doi: 10.53731/8gmaq-t7s42
+rogueScholarId: yr8nb-m8s34
 license: CC-BY-4.0
 image: photo-1593354322782-0550797adc47.jpg
 nocite: '@fennerGoingDOIRegistration2024'

@@ -12,6 +12,7 @@ authors:
 tags:
 - Feature
 doi: 10.53731/r294649-6f79289-8cw21
+rogueScholarId: fp7mw-wwj91
 license: CC-BY-4.0
 image: DALL-E-2022-08-29-21.52.35---a-garden-gnome-with-umbrella-doing-baby-steps-on-a-rope-between-buildings--digital-art.png
 ---

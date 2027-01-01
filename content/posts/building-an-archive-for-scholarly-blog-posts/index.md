@@ -12,6 +12,7 @@ tags:
 - Rogue Scholar
 - Open Infrastructure
 doi: 10.53731/br9f5xa-a556w2t
+rogueScholarId: 0mwpp-hqg82
 license: CC-BY-4.0
 image: guidelines-4.png
 nocite: '@fennerDataCitationRoadmap2019'

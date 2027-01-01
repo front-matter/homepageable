@@ -11,6 +11,7 @@ authors:
 tags:
 - Rogue Scholar
 doi: 10.53731/vhw34-xxf63
+rogueScholarId: gqc4c-cc751
 license: CC-BY-4.0
 image: Bildschirmfoto-2023-07-19-um-09.04.55-1.png
 ---

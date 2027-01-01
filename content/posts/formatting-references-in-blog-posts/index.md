@@ -12,6 +12,7 @@ tags:
 - Metadata
 - Rogue Scholar
 doi: 10.53731/2j1hr-5xc16
+rogueScholarId: tpww1-tbn52
 license: CC-BY-4.0
 image: 0_2--1-.jpeg
 nocite: '@zaunerSexChromosomeMadness2025, @willighagenFAIRBlogtoblogCitations2024, @marcumDrinkingFirehoseWriteMore2024a, @fennerCommonmetapyNowSupports2024'

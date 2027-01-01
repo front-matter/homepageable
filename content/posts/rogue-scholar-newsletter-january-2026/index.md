@@ -11,6 +11,7 @@ tags:
 - Rogue Scholar
 - Newsletter
 doi: 10.53731/j79xq-nqz17
+rogueScholarId: 5jgmx-bb146
 license: CC-BY-4.0
 image: photo-1684765006389-6ecc068b59e1.jpg
 ---

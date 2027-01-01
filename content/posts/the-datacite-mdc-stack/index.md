@@ -12,6 +12,7 @@ authors:
 tags:
 - Open Infrastructure
 doi: 10.53731/r79rgj1-97aq74v-ag4ny
+rogueScholarId: zy31a-1dk37
 license: CC-BY-4.0
 image: noun_dashboard_2172952.png
 ---

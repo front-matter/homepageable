@@ -12,6 +12,7 @@ authors:
 tags:
 - Feature
 doi: 10.53731/r294649-6f79289-8cvzx
+rogueScholarId: cszfm-sme84
 license: CC-BY-4.0
 image: software.lagotto.io_2.png
 ---

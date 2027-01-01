@@ -12,6 +12,7 @@ tags:
 - Rogue Scholar
 - Metadata
 doi: 10.53731/4pr0j-7pq24
+rogueScholarId: taapf-1cw12
 license: CC-BY-4.0
 image: photo-1560244691-c59cfcc671fc.jpg
 nocite: '@re3datateamReviewingSubjectClassification2021'

@@ -10,6 +10,7 @@ authors:
 tags:
 - Rogue Scholar
 doi: 10.53731/ys8cq-f7659
+rogueScholarId: 8eek7-58g89
 license: CC-BY-4.0
 image: photo-1592891103683-67b1d637c1a1.jpg
 ---

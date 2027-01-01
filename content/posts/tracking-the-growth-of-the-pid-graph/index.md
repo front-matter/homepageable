@@ -12,6 +12,7 @@ authors:
 tags:
 - Metadata
 doi: 10.53731/r79s4nh-97aq74v-ag4t1
+rogueScholarId: ddhjk-a8f36
 funding:
 - award:
     title: Connected Open Identifiers for Discovery, Access and Use of Research Resources

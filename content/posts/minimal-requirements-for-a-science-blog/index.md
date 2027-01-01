@@ -12,6 +12,7 @@ tags:
 - Feature
 - Rogue Scholar
 doi: 10.53731/pzvna-jcs28
+rogueScholarId: rax7w-xcm12
 license: CC-BY-4.0
 image: photo-1600356604548-4c8ed58f97e4.jpg
 ---

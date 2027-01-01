@@ -12,6 +12,7 @@ authors:
 tags:
 - Feature
 doi: 10.53731/r294649-6f79289-8cw0m
+rogueScholarId: whn18-n8171
 license: CC-BY-4.0
 image: 2013-12-11_figure_1-1.svg
 nocite: '@bikIntroductionSocialMedia2013, @bollenPrincipalComponentAnalysis2009, @campbellEscapeImpactFactor2008, @dalloulMultiplatformNextgenerationSequencing2010, @dicksonRareVariantsCreate2010, @vaneckCitationAnalysisMay2013, @eysenbachCitationAdvantageOpen2006, @faustoResearchBloggingIndexing2012, @floreanoEvolutionAdaptiveBehaviour2010, @linAltmetricsEvolutionDefining2013, @narendraPINK1SelectivelyStabilized2010, @nilssonTrackingMarsupialEvolution2010, @schekmanReformingResearchAssessment2013'

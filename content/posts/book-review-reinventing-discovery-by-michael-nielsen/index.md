@@ -12,6 +12,7 @@ authors:
 tags:
 - Book Review
 doi: 10.53731/r294649-6f79289-8cw65
+rogueScholarId: chp0x-tpa72
 license: CC-BY-4.0
 image: Reinventing_Discovery.jpeg
 ---

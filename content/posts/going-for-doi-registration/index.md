@@ -12,6 +12,7 @@ tags:
 - Rogue Scholar
 - Commonmeta
 doi: 10.53731/43qt9-x6p52
+rogueScholarId: ssmys-fjq98
 license: CC-BY-4.0
 image: photo-1566462944611-0b48d868f423.jpg
 nocite: '@fennerCommonmetaGrows2024, @Commonmetapy2025'

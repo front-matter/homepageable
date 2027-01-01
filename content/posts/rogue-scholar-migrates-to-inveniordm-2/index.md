@@ -13,6 +13,7 @@ tags:
 - Open Infrastructure
 - InvenioRDM
 doi: 10.53731/sdazp-kzn55
+rogueScholarId: 4qq42-hth04
 license: CC-BY-4.0
 image: Bildschirmfoto-2024-09-01-um-08.25.06.png
 ---

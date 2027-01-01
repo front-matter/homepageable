@@ -11,6 +11,7 @@ authors:
 tags:
 - Rogue Scholar
 doi: 10.53731/4bvt3-hmd07
+rogueScholarId: kyv0h-p1122
 license: CC-BY-4.0
 image: citations-ce79da06d1547b23.jpeg
 nocite: '@rothfritzNewPreprintTransformative2024, @wedelThatSaurophaganaxPaper2024, @shottonIntroducingSemanticPublishing2010, @currySickImpactFactors2012a, @heissGuideModelingProportions2021, @lazerteHowCitePackages2021, @mounceHybridOpenAccess2017'

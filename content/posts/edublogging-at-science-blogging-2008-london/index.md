@@ -12,6 +12,7 @@ authors:
 tags:
 - Meeting Report
 doi: 10.53731/r294649-6f79289-8cway
+rogueScholarId: 9ddxd-4yg58
 license: CC-BY-4.0
 image: DALL-E-2022-08-29-12.09.11---Alfred-Sisley-oil-painting-of-a-garden-gnome-with-an-umbrella-in-front-of-Westminster-cathedral-on-a-winter-morning.png
 ---

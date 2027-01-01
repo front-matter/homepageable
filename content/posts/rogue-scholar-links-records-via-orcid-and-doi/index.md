@@ -12,6 +12,7 @@ tags:
 - Rogue Scholar
 - Metadata
 doi: 10.53731/yjq4w-5yr32
+rogueScholarId: 4sfxs-drd44
 license: CC-BY-4.0
 image: photo-1694596747902-626600534e80.jpg
 nocite: '@fennerRogueScholarCitation2025'

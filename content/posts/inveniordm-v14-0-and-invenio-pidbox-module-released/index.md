@@ -12,6 +12,7 @@ tags:
 - Commonmeta
 - Rogue Scholar
 doi: 10.53731/fqvcp-0bw56
+rogueScholarId: nfty5-6e271
 license: CC-BY-4.0
 image: photo-1443304895043-ef30921332c5.jpg
 nocite: '@researchorganizationregistryRORData2026, @fennerAnnouncingInvenioRDMStarter2024a'

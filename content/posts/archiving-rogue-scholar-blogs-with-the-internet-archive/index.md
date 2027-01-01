@@ -12,6 +12,7 @@ tags:
 - Rogue Scholar
 - Open Infrastructure
 doi: 10.53731/g60vh-3ng48
+rogueScholarId: kjqnj-7pr43
 license: CC-BY-4.0
 image: brewster-Internet-archive-petabox-2011-ver2.jpg
 ---

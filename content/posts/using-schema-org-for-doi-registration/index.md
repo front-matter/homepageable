@@ -12,6 +12,7 @@ authors:
 tags:
 - Metadata
 doi: 10.53731/r79zrr1-97aq74v-ag5k1
+rogueScholarId: x7wtx-bhw70
 license: CC-BY-4.0
 image: schema-org.png
 nocite: '@fennerCoolDOIs2016'

@@ -12,6 +12,7 @@ authors:
 tags:
 - Science Hack
 doi: 10.53731/r294649-6f79289-8cw07
+rogueScholarId: m7mzb-tqf61
 license: CC-BY-4.0
 image: data_versioning.jpeg
 ---

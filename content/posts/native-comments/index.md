@@ -11,6 +11,7 @@ authors:
 tags:
 - News
 doi: 10.53731/cgdnpqv-vxss4fm
+rogueScholarId: vtwgz-hjk86
 license: CC-BY-4.0
 image: Bildschirm-foto-2022-08-15-um-19.51.47.png
 ---

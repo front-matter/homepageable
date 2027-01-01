@@ -12,6 +12,7 @@ tags:
 - Commonmeta
 - InvenioRDM
 doi: 10.53731/apaab-tkq88
+rogueScholarId: 91f7b-03c45
 license: CC-BY-4.0
 image: 3367901850_3875429813.jpg
 nocite: '@fennerBloggingPDF2010a'

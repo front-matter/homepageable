@@ -13,6 +13,7 @@ tags:
 - Meeting Report
 - Open Infrastructure
 doi: 10.53731/r294649-6f79289-8cw6b
+rogueScholarId: 3cm3w-2xy08
 license: CC-BY-4.0
 image: DALL-E-2022-08-29-12.03.20---Thomas-Gainsborough-oil-painting-of-a-garden-gnome-with-an-umbrella-in-front-of-the-london-tower.png
 ---

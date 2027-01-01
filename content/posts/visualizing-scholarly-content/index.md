@@ -13,6 +13,7 @@ tags:
 - Chart
 - Meeting Report
 doi: 10.53731/r294649-6f79289-8cw09
+rogueScholarId: w7g2g-5fh19
 license: CC-BY-4.0
 image: photo-1434626881859-194d67b2b86f.jpeg
 ---

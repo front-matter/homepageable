@@ -12,6 +12,7 @@ authors:
 tags:
 - Feature
 doi: 10.53731/r79zath-97aq74v-ag5j8
+rogueScholarId: xc52d-9rx12
 license: CC-BY-4.0
 image: periodic_table.jpeg
 ---

@@ -11,6 +11,7 @@ authors:
 tags:
 - Chart
 doi: 10.53731/rbqhe51-97aq74v-ag89n
+rogueScholarId: kn9fv-4vz47
 license: CC-BY-4.0
 image: barchart-1.png
 nocite: '@fennerWhatCanArticleLevel2013'

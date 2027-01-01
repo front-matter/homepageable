@@ -12,6 +12,7 @@ tags:
 - Metadata
 - Commonmeta
 doi: 10.53731/xszpd-6z265
+rogueScholarId: sx0xt-1a043
 license: CC-BY-4.0
 image: photo-1589794094880-be5a4daf3e11.jpg
 nocite: '@fennerFirstInvenioRDMLongTerm2021, @allenPublishingCreditWhere2014, @hosseiniEnhancingUnderstandingAdoption2023'

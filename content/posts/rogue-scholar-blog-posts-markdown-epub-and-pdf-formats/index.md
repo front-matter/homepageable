@@ -12,6 +12,7 @@ tags:
 - Rogue Scholar
 - Open Infrastructure
 doi: 10.53731/1dfxr-hs665
+rogueScholarId: sbftv-2zf91
 license: CC-BY-4.0
 image: bookcase.png
 ---

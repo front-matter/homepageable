@@ -12,6 +12,7 @@ tags:
 - Rogue Scholar
 - Open Infrastructure
 doi: 10.53731/m7gng-jmm19
+rogueScholarId: a9awy-52h48
 license: CC-BY-4.0
 image: photo-1634638026221-4c1c4cf9f881.jpg
 nocite: '@fennerAnnouncingInvenioRDMStarter2024a'

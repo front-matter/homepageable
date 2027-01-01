@@ -12,6 +12,7 @@ authors:
 tags:
 - Feature
 doi: 10.53731/r79s7a1-97aq74v-ag4tq
+rogueScholarId: h4kfc-00076
 funding:
 - award:
     title: Connected Open Identifiers for Discovery, Access and Use of Research Resources

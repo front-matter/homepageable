@@ -12,6 +12,7 @@ tags:
 - Rogue Scholar
 - Metadata
 doi: 10.53731/9t6xx-kht30
+rogueScholarId: nrnjw-gmg19
 license: CC-BY-4.0
 image: photo-1584297186739-20d617b477b7.jpg
 nocite: '@salmonPreparenseParaLanzamiento2025, @belliniMeetingStarsRUniverse2023'

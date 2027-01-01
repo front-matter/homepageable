@@ -12,6 +12,7 @@ authors:
 tags:
 - Chart
 doi: 10.53731/r294649-6f79289-8cw2f
+rogueScholarId: xr10r-scr42
 license: CC-BY-4.0
 image: calendarPlot.png
 ---

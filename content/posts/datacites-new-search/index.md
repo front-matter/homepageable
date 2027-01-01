@@ -12,6 +12,7 @@ authors:
 tags:
 - Open Infrastructure
 doi: 10.53731/r79sjwh-97aq74v-ag4xc
+rogueScholarId: gkake-k3v40
 license: CC-BY-4.0
 image: bildschirmfoto-2019-01-05-um-17.30.20.webp
 ---

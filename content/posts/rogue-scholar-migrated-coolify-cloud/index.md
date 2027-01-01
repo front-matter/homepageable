@@ -11,6 +11,7 @@ tags:
 - Rogue Scholar
 - Open Infrastructure
 doi: 10.53731/dzznx-zkn71
+rogueScholarId: qxd56-yds69
 license: CC-BY-4.0
 image: photo-1566352207769-3a591a2c9567.jpg
 nocite: '@fennerKamalDeploysInvenioRDM2025'

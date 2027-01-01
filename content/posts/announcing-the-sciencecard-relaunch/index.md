@@ -12,6 +12,7 @@ authors:
 tags:
 - News
 doi: 10.53731/r294649-6f79289-8cw29
+rogueScholarId: 8btrc-4qh36
 license: CC-BY-4.0
 image: sciencecard_new-500x312.png
 ---

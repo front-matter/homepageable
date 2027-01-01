@@ -12,6 +12,7 @@ authors:
 tags:
 - Metadata
 doi: 10.53731/r294649-6f79289-8cw2x
+rogueScholarId: 36q4d-yd568
 license: CC-BY-4.0
 image: cropped-csl-logo-600-bordered.png
 ---

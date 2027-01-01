@@ -11,6 +11,7 @@ authors:
 tags:
 - Metadata
 doi: 10.53731/br4gac1-1k9ptea
+rogueScholarId: tcgyc-63t89
 license: CC-BY-4.0
 image: TalbotHound_Talbot_Shrewsbury_Book_1445.png
 ---

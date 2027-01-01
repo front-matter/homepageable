@@ -12,6 +12,7 @@ authors:
 tags:
 - Book Review
 doi: 10.53731/r294649-6f79289-8cw5a
+rogueScholarId: kdcgp-72b21
 license: CC-BY-4.0
 image: 1594202532.jpeg
 ---

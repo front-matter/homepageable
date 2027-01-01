@@ -12,6 +12,7 @@ authors:
 tags:
 - Research Blogging
 doi: 10.53731/r294649-6f79289-8cw96
+rogueScholarId: 45x1f-3sv62
 license: CC-BY-4.0
 image: photo-1724627561948-3004cc467dc6.jpg
 ---

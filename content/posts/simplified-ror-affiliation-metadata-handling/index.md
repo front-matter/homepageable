@@ -12,6 +12,7 @@ tags:
 - Open Infrastructure
 - Feature
 doi: 10.53731/ymbv8-7jm78
+rogueScholarId: 9def8-g5938
 license: CC-BY-4.0
 image: photo-1610962381137-50ef93055125.jpg
 nocite: '@researchorganizationregistryRORData2026'

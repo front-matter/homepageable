@@ -12,6 +12,7 @@ authors:
 tags:
 - Meeting Report
 doi: 10.53731/r294649-6f79289-8cw4x
+rogueScholarId: sbd5f-9zn15
 license: CC-BY-4.0
 image: 3429599200_2f54dbd5cd.jpeg
 ---

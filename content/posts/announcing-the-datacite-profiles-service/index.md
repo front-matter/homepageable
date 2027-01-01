@@ -12,6 +12,7 @@ authors:
 tags:
 - Open Infrastructure
 doi: 10.53731/r79tcr1-97aq74v-ag52m
+rogueScholarId: ge1c5-pd211
 license: CC-BY-4.0
 image: Bildschirmfoto-2015-11-09-um-20-02-45-1.webp
 ---

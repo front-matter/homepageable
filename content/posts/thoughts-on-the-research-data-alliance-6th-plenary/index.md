@@ -12,6 +12,7 @@ authors:
 tags:
 - Meeting Report
 doi: 10.53731/r79t8y1-97aq74v-ag51m
+rogueScholarId: f48qw-n9666
 license: CC-BY-4.0
 image: DALL-E-2022-08-29-11.44.19---garden-gnome-with-an-umbrella-in-front-of-the-eiffel-tower-ate-as-a-painting-from-monet.png
 ---

@@ -12,6 +12,7 @@ authors:
 tags:
 - Meeting Report
 doi: 10.53731/r294649-6f79289-8cw1x
+rogueScholarId: cg5d2-nye56
 license: CC-BY-4.0
 image: A_Bicycle_in_Oxford-1.jpeg
 nocite: '@waySanFranciscoDeclaration2013, @schekmanReformingResearchAssessment2013'

@@ -12,6 +12,7 @@ authors:
 tags:
 - Metadata
 doi: 10.53731/r294649-6f79289-8cw1w
+rogueScholarId: yapyr-ghh09
 license: CC-BY-4.0
 image: figure2.png
 ---

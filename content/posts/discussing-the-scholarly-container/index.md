@@ -12,6 +12,7 @@ authors:
 tags:
 - Meeting Report
 doi: 10.53731/r79sve1-97aq74v-ag4yt
+rogueScholarId: 409fx-mmn43
 license: CC-BY-4.0
 image: DALL-E-2022-08-29-21.36.17---An-oil-painting-by-Matisse-of-a-garden-gnome-with-umbrella-in-front-of-Notre-Dame-in-Paris-on-a-sunny-summer-day.png
 ---

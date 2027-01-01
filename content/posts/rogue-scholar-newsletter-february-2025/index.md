@@ -12,6 +12,7 @@ tags:
 - Newsletter
 - Rogue Scholar
 doi: 10.53731/qpfy8-66j66
+rogueScholarId: aj1z8-rwn35
 license: CC-BY-4.0
 image: Bildschirmfoto-2025-02-28-um-10.22.03.png
 nocite: '@fennerAddingRogueScholar2025a'

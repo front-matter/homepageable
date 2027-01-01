@@ -12,6 +12,7 @@ authors:
 tags:
 - Feature
 doi: 10.53731/r294649-6f79289-8cw0g
+rogueScholarId: 9s84b-7kg43
 license: CC-BY-4.0
 image: Agile-vs-iterative-flow.jpg
 ---

@@ -11,6 +11,7 @@ authors:
 tags:
 - Research Blogging
 doi: 10.53731/r9nqx6h-97aq74v-ag7bw
+rogueScholarId: bdmx0-mkf65
 license: CC-BY-4.0
 image: photo-1578403881967-084f9885be74.jpeg
 ---

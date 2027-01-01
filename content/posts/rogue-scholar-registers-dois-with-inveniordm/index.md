@@ -12,6 +12,7 @@ tags:
 - Rogue Scholar
 - InvenioRDM
 doi: 10.53731/pk03d-24338
+rogueScholarId: q4gww-bae42
 license: CC-BY-4.0
 image: photo-1657694815219-1b495178f426.jpg
 ---

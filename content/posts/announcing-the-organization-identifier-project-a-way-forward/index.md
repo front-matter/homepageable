@@ -12,6 +12,7 @@ authors:
 tags:
 - Metadata
 doi: 10.53731/r79xvx1-97aq74v-ag5d5
+rogueScholarId: 2hqrr-mkn79
 license: CC-BY-4.0
 image: london_institute.webp
 ---

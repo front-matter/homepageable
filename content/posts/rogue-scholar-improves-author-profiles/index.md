@@ -12,6 +12,7 @@ tags:
 - InvenioRDM
 - Commonmeta
 doi: 10.53731/ahkac-qfx88
+rogueScholarId: 393m4-r7m89
 license: CC-BY-4.0
 image: Bildschirmfoto-2026-08-05-um-18.30.57.png
 ---

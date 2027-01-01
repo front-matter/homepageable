@@ -12,6 +12,7 @@ authors:
 tags:
 - Metadata
 doi: 10.53731/r79t5ph-97aq74v-ag50s
+rogueScholarId: qf4pj-aqw37
 license: CC-BY-4.0
 image: Bildschirmfoto-2015-09-09-um-17-02-56.png
 ---

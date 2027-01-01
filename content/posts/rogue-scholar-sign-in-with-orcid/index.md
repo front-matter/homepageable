@@ -12,6 +12,7 @@ tags:
 - Rogue Scholar
 - Open Infrastructure
 doi: 10.53731/x2bjq-mp305
+rogueScholarId: yb017-3wy05
 license: CC-BY-4.0
 image: Bildschirmfoto-2024-12-02-um-10.10.58.png
 ---

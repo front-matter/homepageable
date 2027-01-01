@@ -12,6 +12,7 @@ authors:
 tags:
 - News
 doi: 10.53731/r294649-6f79289-8cw79
+rogueScholarId: zf8kx-rty60
 license: CC-BY-4.0
 image: datacite-screen-225.jpeg
 ---

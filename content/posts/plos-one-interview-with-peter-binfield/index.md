@@ -12,6 +12,7 @@ authors:
 tags:
 - Interviews
 doi: 10.53731/r294649-6f79289-8cw36
+rogueScholarId: rbqbb-a7z84
 license: CC-BY-4.0
 image: maxresdefault.jpeg
 ---

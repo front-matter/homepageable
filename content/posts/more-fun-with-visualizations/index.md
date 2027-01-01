@@ -12,6 +12,7 @@ authors:
 tags:
 - Chart
 doi: 10.53731/r294649-6f79289-8cw2d
+rogueScholarId: 24d0j-04j89
 license: CC-BY-4.0
 image: dotchart2-500x386.png
 ---

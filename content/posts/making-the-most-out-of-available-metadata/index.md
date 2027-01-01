@@ -12,6 +12,7 @@ authors:
 tags:
 - Metadata
 doi: 10.53731/r79rdp1-97aq74v-ag4nb
+rogueScholarId: fj03w-4d022
 license: CC-BY-4.0
 image: bildschirmfoto-2020-07-09-um-07.35.30.png
 ---

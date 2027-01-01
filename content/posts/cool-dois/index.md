@@ -12,6 +12,7 @@ authors:
 tags:
 - Metadata
 doi: 10.53731/r79x921-97aq74v-ag5a2
+rogueScholarId: 48h0s-d7m89
 license: CC-BY-4.0
 image: cool-dois-1.svg
 ---

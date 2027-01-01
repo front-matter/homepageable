@@ -12,6 +12,7 @@ authors:
 tags:
 - News
 doi: 10.53731/r79ra81-97aq74v-ag4mr
+rogueScholarId: rtqk4-apy35
 license: CC-BY-4.0
 image: bildschirmfoto-2019-10-09-um-19.16.21-1.png
 ---

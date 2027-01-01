@@ -12,6 +12,7 @@ tags:
 - Rogue Scholar
 - Metadata
 doi: 10.53731/3w1ye-q6z42
+rogueScholarId: 286js-p5270
 license: CC-BY-4.0
 image: bookcase_jats-1.png
 ---

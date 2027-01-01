@@ -11,6 +11,7 @@ authors:
 tags:
 - Rogue Scholar
 doi: 10.53731/6r1dx-wdp04
+rogueScholarId: 9rppk-dnr19
 license: CC-BY-4.0
 image: photo-1472512946974-cc09a294e210.jpg
 nocite: '@hrynaszkiewiczPreparingRawClinical2010'

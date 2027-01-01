@@ -12,6 +12,7 @@ authors:
 tags:
 - News
 doi: 10.53731/r294649-6f79289-8cw61
+rogueScholarId: wnbz5-1vq69
 license: CC-BY-4.0
 image: annotum4-406x500.png
 ---

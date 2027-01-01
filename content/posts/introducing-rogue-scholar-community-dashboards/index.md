@@ -12,6 +12,7 @@ tags:
 - Rogue Scholar
 - InvenioRDM
 doi: 10.53731/809xc-y7r79
+rogueScholarId: 0nz4b-fg290
 license: CC-BY-4.0
 image: Bildschirmfoto-2026-03-27-um-14.46.43.png
 ---

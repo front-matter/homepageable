@@ -12,6 +12,7 @@ authors:
 tags:
 - Metadata
 doi: 10.53731/r79tp4h-97aq74v-ag54x
+rogueScholarId: s50qy-jvm43
 license: CC-BY-4.0
 image: unnamed-chunk-10-1.png
 ---

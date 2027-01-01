@@ -12,6 +12,7 @@ authors:
 tags:
 - Open Infrastructure
 doi: 10.53731/r79r7fh-97aq74v-ag4m5
+rogueScholarId: v8zhp-w0803
 funding:
 - award:
     title: Connected Open Identifiers for Discovery, Access and Use of Research Resources

@@ -12,6 +12,7 @@ tags:
 - Metadata
 - Commonmeta
 doi: 10.53731/aapzk-01136
+rogueScholarId: emg68-nm080
 license: CC-BY-4.0
 image: 14720302426_08d128a3c4_c.jpg
 nocite: '@Commonmetapy2025'

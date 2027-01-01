@@ -11,6 +11,7 @@ authors:
 tags:
 - Feature
 doi: 10.53731/rejnyd0-ce6q0km-pr48v
+rogueScholarId: gfzys-gs286
 license: CC-BY-4.0
 image: Bildschirmfoto-2022-01-03-um-12.47.12.png
 ---

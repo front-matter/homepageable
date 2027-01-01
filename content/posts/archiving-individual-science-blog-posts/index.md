@@ -12,6 +12,7 @@ tags:
 - Feature
 - Rogue Scholar
 doi: 10.53731/5vvnh-tnm55
+rogueScholarId: 4pc1g-g2n03
 license: CC-BY-4.0
 image: mfenner_1960s_color_photo_of_woman_looking_at_several_books_on__14781267-0eec-4511-a05c-1ccb9d3011f2.png
 ---

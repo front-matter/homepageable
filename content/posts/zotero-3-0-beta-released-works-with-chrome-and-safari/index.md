@@ -12,6 +12,7 @@ authors:
 tags:
 - News
 doi: 10.53731/r294649-6f79289-8cw6d
+rogueScholarId: 5wkxh-sev92
 license: CC-BY-4.0
 image: zotero-500x328-1.png
 ---

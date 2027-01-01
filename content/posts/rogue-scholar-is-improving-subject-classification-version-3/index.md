@@ -10,6 +10,7 @@ authors:
 tags:
 - Rogue Scholar
 doi: 10.53731/76vm1-yme44
+rogueScholarId: qf34g-xp356
 license: CC-BY-4.0
 image: photo-1710828777420-7e415632d428.jpg
 nocite: '@re3datateamReviewingSubjectClassification2021'

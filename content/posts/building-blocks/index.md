@@ -12,6 +12,7 @@ tags:
 - Rogue Scholar
 - Open Infrastructure
 doi: 10.53731/eyf75cj-jsgv26c
+rogueScholarId: xpb31-7k544
 license: CC-BY-4.0
 image: James_Brown_-55208420--1.jpeg
 nocite: '@fennerStartingWorkFront2022a, @fennerLaunchingFrontMatter2022a, @fennerPDFItTime2010, @fennerCitationsScholarlyMarkdown2013a'

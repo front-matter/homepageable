@@ -12,6 +12,7 @@ tags:
 - Feature
 - Rogue Scholar
 doi: 10.53731/27w59-wrs22
+rogueScholarId: 208c4-kg060
 license: CC-BY-4.0
 image: oaweek.jpg
 ---

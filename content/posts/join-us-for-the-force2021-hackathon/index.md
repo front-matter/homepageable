@@ -12,6 +12,7 @@ tags:
 - Meeting Report
 - Metadata
 doi: 10.53731/rckvde5-tzg61kj-7zvc1
+rogueScholarId: 91j3p-90x90
 license: CC-BY-4.0
 image: spoton12_hack-3.jpeg
 ---

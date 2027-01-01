@@ -12,6 +12,7 @@ authors:
 tags:
 - Metadata
 doi: 10.53731/r79spkh-97aq74v-ag4xz
+rogueScholarId: vkx0x-cgr12
 license: CC-BY-4.0
 image: bildschirmfoto-2018-12-19-um-15.36.18.webp
 ---

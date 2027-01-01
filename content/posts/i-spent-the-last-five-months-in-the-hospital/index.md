@@ -11,6 +11,7 @@ authors:
 tags:
 - News
 doi: 10.53731/bkkzj8g-gd14mb6
+rogueScholarId: t2dpc-a4v70
 license: CC-BY-4.0
 image: IMG_5831-1.jpg
 ---

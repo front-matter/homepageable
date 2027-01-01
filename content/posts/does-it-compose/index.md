@@ -11,6 +11,7 @@ authors:
 tags:
 - Open Infrastructure
 doi: 10.53731/4nwxn-frt36
+rogueScholarId: 6sp6m-3w504
 license: CC-BY-4.0
 image: photo-1523351964962-1ee5847816c3.jpg
 ---

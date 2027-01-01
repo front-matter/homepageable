@@ -13,6 +13,7 @@ tags:
 - Meeting Report
 - Markdown
 doi: 10.53731/r294649-6f79289-8cw1c
+rogueScholarId: arvgd-avm79
 license: CC-BY-4.0
 image: DALL-E-2022-08-29-11.57.15---Edward-hopper-oil-painting-of-a-garden-gnome-with-an-umbrella-under-the-Golden-Gate-Bridge.png
 ---

@@ -12,6 +12,7 @@ authors:
 tags:
 - Meeting Report
 doi: 10.53731/r294649-6f79289-8cw0e
+rogueScholarId: vt0xa-w9d75
 license: CC-BY-4.0
 image: break-bulk-sacks-1.png
 ---

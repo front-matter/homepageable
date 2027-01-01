@@ -12,6 +12,7 @@ tags:
 - Rogue Scholar
 - Metadata
 doi: 10.53731/326tr-95k32
+rogueScholarId: 9rtkj-36y78
 license: CC-BY-4.0
 image: photo-1584266049120-f8c39aaaccb1.jpg
 nocite: '@rzepaInternetArcheologyReviving2024'

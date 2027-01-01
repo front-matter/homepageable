@@ -12,6 +12,7 @@ authors:
 tags:
 - Interviews
 doi: 10.53731/ftm7mbj-jpteh8h
+rogueScholarId: mvayk-jfj41
 license: CC-BY-4.0
 image: reader.png
 ---

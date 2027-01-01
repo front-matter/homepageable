@@ -11,6 +11,7 @@ authors:
 tags:
 - Metadata
 doi: 10.53731/c6dwz6z-zzz0b3q
+rogueScholarId: w0dms-xrw48
 license: CC-BY-4.0
 image: DALL-E-2022-08-29-12.35.48---Picasso-painting-of-a-garden-gnome-with-an-umbrella-in-front-of-the-Artemis-launch-rocket.png
 ---

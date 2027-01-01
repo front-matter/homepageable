@@ -10,6 +10,7 @@ authors:
 tags:
 - InvenioRDM
 doi: 10.53731/xsm86-jq449
+rogueScholarId: njpng-gge16
 license: CC-BY-4.0
 image: Bildschirmfoto-2026-11-26-um-15.46.02.png
 comments:

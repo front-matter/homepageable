@@ -12,6 +12,7 @@ authors:
 tags:
 - Chart
 doi: 10.53731/r294649-6f79289-8cw7s
+rogueScholarId: gs9wj-4fc41
 license: CC-BY-4.0
 image: swan-1.jpeg
 nocite: '@swanCultureOpenAccess2006'

@@ -12,6 +12,7 @@ tags:
 - Rogue Scholar
 - Metadata
 doi: 10.53731/j24pt-fm768
+rogueScholarId: b04js-00m93
 license: CC-BY-4.0
 image: library.png
 ---

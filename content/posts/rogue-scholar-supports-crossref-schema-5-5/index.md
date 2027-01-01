@@ -13,6 +13,7 @@ tags:
 - Commonmeta
 - InvenioRDM
 doi: 10.53731/kct5e-8fn82
+rogueScholarId: 50qss-rnh02
 license: CC-BY-4.0
 image: photo-1471965187167-4a4c69ae4707.jpg
 ---

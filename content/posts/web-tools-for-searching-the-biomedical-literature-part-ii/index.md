@@ -12,6 +12,7 @@ authors:
 tags:
 - Feature
 doi: 10.53731/r294649-6f79289-8cw6s
+rogueScholarId: ws87b-hk596
 license: CC-BY-4.0
 image: pubmed-500x177.png
 nocite: '@luPubMedSurveyWeb2011, @welchUseWholeGenomeSequencing2011'

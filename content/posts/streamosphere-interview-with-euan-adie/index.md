@@ -12,6 +12,7 @@ authors:
 tags:
 - Interviews
 doi: 10.53731/r294649-6f79289-8cw37
+rogueScholarId: 8yprr-7hc48
 license: CC-BY-4.0
 image: DALL-E-2022-08-29-12.29.34---Lucien-Freud-painting-of-a-garden-gnome-with-an-umbrella-interviewing-a-man-in-front-of-London-s-Big-Ben.png
 ---

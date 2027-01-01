@@ -12,6 +12,7 @@ tags:
 - Commonmeta
 - Metadata
 doi: 10.53731/k0rjt-qgs07
+rogueScholarId: ahxt3-vyn26
 license: CC-BY-4.0
 image: Bildschirmfoto-2026-10-26-um-07.13.58.png
 ---

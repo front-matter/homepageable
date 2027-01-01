@@ -12,6 +12,7 @@ tags:
 - News
 - Rogue Scholar
 doi: 10.53731/ch2e1-1cm64
+rogueScholarId: a835f-3vc73
 license: CC-BY-4.0
 image: photo-1516414447565-b14be0adf13e.jpg
 ---

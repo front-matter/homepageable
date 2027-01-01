@@ -12,6 +12,7 @@ authors:
 tags:
 - Feature
 doi: 10.53731/r294649-6f79289-8cw18
+rogueScholarId: my223-f5g12
 license: CC-BY-4.0
 nocite: '@borerSimpleGuidelinesEffective2009, @fraserUsabilityGeospatialMetadata1999, @hamptonBigDataFuture2013, @jonesNewBioinformaticsIntegrating2006, @kowalczykDataSharingSciences2011, @michenerNongeospatialMetadataEcological1997, @parrDataSharingEcology2005, @paulsenQualityDataEntry2012, @piwowarDataReuseOpen2013, @piwowarSharingDetailedResearch2007, @reichmanChallengesOpportunitiesOpen2011, @schofieldPostpublicationSharingData2009, @strasserPrimerDataManagement2012, @whitlockDataArchivingEcology2011, @whitlockDataArchiving2010, @wieczorekDarwinCoreEvolving2012, @zimmermanNotMetadataAlone2007'
 ---

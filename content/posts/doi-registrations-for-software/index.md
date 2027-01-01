@@ -12,6 +12,7 @@ authors:
 tags:
 - Metadata
 doi: 10.53731/r7ae36h-97aq74v-ag5pw
+rogueScholarId: by39x-sqr52
 license: CC-BY-4.0
 image: dois-for-software.png
 ---

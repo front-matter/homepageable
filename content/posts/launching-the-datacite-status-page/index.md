@@ -12,6 +12,7 @@ authors:
 tags:
 - Open Infrastructure
 doi: 10.53731/r79y8rh-97aq74v-ag5ew
+rogueScholarId: pf316-t5h61
 license: CC-BY-4.0
 image: subscribe-to-incidents.png
 ---

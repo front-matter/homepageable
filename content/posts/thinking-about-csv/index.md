@@ -12,6 +12,7 @@ authors:
 tags:
 - Feature
 doi: 10.53731/r79xbr1-97aq74v-ag5ar
+rogueScholarId: jkwb2-53x32
 license: CC-BY-4.0
 image: garden_gnome_berlin.png
 ---

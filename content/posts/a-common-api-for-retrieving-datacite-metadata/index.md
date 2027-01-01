@@ -13,6 +13,7 @@ tags:
 - Metadata
 - Open Infrastructure
 doi: 10.53731/r79x5j1-97aq74v-ag59c
+rogueScholarId: x6xe6-ghw85
 license: CC-BY-4.0
 image: api_search.png
 ---

@@ -11,6 +11,7 @@ authors:
 tags:
 - Commonmeta
 doi: 10.53731/zhd58-b0j59
+rogueScholarId: rgp7f-gv855
 license: CC-BY-4.0
 image: Bildschirmfoto-2026-11-15-um-23.09.00-1.png
 comments:

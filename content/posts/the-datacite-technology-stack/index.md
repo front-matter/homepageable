@@ -12,6 +12,7 @@ authors:
 tags:
 - Open Infrastructure
 doi: 10.53731/r79qyn1-97aq74v-ag4jh
+rogueScholarId: hdv2v-mnh14
 license: CC-BY-4.0
 image: reference_architecture-1.png
 ---

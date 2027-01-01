@@ -12,6 +12,7 @@ authors:
 tags:
 - Meeting Report
 doi: 10.53731/r294649-6f79289-8cw02
+rogueScholarId: wdrgn-vnd19
 license: CC-BY-4.0
 image: mfenner__garden_gnome_in_a_webinar_listening_hyperrealistic_sty_88f261c0-e7e2-41a2-9f17-ce31b7c8990d.png
 ---

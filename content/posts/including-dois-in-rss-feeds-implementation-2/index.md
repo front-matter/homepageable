@@ -11,6 +11,7 @@ authors:
 tags:
 - Rogue Scholar
 doi: 10.53731/m9d5v-xmr74
+rogueScholarId: km08e-m7x14
 license: CC-BY-4.0
 image: mfenner_bird_feeder_with_lots_of_snow_--ar_43_--profile_23c8l_c4fffaaf-623d-4a4e-8f18-b982124f6049_0-1.png
 ---

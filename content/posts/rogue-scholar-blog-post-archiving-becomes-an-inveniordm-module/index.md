@@ -13,6 +13,7 @@ tags:
 - InvenioRDM
 - Commonmeta
 doi: 10.53731/kv08z-vhj21
+rogueScholarId: avg2p-eww74
 license: CC-BY-4.0
 image: photo-1576670158645-ef7b03134e32.jpg
 ---

@@ -12,6 +12,7 @@ authors:
 tags:
 - Metadata
 doi: 10.53731/r79v4e1-97aq74v-ag578
+rogueScholarId: trhz1-s0336
 funding:
 - award:
     title: THOR – Technical and Human Infrastructure for Open Research

@@ -11,6 +11,7 @@ authors:
 tags:
 - Interviews
 doi: 10.53731/rceh7pn-tzg61kj-7zv63
+rogueScholarId: 1jw80-fa609
 license: CC-BY-4.0
 image: jgibson.png
 ---

@@ -12,6 +12,7 @@ authors:
 tags:
 - Feature
 doi: 10.53731/r294649-6f79289-8cw1f
+rogueScholarId: p181x-a1g72
 license: CC-BY-4.0
 image: set-operations-illustrated-with-venn-diagrams.png
 nocite: '@kowalczykDataSharingSciences2011'

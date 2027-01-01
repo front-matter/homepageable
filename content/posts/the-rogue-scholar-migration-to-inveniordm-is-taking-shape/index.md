@@ -12,6 +12,7 @@ tags:
 - Rogue Scholar
 - Open Infrastructure
 doi: 10.53731/a7v8h-8px31
+rogueScholarId: d2xjn-ffx72
 license: CC-BY-4.0
 image: photo-1587582423116-ec07293f0395.jpg
 ---

@@ -12,6 +12,7 @@ tags:
 - Feature
 - Rogue Scholar
 doi: 10.53731/80awr-zcc48
+rogueScholarId: 28sg2-v9r46
 license: CC-BY-4.0
 image: Bildschirmfoto-2023-06-27-um-14.23.30.png
 ---
