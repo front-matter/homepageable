@@ -55,45 +55,48 @@
       {{- $cited := $work }}
       {{- if eq $work.publisher.name $work.container.title }}{{ $cited = merge $work (dict "publisher" nil) }}{{ end }}
       {{- $formats := slice
-        (dict "id" "bibtex" "label" "BibTeX" "text" (commonmeta.Convert "bibtex" $work))
-        (dict "id" "ris" "label" "RIS" "text" (commonmeta.Convert "ris" $work))
-        (dict "id" "csl" "label" "CSL-JSON" "text" (partial "inline/csl-json.html" $work))
-        (dict "id" "commonmeta" "label" "Commonmeta" "text" (merge $work (dict "schema_version" "https://commonmeta.org/commonmeta_v1.0.json") | jsonify (dict "indent" "  " "noHTMLEscape" true)))
+        (dict "id" "bibtex" "extension" "bib" "label" "BibTeX" "text" (commonmeta.Convert "bibtex" $work))
+        (dict "id" "ris" "extension" "ris" "label" "RIS" "text" (commonmeta.Convert "ris" $work))
+        (dict "id" "csl" "extension" "json" "label" "CSL-JSON" "text" (partial "inline/csl-json.html" $work))
+        (dict "id" "commonmeta" "extension" "json" "label" "Commonmeta" "text" (merge $work (dict "schema_version" "https://commonmeta.org/commonmeta_v1.0.json") | jsonify (dict "indent" "  " "noHTMLEscape" true)))
       }}
-      <section id="citation" aria-label="Citation" class="mt-2 text-gray-900 dark:text-gray-100">
+      <section id="citation" aria-label="Citation" data-filename="{{ .File.ContentBaseName }}" class="mt-2 text-gray-900 dark:text-gray-100">
         <div class="text-[0.9em]">For attribution, please cite this work as:</div>
         <div class="mt-2 overflow-hidden rounded-lg bg-white shadow-md dark:bg-neutral-800">
-          {{- /* Without the browser's styles. The menus have padding for the focus ring,
-                 and a negative margin to align their text with the text below. */}}
-          <div hidden class="flex flex-wrap items-center gap-x-12 gap-y-1 border-b border-gray-200 bg-gray-50 px-[1em] py-2 text-[0.9em] dark:border-neutral-700 dark:bg-neutral-900">
-            <span class="inline-flex items-center"><select id="citation-format" autocomplete="off" aria-label="Citation format" class="-ml-2 field-sizing-content cursor-pointer appearance-none rounded-sm bg-transparent py-0.5 pr-7 pl-2 font-medium dark:bg-neutral-900 dark:scheme-dark">
+          {{- /* The menus look like the copy button, not like the browser's menus. */}}
+          <div hidden class="flex flex-wrap items-center gap-2 border-b border-gray-200 bg-gray-50 px-[1em] py-2 text-[0.9em] dark:border-neutral-700 dark:bg-neutral-900">
+            <span class="inline-flex items-center"><select id="citation-format" autocomplete="off" aria-label="Citation format" class="field-sizing-content h-8 cursor-pointer appearance-none rounded-md border border-gray-300 bg-white py-0 pr-8 pl-3 text-xs font-medium shadow-sm hover:bg-gray-100 dark:border-neutral-600 dark:bg-neutral-800 dark:scheme-dark dark:hover:bg-neutral-700">
               <option value="citation" selected>Formatted Citation</option>
               {{- range $formats }}
               <option value="{{ .id }}">{{ .label }}</option>
               {{- end }}
             </select>
-            {{- partial "utils/icon.html" (dict "name" "chevron-down" "attributes" `class="pointer-events-none -ml-6 mr-2 size-4" aria-hidden="true"`) }}</span>
-            <span class="inline-flex items-center"><select id="citation-style" autocomplete="off" aria-label="Citation style" class="-ml-2 field-sizing-content cursor-pointer appearance-none rounded-sm bg-transparent py-0.5 pr-7 pl-2 font-medium dark:bg-neutral-900 dark:scheme-dark">
+            {{- partial "utils/icon.html" (dict "name" "chevron-down" "attributes" `class="pointer-events-none -ml-6.5 mr-3 size-3.5" aria-hidden="true"`) }}</span>
+            <span class="inline-flex items-center"><select id="citation-style" autocomplete="off" aria-label="Citation style" class="field-sizing-content h-8 cursor-pointer appearance-none rounded-md border border-gray-300 bg-white py-0 pr-8 pl-3 text-xs font-medium shadow-sm hover:bg-gray-100 dark:border-neutral-600 dark:bg-neutral-800 dark:scheme-dark dark:hover:bg-neutral-700">
               {{- range $i, $style := hugo.Data.citation_styles }}
               <option value="{{ .id }}"{{ if not $i }} selected{{ end }}>{{ .name }}</option>
               {{- end }}
             </select>
-            {{- partial "utils/icon.html" (dict "name" "chevron-down" "attributes" `class="pointer-events-none -ml-6 mr-2 size-4" aria-hidden="true"`) }}</span>
+            {{- partial "utils/icon.html" (dict "name" "chevron-down" "attributes" `class="pointer-events-none -ml-6.5 mr-3 size-3.5" aria-hidden="true"`) }}</span>
+            {{- /* As in Dragoman. Copy stays hidden without a clipboard (no HTTPS). */}}
+            <span class="ml-auto inline-flex gap-2">
+              <button type="button" id="citation-export" title="Download as file" class="inline-flex h-8 cursor-pointer items-center justify-center gap-1.5 rounded-md px-3 text-xs font-medium transition-colors bg-green-600 text-white shadow-sm hover:bg-green-500">
+                {{- partial "utils/icon.html" (dict "name" "download" "attributes" `class="size-3.5" aria-hidden="true"`) }} Export
+              </button>
+              <button type="button" id="citation-copy" hidden title="Copy to clipboard" class="inline-flex h-8 cursor-pointer items-center justify-center gap-1.5 rounded-md px-3 text-xs font-medium transition-colors min-w-22 border border-gray-300 bg-white shadow-sm hover:bg-gray-100 dark:border-neutral-600 dark:bg-neutral-800 dark:hover:bg-neutral-700">
+                {{- partial "utils/icon.html" (dict "name" "copy" "attributes" `class="size-3.5" aria-hidden="true"`) }}
+                {{- partial "utils/icon.html" (dict "name" "check" "attributes" `class="hidden size-3.5" aria-hidden="true"`) }} <span>Copy</span>
+              </button>
+            </span>
           </div>
-          <div class="group flex items-start gap-3 p-[1em] text-[0.9em]">
+          <div class="p-[1em] text-[0.9em]">
             {{- range $i, $style := hugo.Data.citation_styles }}
             {{- /* Without the number that some styles give each work in a list. */}}
-            <div{{ if $i }} hidden{{ end }} class="csl-entry min-w-0 flex-1 [&_a]:wrap-anywhere [&_a]:text-green-600 dark:[&_a]:text-green-500" data-format="citation" data-style="{{ .id }}">{{ commonmeta.Convert "citation" $cited (dict "style" .id) | replaceRE `<div class="csl-left-margin">[^<]*</div>` "" | safeHTML }}</div>
+            <div{{ if $i }} hidden{{ end }} class="csl-entry [&_a]:wrap-anywhere [&_a]:text-green-600 dark:[&_a]:text-green-500" data-format="citation" data-style="{{ .id }}" data-extension="txt">{{ commonmeta.Convert "citation" $cited (dict "style" .id) | replaceRE `<div class="csl-left-margin">[^<]*</div>` "" | safeHTML }}</div>
             {{- end }}
             {{- range $formats }}
-            <pre hidden class="min-w-0 flex-1 whitespace-pre-wrap wrap-anywhere" data-format="{{ .id }}"><code>{{ strings.TrimRight "\r\n" .text }}</code></pre>
+            <pre hidden class="whitespace-pre-wrap wrap-anywhere" data-format="{{ .id }}" data-extension="{{ .extension }}"><code>{{ strings.TrimRight "\r\n" .text }}</code></pre>
             {{- end }}
-            {{- /* Seen on hover and keyboard focus, and always on touch screens, which
-                   have no hover. */}}
-            <button type="button" hidden title="Copy" aria-label="Copy citation" class="shrink-0 cursor-pointer transition-opacity [@media(hover:hover)]:not-group-hover:not-focus-visible:opacity-0 text-gray-500 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100">
-              {{- partial "utils/icon.html" (dict "name" "copy" "attributes" `class="size-5" aria-hidden="true"`) }}
-              {{- partial "utils/icon.html" (dict "name" "check" "attributes" `class="hidden size-5 text-green-600 dark:text-green-500"`) -}}
-            </button>
           </div>
         </div>
         <span role="status" class="sr-only"></span>
