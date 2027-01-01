@@ -32,7 +32,7 @@ Fifty preprints – what Crossref calls *posted content –* published by Crossr
 commonmeta list -n 50 --member 246 --type posted-content --year 2022 -f crossref
 ```
 
-One hundred datasets published by DataCite repository Dryad in 203 that include author affiliations with Research Organization Registry (ROR) IDs:
+One hundred datasets published by DataCite repository Dryad in 2023 that include author affiliations with Research Organization Registry (ROR) IDs:
 
 ```bash
 commonmeta list -n 100 --client dryad.dryad --type dataset --year 2023 --has-ror-id -f datacite
@@ -76,4 +76,4 @@ This example will copy the 31 metadata records from the Zenodo [GREI](https://ze
 
 More work is needed to build workflows that regularly import metadata into an InvenioRDM instance, e.g. content published with Crossref or DataCite DOIs from a particular institution to an institutional repository. Commonmeta currently doesn't handle InvenioRDM file attachments, something that is important for this particular use case. Using a Go library instead of Python or Javascript is something new for InvenioRDM developers, so I need to figure out if that is fine and similar to using other Open Source infrastructure tools written in Go such as Docker and Kubernetes.
 
-Commonmeta is a great new option to add metadata records to an InvenioRDM instance under development. Please [reach out](mailto:info@front-matter.io) with questions or issues. To follow the development of commonmeta and Rogue Scholar, [subscribe to this blog](https://blog.front-matter.de/#/portal/signup) via RSS feed or newsletter.
+Commonmeta is a great new option to add metadata records to an InvenioRDM instance under development. Please [reach out](mailto:info@front-matter.io) with questions or issues. To follow the development of commonmeta and Rogue Scholar, subscribe to this blog via RSS feed or newsletter.

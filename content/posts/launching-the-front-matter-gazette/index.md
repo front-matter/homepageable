@@ -17,7 +17,7 @@ license: CC-BY-4.0
 image: photo-1521134976835-9963f2185519.jpg
 ---
 
-On Wednesday this week I am launching the *Front Matter Gazette*, a weekly newsletter that highlights exciting science stories from around the web. The linked content highlighted in the newsletter is published elsewhere and is free to read whenever possible. The newsletter requires a paid subscription ([available here](https://blog.front-matter.de/#/portal/signup)), 5 €/month or 50 €/year with a thirty-day free trial and free subscriptions on request. The subscription fees help pay for the curation effort – finding and summarizing the most exciting science stories.
+On Wednesday this week I am launching the *Front Matter Gazette*, a weekly newsletter that highlights exciting science stories from around the web. The linked content highlighted in the newsletter is published elsewhere and is free to read whenever possible. The newsletter requires a paid subscription, 5 €/month or 50 €/year with a thirty-day free trial and free subscriptions on request. The subscription fees help pay for the curation effort – finding and summarizing the most exciting science stories.
 
 ## Why do we need to highlight the most interesting science?
 

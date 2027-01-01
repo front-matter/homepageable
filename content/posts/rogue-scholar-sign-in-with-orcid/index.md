@@ -43,4 +43,4 @@ Rogue Scholar is in a unique position to link scholarly works and ORCID (and ROR
 
 Many of the challenges of integrating ORCID (and ROR) with scholarly outputs are not unique to scholarly blog posts and I will coordinate the work with the InvenioRDM and broader scholarly infrastructure communities.
 
-Interesting work ahead for Rogue Scholar in the coming months, so stay tuned (e.g. follow this blog via [RSS feed](https://blog.front-matter.de/atom/) or [newsletter](https://blog.front-matter.de/#/portal/signup)). Or [reach out](mailto:info@rogue-scholar.org) with feedback or suggestions.
+Interesting work ahead for Rogue Scholar in the coming months, so stay tuned (e.g. follow this blog via [RSS feed](https://blog.front-matter.de/atom/) or newsletter). Or [reach out](mailto:info@rogue-scholar.org) with feedback or suggestions.
