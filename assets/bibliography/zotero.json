@@ -121673,43 +121673,6 @@
     }
   },
   {
-    "id": "fennerRogueScholarHas2026c",
-    "type": "article-journal",
-    "abstract": "On December 16 at the Einstein Center Digital Future (ECDF) and virtually via Zoom, the inaugural General Assembly of the Rogue Scholar non-profit organization took place.",
-    "citation-key": "fennerRogueScholarHas2026c",
-    "DOI": "10.53731/5h5mn-gv214",
-    "language": "en",
-    "publisher": "Front Matter",
-    "section": "posts",
-    "source": "front-matter.de",
-    "title": "Rogue Scholar has become a membership organization",
-    "URL": "https://front-matter.de/posts/rogue-scholar-has-become-a-membership-organization/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2027",
-          1,
-          1
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2026",
-          12,
-          21
-        ]
-      ]
-    }
-  },
-  {
     "id": "gilesWikipediaRivalCalls2006",
     "type": "article-journal",
     "citation-key": "gilesWikipediaRivalCalls2006",
@@ -121760,6 +121723,31 @@
       "date-parts": [
         [
           "2008"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "neylonMacmillanInterestingStuff2010",
+    "type": "post-weblog",
+    "citation-key": "neylonMacmillanInterestingStuff2010",
+    "container-title": "Science in the Open",
+    "DOI": "10.59350/1z9rk-0en86",
+    "language": "en",
+    "title": "Macmillan do interesting stuff",
+    "URL": "https://cameronneylon.net/blog/macmillan-do-interesting-stuff/",
+    "author": [
+      {
+        "family": "Neylon",
+        "given": "Cameron"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2010",
+          12,
+          10
         ]
       ]
     }
