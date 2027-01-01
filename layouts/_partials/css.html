@@ -6,7 +6,8 @@
       <link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" crossorigin="anonymous" />
     {{- end }}
   {{- else }}
-    <link rel="stylesheet" href="{{ .RelPermalink }}" />
+    {{- /* With a fingerprint, or a refresh could use an old copy from the cache. */}}
+    <link rel="stylesheet" href="{{ (. | fingerprint).RelPermalink }}" />
   {{- end }}
 {{- else }}
   {{- errorf "assets/css/tailwind.css is missing. Run: tailwindcss -i assets/css/site.css -o assets/css/tailwind.css" }}
