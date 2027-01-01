@@ -11,7 +11,7 @@
   {{- $download := printf "%s?download=1" .file }}
   {{- $js := resources.Get "js/pdf-viewer.js" | minify | fingerprint }}
   <section id="pdf" aria-label="PDF" class="mt-8 scroll-mt-20 text-gray-900 dark:text-gray-100" data-src="{{ .api }}" data-pdfjs="{{ "pdfjs/" | relURL }}">
-    <p class="text-[0.9em]">This post is <a class="{{ $link }}" href="{{ .record }}">archived by Rogue Scholar</a> as <a class="{{ $link }}" href="{{ $download }}">PDF</a>.<span data-note hidden> Viewing it here connects your browser to rogue-scholar.org.</span></p>
+    <p class="text-[0.9em]">This post is <a class="{{ $link }}" href="{{ .record }}">archived by Rogue Scholar</a> as <a class="{{ $link }}" href="{{ $download }}">PDF</a>.</p>
     <button type="button" data-open hidden class="mt-4 cursor-pointer rounded-md bg-green-600 px-4 py-2 text-sm font-medium text-white hover:bg-green-500">View PDF</button>
     <p data-status role="status" class="mt-4 text-sm text-gray-500 empty:hidden dark:text-gray-400"></p>
     <div data-viewer hidden class="mt-4 flex flex-col overflow-hidden rounded-lg bg-white shadow-md h-[80vh] [&:fullscreen]:rounded-none dark:bg-neutral-800">

@@ -126,5 +126,4 @@
   });
 
   openButton.hidden = false;
-  $("[data-note]").hidden = false;
 })();
