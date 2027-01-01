@@ -121634,5 +121634,134 @@
         ]
       ]
     }
+  },
+  {
+    "id": "fennerFrontMatterBlog2026",
+    "type": "article-journal",
+    "abstract": "The Front Matter Blog has migrated from Ghost to Hugo. All DOIs have been updated and old links redirect.",
+    "citation-key": "fennerFrontMatterBlog2026",
+    "DOI": "10.53731/g6esn-r2018",
+    "language": "en",
+    "publisher": "Front Matter",
+    "section": "posts",
+    "source": "front-matter.de",
+    "title": "The Front Matter Blog migrated to Hugo",
+    "URL": "https://front-matter.de/posts/the-front-matter-blog-migrated-to-hugo/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2027",
+          1,
+          1
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerRogueScholarHas2026c",
+    "type": "article-journal",
+    "abstract": "On December 16 at the Einstein Center Digital Future (ECDF) and virtually via Zoom, the inaugural General Assembly of the Rogue Scholar non-profit organization took place.",
+    "citation-key": "fennerRogueScholarHas2026c",
+    "DOI": "10.53731/5h5mn-gv214",
+    "language": "en",
+    "publisher": "Front Matter",
+    "section": "posts",
+    "source": "front-matter.de",
+    "title": "Rogue Scholar has become a membership organization",
+    "URL": "https://front-matter.de/posts/rogue-scholar-has-become-a-membership-organization/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2027",
+          1,
+          1
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          21
+        ]
+      ]
+    }
+  },
+  {
+    "id": "gilesWikipediaRivalCalls2006",
+    "type": "article-journal",
+    "citation-key": "gilesWikipediaRivalCalls2006",
+    "container-title": "Nature",
+    "DOI": "10.1038/443493a",
+    "ISSN": "0028-0836, 1476-4687",
+    "issue": "7111",
+    "journalAbbreviation": "Nature",
+    "language": "en",
+    "page": "493",
+    "source": "DOI.org (Crossref)",
+    "title": "Wikipedia rival calls in the experts",
+    "URL": "https://www.nature.com/articles/443493a",
+    "volume": "443",
+    "author": [
+      {
+        "family": "Giles",
+        "given": "Jim"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2006",
+          10,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "broughtonWikipediaMissingManual2008",
+    "type": "book",
+    "citation-key": "broughtonWikipediaMissingManual2008",
+    "ISBN": "978-0-596-51516-4",
+    "language": "en",
+    "number-of-pages": "477",
+    "publisher": "O'Reilly",
+    "publisher-place": "Sebastopol",
+    "title": "Wikipedia: The Missing Manual",
+    "author": [
+      {
+        "family": "Broughton",
+        "given": "John"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008"
+        ]
+      ]
+    }
   }
 ]
