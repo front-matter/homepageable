@@ -104,7 +104,7 @@ params:
   defter:
     url: https://defter.front-matter.de
 
-  # The list "Front Matter Blog" in listmonk, which emails every new post; l
+  # The list "Front Matter Newsletter" in listmonk, which emails every new post; l
   # preselects it in the form.
   newsletter:
     url: https://listmonk.rogue-scholar.org/subscription/form?l=a35cadef-ae52-41cb-b463-835efc8e5830
