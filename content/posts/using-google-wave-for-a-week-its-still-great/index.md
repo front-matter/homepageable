@@ -21,7 +21,7 @@ license: CC-BY-4.0
 - Ricardo Vidal: [Using Google Wave to surf the streams](https://web.archive.org/web/20150922174142/http://my.biotechlife.net/2009/05/29/using-the-google-wave-to-surf-the-streams/)
 - Me: Google Wave – don't forget the scientists [@fennerGoogleWaveDont2009]
 - Cameron Neylon: [-@neylonOMGThisChanges2009] and [-@neylonGoogleWaveResearch2009]
-- Peter Murray-Rust: [Google Wave first reactions](https://web.archive.org/web/20150922174142/http://wwmm.ch.cam.ac.uk/blogs/murrayrust/?p=2026) and [Google Wave and implications for science](https://web.archive.org/web/20150922174142/http://wwmm.ch.cam.ac.uk/blogs/murrayrust/?p=2032)
+- Peter Murray-Rust: [-@murray-rustGoogleWaveFirst2009] and [-@murray-rustGoogleWaveImplications2009]
 - Björn Brembs: [Will science ride the Google Wave into the 21st century](https://web.archive.org/web/20150922174142/http://bjoern.brembs.net/news.php?item.521.3)
 
 We based our first impressions on the material available online, especially the video of the [Google Wave presentation](https://web.archive.org/web/20150922174142/http://www.youtube.com/watch?v=v_UyVmITiYQ&feature=player_embedded) at Google I/O. The problem is, Wave is currently only available to selected developers, and will not be generally available until the end of the year. Wave is currently not even beta software and was announced now so that third-party developers have enough time to build (and test) extensions to Wave.

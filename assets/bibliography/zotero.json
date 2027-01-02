@@ -121849,5 +121849,281 @@
         ]
       ]
     }
+  },
+  {
+    "id": "murray-rustGoogleWaveImplications",
+    "type": "article-journal",
+    "abstract": "Google Wave (see Google Wave first reactions and links and comments) has clearly wowed a lot of people and this in itself is important. Assuming that a combination of the technology and the excitement turns it into the The Next Big Thing that in itself is world-changing. So I'll assume that it will happen and will sweep the public face of the internet. Nothing is really new and we can find these ideas in Ted Nelson, TimBL and others.",
+    "citation-key": "murray-rustGoogleWaveImplications",
+    "DOI": "10.59350/jk46w-71v92",
+    "language": "en",
+    "source": "rogue-scholar.org",
+    "title": "Google wave and implications for science",
+    "URL": "https://blogs.ch.cam.ac.uk/pmr/2009/06/01/google-wave-and-implications-for-science/",
+    "author": [
+      {
+        "family": "Murray-Rust",
+        "given": "Peter"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2027",
+          1,
+          2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "murray-rustScholarlyHTMLHackfest2011",
+    "type": "post-weblog",
+    "citation-key": "murray-rustScholarlyHTMLHackfest2011",
+    "container-title": "petermr's blog",
+    "DOI": "10.59350/qrhyv-3c967",
+    "language": "en",
+    "title": "Scholarly HTML Hackfest Cambridge UK March",
+    "URL": "https://blogs.ch.cam.ac.uk/pmr/2011/02/09/scholarly-html-hackfest-cambridge-uk-march/",
+    "author": [
+      {
+        "family": "Murray-Rust",
+        "given": "Peter"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2011",
+          2,
+          9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "murray-rustScholarlyHTMLMajor2011",
+    "type": "post-weblog",
+    "citation-key": "murray-rustScholarlyHTMLMajor2011",
+    "container-title": "petermr's blog",
+    "DOI": "10.59350/x0zfj-mn082",
+    "language": "en",
+    "title": "Scholarly HTML – major progress",
+    "URL": "https://blogs.ch.cam.ac.uk/pmr/2011/03/14/scholarly-html-major-progress/",
+    "author": [
+      {
+        "family": "Murray-Rust",
+        "given": "Peter"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2011",
+          3,
+          14
+        ]
+      ]
+    }
+  },
+  {
+    "id": "murray-rustMeritsDemeritsPDF2008",
+    "type": "post-weblog",
+    "citation-key": "murray-rustMeritsDemeritsPDF2008",
+    "container-title": "petermr's blog",
+    "DOI": "10.59350/5ktzz-cpy67",
+    "language": "en",
+    "title": "The merits and demerits of PDF",
+    "URL": "https://blogs.ch.cam.ac.uk/pmr/2008/05/03/the-merits-and-demerits-of-pdf/",
+    "author": [
+      {
+        "family": "Murray-Rust",
+        "given": "Peter"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          5,
+          3
+        ]
+      ]
+    }
+  },
+  {
+    "id": "murray-rustSupplementaryDataMust2010",
+    "type": "post-weblog",
+    "citation-key": "murray-rustSupplementaryDataMust2010",
+    "container-title": "petermr's blog",
+    "DOI": "10.59350/95bs5-64w92",
+    "language": "en",
+    "title": "Supplementary Data must be published somewhere to validate the science",
+    "URL": "https://blogs.ch.cam.ac.uk/pmr/2010/08/15/supplementary-data-must-be-published-somewhere-to-validate-the-science/",
+    "author": [
+      {
+        "family": "Murray-Rust",
+        "given": "Peter"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2010",
+          8,
+          15
+        ]
+      ]
+    }
+  },
+  {
+    "id": "murray-rustBrianMcMahonPublishing2012",
+    "type": "post-weblog",
+    "citation-key": "murray-rustBrianMcMahonPublishing2012",
+    "container-title": "petermr's blog",
+    "DOI": "10.59350/3pdrc-4mc74",
+    "language": "en",
+    "title": "Brian McMahon: Publishing Semantic Crystallography; EVERY science (data) publisher should watch this ALL THE WAY through",
+    "URL": "https://blogs.ch.cam.ac.uk/pmr/2012/01/23/brian-mcmahon-publishing-semantic-crystallography-every-science-data-publisher-should-watch-this-all-the-way-through/",
+    "author": [
+      {
+        "family": "Murray-Rust",
+        "given": "Peter"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2012",
+          1,
+          23
+        ]
+      ]
+    }
+  },
+  {
+    "id": "murray-rustScholarlyHTMLHackfest2011a",
+    "type": "post-weblog",
+    "citation-key": "murray-rustScholarlyHTMLHackfest2011a",
+    "container-title": "petermr's blog",
+    "DOI": "10.59350/cyjvw-jze96",
+    "language": "en",
+    "title": "Scholarly HTML: hackfest and visit of Peter Sefton and Martin Fenner",
+    "URL": "https://blogs.ch.cam.ac.uk/pmr/2011/03/04/scholarly-html-hackfest-and-visit-of-peter-sefton-and-martin-fenner/",
+    "author": [
+      {
+        "family": "Murray-Rust",
+        "given": "Peter"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2011",
+          3,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "murray-rustGalaxyZooMendeley2009",
+    "type": "post-weblog",
+    "citation-key": "murray-rustGalaxyZooMendeley2009",
+    "container-title": "petermr's blog",
+    "DOI": "10.59350/52bgd-4vx31",
+    "language": "en",
+    "title": "Galaxy Zoo at Mendeley",
+    "URL": "https://blogs.ch.cam.ac.uk/pmr/2009/08/22/galaxy-zoo-at-mendeley/",
+    "author": [
+      {
+        "family": "Murray-Rust",
+        "given": "Peter"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          8,
+          22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "murray-rustGoogleWaveImplications2009",
+    "type": "post-weblog",
+    "citation-key": "murray-rustGoogleWaveImplications2009",
+    "container-title": "petermr's blog",
+    "DOI": "10.59350/jk46w-71v92",
+    "language": "en",
+    "title": "Google wave and implications for science",
+    "URL": "https://blogs.ch.cam.ac.uk/pmr/2009/06/01/google-wave-and-implications-for-science/",
+    "author": [
+      {
+        "family": "Murray-Rust",
+        "given": "Peter"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          6,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "murray-rustSpotOn2013AnotherWonderful2013",
+    "type": "post-weblog",
+    "citation-key": "murray-rustSpotOn2013AnotherWonderful2013",
+    "container-title": "petermr's blog",
+    "DOI": "10.59350/wp0jc-kja55",
+    "language": "en",
+    "title": "SpotOn2013: Yet another wonderful meeting",
+    "URL": "https://blogs.ch.cam.ac.uk/pmr/2013/11/10/spoton2013-yet-another-wonderful-meeting/",
+    "author": [
+      {
+        "family": "Murray-Rust",
+        "given": "Peter"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2013",
+          11,
+          10
+        ]
+      ]
+    }
+  },
+  {
+    "id": "murray-rustGoogleWaveFirst2009",
+    "type": "post-weblog",
+    "citation-key": "murray-rustGoogleWaveFirst2009",
+    "container-title": "petermr's blog",
+    "DOI": "10.59350/4myzc-k0k41",
+    "language": "en",
+    "title": "Google Wave first reactions",
+    "URL": "https://blogs.ch.cam.ac.uk/pmr/2009/05/31/google-wave-first-reactions/",
+    "author": [
+      {
+        "family": "Murray-Rust",
+        "given": "Peter"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          5,
+          31
+        ]
+      ]
+    }
   }
 ]

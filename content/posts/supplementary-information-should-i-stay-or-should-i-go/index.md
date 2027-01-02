@@ -25,7 +25,7 @@ On August 11, the Journal of Neuroscience published an [Announcement Regarding S
 - *Christina's LIS Rant*: [Supplemental materials or no?](https://web.archive.org/web/20120524201522/http://scientopia.org/blogs/christinaslisrant/2010/08/12/supplemental-materials-or-no/)
 - *Christina's LIS Rant*: [More questions about supplemental materials](https://web.archive.org/web/20120524201522/http://scientopia.org/blogs/christinaslisrant/2010/08/12/more-questions-about-supplemental-materials/)
 - *Book of Trogool*: [Disrupting with data](https://web.archive.org/web/20120524201522/http://scientopia.org/blogs/bookoftrogool/2010/08/12/disrupting-with-data/)
-- *petermr's blog*: [Supplementary Data must be published somewhere to validate the science](https://web.archive.org/web/20120524201522/http://wwmm.ch.cam.ac.uk/blogs/murrayrust/?p=2540)
+- *petermr's blog*: Supplementary Data must be published somewhere to validate the science [-@murray-rustSupplementaryDataMust2010]
 - *Micro World*: [Where I disagree with Drugmonkey …](https://web.archive.org/web/20120524201522/http://bioenergyrus.blogspot.com/2010/08/where-i-disagree-with-drugmonkey.html)
 - *The Scholarly Kitchen*: [Ending the Supplemental Data "Arms Race](https://web.archive.org/web/20120524201522/http://scholarlykitchen.sspnet.org/2010/08/16/ending-the-supplemental-data-arms-race/)"
 - *Research Remix*: [Supplementary Materials Is A Stopgap For Data Archiving](https://web.archive.org/web/20120524201522/http://researchremix.wordpress.com/2010/08/13/supplementary-materials-is-a-stopgap-for-data-archiving/)

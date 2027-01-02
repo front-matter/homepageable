@@ -27,7 +27,7 @@ The [\#solo13alt](http://www.nature.com/spoton/event/spoton-london-2013-whats-yo
 
 - The mania for measurement - Stephen Curry in the [\#solo13alt](http://www.nature.com/spoton/event/spoton-london-2013-whats-your-number-altmetrics-session/) session
 - Why research assessment is out of control - [Peter Scott](http://www.theguardian.com/education/2013/nov/04/peter-scott-research-excellence-framework)
-- Universities are becoming metrics factories, driven by large corporates - [Peter Murray-Rust](http://blogs.ch.cam.ac.uk/pmr/2013/11/10/spoton2013-yet-another-wonderful-meeting/)
+- Universities are becoming metrics factories, driven by large corporates - Peter Murray-Rust [-@murray-rustSpotOn2013AnotherWonderful2013]
 - The 'real' revolution in science will come when the scientific egosystem gets rid of the credit-imperative - [Jan Velterop](https://twitter.com/Villavelius/status/399157271793762304)
 - Excellence by Nonsense: The Competition for Publications in Modern Science - [Mathias Binswanger](http://book.openingscience.org/basics_background/excellence_by_nonsense/)
 

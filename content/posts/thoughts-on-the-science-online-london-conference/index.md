@@ -26,7 +26,7 @@ Several blog posts have already been written, most notably by Allyson Lister who
 \* [Science Online London: The Beer and Stuff](https://web.archive.org/web/20151002164342/http://network.nature.com/hubs/london/blog/2009/08/23/science-online-london-2009-the-beer-and-stuff) (Nature Network London Blog)
 
 *FringeFrivolous Preconference Event (Jenny Rohn)*\
-\* [Galaxy Zoo at Mendeley](https://web.archive.org/web/20151002164342/http://wwmm.ch.cam.ac.uk/blogs/murrayrust/?p=2220) (petermr's blog)\
+\* Galaxy Zoo at Mendeley [-@murray-rustGalaxyZooMendeley2009] (petermr's blog)\
 \* [Fringe Frivolous and Science Online 2009 Pictures](https://web.archive.org/web/20151002164342/http://www.mendeley.com/blog/academic-life/fringe-frivolous-and-science-online-london-2009-pictures/) (Mendeley Blog)\
 \* [It's a control thing, dummy](https://web.archive.org/web/20151002164342/http://network.nature.com/people/stuffysour/blog/2009/08/24/its-a-control-thing-dummy) (Science behind the scenes)\
 \* [LOLcats and labrats](https://web.archive.org/web/20151002164342/http://network.nature.com/people/eva/blog/2009/08/24/lolcats-and-labrats) (Expression Patterns)\
