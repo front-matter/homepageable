@@ -34519,6 +34519,31 @@
     }
   },
   {
+    "id": "garzaOneStepCloser2017",
+    "type": "post-weblog",
+    "abstract": "You might be wondering, what this pink and green picture illustrates? A few months ago we couldn’t show you this picture; the data that we used to created it, did not exist. And the answer to what this illustrates – this is simply a distorted version...",
+    "citation-key": "garzaOneStepCloser2017",
+    "DOI": "10.5438/0000-02zn",
+    "note": "publisher: DataCite",
+    "title": "One step closer towards instant DOI search results",
+    "URL": "https://blog.datacite.org/docker-solr/",
+    "author": [
+      {
+        "family": "Garza",
+        "given": "Kristian"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2017",
+          4,
+          25
+        ]
+      ]
+    }
+  },
+  {
     "id": "starrNewDataCiteMetadata2017",
     "type": "post-weblog",
     "abstract": "The DataCite Metadata Schema 4.1 has been released today. If the 4.1 release has a theme, it is support for software citation. The DataCite Metadata Working Group addressed this topic in response to increasing interest within the community, including...",
@@ -35309,27 +35334,6 @@
           "2018",
           2,
           10
-        ]
-      ]
-    }
-  },
-  {
-    "id": "TsinghuaUniversityLibrary",
-    "type": "webpage",
-    "abstract": "DataCite is delighted to welcome the Tsinghua University Library to the DataCite community! The Tsinghua University Library supports the University’s mission of education and research. It engages with the ongoing environment to deliver world-class...",
-    "citation-key": "TsinghuaUniversityLibrary",
-    "container-title": "DataCite Blog",
-    "genre": "website",
-    "language": "en",
-    "license": "CC-BY",
-    "title": "The Tsinghua University Library joins DataCite",
-    "URL": "http://localhost:4567/the-tsinghua-university-library-joins-datacite/",
-    "accessed": {
-      "date-parts": [
-        [
-          "2016",
-          12,
-          25
         ]
       ]
     }
@@ -36210,6 +36214,68 @@
     }
   },
   {
+    "id": "eisenImplementingPublishThen2020",
+    "type": "article-journal",
+    "abstract": "From July 2021 eLife will only review manuscripts already published as preprints, and will focus its editorial process on producing public reviews to be posted alongside the preprints.",
+    "citation-key": "eisenImplementingPublishThen2020",
+    "container-title": "eLife",
+    "DOI": "10.7554/elife.64910",
+    "ISSN": "2050-084X",
+    "language": "en",
+    "license": "http://creativecommons.org/licenses/by/4.0/",
+    "page": "e64910",
+    "PMID": "33258772",
+    "publisher": "eLife Sciences Publications, Ltd",
+    "source": "eLife",
+    "title": "Implementing a \"publish, then review\" model of publishing",
+    "URL": "https://elifesciences.org/articles/64910",
+    "volume": "9",
+    "author": [
+      {
+        "family": "Eisen",
+        "given": "Michael B"
+      },
+      {
+        "family": "Akhmanova",
+        "given": "Anna"
+      },
+      {
+        "family": "Behrens",
+        "given": "Timothy E"
+      },
+      {
+        "family": "Harper",
+        "given": "Diane M"
+      },
+      {
+        "family": "Weigel",
+        "given": "Detlef"
+      },
+      {
+        "family": "Zaidi",
+        "given": "Mone"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2021",
+          6,
+          27
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2020",
+          12,
+          1
+        ]
+      ]
+    }
+  },
+  {
     "id": "neylonItsNotFilter2011",
     "type": "article-journal",
     "abstract": "Article: It’s not filter failure, it’s a discovery deficit",
@@ -36373,31 +36439,6 @@
           "2017",
           10,
           28
-        ]
-      ]
-    }
-  },
-  {
-    "id": "garzaOneStepCloser2017",
-    "type": "post-weblog",
-    "abstract": "You might be wondering, what this pink and green picture illustrates? A few months ago we couldn’t show you this picture; the data that we used to created it, did not exist. And the answer to what this illustrates – this is simply a distorted version...",
-    "citation-key": "garzaOneStepCloser2017",
-    "DOI": "10.5438/0000-02zn",
-    "note": "publisher: DataCite",
-    "title": "One step closer towards instant DOI search results",
-    "URL": "https://blog.datacite.org/docker-solr/",
-    "author": [
-      {
-        "family": "Garza",
-        "given": "Kristian"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2017",
-          4,
-          25
         ]
       ]
     }
@@ -37763,17 +37804,19 @@
     }
   },
   {
-    "id": "DataCiteCommons",
+    "id": "ASAPbioAcceleratingScience",
     "type": "webpage",
-    "citation-key": "DataCiteCommons",
-    "title": "DataCite Commons",
-    "URL": "http://localhost:3000/?query=",
+    "citation-key": "ASAPbioAcceleratingScience",
+    "container-title": "ASAPbio",
+    "language": "en-US",
+    "title": "ASAPbio – Accelerating Science and Publication in Biology",
+    "URL": "https://asapbio.org/",
     "accessed": {
       "date-parts": [
         [
-          "2020",
+          "2021",
           6,
-          7
+          14
         ]
       ]
     }
@@ -39007,6 +39050,47 @@
     }
   },
   {
+    "id": "manghiOpenAIREResearchGraph2019a",
+    "type": "speech",
+    "abstract": "Slides presented at the International Open Science conference in Berlin (20 March 2019). The presentation is about the OpenAIRE activities to foster and support the implementation of Open Science practices, focusing on the work for the materialisation of an open metadata research graph of interlinked scientific products, with access rights information, linked to funding information and research communities. The aim is to build a high quality, trusted, public, open science graph on top of which different types of services can be built, for example for monitoring research impact and research assessment.",
+    "citation-key": "manghiOpenAIREResearchGraph2019a",
+    "container-title": "Zenodo (CERN European Organization for Nuclear Research)",
+    "DOI": "10.5281/zenodo.2600275",
+    "language": "en",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "note": "source: DOI.org (Datacite)\npublisher: Zenodo",
+    "title": "The OpenAIRE Research Graph - Opportunities and challenges for science",
+    "URL": "https://zenodo.org/record/2600275",
+    "contributor": [
+      {
+        "family": "Manghi",
+        "given": "Paolo"
+      },
+      {
+        "family": "Bardi",
+        "given": "Alessia"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2023",
+          7,
+          2
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2019",
+          3,
+          20
+        ]
+      ]
+    }
+  },
+  {
     "id": "fennerFREYAWebinarPID2020",
     "type": "speech",
     "abstract": "This is a recording and the slides of the presentations from the FREYA webinar on the PID Graph in Practice Jupyter Notebook demonstration.",
@@ -39281,68 +39365,6 @@
           "2023",
           3,
           9
-        ]
-      ]
-    }
-  },
-  {
-    "id": "eisenImplementingPublishThen2020",
-    "type": "article-journal",
-    "abstract": "From July 2021 eLife will only review manuscripts already published as preprints, and will focus its editorial process on producing public reviews to be posted alongside the preprints.",
-    "citation-key": "eisenImplementingPublishThen2020",
-    "container-title": "eLife",
-    "DOI": "10.7554/elife.64910",
-    "ISSN": "2050-084X",
-    "language": "en",
-    "license": "http://creativecommons.org/licenses/by/4.0/",
-    "page": "e64910",
-    "PMID": "33258772",
-    "publisher": "eLife Sciences Publications, Ltd",
-    "source": "eLife",
-    "title": "Implementing a \"publish, then review\" model of publishing",
-    "URL": "https://elifesciences.org/articles/64910",
-    "volume": "9",
-    "author": [
-      {
-        "family": "Eisen",
-        "given": "Michael B"
-      },
-      {
-        "family": "Akhmanova",
-        "given": "Anna"
-      },
-      {
-        "family": "Behrens",
-        "given": "Timothy E"
-      },
-      {
-        "family": "Harper",
-        "given": "Diane M"
-      },
-      {
-        "family": "Weigel",
-        "given": "Detlef"
-      },
-      {
-        "family": "Zaidi",
-        "given": "Mone"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2021",
-          6,
-          27
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2020",
-          12,
-          1
         ]
       ]
     }
@@ -40890,6 +40912,40 @@
     }
   },
   {
+    "id": "daslerDataCite2018Wrapup2018a",
+    "type": "post-weblog",
+    "abstract": "First, a big pat on the back for last year 2018 saw a lot of changes at DataCite. We went from 5 employees to 8, and we released several new things, both visible and not-so-visible. Here are the highlights from a product release perspective. DOI and...",
+    "citation-key": "daslerDataCite2018Wrapup2018a",
+    "DOI": "10.5438/bckb-qy95",
+    "note": "version: 1.0\npublisher: DataCite",
+    "title": "DataCite 2018 Wrap-up and 2019 Preview",
+    "URL": "https://blog.datacite.org/2019-preview/",
+    "author": [
+      {
+        "family": "Dasler",
+        "given": "Robin"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2023",
+          7,
+          2
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2018",
+          12,
+          18
+        ]
+      ]
+    }
+  },
+  {
     "id": "lowenbergItsTimeMake2018a",
     "type": "post-weblog",
     "abstract": "One year into our Sloan funded Make Data Count project, we are proud to release Version 1 of standardized data usage and citation metrics! As a community that values research data it is important for us to have a standard and fair way to compare metrics...",
@@ -42197,24 +42253,6 @@
           "2021",
           6,
           27
-        ]
-      ]
-    }
-  },
-  {
-    "id": "ASAPbioAcceleratingScience",
-    "type": "webpage",
-    "citation-key": "ASAPbioAcceleratingScience",
-    "container-title": "ASAPbio",
-    "language": "en-US",
-    "title": "ASAPbio – Accelerating Science and Publication in Biology",
-    "URL": "https://asapbio.org/",
-    "accessed": {
-      "date-parts": [
-        [
-          "2021",
-          6,
-          14
         ]
       ]
     }
@@ -44044,47 +44082,6 @@
           "2017",
           1,
           30
-        ]
-      ]
-    }
-  },
-  {
-    "id": "manghiOpenAIREResearchGraph2019a",
-    "type": "speech",
-    "abstract": "Slides presented at the International Open Science conference in Berlin (20 March 2019). The presentation is about the OpenAIRE activities to foster and support the implementation of Open Science practices, focusing on the work for the materialisation of an open metadata research graph of interlinked scientific products, with access rights information, linked to funding information and research communities. The aim is to build a high quality, trusted, public, open science graph on top of which different types of services can be built, for example for monitoring research impact and research assessment.",
-    "citation-key": "manghiOpenAIREResearchGraph2019a",
-    "container-title": "Zenodo (CERN European Organization for Nuclear Research)",
-    "DOI": "10.5281/zenodo.2600275",
-    "language": "en",
-    "license": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
-    "note": "source: DOI.org (Datacite)\npublisher: Zenodo",
-    "title": "The OpenAIRE Research Graph - Opportunities and challenges for science",
-    "URL": "https://zenodo.org/record/2600275",
-    "contributor": [
-      {
-        "family": "Manghi",
-        "given": "Paolo"
-      },
-      {
-        "family": "Bardi",
-        "given": "Alessia"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2023",
-          7,
-          2
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2019",
-          3,
-          20
         ]
       ]
     }
@@ -46578,40 +46575,6 @@
     }
   },
   {
-    "id": "daslerDataCite2018Wrapup2018a",
-    "type": "post-weblog",
-    "abstract": "First, a big pat on the back for last year 2018 saw a lot of changes at DataCite. We went from 5 employees to 8, and we released several new things, both visible and not-so-visible. Here are the highlights from a product release perspective. DOI and...",
-    "citation-key": "daslerDataCite2018Wrapup2018a",
-    "DOI": "10.5438/bckb-qy95",
-    "note": "version: 1.0\npublisher: DataCite",
-    "title": "DataCite 2018 Wrap-up and 2019 Preview",
-    "URL": "https://blog.datacite.org/2019-preview/",
-    "author": [
-      {
-        "family": "Dasler",
-        "given": "Robin"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2023",
-          7,
-          2
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2018",
-          12,
-          18
-        ]
-      ]
-    }
-  },
-  {
     "id": "unbekanntHannoverBlickAuf1931",
     "type": "graphic",
     "citation-key": "unbekanntHannoverBlickAuf1931",
@@ -47395,6 +47358,56 @@
           "2013",
           5,
           15
+        ]
+      ]
+    }
+  },
+  {
+    "id": "AdminCLIDoesnt",
+    "type": "webpage",
+    "abstract": "I went through the 1-click Digital Ocean install process and everything seems to be working except for the Admin CLI. When I first attempted to run: RAILS_ENV=production bin/tootctl accounts modify...",
+    "citation-key": "AdminCLIDoesnt",
+    "container-title": "GitHub",
+    "language": "en",
+    "title": "Admin CLI doesn't work out of the box for 1-click Digital Ocean installs · mastodon/mastodon · Discussion #18137",
+    "URL": "https://github.com/mastodon/mastodon/discussions/18137",
+    "accessed": {
+      "date-parts": [
+        [
+          "2023",
+          8,
+          21
+        ]
+      ]
+    }
+  },
+  {
+    "id": "EvidencebasedMedicine2023",
+    "type": "entry-encyclopedia",
+    "abstract": "Evidence-based medicine (EBM) is \"the conscientious, explicit and judicious use of current best evidence in making decisions about the care of individual patients\". The aim of EBM is to integrate the experience of the clinician, the values of the patient, and the best available scientific information to guide decision-making about clinical management. The term was originally used to describe an approach to teaching the practice of medicine and improving decisions by individual physicians about individual patients.",
+    "citation-key": "EvidencebasedMedicine2023",
+    "container-title": "Wikipedia",
+    "language": "en",
+    "license": "Creative Commons Attribution-ShareAlike License",
+    "note": "Page Version ID: 1168875604",
+    "source": "Wikipedia",
+    "title": "Evidence-based medicine",
+    "URL": "https://en.wikipedia.org/w/index.php?title=Evidence-based_medicine&oldid=1168875604",
+    "accessed": {
+      "date-parts": [
+        [
+          "2023",
+          8,
+          12
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2023",
+          8,
+          5
         ]
       ]
     }
@@ -51500,6 +51513,47 @@
     }
   },
   {
+    "id": "silenPublishPerish1971",
+    "type": "article-journal",
+    "citation-key": "silenPublishPerish1971",
+    "container-title": "Archives of Surgery",
+    "DOI": "10.1001/archsurg.1971.01350070027002",
+    "ISSN": "0004-0010",
+    "issue": "1",
+    "journalAbbreviation": "Arch Surg",
+    "language": "en",
+    "page": "1",
+    "publisher": "American Medical Association (AMA)",
+    "source": "DOI.org (Crossref)",
+    "title": "Publish or Perish",
+    "URL": "http://archsurg.jamanetwork.com/article.aspx?doi=10.1001/archsurg.1971.01350070027002",
+    "volume": "103",
+    "author": [
+      {
+        "family": "SILEN",
+        "given": "WILLIAM"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2024",
+          8,
+          26
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "1971",
+          7,
+          1
+        ]
+      ]
+    }
+  },
+  {
     "id": "bilderPrinciplesOpenScholarly2020b",
     "type": "article-journal",
     "citation-key": "bilderPrinciplesOpenScholarly2020b",
@@ -52513,6 +52567,43 @@
     }
   },
   {
+    "id": "moosaPublishPerishOrigin2018",
+    "type": "chapter",
+    "citation-key": "moosaPublishPerishOrigin2018",
+    "container-title": "Publish or Perish",
+    "DOI": "10.4337/9781786434937.00007",
+    "ISBN": "978-1-78643-493-7",
+    "language": "en",
+    "page": "1-17",
+    "publisher": "Edward Elgar Publishing",
+    "source": "DOI.org (Crossref)",
+    "title": "Publish or perish: Origin and perceived benefits",
+    "title-short": "Publish or perish",
+    "URL": "https://www.elgaronline.com/view/9781786434920/chapter01.xhtml",
+    "container-author": [
+      {
+        "family": "Moosa",
+        "given": "Imad"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2024",
+          8,
+          26
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2018"
+        ]
+      ]
+    }
+  },
+  {
     "id": "moosaPublishPerish2018",
     "type": "book",
     "citation-key": "moosaPublishPerish2018",
@@ -52892,56 +52983,6 @@
     }
   },
   {
-    "id": "AdminCLIDoesnt",
-    "type": "webpage",
-    "abstract": "I went through the 1-click Digital Ocean install process and everything seems to be working except for the Admin CLI. When I first attempted to run: RAILS_ENV=production bin/tootctl accounts modify...",
-    "citation-key": "AdminCLIDoesnt",
-    "container-title": "GitHub",
-    "language": "en",
-    "title": "Admin CLI doesn't work out of the box for 1-click Digital Ocean installs · mastodon/mastodon · Discussion #18137",
-    "URL": "https://github.com/mastodon/mastodon/discussions/18137",
-    "accessed": {
-      "date-parts": [
-        [
-          "2023",
-          8,
-          21
-        ]
-      ]
-    }
-  },
-  {
-    "id": "EvidencebasedMedicine2023",
-    "type": "entry-encyclopedia",
-    "abstract": "Evidence-based medicine (EBM) is \"the conscientious, explicit and judicious use of current best evidence in making decisions about the care of individual patients\". The aim of EBM is to integrate the experience of the clinician, the values of the patient, and the best available scientific information to guide decision-making about clinical management. The term was originally used to describe an approach to teaching the practice of medicine and improving decisions by individual physicians about individual patients.",
-    "citation-key": "EvidencebasedMedicine2023",
-    "container-title": "Wikipedia",
-    "language": "en",
-    "license": "Creative Commons Attribution-ShareAlike License",
-    "note": "Page Version ID: 1168875604",
-    "source": "Wikipedia",
-    "title": "Evidence-based medicine",
-    "URL": "https://en.wikipedia.org/w/index.php?title=Evidence-based_medicine&oldid=1168875604",
-    "accessed": {
-      "date-parts": [
-        [
-          "2023",
-          8,
-          12
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2023",
-          8,
-          5
-        ]
-      ]
-    }
-  },
-  {
     "id": "atwoliCallEmergencyAction2021",
     "type": "article-journal",
     "citation-key": "atwoliCallEmergencyAction2021",
@@ -53210,172 +53251,6 @@
         [
           "2024",
           6,
-          12
-        ]
-      ]
-    }
-  },
-  {
-    "id": "DataPrivacyHandbook",
-    "type": "book",
-    "abstract": "This is the July 2024 release of the Data Privacy Handbook. About The Data Privacy Handbook is a practical guide on handling personal data in scientific research, primarily written for Utrecht University researchers and research support staff in the Netherlands. It is an initiative of Research Data Management Support, in collaboration with privacy and data experts at Utrecht University. The Data Privacy Handbook consists of: A knowledge base which explains how the EU General Data Protection Regulation (GDPR, Dutch: Algemene Verordening Gegevensbescherming) applies to scientific research, including guidelines and good practices in carrying out GDPR-compliant scientific research; An overview of privacy-enhancing techniques & tools and practical guidance on their implementation; Use Cases in the form of research projects with privacy-related issues, for which a reusable solution (e.g., tool, workflow) is shared. Please find the most up-to-date version of the Data Privacy Handbook here: https://uu.nl/privacyhandbook. What's Changed (v2023.11.24 vs. v2024.05.07) Add 10 steps towards privacy compliance to Get started chapter by @DorienHuijser in https://github.com/UtrechtUniversity/dataprivacyhandbook/pull/91 Update data breach links, small reformulations, EC decision aid to Design chapter by @DorienHuijser in https://github.com/UtrechtUniversity/dataprivacyhandbook/pull/92 Add DOI to rendered Handbook + rephrasing of When to use consent by @DorienHuijser in https://github.com/UtrechtUniversity/dataprivacyhandbook/pull/94 Add contributors by @DorienHuijser in https://github.com/UtrechtUniversity/dataprivacyhandbook/pull/95 Small fixes, add Interview scenario (first version) by @DorienHuijser in https://github.com/UtrechtUniversity/dataprivacyhandbook/pull/100 add contributors, update link by @DorienHuijser in https://github.com/UtrechtUniversity/dataprivacyhandbook/pull/101 Full Changelog: https://github.com/UtrechtUniversity/dataprivacyhandbook/compare/v2023.11.24...v2024.05.07 What's Changed (v2024.05.07 vs. v2024.07.12) This release contains a small fix of the Zenodo metadata compared to the previous July 2024 release. Full Changelog: https://github.com/UtrechtUniversity/dataprivacyhandbook/compare/v2024.05.07...v2024.07.12",
-    "citation-key": "DataPrivacyHandbook",
-    "DOI": "10.5281/zenodo.12731721",
-    "language": "en",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "note": "container-title: Zenodo (CERN European Organization for Nuclear Research)",
-    "publisher": "Zenodo",
-    "source": "localhost",
-    "title": "Data Privacy Handbook",
-    "URL": "https://localhost/records/0n0ng-cjw84",
-    "author": [
-      {
-        "family": "Research Data Management Support",
-        "given": ""
-      },
-      {
-        "family": "Dorien Huijser",
-        "given": ""
-      },
-      {
-        "family": "Neha Moopen",
-        "given": ""
-      },
-      {
-        "family": "Jacques Flores",
-        "given": ""
-      },
-      {
-        "family": "Mercedes Beltrán",
-        "given": ""
-      },
-      {
-        "family": "Kasper de Bruijn",
-        "given": ""
-      },
-      {
-        "family": "Johathan de Bruin",
-        "given": ""
-      },
-      {
-        "family": "Desiree Capel",
-        "given": ""
-      },
-      {
-        "family": "Freek Dijkstra",
-        "given": ""
-      },
-      {
-        "family": "Jonas Folkers",
-        "given": ""
-      },
-      {
-        "family": "Andreas Franzke",
-        "given": ""
-      },
-      {
-        "family": "Joris de Graaf",
-        "given": ""
-      },
-      {
-        "family": "Saskia van den Hout",
-        "given": ""
-      },
-      {
-        "family": "Frans Huigen",
-        "given": ""
-      },
-      {
-        "family": "Rik D.T. Janssen",
-        "given": ""
-      },
-      {
-        "family": "Katharina Jovic",
-        "given": ""
-      },
-      {
-        "family": "Leon Kessels",
-        "given": ""
-      },
-      {
-        "family": "Sanne Kleerebezem",
-        "given": ""
-      },
-      {
-        "family": "Danny de Koning-van Nieuwamerongen",
-        "given": ""
-      },
-      {
-        "family": "Pieter Sebastiaan de Lange",
-        "given": ""
-      },
-      {
-        "family": "Frans de Liagre Böhl",
-        "given": ""
-      },
-      {
-        "family": "Maisam Mohammadi Dadkan",
-        "given": ""
-      },
-      {
-        "family": "Lea Massé",
-        "given": ""
-      },
-      {
-        "family": "Pascal Pas",
-        "given": ""
-      },
-      {
-        "family": "Francisco Romero Pastrana",
-        "given": ""
-      },
-      {
-        "family": "Johanneke Siljee",
-        "given": ""
-      },
-      {
-        "family": "Maarten Schermer",
-        "given": ""
-      },
-      {
-        "family": "Raoul Schram",
-        "given": ""
-      },
-      {
-        "family": "Ron Scholten",
-        "given": ""
-      },
-      {
-        "family": "Garrett Speed",
-        "given": ""
-      },
-      {
-        "family": "Thom Volker",
-        "given": ""
-      },
-      {
-        "family": "Martine de Vos",
-        "given": ""
-      },
-      {
-        "family": "Felix Weijdema",
-        "given": ""
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2024",
-          11,
-          21
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2024",
-          7,
           12
         ]
       ]
@@ -56163,47 +56038,6 @@
     }
   },
   {
-    "id": "silenPublishPerish1971",
-    "type": "article-journal",
-    "citation-key": "silenPublishPerish1971",
-    "container-title": "Archives of Surgery",
-    "DOI": "10.1001/archsurg.1971.01350070027002",
-    "ISSN": "0004-0010",
-    "issue": "1",
-    "journalAbbreviation": "Arch Surg",
-    "language": "en",
-    "page": "1",
-    "publisher": "American Medical Association (AMA)",
-    "source": "DOI.org (Crossref)",
-    "title": "Publish or Perish",
-    "URL": "http://archsurg.jamanetwork.com/article.aspx?doi=10.1001/archsurg.1971.01350070027002",
-    "volume": "103",
-    "author": [
-      {
-        "family": "SILEN",
-        "given": "WILLIAM"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2024",
-          8,
-          26
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "1971",
-          7,
-          1
-        ]
-      ]
-    }
-  },
-  {
     "id": "superchiToolsUsedAssess2019",
     "type": "article-journal",
     "citation-key": "superchiToolsUsedAssess2019",
@@ -56863,6 +56697,94 @@
           "2024",
           12,
           22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "NWODebateSeries2025",
+    "type": "webpage",
+    "abstract": "Figures show a relatively stable level of trust in technology and science, yet the credibility of existing institutions – including science – is increasingly being questioned. What does this mean for science? And does something need to change? These were some of the questions discussed at the NWO debate on Monday, 14 April.",
+    "citation-key": "NWODebateSeries2025",
+    "language": "en",
+    "title": "NWO debate series: ‘Science needs to take a long, hard look in the mirror’ | NWO",
+    "title-short": "NWO debate series",
+    "URL": "https://www.nwo.nl/en/news/nwo-debate-series-science-needs-to-take-a-long-hard-look-in-the-mirror",
+    "accessed": {
+      "date-parts": [
+        [
+          "2025",
+          5,
+          12
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          4,
+          16
+        ]
+      ]
+    }
+  },
+  {
+    "id": "STANDSCIENCE",
+    "type": "webpage",
+    "abstract": "Because science is for everyone.",
+    "citation-key": "STANDSCIENCE",
+    "container-title": "STAND UP FOR SCIENCE",
+    "language": "en-US",
+    "title": "STAND UP FOR SCIENCE",
+    "URL": "https://standupforscience2025.org/",
+    "accessed": {
+      "date-parts": [
+        [
+          "2025",
+          5,
+          12
+        ]
+      ]
+    }
+  },
+  {
+    "id": "chughScienceSiegeOpen2025",
+    "type": "post-weblog",
+    "abstract": "Worldwide, science is under attack by anti-scientific movements. The new US administration has thrown the entire academy into chaos, threatening global health. This article is a call for the open science community to practice what it preaches and lead by example in defending science.",
+    "citation-key": "chughScienceSiegeOpen2025",
+    "container-title": "Upstream",
+    "DOI": "10.54900/eher5-hdf87",
+    "language": "en",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Science is Under Siege: The Open Science Community Must Act and Lead by Example",
+    "title-short": "Science is Under Siege",
+    "URL": "https://upstream.force11.org/open-science-call-to-act",
+    "author": [
+      {
+        "family": "Chugh",
+        "given": "Mayank"
+      },
+      {
+        "family": "Coates",
+        "given": "Jonny"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2025",
+          5,
+          12
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          2,
+          12
         ]
       ]
     }
@@ -57681,43 +57603,6 @@
     }
   },
   {
-    "id": "moosaPublishPerishOrigin2018",
-    "type": "chapter",
-    "citation-key": "moosaPublishPerishOrigin2018",
-    "container-title": "Publish or Perish",
-    "DOI": "10.4337/9781786434937.00007",
-    "ISBN": "978-1-78643-493-7",
-    "language": "en",
-    "page": "1-17",
-    "publisher": "Edward Elgar Publishing",
-    "source": "DOI.org (Crossref)",
-    "title": "Publish or perish: Origin and perceived benefits",
-    "title-short": "Publish or perish",
-    "URL": "https://www.elgaronline.com/view/9781786434920/chapter01.xhtml",
-    "container-author": [
-      {
-        "family": "Moosa",
-        "given": "Imad"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2024",
-          8,
-          26
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2018"
-        ]
-      ]
-    }
-  },
-  {
     "id": "fennerTechnicalConsiderationsOrganization2016b",
     "type": "report",
     "abstract": "Organizational identifiers are needed to help solve the affiliation use case in scholarlycommunication, i.e., which research outputs are produced by researchers affiliated to aparticular institution. Organizations need to be involved in changes to the organization identifierand associated metadata, including splitting or merging of organizations, and information aboutsub-organizations. Organizational identifiers must follow established best practices forpersistent identifiers, including the linking to other organization identifiers and other resources inthe metadata. This paper was prepared jointly by Crossref, DataCite, and ORCID andsummarizes technical use cases for an organizational identifier system, and our understandingof priorities based on community consultations carried out over the course of the past year.",
@@ -57841,6 +57726,51 @@
           "2025",
           6,
           18
+        ]
+      ]
+    }
+  },
+  {
+    "id": "metinComprehensiveBioinformaticAnalysis",
+    "type": "article-journal",
+    "abstract": "AbstractBackgroundGastric cancer is one of the deadliest cancers, currently available therapies have limited success. Cancer-associated fibroblasts (CAFs) are pivotal cells in the stroma of gastric tumors posing a great risk for progression and chemoresistance. The poor prognostic signature for CAFs is not clear in gastric cancer, and drugs that target CAFs are lacking in the clinic. In this study, we aim to identify a poor prognostic gene signature for CAFs, targeting which may increase the therapeutic success in gastric cancer.MethodsWe analyzed four GEO datasets with a network-based approach and validated key CAF markers in The Cancer Genome Atlas (TCGA) and The Asian Cancer Research Group (ACRG) cohorts. We implemented stepwise multivariate Cox regression guided by a pan-cancer analysis in TCGA to identify a poor prognostic gene signature for CAF infiltration in gastric cancer. Lastly, we conducted a database search for drugs targeting the signature genes.ResultsOur study revealed theCOL1A1, COL1A2, COL3A1, COL5A1, FN1, andSPARCas the key CAF markers in gastric cancer. Analysis of the TCGA and ACRG cohorts validated their upregulation and poor prognostic significance. The stepwise multivariate Cox regression elucidatedCOL1A1andCOL5A1, together withITGA4, Emilin1, andTSPAN9as poor prognostic signature genes for CAF infiltration. The search on drug databases revealed collagenaseclostridium histolyticum, ocriplasmin, halofuginone, natalizumab, firategrast, and BIO-1211 as the potential drugs for further investigation.ConclusionsOur study demonstrated the central role of extracellular matrix components secreted and remodeled by CAFs in gastric cancer. The gene signature we identified in this study carries high potential as a predictive tool for poor prognosis in gastric cancer patients. Elucidating the mechanisms by which the signature genes contribute to poor patient outcomes can lead to the discovery of more potent molecular-targeted agents and increase the therapeutic success in gastric cancer.",
+    "citation-key": "metinComprehensiveBioinformaticAnalysis",
+    "container-title": "BMC Cancer",
+    "DOI": "10.1186/s12885-022-09736-5",
+    "ISSN": "1471-2407",
+    "issue": "1",
+    "language": "de",
+    "license": "https://creativecommons.org/licenses/by/4.0",
+    "PMID": "35739492",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "Comprehensive bioinformatic analysis reveals a cancer-associated fibroblast gene signature as a poor prognostic factor and potential therapeutic target in gastric cancer",
+    "URL": "https://bmccancer.biomedcentral.com/articles/10.1186/s12885-022-09736-5",
+    "volume": "22",
+    "author": [
+      {
+        "family": "Ucaryilmaz Metin",
+        "given": "Cemre"
+      },
+      {
+        "family": "Ozcan",
+        "given": "Gulnihal"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          7,
+          7
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2022",
+          6,
+          23
         ]
       ]
     }
@@ -58069,6 +57999,123 @@
       "date-parts": [
         [
           "2019"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "stephensImprovedLatitudinalCarbon2026",
+    "type": "article-journal",
+    "abstract": "Robust information on the spatial distribution of global carbon fluxes is required to project the future trajectory of carbon-climate feedback effects and atmospheric CO\n                    2\n                    concentrations. Estimates of the latitudinal partitioning of carbon fluxes from top-down atmospheric CO\n                    2\n                    inverse models currently diverge widely, because of methodological limitations or systematic biases in models or observations. We use airborne CO\n                    2\n                    observations from the NASA Atmospheric Tomography Mission to evaluate and refine inverse model estimates from the Orbiting Carbon Observatory version 10 Model Intercomparison Project of total CO\n                    2\n                    exchange for the two-year period of June 2016–May 2018. Applying emergent concentration-flux relationships as constraints reduces zonal total flux uncertainties by 46 to 56% relative to the full v10 MIP ensemble and by 17 to 28% relative to the subset excluding satellite observations over ocean. Subtracting independent estimates of fossil-fuel emissions and air-sea gas exchange results in residual land fluxes with a large northern extratropical sink, a small southern extratropical sink, and a small tropical source. The airborne-derived tropical land source disagrees with a large tropical land sink from process-based terrestrial models combined with estimates of land use emissions and river fluxes, representing an important challenge for our understanding of the global carbon cycle. The large implied northern extratropical sink can be explained either by underestimated land uptake by process models or a combination of process model bias and overestimated fossil fuel emissions.",
+    "citation-key": "stephensImprovedLatitudinalCarbon2026",
+    "container-title": "Proceedings of the National Academy of Sciences",
+    "DOI": "10.1073/pnas.2523984123",
+    "ISSN": "0027-8424",
+    "issue": "25",
+    "language": "en",
+    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+    "PMID": "42296356",
+    "publisher": "National Academy of Sciences",
+    "source": "Crossref",
+    "title": "Improved latitudinal carbon budgets from global airborne surveys",
+    "URL": "https://pnas.org/doi/10.1073/pnas.2523984123",
+    "volume": "123",
+    "author": [
+      {
+        "family": "Stephens",
+        "given": "Britton B."
+      },
+      {
+        "family": "Jin",
+        "given": "Yuming"
+      },
+      {
+        "family": "Sweeney",
+        "given": "Colm"
+      },
+      {
+        "family": "McKain",
+        "given": "Kathryn"
+      },
+      {
+        "family": "Gaubert",
+        "given": "Benjamin"
+      },
+      {
+        "family": "Baker",
+        "given": "David F."
+      },
+      {
+        "family": "Basu",
+        "given": "Sourish"
+      },
+      {
+        "family": "Bertolacci",
+        "given": "Michael"
+      },
+      {
+        "family": "Chevallier",
+        "given": "Frédéric"
+      },
+      {
+        "family": "Commane",
+        "given": "Róisín"
+      },
+      {
+        "family": "Crowell",
+        "given": "Sean"
+      },
+      {
+        "family": "Deng",
+        "given": "Feng"
+      },
+      {
+        "family": "Johnson",
+        "given": "Matthew S."
+      },
+      {
+        "family": "Keeling",
+        "given": "Ralph F."
+      },
+      {
+        "family": "Liu",
+        "given": "Junjie"
+      },
+      {
+        "family": "Liu",
+        "given": "Zhiqiang"
+      },
+      {
+        "family": "Maity",
+        "given": "Suman"
+      },
+      {
+        "family": "Morgan",
+        "given": "Eric J."
+      },
+      {
+        "family": "Patra",
+        "given": "Prabir"
+      },
+      {
+        "family": "Philip",
+        "given": "Sajeev"
+      },
+      {
+        "family": "Wofsy",
+        "given": "Steven C."
+      },
+      {
+        "family": "Zammit-Mangion",
+        "given": "Andrew"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2026",
+          6,
+          15
         ]
       ]
     }
@@ -58431,6 +58478,252 @@
           "2018",
           2,
           27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "10.1038/sdata.2016.18",
+    "type": "article-journal",
+    "abstract": "Abstract There is an urgent need to improve the infrastructure supporting the reuse of scholarly data. A diverse set of stakeholders—representing academia, industry, funding agencies, and scholarly publishers—have come together to design and jointly endorse a concise and measureable set of principles that we refer to as the FAIR Data Principles. The intent is that these may act as a guideline for those wishing to enhance the reusability of their data holdings. Distinct from peer initiatives that focus on the human scholar, the FAIR Principles put specific emphasis on enhancing the ability of machines to automatically find and use the data, in addition to supporting its reuse by individuals. This Comment is the first formal publication of the FAIR Principles, and includes the rationale behind them, and some exemplar implementations in the community.",
+    "citation-key": "10.1038/sdata.2016.18",
+    "container-title": "Scientific Data",
+    "DOI": "10.1038/sdata.2016.18",
+    "ISSN": "2052-4463",
+    "issue": "1",
+    "language": "en",
+    "license": "https://creativecommons.org/licenses/by/4.0",
+    "PMID": "26978244",
+    "PMCID": "https://www.ncbi.nlm.nih.gov/pmc/articles/4792175",
+    "publisher": "Springer Science and Business Media LLC",
+    "title": "The FAIR Guiding Principles for scientific data management and stewardship",
+    "URL": "{https://www.nature.com/articles/sdata201618}",
+    "volume": "3",
+    "author": [
+      {
+        "family": "Wilkinson",
+        "given": "Mark D."
+      },
+      {
+        "family": "Dumontier",
+        "given": "Michel"
+      },
+      {
+        "family": "Aalbersberg",
+        "given": "IJsbrand Jan"
+      },
+      {
+        "family": "Appleton",
+        "given": "Gabrielle"
+      },
+      {
+        "family": "Axton",
+        "given": "Myles"
+      },
+      {
+        "family": "Baak",
+        "given": "Arie"
+      },
+      {
+        "family": "Blomberg",
+        "given": "Niklas"
+      },
+      {
+        "family": "Boiten",
+        "given": "Jan-Willem"
+      },
+      {
+        "family": "Silva Santos",
+        "given": "Luiz Bonino",
+        "non-dropping-particle": "da"
+      },
+      {
+        "family": "Bourne",
+        "given": "Philip E."
+      },
+      {
+        "family": "Bouwman",
+        "given": "Jildau"
+      },
+      {
+        "family": "Brookes",
+        "given": "Anthony J."
+      },
+      {
+        "family": "Clark",
+        "given": "Tim"
+      },
+      {
+        "family": "Crosas",
+        "given": "Mercè"
+      },
+      {
+        "family": "Dillo",
+        "given": "Ingrid"
+      },
+      {
+        "family": "Dumon",
+        "given": "Olivier"
+      },
+      {
+        "family": "Edmunds",
+        "given": "Scott"
+      },
+      {
+        "family": "Evelo",
+        "given": "Chris T."
+      },
+      {
+        "family": "Finkers",
+        "given": "Richard"
+      },
+      {
+        "family": "Gonzalez-Beltran",
+        "given": "Alejandra"
+      },
+      {
+        "family": "Gray",
+        "given": "Alasdair J.G."
+      },
+      {
+        "family": "Groth",
+        "given": "Paul"
+      },
+      {
+        "family": "Goble",
+        "given": "Carole"
+      },
+      {
+        "family": "Grethe",
+        "given": "Jeffrey S."
+      },
+      {
+        "family": "Heringa",
+        "given": "Jaap"
+      },
+      {
+        "family": "Hoen",
+        "given": "Peter A.C",
+        "non-dropping-particle": "’t"
+      },
+      {
+        "family": "Hooft",
+        "given": "Rob"
+      },
+      {
+        "family": "Kuhn",
+        "given": "Tobias"
+      },
+      {
+        "family": "Kok",
+        "given": "Ruben"
+      },
+      {
+        "family": "Kok",
+        "given": "Joost"
+      },
+      {
+        "family": "Lusher",
+        "given": "Scott J."
+      },
+      {
+        "family": "Martone",
+        "given": "Maryann E."
+      },
+      {
+        "family": "Mons",
+        "given": "Albert"
+      },
+      {
+        "family": "Packer",
+        "given": "Abel L."
+      },
+      {
+        "family": "Persson",
+        "given": "Bengt"
+      },
+      {
+        "family": "Rocca-Serra",
+        "given": "Philippe"
+      },
+      {
+        "family": "Roos",
+        "given": "Marco"
+      },
+      {
+        "family": "Schaik",
+        "given": "Rene",
+        "non-dropping-particle": "van"
+      },
+      {
+        "family": "Sansone",
+        "given": "Susanna-Assunta"
+      },
+      {
+        "family": "Schultes",
+        "given": "Erik"
+      },
+      {
+        "family": "Sengstag",
+        "given": "Thierry"
+      },
+      {
+        "family": "Slater",
+        "given": "Ted"
+      },
+      {
+        "family": "Strawn",
+        "given": "George"
+      },
+      {
+        "family": "Swertz",
+        "given": "Morris A."
+      },
+      {
+        "family": "Thompson",
+        "given": "Mark"
+      },
+      {
+        "family": "Lei",
+        "given": "Johan",
+        "non-dropping-particle": "van der"
+      },
+      {
+        "family": "Mulligen",
+        "given": "Erik",
+        "non-dropping-particle": "van"
+      },
+      {
+        "family": "Velterop",
+        "given": "Jan"
+      },
+      {
+        "family": "Waagmeester",
+        "given": "Andra"
+      },
+      {
+        "family": "Wittenburg",
+        "given": "Peter"
+      },
+      {
+        "family": "Wolstencroft",
+        "given": "Katherine"
+      },
+      {
+        "family": "Zhao",
+        "given": "Jun"
+      },
+      {
+        "family": "Mons",
+        "given": "Barend"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2016",
+          3,
+          15
         ]
       ]
     }
@@ -61996,94 +62289,6 @@
     }
   },
   {
-    "id": "NWODebateSeries2025",
-    "type": "webpage",
-    "abstract": "Figures show a relatively stable level of trust in technology and science, yet the credibility of existing institutions – including science – is increasingly being questioned. What does this mean for science? And does something need to change? These were some of the questions discussed at the NWO debate on Monday, 14 April.",
-    "citation-key": "NWODebateSeries2025",
-    "language": "en",
-    "title": "NWO debate series: ‘Science needs to take a long, hard look in the mirror’ | NWO",
-    "title-short": "NWO debate series",
-    "URL": "https://www.nwo.nl/en/news/nwo-debate-series-science-needs-to-take-a-long-hard-look-in-the-mirror",
-    "accessed": {
-      "date-parts": [
-        [
-          "2025",
-          5,
-          12
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2025",
-          4,
-          16
-        ]
-      ]
-    }
-  },
-  {
-    "id": "STANDSCIENCE",
-    "type": "webpage",
-    "abstract": "Because science is for everyone.",
-    "citation-key": "STANDSCIENCE",
-    "container-title": "STAND UP FOR SCIENCE",
-    "language": "en-US",
-    "title": "STAND UP FOR SCIENCE",
-    "URL": "https://standupforscience2025.org/",
-    "accessed": {
-      "date-parts": [
-        [
-          "2025",
-          5,
-          12
-        ]
-      ]
-    }
-  },
-  {
-    "id": "chughScienceSiegeOpen2025",
-    "type": "post-weblog",
-    "abstract": "Worldwide, science is under attack by anti-scientific movements. The new US administration has thrown the entire academy into chaos, threatening global health. This article is a call for the open science community to practice what it preaches and lead by example in defending science.",
-    "citation-key": "chughScienceSiegeOpen2025",
-    "container-title": "Upstream",
-    "DOI": "10.54900/eher5-hdf87",
-    "language": "en",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "Science is Under Siege: The Open Science Community Must Act and Lead by Example",
-    "title-short": "Science is Under Siege",
-    "URL": "https://upstream.force11.org/open-science-call-to-act",
-    "author": [
-      {
-        "family": "Chugh",
-        "given": "Mayank"
-      },
-      {
-        "family": "Coates",
-        "given": "Jonny"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2025",
-          5,
-          12
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2025",
-          2,
-          12
-        ]
-      ]
-    }
-  },
-  {
     "id": "graphMultimodalChainofThoughtReasoning",
     "type": "post-weblog",
     "abstract": "AuthorContinue reading on Medium »",
@@ -62249,51 +62454,6 @@
           "2026",
           2,
           16
-        ]
-      ]
-    }
-  },
-  {
-    "id": "metinComprehensiveBioinformaticAnalysis",
-    "type": "article-journal",
-    "abstract": "AbstractBackgroundGastric cancer is one of the deadliest cancers, currently available therapies have limited success. Cancer-associated fibroblasts (CAFs) are pivotal cells in the stroma of gastric tumors posing a great risk for progression and chemoresistance. The poor prognostic signature for CAFs is not clear in gastric cancer, and drugs that target CAFs are lacking in the clinic. In this study, we aim to identify a poor prognostic gene signature for CAFs, targeting which may increase the therapeutic success in gastric cancer.MethodsWe analyzed four GEO datasets with a network-based approach and validated key CAF markers in The Cancer Genome Atlas (TCGA) and The Asian Cancer Research Group (ACRG) cohorts. We implemented stepwise multivariate Cox regression guided by a pan-cancer analysis in TCGA to identify a poor prognostic gene signature for CAF infiltration in gastric cancer. Lastly, we conducted a database search for drugs targeting the signature genes.ResultsOur study revealed theCOL1A1, COL1A2, COL3A1, COL5A1, FN1, andSPARCas the key CAF markers in gastric cancer. Analysis of the TCGA and ACRG cohorts validated their upregulation and poor prognostic significance. The stepwise multivariate Cox regression elucidatedCOL1A1andCOL5A1, together withITGA4, Emilin1, andTSPAN9as poor prognostic signature genes for CAF infiltration. The search on drug databases revealed collagenaseclostridium histolyticum, ocriplasmin, halofuginone, natalizumab, firategrast, and BIO-1211 as the potential drugs for further investigation.ConclusionsOur study demonstrated the central role of extracellular matrix components secreted and remodeled by CAFs in gastric cancer. The gene signature we identified in this study carries high potential as a predictive tool for poor prognosis in gastric cancer patients. Elucidating the mechanisms by which the signature genes contribute to poor patient outcomes can lead to the discovery of more potent molecular-targeted agents and increase the therapeutic success in gastric cancer.",
-    "citation-key": "metinComprehensiveBioinformaticAnalysis",
-    "container-title": "BMC Cancer",
-    "DOI": "10.1186/s12885-022-09736-5",
-    "ISSN": "1471-2407",
-    "issue": "1",
-    "language": "de",
-    "license": "https://creativecommons.org/licenses/by/4.0",
-    "PMID": "35739492",
-    "publisher": "Springer Science and Business Media LLC",
-    "title": "Comprehensive bioinformatic analysis reveals a cancer-associated fibroblast gene signature as a poor prognostic factor and potential therapeutic target in gastric cancer",
-    "URL": "https://bmccancer.biomedcentral.com/articles/10.1186/s12885-022-09736-5",
-    "volume": "22",
-    "author": [
-      {
-        "family": "Ucaryilmaz Metin",
-        "given": "Cemre"
-      },
-      {
-        "family": "Ozcan",
-        "given": "Gulnihal"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2026",
-          7,
-          7
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2022",
-          6,
-          23
         ]
       ]
     }
@@ -63379,123 +63539,6 @@
     }
   },
   {
-    "id": "stephensImprovedLatitudinalCarbon2026",
-    "type": "article-journal",
-    "abstract": "Robust information on the spatial distribution of global carbon fluxes is required to project the future trajectory of carbon-climate feedback effects and atmospheric CO\n                    2\n                    concentrations. Estimates of the latitudinal partitioning of carbon fluxes from top-down atmospheric CO\n                    2\n                    inverse models currently diverge widely, because of methodological limitations or systematic biases in models or observations. We use airborne CO\n                    2\n                    observations from the NASA Atmospheric Tomography Mission to evaluate and refine inverse model estimates from the Orbiting Carbon Observatory version 10 Model Intercomparison Project of total CO\n                    2\n                    exchange for the two-year period of June 2016–May 2018. Applying emergent concentration-flux relationships as constraints reduces zonal total flux uncertainties by 46 to 56% relative to the full v10 MIP ensemble and by 17 to 28% relative to the subset excluding satellite observations over ocean. Subtracting independent estimates of fossil-fuel emissions and air-sea gas exchange results in residual land fluxes with a large northern extratropical sink, a small southern extratropical sink, and a small tropical source. The airborne-derived tropical land source disagrees with a large tropical land sink from process-based terrestrial models combined with estimates of land use emissions and river fluxes, representing an important challenge for our understanding of the global carbon cycle. The large implied northern extratropical sink can be explained either by underestimated land uptake by process models or a combination of process model bias and overestimated fossil fuel emissions.",
-    "citation-key": "stephensImprovedLatitudinalCarbon2026",
-    "container-title": "Proceedings of the National Academy of Sciences",
-    "DOI": "10.1073/pnas.2523984123",
-    "ISSN": "0027-8424",
-    "issue": "25",
-    "language": "en",
-    "license": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
-    "PMID": "42296356",
-    "publisher": "National Academy of Sciences",
-    "source": "Crossref",
-    "title": "Improved latitudinal carbon budgets from global airborne surveys",
-    "URL": "https://pnas.org/doi/10.1073/pnas.2523984123",
-    "volume": "123",
-    "author": [
-      {
-        "family": "Stephens",
-        "given": "Britton B."
-      },
-      {
-        "family": "Jin",
-        "given": "Yuming"
-      },
-      {
-        "family": "Sweeney",
-        "given": "Colm"
-      },
-      {
-        "family": "McKain",
-        "given": "Kathryn"
-      },
-      {
-        "family": "Gaubert",
-        "given": "Benjamin"
-      },
-      {
-        "family": "Baker",
-        "given": "David F."
-      },
-      {
-        "family": "Basu",
-        "given": "Sourish"
-      },
-      {
-        "family": "Bertolacci",
-        "given": "Michael"
-      },
-      {
-        "family": "Chevallier",
-        "given": "Frédéric"
-      },
-      {
-        "family": "Commane",
-        "given": "Róisín"
-      },
-      {
-        "family": "Crowell",
-        "given": "Sean"
-      },
-      {
-        "family": "Deng",
-        "given": "Feng"
-      },
-      {
-        "family": "Johnson",
-        "given": "Matthew S."
-      },
-      {
-        "family": "Keeling",
-        "given": "Ralph F."
-      },
-      {
-        "family": "Liu",
-        "given": "Junjie"
-      },
-      {
-        "family": "Liu",
-        "given": "Zhiqiang"
-      },
-      {
-        "family": "Maity",
-        "given": "Suman"
-      },
-      {
-        "family": "Morgan",
-        "given": "Eric J."
-      },
-      {
-        "family": "Patra",
-        "given": "Prabir"
-      },
-      {
-        "family": "Philip",
-        "given": "Sajeev"
-      },
-      {
-        "family": "Wofsy",
-        "given": "Steven C."
-      },
-      {
-        "family": "Zammit-Mangion",
-        "given": "Andrew"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2026",
-          6,
-          15
-        ]
-      ]
-    }
-  },
-  {
     "id": "vidal2023",
     "type": "article-journal",
     "citation-key": "vidal2023",
@@ -63533,252 +63576,6 @@
           "2023",
           8,
           16
-        ]
-      ]
-    }
-  },
-  {
-    "id": "10.1038/sdata.2016.18",
-    "type": "article-journal",
-    "abstract": "Abstract There is an urgent need to improve the infrastructure supporting the reuse of scholarly data. A diverse set of stakeholders—representing academia, industry, funding agencies, and scholarly publishers—have come together to design and jointly endorse a concise and measureable set of principles that we refer to as the FAIR Data Principles. The intent is that these may act as a guideline for those wishing to enhance the reusability of their data holdings. Distinct from peer initiatives that focus on the human scholar, the FAIR Principles put specific emphasis on enhancing the ability of machines to automatically find and use the data, in addition to supporting its reuse by individuals. This Comment is the first formal publication of the FAIR Principles, and includes the rationale behind them, and some exemplar implementations in the community.",
-    "citation-key": "10.1038/sdata.2016.18",
-    "container-title": "Scientific Data",
-    "DOI": "10.1038/sdata.2016.18",
-    "ISSN": "2052-4463",
-    "issue": "1",
-    "language": "en",
-    "license": "https://creativecommons.org/licenses/by/4.0",
-    "PMID": "26978244",
-    "PMCID": "https://www.ncbi.nlm.nih.gov/pmc/articles/4792175",
-    "publisher": "Springer Science and Business Media LLC",
-    "title": "The FAIR Guiding Principles for scientific data management and stewardship",
-    "URL": "{https://www.nature.com/articles/sdata201618}",
-    "volume": "3",
-    "author": [
-      {
-        "family": "Wilkinson",
-        "given": "Mark D."
-      },
-      {
-        "family": "Dumontier",
-        "given": "Michel"
-      },
-      {
-        "family": "Aalbersberg",
-        "given": "IJsbrand Jan"
-      },
-      {
-        "family": "Appleton",
-        "given": "Gabrielle"
-      },
-      {
-        "family": "Axton",
-        "given": "Myles"
-      },
-      {
-        "family": "Baak",
-        "given": "Arie"
-      },
-      {
-        "family": "Blomberg",
-        "given": "Niklas"
-      },
-      {
-        "family": "Boiten",
-        "given": "Jan-Willem"
-      },
-      {
-        "family": "Silva Santos",
-        "given": "Luiz Bonino",
-        "non-dropping-particle": "da"
-      },
-      {
-        "family": "Bourne",
-        "given": "Philip E."
-      },
-      {
-        "family": "Bouwman",
-        "given": "Jildau"
-      },
-      {
-        "family": "Brookes",
-        "given": "Anthony J."
-      },
-      {
-        "family": "Clark",
-        "given": "Tim"
-      },
-      {
-        "family": "Crosas",
-        "given": "Mercè"
-      },
-      {
-        "family": "Dillo",
-        "given": "Ingrid"
-      },
-      {
-        "family": "Dumon",
-        "given": "Olivier"
-      },
-      {
-        "family": "Edmunds",
-        "given": "Scott"
-      },
-      {
-        "family": "Evelo",
-        "given": "Chris T."
-      },
-      {
-        "family": "Finkers",
-        "given": "Richard"
-      },
-      {
-        "family": "Gonzalez-Beltran",
-        "given": "Alejandra"
-      },
-      {
-        "family": "Gray",
-        "given": "Alasdair J.G."
-      },
-      {
-        "family": "Groth",
-        "given": "Paul"
-      },
-      {
-        "family": "Goble",
-        "given": "Carole"
-      },
-      {
-        "family": "Grethe",
-        "given": "Jeffrey S."
-      },
-      {
-        "family": "Heringa",
-        "given": "Jaap"
-      },
-      {
-        "family": "Hoen",
-        "given": "Peter A.C",
-        "non-dropping-particle": "’t"
-      },
-      {
-        "family": "Hooft",
-        "given": "Rob"
-      },
-      {
-        "family": "Kuhn",
-        "given": "Tobias"
-      },
-      {
-        "family": "Kok",
-        "given": "Ruben"
-      },
-      {
-        "family": "Kok",
-        "given": "Joost"
-      },
-      {
-        "family": "Lusher",
-        "given": "Scott J."
-      },
-      {
-        "family": "Martone",
-        "given": "Maryann E."
-      },
-      {
-        "family": "Mons",
-        "given": "Albert"
-      },
-      {
-        "family": "Packer",
-        "given": "Abel L."
-      },
-      {
-        "family": "Persson",
-        "given": "Bengt"
-      },
-      {
-        "family": "Rocca-Serra",
-        "given": "Philippe"
-      },
-      {
-        "family": "Roos",
-        "given": "Marco"
-      },
-      {
-        "family": "Schaik",
-        "given": "Rene",
-        "non-dropping-particle": "van"
-      },
-      {
-        "family": "Sansone",
-        "given": "Susanna-Assunta"
-      },
-      {
-        "family": "Schultes",
-        "given": "Erik"
-      },
-      {
-        "family": "Sengstag",
-        "given": "Thierry"
-      },
-      {
-        "family": "Slater",
-        "given": "Ted"
-      },
-      {
-        "family": "Strawn",
-        "given": "George"
-      },
-      {
-        "family": "Swertz",
-        "given": "Morris A."
-      },
-      {
-        "family": "Thompson",
-        "given": "Mark"
-      },
-      {
-        "family": "Lei",
-        "given": "Johan",
-        "non-dropping-particle": "van der"
-      },
-      {
-        "family": "Mulligen",
-        "given": "Erik",
-        "non-dropping-particle": "van"
-      },
-      {
-        "family": "Velterop",
-        "given": "Jan"
-      },
-      {
-        "family": "Waagmeester",
-        "given": "Andra"
-      },
-      {
-        "family": "Wittenburg",
-        "given": "Peter"
-      },
-      {
-        "family": "Wolstencroft",
-        "given": "Katherine"
-      },
-      {
-        "family": "Zhao",
-        "given": "Jun"
-      },
-      {
-        "family": "Mons",
-        "given": "Barend"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2016",
-          3,
-          15
         ]
       ]
     }
@@ -86657,6 +86454,91 @@
     }
   },
   {
+    "id": "ansedeResearcherWhoPublishes2023",
+    "type": "webpage",
+    "abstract": "Spain’s most prolific scientific academic — meat expert José Manuel Lorenzo — put his name on 176 papers last year, exposing an underworld of shady practices",
+    "citation-key": "ansedeResearcherWhoPublishes2023",
+    "container-title": "EL PAÍS English",
+    "language": "en-us",
+    "note": "section: Science & Tech",
+    "title": "A researcher who publishes a study every two days reveals the darker side of science",
+    "URL": "https://english.elpais.com/science-tech/2023-06-04/a-researcher-who-publishes-a-study-every-two-days-reveals-the-darker-side-of-science.html",
+    "author": [
+      {
+        "family": "Ansede",
+        "given": "Manuel"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          9,
+          13
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2023",
+          6,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "kincaidFrontiersRetractsNearly2023",
+    "type": "post-weblog",
+    "abstract": "The publisher Frontiers has retracted nearly 40 papers across multiple journals linked to “the unethical practice of buying or selling authorship on research papers,” according to a press release p…",
+    "citation-key": "kincaidFrontiersRetractsNearly2023",
+    "container-title": "Retraction Watch",
+    "language": "en-US",
+    "title": "Frontiers retracts nearly 40 papers linked to ‘authorship-for-sale’",
+    "URL": "https://retractionwatch.com/2023/09/08/frontiers-retracts-nearly-40-papers-linked-to-authorship-for-sale/",
+    "author": [
+      {
+        "family": "Kincaid",
+        "given": "Ellie"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          9,
+          13
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2023",
+          9,
+          8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "FrontiersImplementsNew",
+    "type": "webpage",
+    "citation-key": "FrontiersImplementsNew",
+    "title": "Frontiers implements new policy to counter ‘Authorship-for-sale’",
+    "URL": "https://www.frontiersin.org/news/2023/09/04/frontiers-implements-new-policy-to-counter-authorship-for-sale/",
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          9,
+          13
+        ]
+      ]
+    }
+  },
+  {
     "id": "adminMoreTweetsMean2012",
     "type": "post-weblog",
     "abstract": "The time-lag associated with citations and journal publishing means that such strategies are almost useless as a means of identifying relevant papers from current literature. Martin Fenner writes that social media, and Twitter in particular, stands to change all that providing almost instant, relevant recommendations: your own ‘personalised’ journal. ‘Can Tweets predict citations?’ asked Gunther",
@@ -87809,6 +87691,42 @@
     }
   },
   {
+    "id": "chawlaExclusiveNeuroscienceJournal2026",
+    "type": "article-journal",
+    "citation-key": "chawlaExclusiveNeuroscienceJournal2026",
+    "container-title": "The Transmitter",
+    "DOI": "10.53053/nghb8933",
+    "ISSN": "27700976",
+    "journalAbbreviation": "The Transmitter",
+    "publisher": "Simons Foundation",
+    "source": "DOI.org (Crossref)",
+    "title": "Exclusive: Neuroscience journal editor resigns over automation concerns",
+    "title-short": "Exclusive",
+    "URL": "https://www.thetransmitter.org/publishing/exclusive-neuroscience-journal-editor-resigns-over-automation-concerns/",
+    "author": [
+      {
+        "family": "Chawla",
+        "given": "Dalmeet Singh"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          9,
+          13
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2026"
+        ]
+      ]
+    }
+  },
+  {
     "id": "tayPetrolTankAI2025",
     "type": "post-weblog",
     "abstract": "Elicit.com, Consensus, and Undermind.ai are among the new leading comprehensive cross-disciplinary \"AI-powered academic search engines\" today.",
@@ -88655,6 +88573,59 @@
       "date-parts": [
         [
           "2009"
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ScientificSocietiesLaunch",
+    "type": "webpage",
+    "abstract": "Scientific societies and scholarly publishing organizations launch the Trust Seal, a new community-led initiative designed to strengthen confidence in science by supporting trustworthy publishing practices, transparency, and independent governance across the research ecosystem.",
+    "citation-key": "ScientificSocietiesLaunch",
+    "language": "en",
+    "title": "Scientific Societies Launch “Trust Seal” to Strengthen Confidence in Science | Newswise",
+    "URL": "https://www.newswise.com/articles/scientific-societies-launch-trust-seal-to-strengthen-confidence-in-science",
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          9,
+          13
+        ]
+      ]
+    }
+  },
+  {
+    "id": "anwarGuestPostReimagining2026",
+    "type": "post-weblog",
+    "abstract": "Today's guest blogger proposes the \"Continuum of Consensus\" as a solution to shore up research integrity, peer review, and the public trust in scholarly research.",
+    "citation-key": "anwarGuestPostReimagining2026",
+    "container-title": "The Scholarly Kitchen",
+    "language": "en-US",
+    "title": "Guest Post — Re-imagining Scholarly Integrity: The “Continuum of Consensus” Quality Control System",
+    "title-short": "Guest Post — Re-imagining Scholarly Integrity",
+    "URL": "https://scholarlykitchen.sspnet.org/2026/02/19/guest-post-re-imagining-scholarly-integrity-the-continuum-of-consensus-quality-control-system/",
+    "author": [
+      {
+        "family": "Anwar",
+        "given": "Ch Mahmood"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          9,
+          13
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2026",
+          2,
+          19
         ]
       ]
     }
@@ -90618,91 +90589,6 @@
     }
   },
   {
-    "id": "ansedeResearcherWhoPublishes2023",
-    "type": "webpage",
-    "abstract": "Spain’s most prolific scientific academic — meat expert José Manuel Lorenzo — put his name on 176 papers last year, exposing an underworld of shady practices",
-    "citation-key": "ansedeResearcherWhoPublishes2023",
-    "container-title": "EL PAÍS English",
-    "language": "en-us",
-    "note": "section: Science & Tech",
-    "title": "A researcher who publishes a study every two days reveals the darker side of science",
-    "URL": "https://english.elpais.com/science-tech/2023-06-04/a-researcher-who-publishes-a-study-every-two-days-reveals-the-darker-side-of-science.html",
-    "author": [
-      {
-        "family": "Ansede",
-        "given": "Manuel"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2026",
-          9,
-          13
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2023",
-          6,
-          4
-        ]
-      ]
-    }
-  },
-  {
-    "id": "kincaidFrontiersRetractsNearly2023",
-    "type": "post-weblog",
-    "abstract": "The publisher Frontiers has retracted nearly 40 papers across multiple journals linked to “the unethical practice of buying or selling authorship on research papers,” according to a press release p…",
-    "citation-key": "kincaidFrontiersRetractsNearly2023",
-    "container-title": "Retraction Watch",
-    "language": "en-US",
-    "title": "Frontiers retracts nearly 40 papers linked to ‘authorship-for-sale’",
-    "URL": "https://retractionwatch.com/2023/09/08/frontiers-retracts-nearly-40-papers-linked-to-authorship-for-sale/",
-    "author": [
-      {
-        "family": "Kincaid",
-        "given": "Ellie"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2026",
-          9,
-          13
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2023",
-          9,
-          8
-        ]
-      ]
-    }
-  },
-  {
-    "id": "FrontiersImplementsNew",
-    "type": "webpage",
-    "citation-key": "FrontiersImplementsNew",
-    "title": "Frontiers implements new policy to counter ‘Authorship-for-sale’",
-    "URL": "https://www.frontiersin.org/news/2023/09/04/frontiers-implements-new-policy-to-counter-authorship-for-sale/",
-    "accessed": {
-      "date-parts": [
-        [
-          "2026",
-          9,
-          13
-        ]
-      ]
-    }
-  },
-  {
     "id": "fennerRogueScholarImproving2025e",
     "type": "post-weblog",
     "abstract": "The Rogue Scholar science blog archive started work on improving the subject classification of blog posts, using an open approach to subject classification developed by CWTS and OpenAlex. Based on my previous work on the importance of subject classification for scholarly works at DataCite, Rogue Scholar launched OECD Fields of Science subject area support for every blog post in February of this year.",
@@ -91182,6 +91068,87 @@
           "2025",
           10,
           20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerPersistentIdentifiersRandom2025a",
+    "type": "post-weblog",
+    "abstract": "Continuing the work on streamlining the DOI assignment for new blog posts in the Rogue Scholar science blog archive, I discovered and fixed a major bug. Rogue Scholar DOIs strings are generated from a random number and include a checksum. It turns out that this checksum was wrong, affecting all Rogue Scholar posts generated with the commonmeta Go library between May 2024 and today.",
+    "citation-key": "fennerPersistentIdentifiersRandom2025a",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/1m4xx-cqv30",
+    "ISSN": "2749-9952",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Persistent identifiers, random strings, and checksums",
+    "URL": "https://blog.front-matter.de/posts/persistent-identifiers-random-strings-and-checksums-2/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          1,
+          16
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerIncludingDOIsRSS2025a",
+    "type": "post-weblog",
+    "abstract": "Last week I wrote about the options we have for including DOIs in RSS feeds. This week is implementation time. Starting today, the Atom feed of this blog includes the DOI in the Atom metadata field.",
+    "citation-key": "fennerIncludingDOIsRSS2025a",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/tst8f-j2m15",
+    "ISSN": "2749-9952",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Including DOIs in RSS Feeds: Implementation",
+    "URL": "https://blog.front-matter.de/posts/including-dois-in-rss-feeds-implementation-2/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          1,
+          13
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerFormattingReferencesBlog2025a",
+    "type": "post-weblog",
+    "abstract": "References are an essential element of scholarly publications.",
+    "citation-key": "fennerFormattingReferencesBlog2025a",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/4cjmp-ky907",
+    "ISSN": "2749-9952",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Formatting references in blog posts",
+    "URL": "https://blog.front-matter.de/posts/formatting-references-in-blog-posts/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2025",
+          1,
+          22
         ]
       ]
     }
@@ -94096,42 +94063,6 @@
     }
   },
   {
-    "id": "chawlaExclusiveNeuroscienceJournal2026",
-    "type": "article-journal",
-    "citation-key": "chawlaExclusiveNeuroscienceJournal2026",
-    "container-title": "The Transmitter",
-    "DOI": "10.53053/nghb8933",
-    "ISSN": "27700976",
-    "journalAbbreviation": "The Transmitter",
-    "publisher": "Simons Foundation",
-    "source": "DOI.org (Crossref)",
-    "title": "Exclusive: Neuroscience journal editor resigns over automation concerns",
-    "title-short": "Exclusive",
-    "URL": "https://www.thetransmitter.org/publishing/exclusive-neuroscience-journal-editor-resigns-over-automation-concerns/",
-    "author": [
-      {
-        "family": "Chawla",
-        "given": "Dalmeet Singh"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2026",
-          9,
-          13
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2026"
-        ]
-      ]
-    }
-  },
-  {
     "id": "MeasuresCentralTendency",
     "type": "webpage",
     "citation-key": "MeasuresCentralTendency",
@@ -94195,59 +94126,6 @@
           "2026",
           9,
           13
-        ]
-      ]
-    }
-  },
-  {
-    "id": "ScientificSocietiesLaunch",
-    "type": "webpage",
-    "abstract": "Scientific societies and scholarly publishing organizations launch the Trust Seal, a new community-led initiative designed to strengthen confidence in science by supporting trustworthy publishing practices, transparency, and independent governance across the research ecosystem.",
-    "citation-key": "ScientificSocietiesLaunch",
-    "language": "en",
-    "title": "Scientific Societies Launch “Trust Seal” to Strengthen Confidence in Science | Newswise",
-    "URL": "https://www.newswise.com/articles/scientific-societies-launch-trust-seal-to-strengthen-confidence-in-science",
-    "accessed": {
-      "date-parts": [
-        [
-          "2026",
-          9,
-          13
-        ]
-      ]
-    }
-  },
-  {
-    "id": "anwarGuestPostReimagining2026",
-    "type": "post-weblog",
-    "abstract": "Today's guest blogger proposes the \"Continuum of Consensus\" as a solution to shore up research integrity, peer review, and the public trust in scholarly research.",
-    "citation-key": "anwarGuestPostReimagining2026",
-    "container-title": "The Scholarly Kitchen",
-    "language": "en-US",
-    "title": "Guest Post — Re-imagining Scholarly Integrity: The “Continuum of Consensus” Quality Control System",
-    "title-short": "Guest Post — Re-imagining Scholarly Integrity",
-    "URL": "https://scholarlykitchen.sspnet.org/2026/02/19/guest-post-re-imagining-scholarly-integrity-the-continuum-of-consensus-quality-control-system/",
-    "author": [
-      {
-        "family": "Anwar",
-        "given": "Ch Mahmood"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2026",
-          9,
-          13
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2026",
-          2,
-          19
         ]
       ]
     }
@@ -94548,6 +94426,33 @@
     }
   },
   {
+    "id": "fennerBuildingArchiveScholarly2022",
+    "type": "post-weblog",
+    "abstract": "This blog post is a follow-up to a post in September (Fenner 2022a), where I announced that I had started working on an archive for scholarly blog posts based on the InvenioRDM open-source repository software.",
+    "citation-key": "fennerBuildingArchiveScholarly2022",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/mm5n3-7et13",
+    "ISSN": "2749-9952",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Building an archive for scholarly blog posts",
+    "URL": "https://blog.front-matter.de/posts/building-an-archive-for-scholarly-blog-posts/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2022",
+          12,
+          12
+        ]
+      ]
+    }
+  },
+  {
     "id": "fennerAnnouncingInvenioRDMStarter2024",
     "type": "post-weblog",
     "abstract": "Today I am happy to announce the first beta release of InvenioRDM Starter. InvenioRDM is an open source repository management platform developed by more than 25 organizations coordinated by CERN. The release of the next major version (v12.0) will happen in a few weeks, with the second release candidate released on May 31st. InvenioRDM Starter aims to make installing InvenioRDM easy via a prebuilt Docker image and Docker Compose file.",
@@ -94629,16 +94534,16 @@
     }
   },
   {
-    "id": "fennerPersistentIdentifiersRandom2025a",
+    "id": "fennerAddingFeatureImages2022",
     "type": "post-weblog",
-    "abstract": "Continuing the work on streamlining the DOI assignment for new blog posts in the Rogue Scholar science blog archive, I discovered and fixed a major bug. Rogue Scholar DOIs strings are generated from a random number and include a checksum. It turns out that this checksum was wrong, affecting all Rogue Scholar posts generated with the commonmeta Go library between May 2024 and today.",
-    "citation-key": "fennerPersistentIdentifiersRandom2025a",
+    "abstract": "Feature images are commonly used for blog posts, including on this blog. We can use our screenshots or photos or stock photos (ideally license free or with an open license) from sites like Flickr, Unsplash, or Pexels. More recently, we can also use artificial intelligence tools such as DALL·E 2 that generate images from a description in natural language.",
+    "citation-key": "fennerAddingFeatureImages2022",
     "container-title": "Front Matter",
-    "DOI": "10.53731/1m4xx-cqv30",
+    "DOI": "10.53731/3czb3-n4j72",
     "ISSN": "2749-9952",
     "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "Persistent identifiers, random strings, and checksums",
-    "URL": "https://blog.front-matter.de/posts/persistent-identifiers-random-strings-and-checksums-2/",
+    "title": "Adding Feature Images to Blog Posts",
+    "URL": "https://blog.front-matter.de/posts/adding-feature-images/",
     "author": [
       {
         "family": "Fenner",
@@ -94648,9 +94553,9 @@
     "issued": {
       "date-parts": [
         [
-          "2025",
-          1,
-          16
+          "2022",
+          8,
+          29
         ]
       ]
     }
@@ -94861,6 +94766,32 @@
           "2023",
           3,
           9
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerDataSharingChallenger2023",
+    "type": "post-weblog",
+    "abstract": "Ten (not so) simple rules for clinical trial data-sharing The authors propose 10 (not so) simple rules for researchers wishing to share data, aligned on the clinical trial lifecycle. The Challenger Expedition - 1872 Report of a BBC Radio episode about the 1872 four-year-long Challenger expedition to investigate the oceans of the earth.",
+    "citation-key": "fennerDataSharingChallenger2023",
+    "container-title": "Syldavia Gazette",
+    "DOI": "10.53731/9w1b2-30k03",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Data Sharing, Challenger Expedition, Research Software, Adornment, Prostate Cancer",
+    "URL": "https://syldavia-gazette.org/posts/data-sharing-challenger-expedition-research-software",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2023",
+          3,
+          14
         ]
       ]
     }
@@ -96758,60 +96689,6 @@
     }
   },
   {
-    "id": "fennerIncludingDOIsRSS2025a",
-    "type": "post-weblog",
-    "abstract": "Last week I wrote about the options we have for including DOIs in RSS feeds. This week is implementation time. Starting today, the Atom feed of this blog includes the DOI in the Atom metadata field.",
-    "citation-key": "fennerIncludingDOIsRSS2025a",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/tst8f-j2m15",
-    "ISSN": "2749-9952",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "Including DOIs in RSS Feeds: Implementation",
-    "URL": "https://blog.front-matter.de/posts/including-dois-in-rss-feeds-implementation-2/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2025",
-          1,
-          13
-        ]
-      ]
-    }
-  },
-  {
-    "id": "fennerFormattingReferencesBlog2025a",
-    "type": "post-weblog",
-    "abstract": "References are an essential element of scholarly publications.",
-    "citation-key": "fennerFormattingReferencesBlog2025a",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/4cjmp-ky907",
-    "ISSN": "2749-9952",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "Formatting references in blog posts",
-    "URL": "https://blog.front-matter.de/posts/formatting-references-in-blog-posts/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2025",
-          1,
-          22
-        ]
-      ]
-    }
-  },
-  {
     "id": "fennerStartingRogueScholar2025a",
     "type": "post-weblog",
     "abstract": "The Rogue Scholar science blog archive continues to grow, with seven new blogs added this month and more than 24,000 archived blog posts. Luckily, onboarding new blogs is mostly automated, with the Rogue Scholar API handling the blog setup and blog post ingestion from RSS feeds. Some questions frequently come up and I try to improve the Rogue Scholar documentation to address them.",
@@ -97171,33 +97048,6 @@
     }
   },
   {
-    "id": "fennerBuildingArchiveScholarly2022",
-    "type": "post-weblog",
-    "abstract": "This blog post is a follow-up to a post in September (Fenner 2022a), where I announced that I had started working on an archive for scholarly blog posts based on the InvenioRDM open-source repository software.",
-    "citation-key": "fennerBuildingArchiveScholarly2022",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/mm5n3-7et13",
-    "ISSN": "2749-9952",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "Building an archive for scholarly blog posts",
-    "URL": "https://blog.front-matter.de/posts/building-an-archive-for-scholarly-blog-posts/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2022",
-          12,
-          12
-        ]
-      ]
-    }
-  },
-  {
     "id": "fennerDryadInterviewJen2021",
     "type": "post-weblog",
     "abstract": "In October Jen Gibson started as the new Executive Director for the Dryad Data Repository. I used the opportunity to ask Jen a few questions about Dryad, challenges with data sharing, and ideas about moving Dryad forward. I was particularly interested in the interview as I served on the Dryad Board of Directors from 2013 to 2016.",
@@ -97328,6 +97178,112 @@
           "2021",
           8,
           2
+        ]
+      ]
+    }
+  },
+  {
+    "id": "orcidRecommendationORCIDWorks2017",
+    "type": "article-journal",
+    "abstract": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica} span.s1 {font: 7.0px Helvetica} These are the recommendations of a working group that was formed in February 2013 with a charge to examine works metadata with respect to fitness for purpose in the ORCID registry and utility to producers and consumers of such metadata. The group membership represented a good cross-section of the ORCID constituency, with publishers, metadata experts, academic libraries, service providers, identifier experts, etc. all contributing. Discussions were held in a series of 7 conference calls over approximately as many months, together with commentary posted to a project site between calls.",
+    "citation-key": "orcidRecommendationORCIDWorks2017",
+    "DOI": "10.23640/07243.5153971",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
+    "publisher": "ORCID",
+    "title": "Recommendation of: ORCID Works Metadata Working Group",
+    "URL": "https://orcid.figshare.com/articles/journal_contribution/Recommendation_of_ORCID_Works_Metadata_Working_Group/5153971",
+    "author": [
+      {
+        "family": "ORCID",
+        "given": ""
+      },
+      {
+        "family": "Paglione",
+        "given": "Laura"
+      },
+      {
+        "family": "Rodgers",
+        "given": "Richard"
+      },
+      {
+        "family": "Brand",
+        "given": "Amy"
+      },
+      {
+        "family": "Dolby",
+        "given": "Kevin"
+      },
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      },
+      {
+        "family": "Haak",
+        "given": "Laurel"
+      },
+      {
+        "family": "Henry",
+        "given": "Mark"
+      },
+      {
+        "family": "Mabbett",
+        "given": "Andy"
+      },
+      {
+        "family": "McCusker",
+        "given": "Meredith"
+      },
+      {
+        "family": "Mele",
+        "given": "Salvatore"
+      },
+      {
+        "family": "Wilmers",
+        "given": "Catalina"
+      },
+      {
+        "family": "Piwowar",
+        "given": "Heather"
+      },
+      {
+        "family": "Schiff",
+        "given": "Lisa"
+      },
+      {
+        "family": "Shillum",
+        "given": "Chris"
+      },
+      {
+        "family": "Taylor",
+        "given": "Michael"
+      },
+      {
+        "family": "Thorisson",
+        "given": "Gudmundur"
+      },
+      {
+        "family": "Tokizane",
+        "given": "Soichi"
+      },
+      {
+        "family": "Ucha",
+        "given": "Diego"
+      },
+      {
+        "family": "Westbrooks",
+        "given": "Elaine"
+      },
+      {
+        "family": "Weinberger",
+        "given": "David"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2017",
+          6,
+          28
         ]
       ]
     }
@@ -97510,6 +97466,57 @@
           "2018",
           5,
           14
+        ]
+      ]
+    }
+  },
+  {
+    "id": "StatusQuoPerspective2018",
+    "type": "speech",
+    "abstract": "This presentation about the status quo and perspective of re3data was given at the MERIL-2 Interoperability Workshop, 2018-06-25 in Athens.",
+    "citation-key": "StatusQuoPerspective2018",
+    "DOI": "10.5281/zenodo.1297431",
+    "language": "en",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Status quo and perspective of re3data",
+    "URL": "https://zenodo.org/record/1297431",
+    "issued": {
+      "date-parts": [
+        [
+          "2018",
+          6,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "wimalaratneD21PidResolution2018a",
+    "type": "article-journal",
+    "abstract": "This report describes approaches to PID resolution, and sets out best practices to be followed as well as future work in the area and a survey of the practices of different disciplines.",
+    "citation-key": "wimalaratneD21PidResolution2018a",
+    "DOI": "10.5281/zenodo.1324299",
+    "language": "en",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "publisher": "Zenodo",
+    "title": "D2.1 Pid Resolution Services Best Practices",
+    "URL": "https://zenodo.org/record/1324299",
+    "author": [
+      {
+        "family": "Wimalaratne",
+        "given": "Sara"
+      },
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2018",
+          6,
+          25
         ]
       ]
     }
@@ -99843,33 +99850,6 @@
     }
   },
   {
-    "id": "fennerAddingFeatureImages2022",
-    "type": "post-weblog",
-    "abstract": "Feature images are commonly used for blog posts, including on this blog. We can use our screenshots or photos or stock photos (ideally license free or with an open license) from sites like Flickr, Unsplash, or Pexels. More recently, we can also use artificial intelligence tools such as DALL·E 2 that generate images from a description in natural language.",
-    "citation-key": "fennerAddingFeatureImages2022",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/3czb3-n4j72",
-    "ISSN": "2749-9952",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "Adding Feature Images to Blog Posts",
-    "URL": "https://blog.front-matter.de/posts/adding-feature-images/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2022",
-          8,
-          29
-        ]
-      ]
-    }
-  },
-  {
     "id": "katzFSCI2017Software2017",
     "type": "article-journal",
     "citation-key": "katzFSCI2017Software2017",
@@ -100115,32 +100095,6 @@
     }
   },
   {
-    "id": "fennerDataSharingChallenger2023",
-    "type": "post-weblog",
-    "abstract": "Ten (not so) simple rules for clinical trial data-sharing The authors propose 10 (not so) simple rules for researchers wishing to share data, aligned on the clinical trial lifecycle. The Challenger Expedition - 1872 Report of a BBC Radio episode about the 1872 four-year-long Challenger expedition to investigate the oceans of the earth.",
-    "citation-key": "fennerDataSharingChallenger2023",
-    "container-title": "Syldavia Gazette",
-    "DOI": "10.53731/9w1b2-30k03",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "Data Sharing, Challenger Expedition, Research Software, Adornment, Prostate Cancer",
-    "URL": "https://syldavia-gazette.org/posts/data-sharing-challenger-expedition-research-software",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2023",
-          3,
-          14
-        ]
-      ]
-    }
-  },
-  {
     "id": "fennerCoolDOIs2016",
     "type": "post-weblog",
     "abstract": "In 1998 Tim Berners-Lee coined the term cool URIs (1998), that is URIs that don't change. We know that URLs referenced in the scholarly literature are often not cool, leading to link rot (Klein et al., 2014) and making it hard or impossible to find the referenced resource.",
@@ -100349,6 +100303,87 @@
           "2013",
           7,
           30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerAutomaticallyListAll2013a",
+    "type": "post-weblog",
+    "abstract": "A common feature of blogs written by scientists is a listing of all their publications. Publication lists are a great way to provide background information about your research. Publication lists should provide links to the fulltext versions of these publications, should be nicely formatted - e.g. using a common citation style such as APA - and should be easy to maintain.",
+    "citation-key": "fennerAutomaticallyListAll2013a",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/kbfa5-d5722",
+    "ISSN": "2749-9952",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Automatically list all your publications in your blog",
+    "URL": "https://blog.front-matter.de/posts/automatically-list-all-your-publications-in-your-blog/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2013",
+          8,
+          4
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerWhatPublicationTimeline2013",
+    "type": "post-weblog",
+    "abstract": "Now that I can automatically import my publications from my ORCID profile and display them in this blog, I also want to visualize them. I have started with d3.js code that displays the number of publications per year - using the list of my publications in Citeproc JSON format.",
+    "citation-key": "fennerWhatPublicationTimeline2013",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/tr58v-jb608",
+    "ISSN": "2749-9952",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "What a publication timeline can tell you",
+    "URL": "https://blog.front-matter.de/posts/what-a-publication-timeline-can-tell-you/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2013",
+          8,
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerCSLMoreCitation2013",
+    "type": "post-weblog",
+    "abstract": "According to the description on the Citation Style Language (CSL) website, CSL &lt;em&gt; is an open XML-based language to describe the formatting of citations and bibliographies &lt;/em&gt; . We use reference managers such as &lt;strong&gt; Zotero &lt;/strong&gt; , &lt;strong&gt; &lt;strong&gt; Mendeley &lt;/strong&gt; &lt;/strong&gt; , or &lt;strong&gt; &lt;strong&gt; Papers &lt;/strong&gt; &lt;/strong&gt; to format our references in manuscripts we submit for publication, and underneath a CSL processor such as Citeproc-js -",
+    "citation-key": "fennerCSLMoreCitation2013",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/6f4ra-rtv44",
+    "ISSN": "2749-9952",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "CSL is more than citation styles",
+    "URL": "https://blog.front-matter.de/posts/csl-is-more-than-citation-styles/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2013",
+          8,
+          8
         ]
       ]
     }
@@ -102762,112 +102797,6 @@
     }
   },
   {
-    "id": "orcidRecommendationORCIDWorks2017",
-    "type": "article-journal",
-    "abstract": "p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica} span.s1 {font: 7.0px Helvetica} These are the recommendations of a working group that was formed in February 2013 with a charge to examine works metadata with respect to fitness for purpose in the ORCID registry and utility to producers and consumers of such metadata. The group membership represented a good cross-section of the ORCID constituency, with publishers, metadata experts, academic libraries, service providers, identifier experts, etc. all contributing. Discussions were held in a series of 7 conference calls over approximately as many months, together with commentary posted to a project site between calls.",
-    "citation-key": "orcidRecommendationORCIDWorks2017",
-    "DOI": "10.23640/07243.5153971",
-    "license": "https://creativecommons.org/publicdomain/zero/1.0/legalcode",
-    "publisher": "ORCID",
-    "title": "Recommendation of: ORCID Works Metadata Working Group",
-    "URL": "https://orcid.figshare.com/articles/journal_contribution/Recommendation_of_ORCID_Works_Metadata_Working_Group/5153971",
-    "author": [
-      {
-        "family": "ORCID",
-        "given": ""
-      },
-      {
-        "family": "Paglione",
-        "given": "Laura"
-      },
-      {
-        "family": "Rodgers",
-        "given": "Richard"
-      },
-      {
-        "family": "Brand",
-        "given": "Amy"
-      },
-      {
-        "family": "Dolby",
-        "given": "Kevin"
-      },
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      },
-      {
-        "family": "Haak",
-        "given": "Laurel"
-      },
-      {
-        "family": "Henry",
-        "given": "Mark"
-      },
-      {
-        "family": "Mabbett",
-        "given": "Andy"
-      },
-      {
-        "family": "McCusker",
-        "given": "Meredith"
-      },
-      {
-        "family": "Mele",
-        "given": "Salvatore"
-      },
-      {
-        "family": "Wilmers",
-        "given": "Catalina"
-      },
-      {
-        "family": "Piwowar",
-        "given": "Heather"
-      },
-      {
-        "family": "Schiff",
-        "given": "Lisa"
-      },
-      {
-        "family": "Shillum",
-        "given": "Chris"
-      },
-      {
-        "family": "Taylor",
-        "given": "Michael"
-      },
-      {
-        "family": "Thorisson",
-        "given": "Gudmundur"
-      },
-      {
-        "family": "Tokizane",
-        "given": "Soichi"
-      },
-      {
-        "family": "Ucha",
-        "given": "Diego"
-      },
-      {
-        "family": "Westbrooks",
-        "given": "Elaine"
-      },
-      {
-        "family": "Weinberger",
-        "given": "David"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2017",
-          6,
-          28
-        ]
-      ]
-    }
-  },
-  {
     "id": "orcidORGIDWG2017",
     "type": "article-journal",
     "abstract": "The Organization Identifier Working Group is a community initiative launched to define the principles and requirements for an open identifier registry. The Product Breakout Group was a subgroup of the ORG ID WG charged to define the product requirements for the Registry. More information on the WG and its membership and activities is available on the WG website: https://orcid.org/content/organization-identifier-working-group.",
@@ -103182,57 +103111,6 @@
     }
   },
   {
-    "id": "StatusQuoPerspective2018",
-    "type": "speech",
-    "abstract": "This presentation about the status quo and perspective of re3data was given at the MERIL-2 Interoperability Workshop, 2018-06-25 in Athens.",
-    "citation-key": "StatusQuoPerspective2018",
-    "DOI": "10.5281/zenodo.1297431",
-    "language": "en",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "Status quo and perspective of re3data",
-    "URL": "https://zenodo.org/record/1297431",
-    "issued": {
-      "date-parts": [
-        [
-          "2018",
-          6,
-          25
-        ]
-      ]
-    }
-  },
-  {
-    "id": "wimalaratneD21PidResolution2018a",
-    "type": "article-journal",
-    "abstract": "This report describes approaches to PID resolution, and sets out best practices to be followed as well as future work in the area and a survey of the practices of different disciplines.",
-    "citation-key": "wimalaratneD21PidResolution2018a",
-    "DOI": "10.5281/zenodo.1324299",
-    "language": "en",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "publisher": "Zenodo",
-    "title": "D2.1 Pid Resolution Services Best Practices",
-    "URL": "https://zenodo.org/record/1324299",
-    "author": [
-      {
-        "family": "Wimalaratne",
-        "given": "Sara"
-      },
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2018",
-          6,
-          25
-        ]
-      ]
-    }
-  },
-  {
     "id": "fennerPLoSArticleLevelMetrics2012a",
     "type": "post-weblog",
     "abstract": "This blog occasionally does interviews with people providing interesting tools for scholars. These interviews have always been among my favorite blog posts. This now is obviously an interview with myself, but I felt this is the best format to explain some important news. Starting May 16 I will be working full-time as technical lead for the PLoS Article Level Metrics (ALM) project.",
@@ -103282,6 +103160,60 @@
           "2011",
           9,
           28
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerPaperpileOpenSource2010",
+    "type": "post-weblog",
+    "abstract": "Last week the first public beta (version 0.5) of Paperpile was released (available for Mac and Linux). Paperpile is a desktop reference manager with typical features: search in PubMed, Google Scholar or ArXiv, import PDF files, support for BibTex and other standard file formates, etc. Paperpile currently doesn't sync with a web-based version, and Paperpile doesn't insert citations into manuscripts.",
+    "citation-key": "fennerPaperpileOpenSource2010",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/rv8ke-68p74",
+    "ISSN": "2749-9952",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Paperpile: an open source reference manager for Mac and Linux",
+    "URL": "https://blog.front-matter.de/posts/paperpile-an-open-source-reference-manager-for-mac-and-linux/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2010",
+          12,
+          23
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerNewEmergingTechnologies2010",
+    "type": "post-weblog",
+    "abstract": "Jason Rollins gave a presentation with that topic at the recent STM Innovations Seminar in London. The video of his presentation has now been made available by River Valley TV, and his slides are here. Jason talks about some recent trends in reference management software. For him one important new trend is APIs/extensions. I fully agree with him, but we haven't really seen many tools based on these APIs.",
+    "citation-key": "fennerNewEmergingTechnologies2010",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/nydc2-k0b15",
+    "ISSN": "2749-9952",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "New and emerging technologies for reference software",
+    "URL": "https://blog.front-matter.de/posts/new-and-emerging-technologies-for-reference-software/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2010",
+          12,
+          23
         ]
       ]
     }
@@ -103606,6 +103538,33 @@
           "2011",
           3,
           22
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerDirectLinksFigures2011a",
+    "type": "post-weblog",
+    "abstract": "We are all familiar with digital object identifiers (DOIs) provided by CrossRef to identify (and link to) journal articles. Some of us are familiar with the DOIs issued by DataCite to link to datasets. But most of us don't know that CrossRef is also providing component DOIs that can provide persistent links to a particular table or figure in a paper.",
+    "citation-key": "fennerDirectLinksFigures2011a",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/y1bza-fge36",
+    "ISSN": "2749-9952",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Direct links to figures and tables using component DOIs",
+    "URL": "https://blog.front-matter.de/posts/direct-links-to-figures-and-tables-using-component-dois/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2011",
+          3,
+          26
         ]
       ]
     }
@@ -105869,87 +105828,6 @@
     }
   },
   {
-    "id": "fennerAutomaticallyListAll2013a",
-    "type": "post-weblog",
-    "abstract": "A common feature of blogs written by scientists is a listing of all their publications. Publication lists are a great way to provide background information about your research. Publication lists should provide links to the fulltext versions of these publications, should be nicely formatted - e.g. using a common citation style such as APA - and should be easy to maintain.",
-    "citation-key": "fennerAutomaticallyListAll2013a",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/kbfa5-d5722",
-    "ISSN": "2749-9952",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "Automatically list all your publications in your blog",
-    "URL": "https://blog.front-matter.de/posts/automatically-list-all-your-publications-in-your-blog/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2013",
-          8,
-          4
-        ]
-      ]
-    }
-  },
-  {
-    "id": "fennerWhatPublicationTimeline2013",
-    "type": "post-weblog",
-    "abstract": "Now that I can automatically import my publications from my ORCID profile and display them in this blog, I also want to visualize them. I have started with d3.js code that displays the number of publications per year - using the list of my publications in Citeproc JSON format.",
-    "citation-key": "fennerWhatPublicationTimeline2013",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/tr58v-jb608",
-    "ISSN": "2749-9952",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "What a publication timeline can tell you",
-    "URL": "https://blog.front-matter.de/posts/what-a-publication-timeline-can-tell-you/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2013",
-          8,
-          6
-        ]
-      ]
-    }
-  },
-  {
-    "id": "fennerCSLMoreCitation2013",
-    "type": "post-weblog",
-    "abstract": "According to the description on the Citation Style Language (CSL) website, CSL &lt;em&gt; is an open XML-based language to describe the formatting of citations and bibliographies &lt;/em&gt; . We use reference managers such as &lt;strong&gt; Zotero &lt;/strong&gt; , &lt;strong&gt; &lt;strong&gt; Mendeley &lt;/strong&gt; &lt;/strong&gt; , or &lt;strong&gt; &lt;strong&gt; Papers &lt;/strong&gt; &lt;/strong&gt; to format our references in manuscripts we submit for publication, and underneath a CSL processor such as Citeproc-js -",
-    "citation-key": "fennerCSLMoreCitation2013",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/6f4ra-rtv44",
-    "ISSN": "2749-9952",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "CSL is more than citation styles",
-    "URL": "https://blog.front-matter.de/posts/csl-is-more-than-citation-styles/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2013",
-          8,
-          8
-        ]
-      ]
-    }
-  },
-  {
     "id": "fennerAltmetricsComingAge2013",
     "type": "post-weblog",
     "abstract": "Ten days ago Information Standards Quarterly (ISQ) published a special issue on altmetrics.",
@@ -106215,6 +106093,87 @@
           "2009",
           10,
           11
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerOpenAccessWeek2009b",
+    "type": "post-weblog",
+    "abstract": "This week (October 19-23) is Open Access Week: The following video from SPARC (the Scholarly Publishing &amp;amp;",
+    "citation-key": "fennerOpenAccessWeek2009b",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/7n3yt-naw21",
+    "ISSN": "2749-9952",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Open Access Week: a researcher's perspective",
+    "URL": "https://blog.front-matter.de/posts/open-access-week-a-researchers-perspective/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          10,
+          18
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerOpenAccessWeek2009a",
+    "type": "post-weblog",
+    "abstract": "This week (October 19-23) is Open Access Week – a good opportunity to think and write about this topic. On Monday I wrote in a blog post: Open Access can be looked at from many different angles, including the researcher, the science library, the institution, the funding organization, the journal, the science journalist, and the general public. Most arguments for or against Open Access depend on that angle.",
+    "citation-key": "fennerOpenAccessWeek2009a",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/bajyd-7v186",
+    "ISSN": "2749-9952",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Open Access Week: a researcher's perspective part II",
+    "URL": "https://blog.front-matter.de/posts/open-access-week-a-researchers-perspective-part-ii/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          10,
+          23
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerUKPubMedCentral2009a",
+    "type": "post-weblog",
+    "abstract": "PubMed Central was launched in February 2000 by the U.S. National Institutes of Health (NIH) as a free digital archive of journal articles. Just as PubMed, PubMed Central covers research in the life sciences, but not other areas of research, e.g. engineering, physical sciences or astronomy.",
+    "citation-key": "fennerUKPubMedCentral2009a",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/ywfzw-k0h14",
+    "ISSN": "2749-9952",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "UK PubMed Central: Interview with Phil Vaughan",
+    "URL": "https://blog.front-matter.de/posts/uk-pubmed-central-interview-with-phil-vaughan/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          11,
+          4
         ]
       ]
     }
@@ -108459,60 +108418,6 @@
     }
   },
   {
-    "id": "fennerPaperpileOpenSource2010",
-    "type": "post-weblog",
-    "abstract": "Last week the first public beta (version 0.5) of Paperpile was released (available for Mac and Linux). Paperpile is a desktop reference manager with typical features: search in PubMed, Google Scholar or ArXiv, import PDF files, support for BibTex and other standard file formates, etc. Paperpile currently doesn't sync with a web-based version, and Paperpile doesn't insert citations into manuscripts.",
-    "citation-key": "fennerPaperpileOpenSource2010",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/rv8ke-68p74",
-    "ISSN": "2749-9952",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "Paperpile: an open source reference manager for Mac and Linux",
-    "URL": "https://blog.front-matter.de/posts/paperpile-an-open-source-reference-manager-for-mac-and-linux/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2010",
-          12,
-          23
-        ]
-      ]
-    }
-  },
-  {
-    "id": "fennerNewEmergingTechnologies2010",
-    "type": "post-weblog",
-    "abstract": "Jason Rollins gave a presentation with that topic at the recent STM Innovations Seminar in London. The video of his presentation has now been made available by River Valley TV, and his slides are here. Jason talks about some recent trends in reference management software. For him one important new trend is APIs/extensions. I fully agree with him, but we haven't really seen many tools based on these APIs.",
-    "citation-key": "fennerNewEmergingTechnologies2010",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/nydc2-k0b15",
-    "ISSN": "2749-9952",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "New and emerging technologies for reference software",
-    "URL": "https://blog.front-matter.de/posts/new-and-emerging-technologies-for-reference-software/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2010",
-          12,
-          23
-        ]
-      ]
-    }
-  },
-  {
     "id": "fennerWordPressReferenceManagement2010",
     "type": "post-weblog",
     "abstract": "One of the more complicated aspects of scientific writing is reference management – an important limitation of online collaborative tools such as &lt;em&gt; &lt;em&gt; Google Docs &lt;/em&gt; &lt;/em&gt; . I have argued before that WordPress has the potential to become a great scientific writing tool. Wordpress can't do reference management out of the box, and the available plugins are somewhat limited.",
@@ -108670,33 +108575,6 @@
           "2011",
           1,
           11
-        ]
-      ]
-    }
-  },
-  {
-    "id": "fennerDirectLinksFigures2011a",
-    "type": "post-weblog",
-    "abstract": "We are all familiar with digital object identifiers (DOIs) provided by CrossRef to identify (and link to) journal articles. Some of us are familiar with the DOIs issued by DataCite to link to datasets. But most of us don't know that CrossRef is also providing component DOIs that can provide persistent links to a particular table or figure in a paper.",
-    "citation-key": "fennerDirectLinksFigures2011a",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/y1bza-fge36",
-    "ISSN": "2749-9952",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "Direct links to figures and tables using component DOIs",
-    "URL": "https://blog.front-matter.de/posts/direct-links-to-figures-and-tables-using-component-dois/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2011",
-          3,
-          26
         ]
       ]
     }
@@ -108913,6 +108791,87 @@
           "2008",
           3,
           1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerExperimentalTravel2008",
+    "type": "post-weblog",
+    "abstract": "Today is World Book Day, at least in the United Kingdom. So I wanted to join my fellow NN Bloggers in our newest SynchroBlogging effort and wrote this post about science and books. I decided to write about the last book I bought – which was yesterday. The book is in German and is called Italien – Kurzes Reisehandbuch von Karl Baedeker.",
+    "citation-key": "fennerExperimentalTravel2008",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/05zys-rb117",
+    "ISSN": "2749-9952",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "Experimental Travel",
+    "URL": "https://blog.front-matter.de/posts/experimental-travel/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          3,
+          6
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerHowCOPEUniform2008",
+    "type": "post-weblog",
+    "abstract": "You have finished all the experiments and are in the middle of writing that wonderful manuscript that will change not only the field you are working in but also your personal career. But then you encounter all these complicated issues related to paper writing, including duplicate publications, joint first authors, multi-authored papers and paper rejections.",
+    "citation-key": "fennerHowCOPEUniform2008",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/hzfvt-z2756",
+    "ISSN": "2749-9952",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "How to COPE with uniform requirements",
+    "URL": "https://blog.front-matter.de/posts/how-to-cope-with-uniform-requirements/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          3,
+          11
+        ]
+      ]
+    }
+  },
+  {
+    "id": "fennerWhatPhDGermany2008",
+    "type": "post-weblog",
+    "abstract": "Nature News this week reports that This extremely embarrassing story is fortunately no longer possible. The German Kultusministerkonferenz decided on March 6 (text in German) to allow U.S. PhDs to call themselves Dr. in Germany. Until this story evolved, I didn't even know that this is an issue.",
+    "citation-key": "fennerWhatPhDGermany2008",
+    "container-title": "Front Matter",
+    "DOI": "10.53731/09msn-mch30",
+    "ISSN": "2749-9952",
+    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "title": "What is a PhD in Germany?",
+    "URL": "https://blog.front-matter.de/posts/what-is-a-phd-in-germany/",
+    "author": [
+      {
+        "family": "Fenner",
+        "given": "Martin"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          3,
+          14
         ]
       ]
     }
@@ -111213,87 +111172,6 @@
     }
   },
   {
-    "id": "fennerOpenAccessWeek2009b",
-    "type": "post-weblog",
-    "abstract": "This week (October 19-23) is Open Access Week: The following video from SPARC (the Scholarly Publishing &amp;amp;",
-    "citation-key": "fennerOpenAccessWeek2009b",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/7n3yt-naw21",
-    "ISSN": "2749-9952",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "Open Access Week: a researcher's perspective",
-    "URL": "https://blog.front-matter.de/posts/open-access-week-a-researchers-perspective/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2009",
-          10,
-          18
-        ]
-      ]
-    }
-  },
-  {
-    "id": "fennerOpenAccessWeek2009a",
-    "type": "post-weblog",
-    "abstract": "This week (October 19-23) is Open Access Week – a good opportunity to think and write about this topic. On Monday I wrote in a blog post: Open Access can be looked at from many different angles, including the researcher, the science library, the institution, the funding organization, the journal, the science journalist, and the general public. Most arguments for or against Open Access depend on that angle.",
-    "citation-key": "fennerOpenAccessWeek2009a",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/bajyd-7v186",
-    "ISSN": "2749-9952",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "Open Access Week: a researcher's perspective part II",
-    "URL": "https://blog.front-matter.de/posts/open-access-week-a-researchers-perspective-part-ii/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2009",
-          10,
-          23
-        ]
-      ]
-    }
-  },
-  {
-    "id": "fennerUKPubMedCentral2009a",
-    "type": "post-weblog",
-    "abstract": "PubMed Central was launched in February 2000 by the U.S. National Institutes of Health (NIH) as a free digital archive of journal articles. Just as PubMed, PubMed Central covers research in the life sciences, but not other areas of research, e.g. engineering, physical sciences or astronomy.",
-    "citation-key": "fennerUKPubMedCentral2009a",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/ywfzw-k0h14",
-    "ISSN": "2749-9952",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "UK PubMed Central: Interview with Phil Vaughan",
-    "URL": "https://blog.front-matter.de/posts/uk-pubmed-central-interview-with-phil-vaughan/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2009",
-          11,
-          4
-        ]
-      ]
-    }
-  },
-  {
     "id": "fennerMovingArticlelevelMetrics2009",
     "type": "post-weblog",
     "abstract": "In September &lt;em&gt; &lt;em&gt; PLoS &lt;/em&gt; &lt;/em&gt; started to show usage data (downloads, citations, but also use of social bookmarking services and blog posts) for all their published papers (article-level metrics at PLoS: addition of usage data). &lt;em&gt; &lt;em&gt; PLoS &lt;/em&gt; &lt;/em&gt; is not the first publisher to do that, but certainly the largest to date.",
@@ -113101,87 +112979,6 @@
     }
   },
   {
-    "id": "fennerExperimentalTravel2008",
-    "type": "post-weblog",
-    "abstract": "Today is World Book Day, at least in the United Kingdom. So I wanted to join my fellow NN Bloggers in our newest SynchroBlogging effort and wrote this post about science and books. I decided to write about the last book I bought – which was yesterday. The book is in German and is called Italien – Kurzes Reisehandbuch von Karl Baedeker.",
-    "citation-key": "fennerExperimentalTravel2008",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/05zys-rb117",
-    "ISSN": "2749-9952",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "Experimental Travel",
-    "URL": "https://blog.front-matter.de/posts/experimental-travel/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2008",
-          3,
-          6
-        ]
-      ]
-    }
-  },
-  {
-    "id": "fennerHowCOPEUniform2008",
-    "type": "post-weblog",
-    "abstract": "You have finished all the experiments and are in the middle of writing that wonderful manuscript that will change not only the field you are working in but also your personal career. But then you encounter all these complicated issues related to paper writing, including duplicate publications, joint first authors, multi-authored papers and paper rejections.",
-    "citation-key": "fennerHowCOPEUniform2008",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/hzfvt-z2756",
-    "ISSN": "2749-9952",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "How to COPE with uniform requirements",
-    "URL": "https://blog.front-matter.de/posts/how-to-cope-with-uniform-requirements/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2008",
-          3,
-          11
-        ]
-      ]
-    }
-  },
-  {
-    "id": "fennerWhatPhDGermany2008",
-    "type": "post-weblog",
-    "abstract": "Nature News this week reports that This extremely embarrassing story is fortunately no longer possible. The German Kultusministerkonferenz decided on March 6 (text in German) to allow U.S. PhDs to call themselves Dr. in Germany. Until this story evolved, I didn't even know that this is an issue.",
-    "citation-key": "fennerWhatPhDGermany2008",
-    "container-title": "Front Matter",
-    "DOI": "10.53731/09msn-mch30",
-    "ISSN": "2749-9952",
-    "license": "https://creativecommons.org/licenses/by/4.0/legalcode",
-    "title": "What is a PhD in Germany?",
-    "URL": "https://blog.front-matter.de/posts/what-is-a-phd-in-germany/",
-    "author": [
-      {
-        "family": "Fenner",
-        "given": "Martin"
-      }
-    ],
-    "issued": {
-      "date-parts": [
-        [
-          "2008",
-          3,
-          14
-        ]
-      ]
-    }
-  },
-  {
     "id": "fennerHappyPiDay2008",
     "type": "post-weblog",
     "abstract": "To celebrate the annual Pi Day, and in the good tradition of geeky music by scientists, I would like to draw your attention to the American Pi Song (lyrics are found here), best listened to at 1:59 PM today.",
@@ -113317,6 +113114,100 @@
     }
   },
   {
+    "id": "greenEnergeticParticleLoss2026",
+    "type": "article-journal",
+    "abstract": "Abstract The impact of the radial electric field ( E r ) on the confinement of energetic particles (EPs) in the Large Helical Device is studied through gyrokinetic simulation. Particle orbits are characterized as passing, helically trapped, and barely trapped. E r has little effect on passing particles. A positive E r is found to improve the confinement properties of trapped particles by increasing their precession rate, thereby reducing radial drift over a bounce motion. A negative E r is found to do the opposite. E r can induce particles to change orbit topology. The effects of an experimental E r profile are discussed. Overall, positive E r is found to improve while negative E r is found to degrade confinement of energetic particles. Furthermore, the lost energetic particles originate from localized regions of phase space. Knowledge of which can be utilized to induce radial current to control E r by injecting neutral beams into these regions.",
+    "citation-key": "greenEnergeticParticleLoss2026",
+    "container-title": "Nuclear Fusion",
+    "DOI": "10.1088/1741-4326/ae34c2",
+    "ISSN": "0029-5515",
+    "issue": "2",
+    "language": "en",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "026044",
+    "publisher": "IOP Publishing",
+    "source": "commonmeta.org",
+    "title": "Energetic particle loss under the effects of the radial electric field in LHD",
+    "URL": "https://doi.org/10.1088/1741-4326/ae34c2",
+    "volume": "66",
+    "author": [
+      {
+        "family": "Green",
+        "given": "Ethan"
+      },
+      {
+        "family": "Hayashi",
+        "given": "Wataru"
+      },
+      {
+        "family": "Wei",
+        "given": "Xishuo"
+      },
+      {
+        "family": "Lin",
+        "given": "Zhihong"
+      },
+      {
+        "family": "Yamaguchi",
+        "given": "Hiroyuki"
+      },
+      {
+        "family": "Osakabe",
+        "given": "Masaki"
+      },
+      {
+        "family": "Nuga",
+        "given": "Hideo"
+      },
+      {
+        "family": "Ogawa",
+        "given": "Kunihiro"
+      },
+      {
+        "family": "Seki",
+        "given": "Ryosuke"
+      },
+      {
+        "family": "Isobe",
+        "given": "Mitsutaka"
+      },
+      {
+        "family": "Kawamoto",
+        "given": "Yasuko"
+      },
+      {
+        "family": "Shimizu",
+        "given": "Akihiro"
+      },
+      {
+        "family": "Ido",
+        "given": "Takeshi"
+      },
+      {
+        "family": "Nishiura",
+        "given": "Masaki"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          11,
+          9
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "2026",
+          1,
+          22
+        ]
+      ]
+    }
+  },
+  {
     "id": "fennerRogueScholarImproving2025",
     "type": "post-weblog",
     "abstract": "The Rogue Scholar science blog archive started work on improving the subject classification of blog posts, using an open approach to subject classification developed by CWTS and OpenAlex.",
@@ -113349,6 +113240,100 @@
           "2025",
           11,
           26
+        ]
+      ]
+    }
+  },
+  {
+    "id": "johnsonStableHydromagneticEquilibria1958",
+    "type": "article-journal",
+    "abstract": "Hydromagnetic equilibria are obtained for a variety of situations which differ little from that of a zero pressure uniform axial magnetic field. Criteria for ascertaining the stability of these equilibria are found by means of an energy principle. In particular, if helically invariant fields are present, stable equilibria with nonzero pressure and net axial current can be found.",
+    "citation-key": "johnsonStableHydromagneticEquilibria1958",
+    "container-title": "The Physics of Fluids",
+    "DOI": "10.1063/1.1705886",
+    "ISSN": "0031-9171",
+    "issue": "4",
+    "language": "en",
+    "page": "281-296",
+    "publisher": "AIP Publishing",
+    "source": "commonmeta.org",
+    "title": "Some Stable Hydromagnetic Equilibria",
+    "URL": "https://doi.org/10.1063/1.1705886",
+    "volume": "1",
+    "author": [
+      {
+        "family": "Johnson",
+        "given": "J. L."
+      },
+      {
+        "family": "Oberman",
+        "given": "C. R."
+      },
+      {
+        "family": "Kulsrud",
+        "given": "R. M."
+      },
+      {
+        "family": "Frieman",
+        "given": "E. A."
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          11,
+          9
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "1958",
+          7,
+          1
+        ]
+      ]
+    }
+  },
+  {
+    "id": "spitzerStellaratorConcept1958",
+    "type": "article-journal",
+    "abstract": "The basic concepts of the controlled thermonuclear program at Project Matterhorn, Princeton University are discussed. In particular, the theory of confinement of a fully ionized gas in the magnetic configuration of the stellarator is given, the theories of heating are outlined, and the bearing of observational results on these theories is described. Magnetic confinement in the stellarator is based on a strong magnetic field produced by solenoidal coils encircling a toroidal tube. The configuration is characterized by a ``rotational transform,'' such that a single line of magnetic force, followed around the system, intersects a cross-sectional plane in points which successively rotate about the magnetic axis. A theorem by Kruskal is used to prove that each line of force in such a system generates a toroidal surface; ideally the wall is such a surface. A rotational transform may be generated either by a solenoidal field in a twisted, or figure-eight shaped, tube, or by the use of an additional transverse multipolar helical field, with helical symmetry. Plasma confinement in a stellarator is analyzed from both the macroscopic and the microscopic points of view. The macroscopic equations, derived with certain simplifying assumptions, are used to show the existence of an equilibrium situation, and to discuss the limitations on material pressure in these solutions. The single-particle, or microscopic, picture shows that particles moving along the lines of force remain inside the stellarator tube to the same approximation as do the lines of force. Other particles are presumably confined by the action of the radial electric field that may be anticipated. Theory predicts and observation confirms that initial breakdown, complete ionization, and heating of a hydrogen or helium gas to about 106 degrees K are possible by means of a current parallel to the magnetic field (ohmic heating). Flow of impurities from the tube walls into the heated gas, during the discharge, may be sharply reduced by use of an ultra-high vacuum system; some improvement is also obtained with a divertor, which diverts the outer shell of magnetic flux away from the discharge. Experiments with ohmic heating verify the presence of a hydromagnetic instability predicted by Kruskal for plasma currents greater than a certain critical value and also indicate the presence of other cooperative phenomena. Heating to very much higher temperatures can be achieved by use of a pulsating magnetic field. Heating at the positive-ion cyclotron resonance frequency has been proposed theoretically and confirmed observationally by Stix. In addition, an appreciable energy input to the positive ions should be possible, in principle, if the pulsation period is near the time between ion-ion collisions or the time required for a positive ion to pass through the heating section (magnetic pumping).",
+    "citation-key": "spitzerStellaratorConcept1958",
+    "container-title": "The Physics of Fluids",
+    "DOI": "10.1063/1.1705883",
+    "ISSN": "0031-9171",
+    "issue": "4",
+    "language": "en",
+    "page": "253-264",
+    "publisher": "AIP Publishing",
+    "source": "commonmeta.org",
+    "title": "The Stellarator Concept",
+    "URL": "https://doi.org/10.1063/1.1705883",
+    "volume": "1",
+    "author": [
+      {
+        "family": "Spitzer",
+        "given": "Lyman"
+      }
+    ],
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          11,
+          9
+        ]
+      ]
+    },
+    "issued": {
+      "date-parts": [
+        [
+          "1958",
+          7,
+          1
         ]
       ]
     }
@@ -114974,100 +114959,6 @@
     }
   },
   {
-    "id": "greenEnergeticParticleLoss2026",
-    "type": "article-journal",
-    "abstract": "Abstract The impact of the radial electric field ( E r ) on the confinement of energetic particles (EPs) in the Large Helical Device is studied through gyrokinetic simulation. Particle orbits are characterized as passing, helically trapped, and barely trapped. E r has little effect on passing particles. A positive E r is found to improve the confinement properties of trapped particles by increasing their precession rate, thereby reducing radial drift over a bounce motion. A negative E r is found to do the opposite. E r can induce particles to change orbit topology. The effects of an experimental E r profile are discussed. Overall, positive E r is found to improve while negative E r is found to degrade confinement of energetic particles. Furthermore, the lost energetic particles originate from localized regions of phase space. Knowledge of which can be utilized to induce radial current to control E r by injecting neutral beams into these regions.",
-    "citation-key": "greenEnergeticParticleLoss2026",
-    "container-title": "Nuclear Fusion",
-    "DOI": "10.1088/1741-4326/ae34c2",
-    "ISSN": "0029-5515",
-    "issue": "2",
-    "language": "en",
-    "license": "https://creativecommons.org/licenses/by/4.0/",
-    "page": "026044",
-    "publisher": "IOP Publishing",
-    "source": "commonmeta.org",
-    "title": "Energetic particle loss under the effects of the radial electric field in LHD",
-    "URL": "https://doi.org/10.1088/1741-4326/ae34c2",
-    "volume": "66",
-    "author": [
-      {
-        "family": "Green",
-        "given": "Ethan"
-      },
-      {
-        "family": "Hayashi",
-        "given": "Wataru"
-      },
-      {
-        "family": "Wei",
-        "given": "Xishuo"
-      },
-      {
-        "family": "Lin",
-        "given": "Zhihong"
-      },
-      {
-        "family": "Yamaguchi",
-        "given": "Hiroyuki"
-      },
-      {
-        "family": "Osakabe",
-        "given": "Masaki"
-      },
-      {
-        "family": "Nuga",
-        "given": "Hideo"
-      },
-      {
-        "family": "Ogawa",
-        "given": "Kunihiro"
-      },
-      {
-        "family": "Seki",
-        "given": "Ryosuke"
-      },
-      {
-        "family": "Isobe",
-        "given": "Mitsutaka"
-      },
-      {
-        "family": "Kawamoto",
-        "given": "Yasuko"
-      },
-      {
-        "family": "Shimizu",
-        "given": "Akihiro"
-      },
-      {
-        "family": "Ido",
-        "given": "Takeshi"
-      },
-      {
-        "family": "Nishiura",
-        "given": "Masaki"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2026",
-          11,
-          9
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "2026",
-          1,
-          22
-        ]
-      ]
-    }
-  },
-  {
     "id": "fennerEditorialManagerInterview2009a",
     "type": "post-weblog",
     "abstract": "Practically all scientific journals now use web-based systems for paper submissions and peer review. This saves the authors a lot of time compared to paper submissions by postal mail (until 15 years ago) or email (until 5 years ago). Unfortunately the submission process is still far from perfect and requires authors to spend many hours formatting manuscripts, references and images instead of focusing on the scientific content.",
@@ -115231,100 +115122,6 @@
           "2015",
           9,
           8
-        ]
-      ]
-    }
-  },
-  {
-    "id": "johnsonStableHydromagneticEquilibria1958",
-    "type": "article-journal",
-    "abstract": "Hydromagnetic equilibria are obtained for a variety of situations which differ little from that of a zero pressure uniform axial magnetic field. Criteria for ascertaining the stability of these equilibria are found by means of an energy principle. In particular, if helically invariant fields are present, stable equilibria with nonzero pressure and net axial current can be found.",
-    "citation-key": "johnsonStableHydromagneticEquilibria1958",
-    "container-title": "The Physics of Fluids",
-    "DOI": "10.1063/1.1705886",
-    "ISSN": "0031-9171",
-    "issue": "4",
-    "language": "en",
-    "page": "281-296",
-    "publisher": "AIP Publishing",
-    "source": "commonmeta.org",
-    "title": "Some Stable Hydromagnetic Equilibria",
-    "URL": "https://doi.org/10.1063/1.1705886",
-    "volume": "1",
-    "author": [
-      {
-        "family": "Johnson",
-        "given": "J. L."
-      },
-      {
-        "family": "Oberman",
-        "given": "C. R."
-      },
-      {
-        "family": "Kulsrud",
-        "given": "R. M."
-      },
-      {
-        "family": "Frieman",
-        "given": "E. A."
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2026",
-          11,
-          9
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "1958",
-          7,
-          1
-        ]
-      ]
-    }
-  },
-  {
-    "id": "spitzerStellaratorConcept1958",
-    "type": "article-journal",
-    "abstract": "The basic concepts of the controlled thermonuclear program at Project Matterhorn, Princeton University are discussed. In particular, the theory of confinement of a fully ionized gas in the magnetic configuration of the stellarator is given, the theories of heating are outlined, and the bearing of observational results on these theories is described. Magnetic confinement in the stellarator is based on a strong magnetic field produced by solenoidal coils encircling a toroidal tube. The configuration is characterized by a ``rotational transform,'' such that a single line of magnetic force, followed around the system, intersects a cross-sectional plane in points which successively rotate about the magnetic axis. A theorem by Kruskal is used to prove that each line of force in such a system generates a toroidal surface; ideally the wall is such a surface. A rotational transform may be generated either by a solenoidal field in a twisted, or figure-eight shaped, tube, or by the use of an additional transverse multipolar helical field, with helical symmetry. Plasma confinement in a stellarator is analyzed from both the macroscopic and the microscopic points of view. The macroscopic equations, derived with certain simplifying assumptions, are used to show the existence of an equilibrium situation, and to discuss the limitations on material pressure in these solutions. The single-particle, or microscopic, picture shows that particles moving along the lines of force remain inside the stellarator tube to the same approximation as do the lines of force. Other particles are presumably confined by the action of the radial electric field that may be anticipated. Theory predicts and observation confirms that initial breakdown, complete ionization, and heating of a hydrogen or helium gas to about 106 degrees K are possible by means of a current parallel to the magnetic field (ohmic heating). Flow of impurities from the tube walls into the heated gas, during the discharge, may be sharply reduced by use of an ultra-high vacuum system; some improvement is also obtained with a divertor, which diverts the outer shell of magnetic flux away from the discharge. Experiments with ohmic heating verify the presence of a hydromagnetic instability predicted by Kruskal for plasma currents greater than a certain critical value and also indicate the presence of other cooperative phenomena. Heating to very much higher temperatures can be achieved by use of a pulsating magnetic field. Heating at the positive-ion cyclotron resonance frequency has been proposed theoretically and confirmed observationally by Stix. In addition, an appreciable energy input to the positive ions should be possible, in principle, if the pulsation period is near the time between ion-ion collisions or the time required for a positive ion to pass through the heating section (magnetic pumping).",
-    "citation-key": "spitzerStellaratorConcept1958",
-    "container-title": "The Physics of Fluids",
-    "DOI": "10.1063/1.1705883",
-    "ISSN": "0031-9171",
-    "issue": "4",
-    "language": "en",
-    "page": "253-264",
-    "publisher": "AIP Publishing",
-    "source": "commonmeta.org",
-    "title": "The Stellarator Concept",
-    "URL": "https://doi.org/10.1063/1.1705883",
-    "volume": "1",
-    "author": [
-      {
-        "family": "Spitzer",
-        "given": "Lyman"
-      }
-    ],
-    "accessed": {
-      "date-parts": [
-        [
-          "2026",
-          11,
-          9
-        ]
-      ]
-    },
-    "issued": {
-      "date-parts": [
-        [
-          "1958",
-          7,
-          1
         ]
       ]
     }
