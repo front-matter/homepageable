@@ -1,6 +1,6 @@
 ---
 title: Advice for scientists who want to become Wikipedia editors
-description: 'This week PLoS Computational Biology published another helpful editorial in their 10 Simple Rules collection (https://doi.org/10.1371/journal.pcbi.1000941): Ten Simple Rules for Editing Wikipedia. I have very rarely edited Wikipedia articles myself, and I suspect this behavior is the rule and not the exception among science bloggers.'
+description: 'This week PLoS Computational Biology published another helpful editorial in their 10 Simple Rules collection: Ten Simple Rules for Editing Wikipedia. I have very rarely edited Wikipedia articles myself, and I suspect this behavior is the rule and not the exception among science bloggers.'
 date: '2010-10-02T00:00:00Z'
 lastmod: '2022-07-31T08:16:40Z'
 authors:
@@ -17,7 +17,7 @@ rogueScholarId: ja2st-kw140
 license: CC-BY-4.0
 ---
 
-This week PLoS Computational Biology published another helpful editorial in their [10 Simple Rules](https://web.archive.org/web/20101016090759/http://www.ploscollections.org/article/browseIssue.action?issue=info%3Adoi%2F10.1371%2Fissue.pcol.v03.i01) collection (https://doi.org/10.1371/journal.pcbi.1000941 [@loganTenSimpleRules2010]): *Ten Simple Rules for Editing Wikipedia.*
+This week PLoS Computational Biology published another helpful editorial in their [10 Simple Rules](https://web.archive.org/web/20101016090759/http://www.ploscollections.org/article/browseIssue.action?issue=info%3Adoi%2F10.1371%2Fissue.pcol.v03.i01) collection: Ten Simple Rules for Editing Wikipedia [@loganTenSimpleRules2010].
 
 I have very rarely edited Wikipedia articles myself, and I suspect this behavior is the rule and not the exception among science bloggers. And this always puzzled me, as editing Wikipedia articles should be a natural thing to do for those familiar with blogs and other online tools.
 
