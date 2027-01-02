@@ -121751,5 +121751,305 @@
         ]
       ]
     }
+  },
+  {
+    "id": "neylonFriendfeedScientistsWhat2008",
+    "type": "post-weblog",
+    "citation-key": "neylonFriendfeedScientistsWhat2008",
+    "container-title": "Science in the Open",
+    "DOI": "10.59350/4eebh-jf918",
+    "language": "en",
+    "title": "Friendfeed for scientists: What, why, and how?",
+    "URL": "https://cameronneylon.net/blog/friendfeed-for-scientists-what-why-and-how/",
+    "author": [
+      {
+        "family": "Neylon",
+        "given": "Cameron"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          6,
+          12
+        ]
+      ]
+    }
+  },
+  {
+    "id": "neylonSpecialistOpenIDService2009",
+    "type": "post-weblog",
+    "citation-key": "neylonSpecialistOpenIDService2009",
+    "container-title": "Science in the Open",
+    "DOI": "10.59350/qe6c4-4dg85",
+    "language": "en",
+    "title": "A specialist OpenID service to provide unique researcher IDs?",
+    "URL": "https://cameronneylon.net/blog/a-specialist-openid-service-to-provide-unique-researcher-ids/",
+    "author": [
+      {
+        "family": "Neylon",
+        "given": "Cameron"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          1,
+          20
+        ]
+      ]
+    }
+  },
+  {
+    "id": "neylonContributorIDsAttempt2009",
+    "type": "post-weblog",
+    "citation-key": "neylonContributorIDsAttempt2009",
+    "container-title": "Science in the Open",
+    "DOI": "10.59350/b7x8k-9kv80",
+    "language": "en",
+    "title": "Contributor IDs – an attempt to aggregate and integrate",
+    "URL": "https://cameronneylon.net/blog/contributor-ids-an-attempt-to-aggregate-and-integrate/",
+    "author": [
+      {
+        "family": "Neylon",
+        "given": "Cameron"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          2,
+          15
+        ]
+      ]
+    }
+  },
+  {
+    "id": "neylonOMGThisChanges2009",
+    "type": "post-weblog",
+    "citation-key": "neylonOMGThisChanges2009",
+    "container-title": "Science in the Open",
+    "DOI": "10.59350/kaqjg-zep92",
+    "language": "en",
+    "title": "OMG! This changes EVERYTHING! – or – Yet Another Wave of Adulation",
+    "URL": "https://cameronneylon.net/blog/omg-this-changes-everything-or-yet-another-wave-of-adulation/",
+    "author": [
+      {
+        "family": "Neylon",
+        "given": "Cameron"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          5,
+          30
+        ]
+      ]
+    }
+  },
+  {
+    "id": "neylonGoogleWaveResearch2009",
+    "type": "post-weblog",
+    "citation-key": "neylonGoogleWaveResearch2009",
+    "container-title": "Science in the Open",
+    "DOI": "10.59350/6s172-fcv63",
+    "language": "en",
+    "title": "Google Wave in Research – the slightly more sober view – Part I – Papers",
+    "URL": "https://cameronneylon.net/blog/google-wave-in-research-the-slightly-more-sober-view-part-i-papers/",
+    "author": [
+      {
+        "family": "Neylon",
+        "given": "Cameron"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          6,
+          8
+        ]
+      ]
+    }
+  },
+  {
+    "id": "neylonNatureCommunicationsQA2009",
+    "type": "post-weblog",
+    "citation-key": "neylonNatureCommunicationsQA2009",
+    "container-title": "Science in the Open",
+    "DOI": "10.59350/grscd-qeg73",
+    "language": "en",
+    "title": "Nature Communications Q&A",
+    "URL": "https://cameronneylon.net/blog/nature-communications-qa/",
+    "author": [
+      {
+        "family": "Neylon",
+        "given": "Cameron"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2009",
+          11,
+          16
+        ]
+      ]
+    }
+  },
+  {
+    "id": "neylonPeerReviewWhat2010",
+    "type": "post-weblog",
+    "citation-key": "neylonPeerReviewWhat2010",
+    "container-title": "Science in the Open",
+    "DOI": "10.59350/qd81q-wza90",
+    "language": "en",
+    "title": "Peer review: What is it good for?",
+    "URL": "https://cameronneylon.net/blog/peer-review-what-is-it-good-for/",
+    "author": [
+      {
+        "family": "Neylon",
+        "given": "Cameron"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2010",
+          2,
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "neylonDraftWhitePaper2010",
+    "type": "post-weblog",
+    "citation-key": "neylonDraftWhitePaper2010",
+    "container-title": "Science in the Open",
+    "DOI": "10.59350/wvyvh-03e86",
+    "language": "en",
+    "title": "Draft White Paper – Researcher identifiers",
+    "URL": "https://cameronneylon.net/blog/draft-white-paper-researcher-identifiers/",
+    "author": [
+      {
+        "family": "Neylon",
+        "given": "Cameron"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2010",
+          4,
+          15
+        ]
+      ]
+    }
+  },
+  {
+    "id": "neylonNatureScienceBlog2010",
+    "type": "post-weblog",
+    "citation-key": "neylonNatureScienceBlog2010",
+    "container-title": "Science in the Open",
+    "DOI": "10.59350/r45ny-s6r75",
+    "language": "en",
+    "title": "The Nature of Science Blog Networks",
+    "URL": "https://cameronneylon.net/blog/the-nature-of-science-blog-networks/",
+    "author": [
+      {
+        "family": "Neylon",
+        "given": "Cameron"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2010",
+          7,
+          25
+        ]
+      ]
+    }
+  },
+  {
+    "id": "neylonTriumphDocumentLayout2010",
+    "type": "post-weblog",
+    "citation-key": "neylonTriumphDocumentLayout2010",
+    "container-title": "Science in the Open",
+    "DOI": "10.59350/b48j0-8ns88",
+    "language": "en",
+    "title": "The triumph of document layout and the demise of Google Wave",
+    "URL": "https://cameronneylon.net/blog/the-triumph-of-document-layout-and-the-demise-of-google-wave/",
+    "author": [
+      {
+        "family": "Neylon",
+        "given": "Cameron"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2010",
+          8,
+          5
+        ]
+      ]
+    }
+  },
+  {
+    "id": "neylonNewSustainabilityModel2011",
+    "type": "post-weblog",
+    "citation-key": "neylonNewSustainabilityModel2011",
+    "container-title": "Science in the Open",
+    "DOI": "10.59350/71mwc-gbm84",
+    "language": "en",
+    "title": "A new sustainability model: Major funders to support OA journal",
+    "URL": "https://cameronneylon.net/blog/a-new-sustainability-model-major-funders-to-support-oa-journal/",
+    "author": [
+      {
+        "family": "Neylon",
+        "given": "Cameron"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2011",
+          6,
+          27
+        ]
+      ]
+    }
+  },
+  {
+    "id": "neylonWhatsRightModel2013",
+    "type": "post-weblog",
+    "citation-key": "neylonWhatsRightModel2013",
+    "container-title": "Science in the Open",
+    "DOI": "10.59350/n7tx1-qch95",
+    "language": "en",
+    "title": "What's the right model for shared scholarly communications infrastructure?",
+    "URL": "https://cameronneylon.net/blog/whats-the-right-model-for-shared-scholarly-communications-infrastructure/",
+    "author": [
+      {
+        "family": "Neylon",
+        "given": "Cameron"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          "2013",
+          4,
+          13
+        ]
+      ]
+    }
   }
 ]

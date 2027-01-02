@@ -20,7 +20,7 @@ license: CC-BY-4.0
 
 - Ricardo Vidal: [Using Google Wave to surf the streams](https://web.archive.org/web/20150922174142/http://my.biotechlife.net/2009/05/29/using-the-google-wave-to-surf-the-streams/)
 - Me: Google Wave – don't forget the scientists [@fennerGoogleWaveDont2009]
-- Cameron Neylon: [OMG! This changes EVERYTHING! – or – Yet Another Wave of Adulation](https://web.archive.org/web/20150922174142/http://blog.openwetware.org/scienceintheopen/2009/05/30/omg-this-changes-everything-or-yet-another-wave-of-adulation/) and [Google Wave in Research – the slightly more sober view – Part I – Papers](https://web.archive.org/web/20150922174142/http://blog.openwetware.org/scienceintheopen/2009/06/08/google-wave-in-research-the-slightly-more-sober-view-part-i-papers/)
+- Cameron Neylon: [-@neylonOMGThisChanges2009] and [-@neylonGoogleWaveResearch2009]
 - Peter Murray-Rust: [Google Wave first reactions](https://web.archive.org/web/20150922174142/http://wwmm.ch.cam.ac.uk/blogs/murrayrust/?p=2026) and [Google Wave and implications for science](https://web.archive.org/web/20150922174142/http://wwmm.ch.cam.ac.uk/blogs/murrayrust/?p=2032)
 - Björn Brembs: [Will science ride the Google Wave into the 21st century](https://web.archive.org/web/20150922174142/http://bjoern.brembs.net/news.php?item.521.3)
 

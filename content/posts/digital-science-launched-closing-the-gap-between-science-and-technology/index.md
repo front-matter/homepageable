@@ -33,6 +33,6 @@ As a big fan of using technology for science I am looking forward to what Digita
 
 Related posts:
 
-- Cameron Neylon: [Macmillan do interesting stuff](https://web.archive.org/web/20120612094223/http://cameronneylon.net/blog/macmillan-do-interesting-stuff/)
+- Cameron Neylon: [-@neylonMacmillanInterestingStuff2010]
 - Benjamin Good: [Digital Science launches](https://web.archive.org/web/20120612094223/http://i9606.blogspot.com/2010/12/digital-science-launches.html)
 - John Dupuis: [Open Science Digital Computation Research](https://web.archive.org/web/20120612094223/http://scienceblogs.com/confessions/2010/12/open_digital_research_science.php)

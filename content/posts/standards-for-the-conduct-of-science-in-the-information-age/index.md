@@ -37,6 +37,6 @@ The recently announced[^2] Open Researcher and Contributor ID ([ORCID](https://w
 The information in the author profile may be initially provided by an institution, society or publisher, but should eventually be claimed by the individual researcher because of privacy concerns and because automated author disambiguation is never 100% accurate. Attribution should include all aspects of scholarly activity, including curation of primary research datasets and peer review.\
 The Public Library of Science (PLoS) [article-level metrics](https://web.archive.org/web/20120611093752/http://article-level-metrics.plos.org/) make available comprehensive information (citations, downloads, social bookmarks, comments, etc.) with every published article. This system should be linked to author identifiers and developed into a standard for scholarly resources. Other scholarly publishers and databases for primary research data should then adopt these metrics.
 
-[^1]: Cameron Neylon's draft white paper is [here](https://web.archive.org/web/20120611093752/http://cameronneylon.net/blog/draft-white-paper-researcher-identifiers/).
+[^1]: Cameron Neylon's draft white paper [-@neylonDraftWhitePaper2010].
 
 [^2]: Interestingly both DataCite and ORCID were first announced December 1, 2009 at two independent events in London (press releases [here](https://web.archive.org/web/20120611093752/http://www.tib-hannover.de/en/the-tib/news/news/id/133/) and [here](https://web.archive.org/web/20120611093752/http://orcid.org/media/pdf/ORCID_Announcement.pdf)).

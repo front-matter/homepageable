@@ -38,6 +38,6 @@ Earlier this year we saw the the announcements of Scientific Reports [@fennerNew
 This announcement has of course also been discussed elsewhere, including:
 
 - [The Tree of Life](https://web.archive.org/web/20120611031434/http://phylogenomics.blogspot.com/2011/06/new-openaccess-journals-welcome.html)
-- [Science in the Open](https://web.archive.org/web/20120611031434/http://cameronneylon.net/default/a-new-sustainability-model-major-funders-to-support-oa-journal/)
+- Science in the Open [@neylonNewSustainabilityModel2011]
 - [Byte Size Biology](https://web.archive.org/web/20120611031434/http://bytesizebio.net/index.php/2011/06/27/suggest-a-name-for-the-next-big-journal/)
 - [Scholarly Kitchen](https://web.archive.org/web/20120611031434/http://scholarlykitchen.sspnet.org/2011/06/27/top-tiered-open-access-journal-arrives-with-fanfare-few-details/)
