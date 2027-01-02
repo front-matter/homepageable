@@ -33,7 +33,7 @@ Microformats are an alternative – but of course complimentary – strategy. Mi
 In February Google [launched](https://web.archive.org/web/20120525235200/http://microformats.org/2011/02/24/google-launches-microformat-powered-recipe-search) a new Recipe view feature based on the [hRecipe](https://web.archive.org/web/20120525235200/http://microformats.org/wiki/hrecipe) microformat, demonstrating how microformats can help discover content. There is currently no [standard microformat for scholarly citations](https://web.archive.org/web/20120525235200/http://blogs.ch.cam.ac.uk/pmr/2011/03/14/scholarly-html-%E2%80%93-major-progress/). The simplest format would again use the **rel** tag – together with the Citation Typing Ontology (CiTO [@fennerHowUseCitation2011]):
 
 ```html
-<a href="http://dx.doi.org/10.1126/science.1197258">this paper</a>
+<a href="https://doi.org/10.1126/science.1197258">this paper</a>
 ```
 
 There are more than 20 [@shottonCiTOCitationTyping2010a] CiTO tags for describing what we think about a particular paper or science blog post – many science bloggers would probably have used *cito:critiques* for the above paper. I suggest *cito:discusses* as the standard CiTO relationship for most papers and blog posts. You can add this tag manually, or use a tool such as the [Link to Link](https://web.archive.org/web/20120525235200/http://wordpress.org/extend/plugins/link-to-link/) WordPress plugin (I added *cito:discusses* to version 1.1.2).

@@ -38,7 +38,7 @@ The EC-funded [THOR project](http://project-thor.eu/) that DataCite is involved 
 {
   "type": "dataset",
   "DOI": "10.6084/M9.FIGSHARE.791569",
-  "URL": "http://dx.doi.org/10.6084/M9.FIGSHARE.791569",
+  "URL": "https://doi.org/10.6084/M9.FIGSHARE.791569",
   "title": "rOpenSci - a collaborative effort to develop R-based tools for facilitating Open Science",
   "publisher": "Figshare",
   "issued": {

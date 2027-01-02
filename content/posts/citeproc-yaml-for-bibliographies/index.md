@@ -30,7 +30,7 @@ The standard local file formats for bibliographic data are probably bibtex and R
 @article{fenner2012a,
   title = {One-click science marketing},
   volume = {11},
-  url = {http://dx.doi.org/10.1038/nmat3283},
+  url = {https://doi.org/10.1038/nmat3283},
   doi = {10.1038/nmat3283},
   number = {4},
   journal = {Nature Materials},
@@ -51,7 +51,7 @@ One obvious solution would be to store bibliographic data in XML or JSON. These 
   <bibtex:article>
     <bibtex:title>One-click science marketing</bibtex:title>
     <bibtex:volume>11</bibtex:volume>
-    <bibtex:url>http://dx.doi.org/10.1038/nmat3283</bibtex:url>
+    <bibtex:url>https://doi.org/10.1038/nmat3283</bibtex:url>
     <bibtex:doi>10.1038/nmat3283</bibtex:doi>
     <bibtex:number>4</bibtex:number>
     <bibtex:journal>Nature Materials</bibtex:journal>
@@ -88,7 +88,7 @@ Although some commercial applications still use proprietary citation styles, CSL
 ```yaml
 - title: One-click science marketing
   volume: '11'
-  URL: http://dx.doi.org/10.1038/nmat3283
+  URL: https://doi.org/10.1038/nmat3283
   DOI: 10.1038/nmat3283
   issue: '4'
   container-title: Nature Materials

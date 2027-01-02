@@ -45,7 +45,7 @@ All of the above can be done in any text editor. This also includes the text edi
 One problem with this approach is of course that all links are inline in the resulting HTML, without a references section at the end of the document. This may be fine, as we can provide citation information in the title attribute, available upon hovering over the link (try hovering over this link [@ioannidisWhyMostPublished2005], the journal eLife is doing something similar [@kerenyiHistoneDemethylaseLsd12013]). The markdown could look like this (using the *Vancouver* citation style):
 
 ```markdown
-[@Ioannidis2005]: http://dx.doi.org/10.1371/journal.pmed.0020124 "Ioannidis JPA. Why Most Published Research Findings Are False. PLoS Medicine. Public Library of Science; 2005;2(8):e124. Available from: http://dx.doi.org/10.1371/journal.pmed.0020124"
+[@Ioannidis2005]: https://doi.org/10.1371/journal.pmed.0020124 "Ioannidis JPA. Why Most Published Research Findings Are False. PLoS Medicine. Public Library of Science; 2005;2(8):e124. Available from: https://doi.org/10.1371/journal.pmed.0020124"
 ```
 
 The title attribute now uses a citation style, but this is optional information and can easily be reformatted as we have the DOI.
