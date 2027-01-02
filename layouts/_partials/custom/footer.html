@@ -26,6 +26,9 @@
     <h3 class="{{ $heading }}">More</h3>
     <ul class="mt-1 list-none">
       <li><a href="/posts/" class="{{ $link }}">Blog</a></li>
+      {{- with site.Params.newsletter.url }}
+      <li><a href="{{ . }}" class="{{ $link }}">Newsletter</a></li>
+      {{- end }}
       <li><a href="/privacy-policy/" class="{{ $link }}">Privacy Policy</a></li>
     </ul>
   </div>

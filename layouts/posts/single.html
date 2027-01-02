@@ -102,6 +102,9 @@
       {{- if not $license }}{{ errorf "%s: license %q is not in data/licenses.yaml" $.File.Path . }}{{ end }}
       <p class="mt-8 text-sm text-gray-500 dark:text-gray-400">Copyright © {{ with $.Params.authors }}{{ range $i, $a := . }}{{ if $i }}, {{ end }}{{ if reflect.IsMap $a }}{{ $a.name }}{{ else }}{{ $a }}{{ end }}{{ end }} {{ end }}{{ $.Date.Format "2006" }}. Distributed under the terms of the <a rel="license" href="{{ $license.url }}" class="text-green-600 dark:text-green-500">{{ $license.name }}</a>{{ with $license.terms }}, {{ . }}{{ end }}.</p>
     {{- end }}
+    {{- with site.Params.newsletter.url }}
+      <p class="mt-8 text-gray-900 dark:text-gray-100"><a href="{{ . }}" class="font-bold text-green-600 dark:text-green-500">Get new posts by email</a></p>
+    {{- end }}
     {{- partial "comments.html" . }}
     {{- if or .PrevInSection .NextInSection }}
       <nav aria-label="More posts" class="mt-16 grid grid-cols-2 gap-8 border-t border-gray-200 pt-8 dark:border-neutral-800">
